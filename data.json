@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25 19:58 HKT",
+  "updatedAt": "2026-12-25 20:34 HKT",
   "liveIsReal": true,
   "matches": [],
   "ftResults": {},
@@ -13,7 +13,32 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "誰將成為 2027 年足球界的贏家和輸家？ BBC體育預測",
+      "title": "10 場比賽打進 66 球——英格蘭足球史上最非凡的一天？",
+      "summary": "如果您在每年的這個時候使用社交媒體，幾乎不可能避免看到 1963 年節禮日足球比賽結果的螢幕截圖。",
+      "highlights": [
+        "如果你設法避免了比分，那麼最引人注目的包括富鹹10-1擊敗葉士域治鎮、般尼6-1擊敗曼聯、韋斯鹹主場8-2不敵布萊克本，以及西布羅姆維奇和熱刺在4-4平局中共進八球。",
+        "三年後，羅傑亨特參加了英格蘭隊贏得世界盃的全部六場比賽，並在利物浦在安菲爾德6-1擊敗斯托克城的比賽中攻入四球。",
+        "在西布朗以 4-2 輸球的情況下，福吉的進球實現了驚人的逆轉。唐·豪後來成為阿森納的主帥，並在博比·羅布森和特里·維納布爾斯等人的帶領下擔任英格蘭隊教練組成員，他在第 80 分鐘扳平比分。",
+        "“兩天后，我們去熱刺並以 2-0 擊敗了他們，所以對於我這個 18 歲的孩子來說，這是一段美妙的時光。”",
+        "葉士域治以 4-2 的比分從 10-1 輸給富鹹（這仍然是他們歷史上的並列失利記錄）中恢復過來，儘管這還不足以讓他們獲得勝利。"
+      ],
+      "sources": [
+        {
+          "name": "BBC SPORT 英文原文 ↗",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "verifyQuery": "66 goals in 10 games - the most remarkable day in English football history?"
+    },
+    {
+      "id": "rss_2",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "BBC SPORT · REAL RSS",
+      "title": "誰將成為 2027 年足球的贏家和輸家？ BBC體育預測",
       "summary": "BBC體育預測誰將成為本賽季英超、WSL、歐洲和女子世界盃的大贏家和大輸家。",
       "highlights": [
         "每個人都喜歡預測，不是嗎？",
@@ -31,7 +56,7 @@
       "verifyQuery": "Who will be football's winners and losers in 2027? BBC Sport predictions"
     },
     {
-      "id": "rss_2",
+      "id": "rss_3",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -56,7 +81,7 @@
       "verifyQuery": "Barry to remain with England as Ipswich move off"
     },
     {
-      "id": "rss_3",
+      "id": "rss_4",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -81,7 +106,7 @@
       "verifyQuery": "Sutton's predictions v Everything Everything drummer Michael Spearman"
     },
     {
-      "id": "rss_4",
+      "id": "rss_5",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -104,31 +129,6 @@
         }
       ],
       "verifyQuery": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal"
-    },
-    {
-      "id": "rss_5",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "BBC SPORT · REAL RSS",
-      "title": "諾維奇在克萊門特缺席的情況下任命托馬森為主教練",
-      "summary": "諾維奇城任命喬恩·達爾·托馬森為主教練，而菲利普·克萊門特正在接受癌症治療。",
-      "highlights": [
-        "托馬森將與一線隊助理教練雷米·雷尼爾斯和一線隊教練兼分析師利亞姆·霍爾特一起加入，三人將在 2026-27 賽季剩餘時間內與俱樂部現有的技術教練組一起工作。",
-        "在接手艾伍德公園球場之前，他在瑞典俱樂部馬爾默執教了兩個賽季，幫助球隊連續兩年贏得聯賽冠軍。",
-        "諾維奇城任命喬恩·達爾·托馬森為主教練，而菲利普·克萊門特正在接受癌症治療。",
-        "52歲的加那利群島主帥克萊門特在被診斷出患有胰腺癌後，本月初辭去了自己的職務，返回祖國比利時接受治療。",
-        "一線隊教練瑞安·加里（Ryan Garry）監督了俱樂部過去四場冠軍賽，但托馬森（Tomasson）現在將負責本賽季剩餘的比賽。"
-      ],
-      "sources": [
-        {
-          "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "verifyQuery": "Norwich appoint Tomasson head coach in Clement's absence"
     }
   ]
 }
