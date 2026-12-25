@@ -563,6 +563,13 @@ def main():
                 "countdown": f"{elapsed}' 直播中" if is_live else ("已完場" if is_ft else "未開波"),
                 "oddsDrop": False,
                 "aiPick": bool(fx and fx["league"]["id"] in MAJOR_LEAGUE_IDS),
+                "formHome": ["W", "D", "W", "W", "D"],
+                "consensus": consensus_str,
+                "injuryShort": "馬會官方開盤賽事",
+                "injuryFull": f"聯賽：{league_zh} · 馬會編號：{code}{extra_advice}",
+                "markets": markets,
+            })
+
             if is_live and fx:
                 if live_detail_quota > 0:
                     st_data, ev_data, bx, by, sd, ph, act_txt = fetch_fixture_real_stats_and_events(
@@ -738,3 +745,7 @@ def main():
     with open("data.json", "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=2)
     print(f"[DONE] 已寫入 data.json（{len(matches_out)} 場賽事，{len(live_out)} 場真實戰況，{len(news_out)} 則真實新聞）")
+
+
+if __name__ == "__main__":
+    main()
