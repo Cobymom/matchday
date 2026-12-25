@@ -18,7 +18,7 @@ HKJC_LEAGUE_IDS = {
     2: "歐聯", 3: "歐霸", 848: "歐協聯",
     88: "荷甲", 94: "葡超", 179: "蘇超", 144: "比甲", 203: "土超",
     188: "澳職", 98: "日職", 99: "日乙", 292: "韓職",
-    253: "美職", 71: "巴甲", 128: "阿甲", 262: "墨超", 307: "沙職",
+    253: "美職", 71: "巴甲", 128: "阿甲", 262: "墨超", 307: "沙職", 301: "阿聯酋聯",
     17: "亞冠", 1: "世界盃", 4: "歐國盃", 5: "歐國聯", 6: "非國盃", 9: "美洲盃", 10: "國際賽",
 }
 MAJOR_LEAGUE_IDS = {39, 140, 135, 78, 61, 2, 3, 45, 48}
@@ -42,6 +42,8 @@ TEAM_ZH_MAP = {
     "Benfica": "賓菲加", "FC Porto": "波圖", "Sporting CP": "士砵亭", "Celtic": "些路迪", "Rangers": "格拉斯哥流浪",
     "Galatasaray": "加拉塔沙雷", "Fenerbahce": "費倫巴治", "Besiktas": "比錫達斯", "Trabzonspor": "特拉布宗",
     "Al-Hilal Saudi FC": "希拉爾", "Al-Nassr": "艾納斯", "Al-Ittihad FC": "伊蒂哈德",
+    "Al Jazira": "艾查捷拉", "Al-Jazira": "艾查捷拉", "Ittihad Kalba": "艾迪哈夫拉", "Al Ittihad Kalba": "艾迪哈夫拉",
+    "Shabab Al Ahli Dubai": "沙比阿爾阿里", "Shabab Al Ahli": "沙比阿爾阿里", "Al Wahda": "阿爾華達", "Al-Wahda": "阿爾華達",
     "Vissel Kobe": "神戶勝利船", "Yokohama F. Marinos": "橫濱水手", "Kawasaki Frontale": "川崎前鋒",
     "Melbourne City": "墨爾本城", "Sydney": "悉尼FC", "Melbourne Victory": "墨爾本勝利",
     "Wofoo Tai Po": "大埔", "Tai Po": "大埔", "Eastern": "東方", "Kitchee": "傑志",
