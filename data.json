@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25 13:47 HKT",
+  "updatedAt": "2026-12-25 13:53 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -25,7 +25,7 @@
       ],
       "consensus": "API 勝率：主 45% · 和 45% · 客 10%",
       "injuryShort": "CommBank Stadium",
-      "injuryFull": "聯賽：澳職 · 球場：CommBank Stadium · 數據建議：Combo Double chance : Western Sydney Wanderers or draw and +1.5 goals",
+      "injuryFull": "聯賽：澳職 · 球場：CommBank Stadium · 數據建議：組合雙重機會：西悉尼流浪者隊或平手且+1.5個進球",
       "markets": {
         "had": [
           {
@@ -2424,7 +2424,7 @@
       "leagueEn": "CHAMPIONSH",
       "code": "API-1563358",
       "home": "狼隊",
-      "away": "Swansea",
+      "away": "史旺西",
       "homeEn": "Wolves",
       "awayEn": "Swansea",
       "kickoff": "12/26 23:00 HKT",
@@ -2468,7 +2468,7 @@
             "odd": 1.9
           },
           {
-            "label": "Swansea +0.5",
+            "label": "史旺西 +0.5",
             "odd": 1.9
           }
         ],
@@ -2844,7 +2844,7 @@
       "leagueEn": "LEAGUE ONE",
       "code": "API-1564478",
       "home": "哈德斯菲爾德",
-      "away": "Blackpool",
+      "away": "布萊克浦",
       "homeEn": "Huddersfield",
       "awayEn": "Blackpool",
       "kickoff": "12/26 23:00 HKT",
@@ -2888,7 +2888,7 @@
             "odd": 1.9
           },
           {
-            "label": "Blackpool +0.5",
+            "label": "布萊克浦 +0.5",
             "odd": 1.9
           }
         ],
@@ -3441,7 +3441,7 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯",
       "source": "BBC SPORT · REAL RSS",
-      "title": "薩頓的預測 v Everything Everything 鼓手邁克爾·斯皮爾曼",
+      "title": "Sutton's predictions v Everything Everything drummer Michael Spearman",
       "summary": "BBC 體育足球專家 Chris Sutton 與 Everything Everything 鼓手 Michael Spearman 以及 BBC 讀者和 AI 進行了較量，預測了本週末的英超比賽。",
       "sources": [
         {
@@ -3459,7 +3459,7 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯",
       "source": "BBC SPORT · REAL RSS",
-      "title": "「四年的高潮與低潮」—理查利森以 1000 萬英鎊的價格離開熱刺",
+      "title": "「四年的起起落落」—理查利森以 1000 萬英鎊的價格離開熱刺",
       "summary": "巴西前鋒理查利森將於 1 月 1 日從托特納姆熱刺加盟特拉布宗體育，這筆交易價值高達 1000 萬英鎊。",
       "sources": [
         {
@@ -3486,96 +3486,6 @@
         }
       ],
       "verifyQuery": "Norwich appoint Tomasson head coach in Clement's absence"
-    },
-    {
-      "id": "rss_6",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "2026 年底足球最熱門球隊：誰能阻止皇家馬德里或巴塞隆納？",
-      "summary": "現在世界足壇還有比皇馬更熱門的球隊嗎？比爾康納利透過數據分析告訴我們聖誕節期間狀態最好的歐洲球隊。",
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50872830/europe-top-soccer-teams-real-madrid-barcelona"
-        }
-      ],
-      "verifyQuery": "Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?"
-    },
-    {
-      "id": "rss_7",
-      "cat": "傷停速報",
-      "impact": "高影響",
-      "impactClass": "tag-tomato",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "USWNT 球星威爾遜七年後離開波特蘭：是時候說再見了",
-      "summary": "波特蘭荊棘隊前鋒索菲亞威爾森 (Sophia Wilson) 週三宣布，她將不會在 2027 賽季重返俱樂部。",
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50869878/sophia-wilson-leaving-portland-thorns"
-        }
-      ],
-      "verifyQuery": "USWNT star Wilson leaving Portland after 7 years: Time to say goodbye"
-    },
-    {
-      "id": "rss_8",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "波切蒂諾要求曼聯一月轉會推動中“勇士”",
-      "summary": "毛里西奧·波切蒂諾只想簽下“勇士”，因為墊底的曼聯希望在一月份的轉會窗口上幫助扭轉他們的賽季。",
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers"
-        }
-      ],
-      "verifyQuery": "Pochettino demands 'warriors' in Man United January transfer push"
-    },
-    {
-      "id": "rss_9",
-      "cat": "傷停速報",
-      "impact": "高影響",
-      "impactClass": "tag-tomato",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "南非足球賽遭雷擊6人死亡、11人受傷",
-      "summary": "在南非北部舉行的一場錦標賽期間，雷擊造成 6 人死亡，其中包括業餘足球員，並造成至少 11 人受傷。",
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50873499/lightning-strike-soccer-south-africa"
-        }
-      ],
-      "verifyQuery": "Lightning strike kills 6, injures 11 at South Africa soccer tournament"
-    },
-    {
-      "id": "rss_10",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "馬雷斯卡：曼城需要恢復賽季初狀態才能挑戰阿森納",
-      "summary": "Manchester City manager Enzo Maresca admits his side need to rediscover their early-season consistency if they are to challenge for honours.",
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50875022/enzo-maresca-man-city-recover-form-challenge-arsenal"
-        }
-      ],
-      "verifyQuery": "Maresca: City need to recover early-season form to challenge Arsenal"
     }
   ]
 }
