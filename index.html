@@ -1468,16 +1468,18 @@
          ====================================================================== -->
     <section id="view-matches">
       <div class="desktop-two-col">
-        <!-- Gig Poster Hero (Cobalt) -->
-        <div class="gig-poster pressable" onclick="openMatchModal('m1')">
-          <div class="poster-eyebrow">BOXING DAY HEADLINER · EPL · 23:00 HKT</div>
-          <div class="poster-headline">
-            阿仙奴 VS
-            <span class="accent-line">利物浦</span>
+        <!-- Gig Poster Hero (Cobalt) — Dynamically synced to top real match -->
+        <div id="heroMatchPoster" class="gig-poster pressable" onclick="openMatchModal('m1')">
+          <div id="heroPosterBody">
+            <div class="poster-eyebrow">載入焦點賽事中...</div>
+            <div class="poster-headline">
+              今日焦點
+              <span class="accent-line">即將更新</span>
+            </div>
+            <div class="poster-meta">自動同步最新賽程與賠率</div>
+            <div class="poster-summary">正在讀取今日最新真實賽事清單...</div>
+            <span class="sticker">焦點大戰</span>
           </div>
-          <div class="poster-meta">AI 預測 2-1 · 主勝 2.05 ↓ 1.85</div>
-          <div class="poster-summary">利物浦主力中堅操練拉傷確定缺陣，馬會主勝由 2.05 急跌至 1.85；阿仙奴主場近 5 戰 4 勝 1 和，陣容齊整搶攻佔優。</div>
-          <span class="sticker">跌水異動 · 必睇</span>
 
           <!-- Concentric Circle Poster Graphic bleeding off bottom-right -->
           <svg class="poster-svg-bg" viewBox="0 0 180 180" aria-hidden="true">
@@ -1532,7 +1534,7 @@
             <span class="accent-line">傷停速報</span>
           </div>
           <div class="poster-meta">多源交叉核實 · 一鍵直達原始報導</div>
-          <div class="poster-summary">今日三大焦點：利物浦防線主力傷缺、車路士防中停賽，加上米蘭打吡大戶資金力捧國米，三場均現明顯盤口異動。</div>
+          <div id="newsHeroSummary" class="poster-summary">正在同步今日最新足球頭條消息...</div>
           <span class="sticker pink">防 AI 幻覺核對</span>
 
           <svg class="poster-svg-bg" viewBox="0 0 180 180" aria-hidden="true">
@@ -2479,7 +2481,55 @@
       renderMatches();
     }
 
+    function renderHeroPoster() {
+      const poster = document.getElementById('heroMatchPoster');
+      const body = document.getElementById('heroPosterBody');
+      if (!poster || !body) return;
+      if (!MATCHES || MATCHES.length === 0) {
+        poster.onclick = null;
+        body.innerHTML = `
+          <div class="poster-eyebrow">MATCHDAY HEADLINER</div>
+          <div class="poster-headline">暫無賽事<span class="accent-line">稍後更新</span></div>
+          <div class="poster-meta">請按右上角 ⚙ 刷新最新數據</div>
+          <div class="poster-summary">今日暫時未有開盤賽事資料。</div>
+          <span class="sticker">待更新</span>
+        `;
+        return;
+      }
+
+      // 優先揀未開波嘅焦點大賽，其次揀排最前嘅未開波賽事，最後退回第一場
+      const isUpcoming = (m) => {
+        const ft = MATCH_FT_RESULTS[m.id];
+        return !(ft && ft.finished) && m.countdown !== '已完場';
+      };
+      const featured =
+        MATCHES.find(m => isUpcoming(m) && (m.oddsDrop || m.aiPick)) ||
+        MATCHES.find(m => isUpcoming(m)) ||
+        MATCHES[0];
+
+      const had = (featured.markets && featured.markets.had) ? featured.markets.had : [];
+      const oddStr = had.length >= 3
+        ? `主勝 ${Number(had[0].odd).toFixed(2)} · 和 ${Number(had[1].odd).toFixed(2)} · 客勝 ${Number(had[2].odd).toFixed(2)}`
+        : '';
+      const stickerTxt = featured.oddsDrop
+        ? '跌水異動 · 必睇'
+        : (featured.aiPick ? '今日焦點 · 必睇' : (featured.countdown === '未開波' ? '未開波 · 頭場' : featured.countdown));
+
+      poster.onclick = () => openMatchModal(featured.id);
+      body.innerHTML = `
+        <div class="poster-eyebrow">${featured.league} · ${featured.leagueEn} · ${featured.kickoff}</div>
+        <div class="poster-headline">
+          ${featured.home} VS
+          <span class="accent-line">${featured.away}</span>
+        </div>
+        <div class="poster-meta">${featured.consensus}${oddStr ? ' · ' + oddStr : ''}</div>
+        <div class="poster-summary">${featured.injuryFull || featured.injuryShort || '點擊查看全部 6 種盤口與最新數據預測。'}</div>
+        <span class="sticker">${stickerTxt}</span>
+      `;
+    }
+
     function renderMatches() {
+      renderHeroPoster();
       const list = MATCHES.filter(m => {
         const ft = MATCH_FT_RESULTS[m.id];
         if (AppState.pedals.drop && !m.oddsDrop) return false;
@@ -2689,6 +2739,12 @@
       document.getElementById('newsChips').innerHTML = cats.map(c => `
         <button class="chip pressable-sm ${AppState.newsFilter === c ? 'active' : ''}" onclick="setNewsFilter('${c}')">${c}</button>
       `).join('');
+
+      const heroNewsEl = document.getElementById('newsHeroSummary');
+      if (heroNewsEl && NEWS_ITEMS.length > 0) {
+        const topTitles = NEWS_ITEMS.slice(0, 2).map((n, i) => `${i + 1}. ${n.title}`).join(' ｜ ');
+        heroNewsEl.textContent = `今日焦點頭條：${topTitles}`;
+      }
 
       const list = NEWS_ITEMS.filter(n => AppState.newsFilter === '全部' || n.cat === AppState.newsFilter);
       document.getElementById('newsCountLabel').textContent = `${String(list.length).padStart(2, '0')} ITEMS`;
