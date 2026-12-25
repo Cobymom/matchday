@@ -707,8 +707,17 @@ def fetch_rss_news():
 
 
 def main():
-    fixtures = fetch_api_fixtures()
-    hkjc_list = fetch_hkjc_odds()
+    try:
+        fixtures = fetch_api_fixtures()
+    except Exception as e:
+        print(f"[ERR] fetch_api_fixtures 發生未預期錯誤: {e}")
+        fixtures = []
+
+    try:
+        hkjc_list = fetch_hkjc_odds()
+    except Exception as e:
+        print(f"[ERR] fetch_hkjc_odds 發生未預期錯誤: {e}")
+        hkjc_list = []
 
     matches_out = []
     ft_results = {}
@@ -736,247 +745,10 @@ def main():
 
             ko_raw = hm.get("kickOffTime") or ""
             try:
-                ko_dt = datetime.fromisoformat(ko_raw.replace("Z", "+00:00")).astimezone(HKT)
-                ko_ts = int(ko_dt.timestamp())
-                ko_str = ko_dt.strftime("%m/%d %H:%M HKT")
-            except Exception:
-                ko_ts = int(datetime.now(HKT).timestamp())
-                ko_str = ko_raw[:16] or "待定"
-
-            # 嘗試配對 API-Football 獲取即時比數、完場自動對飛及數據預測
-            fx = find_matching_api_fixture(home_en, away_en, fixtures)
-            fid = f"api_{fx['fixture']['id']}" if fx else f"hkjc_{hm.get('id', code)}"
-            is_ft, is_live, elapsed = False, False, 0
-            h_goals, a_goals, ht_h, ht_a = 0, 0, 0, 0
-
-            if fx:
-                st = fx["fixture"]["status"]["short"]
-                elapsed = fx["fixture"]["status"].get("elapsed") or 0
-                is_ft = st in ("FT", "AET", "PEN")
-                is_live = st in ("1H", "2H", "HT", "ET", "P", "BT", "LIVE")
-                h_goals = fx["goals"]["home"] if fx["goals"]["home"] is not None else 0
-                a_goals = fx["goals"]["away"] if fx["goals"]["away"] is not None else 0
-                ht_h = fx["score"]["halftime"]["home"] or 0
-                ht_a = fx["score"]["halftime"]["away"] or 0
-
-            ft_results[fid] = {
-                "finished": is_ft,
-                "homeScore": h_goals,
-                "awayScore": a_goals,
-                "htHome": ht_h,
-                "htAway": ht_a,
-                "corners": 0,
-            }
-
-            consensus_str = f"即時 {h_goals}-{a_goals}" if is_live else (f"完場 {h_goals}-{a_goals}" if is_ft else "已同步馬會官方中文及賠率")
-            extra_advice = ""
-            pred_detail = None
-            if fx and (not is_ft) and (not is_live) and pred_quota > 0:
-                pred = fetch_api_prediction(fx["fixture"]["id"])
-                if pred:
-                    consensus_str = pred["consensus"]
-                    zh_advice = pred.get("advice") or ""
-                    extra_advice = f" · 數據建議：{zh_advice}" if zh_advice else ""
-                    pred_detail = pred.get("predDetail")
-                    pred_quota -= 1
-
-            markets = build_markets(hm, home_name, away_name)
-            form_home = derive_form_home(pred_detail, is_ft, h_goals, a_goals, fid)
-            matches_out.append({
-                "id": fid,
-                "timestamp": ko_ts,
-                "league": league_zh,
-                "leagueEn": league_en,
-                "code": code,
-                "home": home_name,
-                "away": away_name,
-                "homeEn": home_en,
-                "awayEn": away_en,
-                "kickoff": ko_str,
-                "countdown": f"{elapsed}' 直播中" if is_live else ("已完場" if is_ft else "未開波"),
-                "oddsDrop": False,
-                "aiPick": bool(fx and fx["league"]["id"] in MAJOR_LEAGUE_IDS),
-                "formHome": form_home,
-                "consensus": consensus_str,
-                "predDetail": pred_detail,
-                "injuryShort": "馬會官方開盤賽事",
-                "injuryFull": f"聯賽：{league_zh} · 馬會編號：{code}{extra_advice}",
-                "markets": markets,
-            })
-
-            if is_live and fx:
-                if live_detail_quota > 0:
-                    st_data, ev_data, bx, by, sd, ph, act_txt = fetch_fixture_real_stats_and_events(
-                        fx["fixture"]["id"], fx["teams"]["home"]["id"], home_name, away_name, False, elapsed
-                    )
-                    live_detail_quota -= 1
-                else:
-                    st_data = {"possH": 50, "shotsH": 0, "shotsA": 0, "onTargetH": 0, "onTargetA": 0, "dangerH": 0, "dangerA": 0, "cornersH": 0, "cornersA": 0}
-                    ev_data = [{"min": f"{elapsed}'", "tag": "直播", "tagClass": "tag-green", "text": f"即時比數 {home_name} {h_goals} - {a_goals} {away_name}"}]
-                    bx, by, sd, ph, act_txt = 50, 50, "home", "attack", f"真實直播進行中 ({elapsed}')"
-                live_out.append({
-                    "id": f"live_{fid}",
-                    "fixtureId": fx["fixture"]["id"],
-                    "isReal": True,
-                    "isFinished": False,
-                    "league": league_en,
-                    "home": home_name,
-                    "away": away_name,
-                    "homeScore": h_goals,
-                    "awayScore": a_goals,
-                    "minute": elapsed or 1,
-                    "ballX": bx,
-                    "ballY": by,
-                    "side": sd,
-                    "phase": ph,
-                    "actionText": act_txt,
-                    "stats": st_data,
-                    "events": ev_data,
-                })
-            elif is_ft and fx:
-                recent_ft_candidates.append((fx, league_en, home_name, away_name, h_goals, a_goals))
-    else:
-        # 備援模式：若 GitHub 雲端 IP 暫時連唔到馬會，則顯示今日+明日馬會常開主流聯賽並全數譯做中文
-        print("[MODE] 馬會暫未能直連，改用 API-Football（今明兩日馬會常開聯賽 + 全中文翻譯）")
-        for fx in fixtures[:30]:
-            fid = f"api_{fx['fixture']['id']}"
-            lid = fx["league"]["id"]
-            league_zh = HKJC_LEAGUE_IDS.get(lid, translate_to_zh(fx["league"]["name"]))
-            league_en = fx["league"]["name"].upper()[:10]
-            home_en = fx["teams"]["home"]["name"]
-            away_en = fx["teams"]["away"]["name"]
-
-            home_name = translate_team_hk(home_en)
-            away_name = translate_team_hk(away_en)
-            code = f"API-{fx['fixture']['id']}"
-
-            st = fx["fixture"]["status"]["short"]
-            elapsed = fx["fixture"]["status"].get("elapsed") or 0
-            is_ft = st in ("FT", "AET", "PEN")
-            is_live = st in ("1H", "2H", "HT", "ET", "P", "BT", "LIVE")
-
-            h_goals = fx["goals"]["home"] if fx["goals"]["home"] is not None else 0
-            a_goals = fx["goals"]["away"] if fx["goals"]["away"] is not None else 0
-            ht_h = (fx["score"]["halftime"]["home"] or 0)
-            ht_a = (fx["score"]["halftime"]["away"] or 0)
-
-            ko_dt = datetime.fromtimestamp(fx["fixture"]["timestamp"], tz=HKT)
-            ko_str = ko_dt.strftime("%m/%d %H:%M HKT")
-
-            ft_results[fid] = {
-                "finished": is_ft,
-                "homeScore": h_goals,
-                "awayScore": a_goals,
-                "htHome": ht_h,
-                "htAway": ht_a,
-                "corners": 0,
-            }
-
-            consensus_str = (
-                f"即時 {h_goals}-{a_goals}" if is_live
-                else (f"完場 {h_goals}-{a_goals}" if is_ft else "馬會常開聯賽 · 真實賽程")
-            )
-            extra_advice = ""
-            pred_detail = None
-            if (not is_ft) and (not is_live) and pred_quota > 0:
-                pred = fetch_api_prediction(fx["fixture"]["id"])
-                if pred:
-                    consensus_str = pred["consensus"]
-                    zh_advice = pred.get("advice") or ""
-                    extra_advice = f" · 數據建議：{zh_advice}" if zh_advice else ""
-                    pred_detail = pred.get("predDetail")
-                    pred_quota -= 1
-
-            markets = build_markets(None, home_name, away_name)
-            if (not is_ft) and (not is_live) and odds_quota > 0:
-                fb_odds = fetch_api_odds(fx["fixture"]["id"])
-                if fb_odds:
-                    markets = build_markets(None, home_name, away_name, fallback_odds=fb_odds)
-                    consensus_str = f"{consensus_str} · {fb_odds['source']}"
-                odds_quota -= 1
-            form_home = derive_form_home(pred_detail, is_ft, h_goals, a_goals, fid)
-
-            matches_out.append({
-                "id": fid,
-                "timestamp": fx["fixture"]["timestamp"],
-                "league": league_zh,
-                "leagueEn": league_en,
-                "code": code,
-                "home": home_name,
-                "away": away_name,
-                "homeEn": home_en,
-                "awayEn": away_en,
-                "kickoff": ko_str,
-                "countdown": f"{elapsed}' 直播中" if is_live else ("已完場" if is_ft else "未開波"),
-                "oddsDrop": False,
-                "aiPick": lid in MAJOR_LEAGUE_IDS,
-                "formHome": form_home,
-                "consensus": consensus_str,
-                "predDetail": pred_detail,
-                "injuryShort": (fx["fixture"]["venue"] or {}).get("name") or "真實賽事",
-                "injuryFull": f"聯賽：{league_zh} · 球場：{(fx['fixture']['venue'] or {}).get('name') or '待定'}{extra_advice}",
-                "markets": markets,
-            })
-
-            if is_live:
-                if live_detail_quota > 0:
-                    st_data, ev_data, bx, by, sd, ph, act_txt = fetch_fixture_real_stats_and_events(
-                        fx["fixture"]["id"], fx["teams"]["home"]["id"], home_name, away_name, False, elapsed
-                    )
-                    live_detail_quota -= 1
-                else:
-                    st_data = {"possH": 50, "shotsH": 0, "shotsA": 0, "onTargetH": 0, "onTargetA": 0, "dangerH": 0, "dangerA": 0, "cornersH": 0, "cornersA": 0}
-                    ev_data = [{"min": f"{elapsed}'", "tag": "直播", "tagClass": "tag-green", "text": f"即時比數 {home_name} {h_goals} - {a_goals} {away_name}"}]
-                    bx, by, sd, ph, act_txt = 50, 50, "home", "attack", f"真實直播進行中 ({st} · {elapsed}')"
-                live_out.append({
-                    "id": f"live_{fx['fixture']['id']}",
-                    "fixtureId": fx["fixture"]["id"],
-                    "isReal": True,
-                    "isFinished": False,
-                    "league": league_en,
-                    "home": home_name,
-                    "away": away_name,
-                    "homeScore": h_goals,
-                    "awayScore": a_goals,
-                    "minute": elapsed or 1,
-                    "ballX": bx,
-                    "ballY": by,
-                    "side": sd,
-                    "phase": ph,
-                    "actionText": act_txt,
-                    "stats": st_data,
-                    "events": ev_data,
-                })
-            elif is_ft:
-                recent_ft_candidates.append((fx, league_en, home_name, away_name, h_goals, a_goals))
-
-    # 若當刻剛好沒有正在踢的直播賽事，抓取最多 2 場剛完場真實賽事的詳細統計與戰報供查閱
-    if not live_out and recent_ft_candidates:
-        for fx, league_en, home_name, away_name, h_goals, a_goals in recent_ft_candidates[:2]:
-            st_data, ev_data, bx, by, sd, ph, act_txt = fetch_fixture_real_stats_and_events(
-                fx["fixture"]["id"], fx["teams"]["home"]["id"], home_name, away_name, True, 90
-            )
-            live_out.append({
-                "id": f"live_{fx['fixture']['id']}",
-                "fixtureId": fx["fixture"]["id"],
-                "isReal": True,
-                "isFinished": True,
-                "league": league_en,
-                "home": home_name,
-                "away": away_name,
-                "homeScore": h_goals,
-                "awayScore": a_goals,
-                "minute": 90,
-                "ballX": bx,
-                "ballY": by,
-                "side": sd,
-                "phase": ph,
-                "actionText": act_txt,
-                "stats": st_data,
-                "events": ev_data,
-            })
-
-    news_out = fetch_rss_news()
+        news_out = fetch_rss_news()
+    except Exception as e:
+        print(f"[ERR] fetch_rss_news 發生未預期錯誤: {e}")
+        news_out = []
 
     out = {
         "updatedAt": datetime.now(HKT).strftime("%Y-%m-%d %H:%M HKT"),
@@ -986,9 +758,13 @@ def main():
         "liveMatches": live_out,
         "news": news_out,
     }
-    with open("data.json", "w", encoding="utf-8") as f:
-        json.dump(out, f, ensure_ascii=False, indent=2)
-    print(f"[DONE] 已寫入 data.json（{len(matches_out)} 場賽事，{len(live_out)} 場真實戰況，{len(news_out)} 則真實新聞）")
+    try:
+        with open("data.json", "w", encoding="utf-8") as f:
+            json.dump(out, f, ensure_ascii=False, indent=2)
+        print(f"[DONE] 已寫入 data.json（{len(matches_out)} 場賽事，{len(live_out)} 場真實戰況，{len(news_out)} 則真實新聞）")
+    except Exception as e:
+        print(f"[ERR] 寫入 data.json 失敗: {e}")
+        raise
 
 
 if __name__ == "__main__":
