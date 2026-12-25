@@ -80,7 +80,7 @@ def translate_to_zh(text):
                 "sl": "en",
                 "tl": "zh-TW",
                 "dt": "t",
-                "q": text[:450],
+                "q": text[:900],
             },
             timeout=10,
             headers={"User-Agent": "Mozilla/5.0"},
@@ -93,21 +93,77 @@ def translate_to_zh(text):
         return text
 
 
-def status_rank(st):
-    """未開波排最前 (0) -> 直播中 (1) -> 已完場 (2) -> 其他 (3)"""
-    if st in ("NS", "TBD"):
-        return 0
-    if st in ("1H", "2H", "HT", "ET", "P", "BT", "LIVE"):
-        return 1
-    if st in ("FT", "AET", "PEN"):
-        return 2
-    return 3
+def fetch_article_highlights(article_url, max_points=5):
+    """直接抓取 BBC / ESPN 新聞原文重點段落與專家預測比數，並翻譯成繁體中文重點清單"""
+    if not article_url:
+        return []
+    try:
+        resp = requests.get(
+            article_url,
+            timeout=9,
+            headers={
+                "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            },
+        )
+        resp.raise_for_status()
+        html = resp.text
 
+        # 移除無關區塊 (script, style, nav, footer, header)
+        cleaned = re.sub(r"(?is)<(script|style|nav|footer|header|aside|noscript)[^>]*>.*?</\1>", " ", html)
 
-def fetch_api_fixtures():
-    """同時抓取今日與明日（48 小時 HKT）賽事，避免聖誕節等休戰日出現冷門聯賽"""
-    if not API_FOOTBALL_KEY:
-        print("[WARN] 未設定 API_FOOTBALL_KEY，跳過 API-Football 賽程抓取。")
+        # 抓取 h2 / h3 / p 內容
+        blocks = re.findall(r"(?is)<(h2|h3|p)[^>]*>(.*?)</\1>", cleaned)
+        skip_words = (
+            "bbc sport", "sign up", "follow", "listen", "watch", "image source",
+            "image caption", "related topics", "more on this story", "cookie",
+            "privacy", "terms of use", "all rights reserved", "subscribe",
+            "download the", "get football news", "share this", "published",
+        )
+
+        pred_lines = []
+        normal_lines = []
+        seen = set()
+
+        for tag, raw in blocks:
+            txt = re.sub(r"(?is)<[^>]+>", " ", raw)
+            txt = (
+                txt.replace("&amp;", "&")
+                .replace("&quot;", '"')
+                .replace("&#x27;", "'")
+                .replace("&#39;", "'")
+                .replace("&nbsp;", " ")
+            )
+            txt = re.sub(r"\s+", " ", txt).strip()
+            if len(txt) < 18 or len(txt) > 360:
+                continue
+            low = txt.lower()
+            if any(sw in low for sw in skip_words):
+                continue
+            if txt in seen:
+                continue
+            seen.add(txt)
+
+            # 優先保留包含比數預測、勝負建議或隊名對戰嘅段落
+            is_pred_line = bool(
+                re.search(r"\b\d+\s*[-–:]\s*\d+\b", txt)
+                or any(k in low for k in ("prediction", "sutton", "predict", " vs ", " v ", "winner", "loser", "title", "relegat"))
+            )
+            if is_pred_line:
+                pred_lines.append(txt)
+            elif tag == "p":
+                normal_lines.append(txt)
+
+        # 組合重點：有預測段落優先取，唔夠再由正文段落補齊
+        chosen = (pred_lines[:max_points] + normal_lines)[:max_points]
+        if not chosen:
+            return []
+
+        # 合併一次過翻譯，慳時間又準確
+        joined = "\n".join(chosen)
+        zh_joined = translate_to_zh(joined)
+        zh_lines = [ln.strip() for ln in zh_joined.split("\n") if ln.strip()]
+        return zh_lines[:max_points]
+    except Exception:
         return []
 
     now_hkt = datetime.now(HKT)
@@ -141,7 +197,7 @@ def fetch_api_fixtures():
 
 
 def fetch_api_prediction(fixture_id):
-    """為焦點未開波賽事抓取 API-Football 官方統計預測（勝率與建議）"""
+    """為焦點未開波賽事抓取 API-Football 官方統計預測（勝率、建議及攻防對比）"""
     if not API_FOOTBALL_KEY:
         return None
     try:
@@ -157,9 +213,24 @@ def fetch_api_prediction(fixture_id):
             return None
         p = items[0].get("predictions") or {}
         pct = p.get("percent") or {}
+        comp = items[0].get("comparison") or {}
+        advice_en = p.get("advice") or ""
+        advice_zh = translate_to_zh(advice_en) if advice_en else ""
         return {
             "consensus": f"API 勝率：主 {pct.get('home', '-')} · 和 {pct.get('draw', '-')} · 客 {pct.get('away', '-')}",
-            "advice": p.get("advice") or "",
+            "advice": advice_zh or advice_en,
+            "predDetail": {
+                "homePct": pct.get("home", "33%"),
+                "drawPct": pct.get("draw", "33%"),
+                "awayPct": pct.get("away", "34%"),
+                "advice": advice_zh or advice_en,
+                "attH": (comp.get("att") or {}).get("home", "-"),
+                "attA": (comp.get("att") or {}).get("away", "-"),
+                "defH": (comp.get("def") or {}).get("home", "-"),
+                "defA": (comp.get("def") or {}).get("away", "-"),
+                "formH": (comp.get("form") or {}).get("home", "-"),
+                "formA": (comp.get("form") or {}).get("away", "-"),
+            },
         }
     except Exception:
         return None
@@ -435,7 +506,7 @@ def build_markets(matched_hkjc, home_name, away_name):
 
 
 def fetch_rss_news():
-    """從 BBC Sport 及 ESPN Soccer 純足球免費官方 RSS 抓取新聞，並即時翻譯做繁體中文"""
+    """從 BBC Sport 及 ESPN Soccer 純足球免費官方 RSS 抓取新聞，並抓取原文重點即時翻譯做繁體中文"""
     feeds = [
         ("BBC SPORT", "https://feeds.bbci.co.uk/sport/football/rss.xml"),
         ("ESPN SOCCER", "https://www.espn.com/espn/rss/soccer/news"),
@@ -457,23 +528,25 @@ def fetch_rss_news():
                     for k in ["injur", "ban", "suspend", "miss", "doubt", "out", "fitness", "return"]
                 )
                 zh_title = translate_to_zh(raw_title)
-                zh_desc = translate_to_zh(raw_desc[:220]) if raw_desc else "點擊下方原始連結閱讀完整報導。"
+                zh_desc = translate_to_zh(raw_desc[:350]) if raw_desc else "以下為原文整理重點。"
+                highlights = fetch_article_highlights(link, max_points=5) if link else []
                 items_out.append({
                     "id": f"rss_{len(items_out) + 1}",
                     "cat": "傷停速報" if is_injury else "盤口風聲",
                     "impact": "高影響" if is_injury else "參考",
                     "impactClass": "tag-tomato" if is_injury else "tag-green",
                     "verifyStatus": "verified",
-                    "verifyLabel": "✓ 官方媒體 · 已翻譯",
+                    "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
                     "source": f"{source_name} · REAL RSS",
                     "title": zh_title,
                     "summary": zh_desc,
+                    "highlights": highlights,
                     "sources": [{"name": f"{source_name} 英文原文 ↗", "url": link or feed_url}],
                     "verifyQuery": raw_title,
                 })
         except Exception as e:
             print(f"[WARN] {source_name} RSS 讀取失敗: {e}")
-    print(f"[OK] RSS 抓到並翻譯 {len(items_out)} 則純足球新聞")
+    print(f"[OK] RSS 抓到並翻譯 {len(items_out)} 則純足球新聞（含內文重點）")
     return items_out
 
 
@@ -485,7 +558,7 @@ def main():
     ft_results = {}
     live_out = []
     recent_ft_candidates = []
-    pred_quota = 5  # 每次最多為頭 5 場未開波抓統計預測，慳住免費 API 額度
+    pred_quota = 10  # 每次為頭 10 場未開波抓詳細數據預測（勝率＋建議＋攻防對比）
     live_detail_quota = 3  # 每次最多為 3 場直播／剛完場賽事抓詳細真實統計與事件
 
     # 優先模式：若成功連接馬會，直接以馬會官方開盤清單為主（100% 馬會中文隊名 + 真實馬會賠率）
@@ -540,12 +613,14 @@ def main():
 
             consensus_str = f"即時 {h_goals}-{a_goals}" if is_live else (f"完場 {h_goals}-{a_goals}" if is_ft else "已同步馬會官方中文及賠率")
             extra_advice = ""
+            pred_detail = None
             if fx and (not is_ft) and (not is_live) and pred_quota > 0:
                 pred = fetch_api_prediction(fx["fixture"]["id"])
                 if pred:
                     consensus_str = pred["consensus"]
-                    zh_advice = translate_to_zh(pred["advice"]) if pred.get("advice") else ""
+                    zh_advice = pred.get("advice") or ""
                     extra_advice = f" · 數據建議：{zh_advice}" if zh_advice else ""
+                    pred_detail = pred.get("predDetail")
                     pred_quota -= 1
 
             markets = build_markets(hm, home_name, away_name)
@@ -565,6 +640,7 @@ def main():
                 "aiPick": bool(fx and fx["league"]["id"] in MAJOR_LEAGUE_IDS),
                 "formHome": ["W", "D", "W", "W", "D"],
                 "consensus": consensus_str,
+                "predDetail": pred_detail,
                 "injuryShort": "馬會官方開盤賽事",
                 "injuryFull": f"聯賽：{league_zh} · 馬會編號：{code}{extra_advice}",
                 "markets": markets,
@@ -643,12 +719,14 @@ def main():
                 else (f"完場 {h_goals}-{a_goals}" if is_ft else "馬會常開聯賽 · 真實賽程")
             )
             extra_advice = ""
+            pred_detail = None
             if (not is_ft) and (not is_live) and pred_quota > 0:
                 pred = fetch_api_prediction(fx["fixture"]["id"])
                 if pred:
                     consensus_str = pred["consensus"]
-                    zh_advice = translate_to_zh(pred["advice"]) if pred.get("advice") else ""
+                    zh_advice = pred.get("advice") or ""
                     extra_advice = f" · 數據建議：{zh_advice}" if zh_advice else ""
+                    pred_detail = pred.get("predDetail")
                     pred_quota -= 1
 
             markets = build_markets(None, home_name, away_name)
@@ -669,6 +747,7 @@ def main():
                 "aiPick": lid in MAJOR_LEAGUE_IDS,
                 "formHome": ["W", "D", "W", "W", "D"],
                 "consensus": consensus_str,
+                "predDetail": pred_detail,
                 "injuryShort": (fx["fixture"]["venue"] or {}).get("name") or "真實賽事",
                 "injuryFull": f"聯賽：{league_zh} · 球場：{(fx['fixture']['venue'] or {}).get('name') or '待定'}{extra_advice}",
                 "markets": markets,
