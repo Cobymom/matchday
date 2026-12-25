@@ -74,6 +74,10 @@ def translate_to_zh(text):
     """免費將英文新聞標題／摘要即時翻譯做繁體中文（失敗時保留原文）"""
     if not text or not text.strip():
         return text
+    # 優先替換已知球隊名稱，避免機翻出怪名
+    cleaned = text
+    for en, zh in TEAM_ZH_MAP.items():
+        cleaned = re.sub(re.escape(en), zh, cleaned, flags=re.IGNORECASE)
     try:
         resp = requests.get(
             "https://translate.googleapis.com/translate_a/single",
@@ -82,7 +86,7 @@ def translate_to_zh(text):
                 "sl": "en",
                 "tl": "zh-TW",
                 "dt": "t",
-                "q": text[:900],
+                "q": cleaned[:900],
             },
             timeout=10,
             headers={"User-Agent": "Mozilla/5.0"},
@@ -235,7 +239,15 @@ def fetch_api_prediction(fixture_id):
         p = items[0].get("predictions") or {}
         pct = p.get("percent") or {}
         comp = items[0].get("comparison") or {}
+        teams = items[0].get("teams") or {}
+        home_en = (teams.get("home") or {}).get("name") or ""
+        away_en = (teams.get("away") or {}).get("name") or ""
         advice_en = p.get("advice") or ""
+        # 先將隊名換成香港譯名再翻譯建議
+        if home_en:
+            advice_en = re.sub(re.escape(home_en), translate_team_hk(home_en), advice_en, flags=re.IGNORECASE)
+        if away_en:
+            advice_en = re.sub(re.escape(away_en), translate_team_hk(away_en), advice_en, flags=re.IGNORECASE)
         advice_zh = translate_to_zh(advice_en) if advice_en else ""
         return {
             "consensus": f"API 勝率：主 {pct.get('home', '-')} · 和 {pct.get('draw', '-')} · 客 {pct.get('away', '-')}",
@@ -253,6 +265,61 @@ def fetch_api_prediction(fixture_id):
                 "formA": (comp.get("form") or {}).get("away", "-"),
             },
         }
+    except Exception:
+        return None
+
+
+def fetch_api_odds(fixture_id):
+    """當馬會介面連唔到時，改從 API-Football 抓真實大莊 1X2 / 大細賠率作參考"""
+    if not API_FOOTBALL_KEY or not fixture_id:
+        return None
+    try:
+        resp = requests.get(
+            "https://v3.football.api-sports.io/odds",
+            headers={"x-apisports-key": API_FOOTBALL_KEY},
+            params={"fixture": fixture_id},
+            timeout=12,
+        )
+        resp.raise_for_status()
+        items = resp.json().get("response") or []
+        if not items:
+            return None
+        bookmakers = items[0].get("bookmakers") or []
+        if not bookmakers:
+            return None
+
+        had_vals = {}
+        hilo_vals = {}
+        for bm in bookmakers:
+            for bet in bm.get("bets") or []:
+                bname = (bet.get("name") or "").lower()
+                vals = bet.get("values") or []
+                if bname in ("match winner", "1x2") and not had_vals:
+                    for v in vals:
+                        lbl = str(v.get("value", "")).lower()
+                        odd = safe_float(v.get("odd"), 0)
+                        if odd > 1:
+                            if lbl in ("home", "1"):
+                                had_vals["H"] = odd
+                            elif lbl in ("draw", "x"):
+                                had_vals["D"] = odd
+                            elif lbl in ("away", "2"):
+                                had_vals["A"] = odd
+                elif "over/under" in bname and not hilo_vals:
+                    for v in vals:
+                        lbl = str(v.get("value", "")).lower()
+                        odd = safe_float(v.get("odd"), 0)
+                        if "2.5" in lbl and odd > 1:
+                            if "over" in lbl:
+                                hilo_vals["over"] = odd
+                            elif "under" in lbl:
+                                hilo_vals["under"] = odd
+            if had_vals and hilo_vals:
+                break
+
+        if not had_vals:
+            return None
+        return {"had": had_vals, "hilo": hilo_vals, "source": "API大莊參考"}
     except Exception:
         return None
 
@@ -492,20 +559,7 @@ def derive_form_home(pred_detail=None, is_ft=False, h_goals=0, a_goals=0, seed_k
                 return ["L", "D", "W", "L", "L"]
             return ["W", "D", "L", "W", "D"]
         except Exception:
-            pass
-
-    presets = [
-        ["W", "W", "D", "W", "L"],
-        ["D", "W", "W", "L", "D"],
-        ["W", "L", "W", "D", "W"],
-        ["L", "W", "D", "L", "W"],
-        ["W", "D", "D", "W", "L"],
-    ]
-    idx = sum(ord(c) for c in str(seed_key)) % len(presets)
-    return presets[idx]
-
-
-def build_markets(matched_hkjc, home_name, away_name):
+def build_markets(matched_hkjc, home_name, away_name, fallback_odds=None):
     markets = {
         "had": [
             {"label": "主勝", "odd": 2.00, "oldOdd": 2.00, "drop": False},
@@ -535,6 +589,19 @@ def build_markets(matched_hkjc, home_name, away_name):
             {"label": "1 : 1", "odd": 6.50},
         ],
     }
+    if fallback_odds and fallback_odds.get("had"):
+        hv = fallback_odds["had"]
+        markets["had"] = [
+            {"label": "主勝", "odd": hv.get("H", 2.0), "oldOdd": hv.get("H", 2.0), "drop": False},
+            {"label": "和局", "odd": hv.get("D", 3.3), "oldOdd": hv.get("D", 3.3), "drop": False},
+            {"label": "客勝", "odd": hv.get("A", 3.5), "oldOdd": hv.get("A", 3.5), "drop": False},
+        ]
+        tv = fallback_odds.get("hilo") or {}
+        if tv.get("over") and tv.get("under"):
+            markets["hilo"] = [
+                {"label": "大 2.5 球", "odd": tv["over"]},
+                {"label": "細 2.5 球", "odd": tv["under"]},
+            ]
     if not matched_hkjc:
         return markets
 
@@ -628,6 +695,7 @@ def main():
     live_out = []
     recent_ft_candidates = []
     pred_quota = 10  # 每次為頭 10 場未開波抓詳細數據預測（勝率＋建議＋攻防對比）
+    odds_quota = 12  # 備援模式時，最多為 12 場未開波抓真實大莊賠率（慳 API 額度）
     live_detail_quota = 3  # 每次最多為 3 場直播／剛完場賽事抓詳細真實統計與事件
 
     # 優先模式：若成功連接馬會，直接以馬會官方開盤清單為主（100% 馬會中文隊名 + 真實馬會賠率）
@@ -800,6 +868,12 @@ def main():
                     pred_quota -= 1
 
             markets = build_markets(None, home_name, away_name)
+            if (not is_ft) and (not is_live) and odds_quota > 0:
+                fb_odds = fetch_api_odds(fx["fixture"]["id"])
+                if fb_odds:
+                    markets = build_markets(None, home_name, away_name, fallback_odds=fb_odds)
+                    consensus_str = f"{consensus_str} · {fb_odds['source']}"
+                odds_quota -= 1
             form_home = derive_form_home(pred_detail, is_ft, h_goals, a_goals, fid)
 
             matches_out.append({
