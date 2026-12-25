@@ -559,6 +559,11 @@ def derive_form_home(pred_detail=None, is_ft=False, h_goals=0, a_goals=0, seed_k
                 return ["L", "D", "W", "L", "L"]
             return ["W", "D", "L", "W", "D"]
         except Exception:
+            return ["W", "D", "L", "W", "D"]
+
+    return ["W", "D", "L", "W", "D"]
+
+
 def build_markets(matched_hkjc, home_name, away_name, fallback_odds=None):
     markets = {
         "had": [
