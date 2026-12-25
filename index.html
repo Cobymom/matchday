@@ -1672,8 +1672,8 @@
     <section id="view-live" class="hidden">
       <!-- Live Match Switcher -->
       <div class="section-title">
-        <span>LIVE MATCHES // 滾球直播中</span>
-        <span class="sticker tomato" style="font-size:calc(11px * var(--fs-scale)); padding:2px 8px;">● LIVE 模擬實況</span>
+        <span>LIVE MATCHES // 滾球直播與真實戰況</span>
+        <span id="liveModeBadge" class="sticker tomato" style="font-size:calc(11px * var(--fs-scale)); padding:2px 8px;">● LIVE 模擬實況</span>
       </div>
       <div class="chip-row" id="liveMatchChips">
         <!-- Rendered by JS -->
@@ -1689,8 +1689,8 @@
           <!-- 2D Live Pitch Visualizer -->
           <div class="pitch-card">
             <div class="section-title" style="margin-bottom:8px;">
-              <span>PITCH RADAR // 即時攻防位置圖</span>
-              <div style="display:flex; gap:6px;">
+              <span>PITCH RADAR // 攻防位置圖</span>
+              <div id="livePitchControls" style="display:flex; gap:6px;">
                 <button id="liveToggleBtn" class="btn-sm pressable-sm" style="background:var(--green);" onclick="toggleLiveSim()">⏸ 暫停實況</button>
                 <button class="btn-sm pressable-sm" style="background:var(--yellow);" onclick="stepLiveEvent(true)">▶ 下一波攻勢</button>
               </div>
@@ -1719,9 +1719,9 @@
           </div>
 
           <!-- Honest Live Data Notice -->
-          <div class="demo-banner">
+          <div id="liveNoticeBanner" class="demo-banner">
             <span class="mini-badge" style="background:var(--green); flex-shrink:0;">互動示範</span>
-            <span>球場畫面正自動模擬即時攻防走位。日後駁上 <b>API-Football</b> 或 <b>Sportradar</b> 即時數據源，即可同步顯示全球真實比賽戰況。</span>
+            <span>球場畫面正自動模擬即時攻防走位。駁上 <b>data.json</b> 或 <b>API-Football Key</b> 後，會自動切換為真實比數、真實控球／射門／角球數據及真實入球紅黃牌戰報。</span>
           </div>
         </div>
       </div>
@@ -3192,23 +3192,64 @@
 
     function renderLiveTab() {
       const lm = LIVE_MATCHES.find(x => x.id === AppState.liveMatchId) || LIVE_MATCHES[0];
-      if (!lm) return;
+      const badgeEl = document.getElementById('liveModeBadge');
+      const ctrlEl = document.getElementById('livePitchControls');
+      const noticeEl = document.getElementById('liveNoticeBanner');
+
+      if (!lm) {
+        if (badgeEl) { badgeEl.className = 'sticker'; badgeEl.textContent = '● 真實數據模式'; }
+        document.getElementById('liveMatchChips').innerHTML = '';
+        document.getElementById('liveScoreboard').innerHTML = `
+          <div style="text-align:center; padding:18px 8px;">
+            <div class="font-condensed" style="font-size:calc(24px * var(--fs-scale)); color:var(--yellow);">目前暫無直播中賽事</div>
+            <div style="font-size:calc(12.5px * var(--fs-scale)); color:var(--steel); margin-top:6px;">
+              系統已接通真實數據。一有球賽開波，呢頁就會自動顯示真實即時比數、數據統計同全場文字戰報！
+            </div>
+          </div>`;
+        document.getElementById('livePitchWrap').innerHTML = '';
+        document.getElementById('liveActionBanner').innerHTML = '<span>等待開波中 · 可按右上角刷新最新賽況</span>';
+        document.getElementById('liveStatsContainer').innerHTML = '<div style="text-align:center; color:var(--secondary); padding:10px;">暫無進行中數據</div>';
+        document.getElementById('liveEventsCount').textContent = '00 EVENTS';
+        document.getElementById('liveEventsContainer').innerHTML = '';
+        return;
+      }
+
+      const isReal = Boolean(lm.isReal);
+      if (badgeEl) {
+        badgeEl.className = isReal ? 'sticker' : 'sticker tomato';
+        badgeEl.textContent = isReal ? (lm.isFinished ? '✓ 真實完場戰報' : '● REAL 真實直播') : '● LIVE 模擬實況';
+      }
+      if (ctrlEl) {
+        ctrlEl.innerHTML = isReal
+          ? `<button class="btn-sm pressable-sm" style="background:var(--green);" onclick="refreshRealLiveMatch()">🔄 刷新真實戰況</button>`
+          : `<button id="liveToggleBtn" class="btn-sm pressable-sm" style="background:${AppState.liveRunning ? 'var(--green)' : 'var(--steel)'};" onclick="toggleLiveSim()">${AppState.liveRunning ? '⏸ 暫停實況' : '▶ 繼續實況'}</button>
+             <button class="btn-sm pressable-sm" style="background:var(--yellow);" onclick="stepLiveEvent(true)">▶ 下一波攻勢</button>`;
+      }
+      if (noticeEl) {
+        noticeEl.innerHTML = isReal
+          ? `<span class="mini-badge" style="background:var(--green); flex-shrink:0;">真實數據</span>
+             <span>目前顯示 <b>API-Football 真實數據</b>（真實比數、控球／射門／角球統計、入球／紅黃牌／換人紀錄）。2D 球場位置會跟隨最新一單真實事件跳動，唔會自己作假攻勢。</span>`
+          : `<span class="mini-badge" style="background:var(--yellow); flex-shrink:0;">互動示範</span>
+             <span>目前為模擬示範模式。駁上 <b>data.json</b> 或 <b>API-Football Key</b> 後，將自動切換為真實即時戰況。</span>`;
+      }
 
       document.getElementById('liveMatchChips').innerHTML = LIVE_MATCHES.map(m => `
         <button class="chip pressable-sm ${m.id === lm.id ? 'active' : ''}" onclick="selectLiveMatch('${m.id}')">
-          ${m.home} ${m.homeScore}-${m.awayScore} ${m.away} (${m.minute}')
+          ${m.home} ${m.homeScore}-${m.awayScore} ${m.away} (${m.isFinished ? '完場' : m.minute + "'"})
         </button>
       `).join('');
 
       document.getElementById('liveScoreboard').innerHTML = `
         <div class="font-mono" style="font-size:calc(10px * var(--fs-scale)); color:var(--steel); text-align:center; margin-bottom:6px;">
-          ${lm.league} · LIVE MATCH TRACKER
+          ${lm.league} · ${isReal ? 'REAL LIVE TRACKER' : 'DEMO TRACKER'}
         </div>
         <div class="score-grid">
           <div class="score-team">${lm.home}</div>
           <div>
             <div class="score-num">${lm.homeScore} - ${lm.awayScore}</div>
-            <div class="live-min-pill">● ${lm.minute}' 進行中</div>
+            <div class="live-min-pill" style="${lm.isFinished ? 'background:var(--steel); color:var(--ink);' : ''}">
+              ${lm.isFinished ? 'FT 已完場' : `● ${lm.minute}' 進行中`}
+            </div>
           </div>
           <div class="score-team">${lm.away}</div>
         </div>
@@ -3219,7 +3260,7 @@
       banner.className = `live-action-banner ${lm.phase === 'danger' ? 'danger' : (lm.phase === 'goal' ? 'goal' : '')}`;
       banner.innerHTML = `
         <span>${lm.actionText}</span>
-        <span class="font-mono" style="font-size:calc(10px * var(--fs-scale)); flex-shrink:0;">${lm.side === 'home' ? '主隊控球' : '客隊控球'}</span>
+        <span class="font-mono" style="font-size:calc(10px * var(--fs-scale)); flex-shrink:0;">${lm.side === 'home' ? '主隊事件' : '客隊事件'}</span>
       `;
 
       const s = lm.stats;
@@ -3243,7 +3284,7 @@
 
       document.getElementById('liveStatsContainer').innerHTML =
         statBar('控球率', s.possH, 100 - s.possH, '%') +
-        statBar('危險進攻', s.dangerH, s.dangerA) +
+        statBar(isReal ? '禁區內射門' : '危險進攻', s.dangerH, s.dangerA) +
         statBar('射門次數', s.shotsH, s.shotsA) +
         statBar('射正次數', s.onTargetH, s.onTargetA) +
         statBar('角球', s.cornersH, s.cornersA);
@@ -3258,12 +3299,11 @@
           <div class="row-tag-sq ${ev.tagClass}">${ev.tag}</div>
         </div>
       `).join('');
+    }
 
-      const tBtn = document.getElementById('liveToggleBtn');
-      if (tBtn) {
-        tBtn.textContent = AppState.liveRunning ? '⏸ 暫停實況' : '▶ 繼續實況';
-        tBtn.style.background = AppState.liveRunning ? 'var(--green)' : 'var(--steel)';
-      }
+    async function refreshRealLiveMatch() {
+      showToast('正在刷新最新真實戰況...');
+      await syncFromJsonUrl(false);
     }
 
     function selectLiveMatch(id) { AppState.liveMatchId = id; renderLiveTab(); }
@@ -3480,9 +3520,11 @@
         if (data.ftResults && typeof data.ftResults === 'object') {
           Object.assign(MATCH_FT_RESULTS, data.ftResults);
         }
-        if (Array.isArray(data.liveMatches) && data.liveMatches.length > 0) {
-          LIVE_MATCHES.splice(0, LIVE_MATCHES.length, ...data.liveMatches);
-          AppState.liveMatchId = LIVE_MATCHES[0].id;
+        if (Array.isArray(data.liveMatches)) {
+          if (data.liveMatches.length > 0 || data.liveIsReal) {
+            LIVE_MATCHES.splice(0, LIVE_MATCHES.length, ...data.liveMatches);
+            AppState.liveMatchId = LIVE_MATCHES[0] ? LIVE_MATCHES[0].id : null;
+          }
         }
         if (Array.isArray(data.news) && data.news.length > 0) {
           NEWS_ITEMS.splice(0, NEWS_ITEMS.length, ...data.news);
@@ -3708,7 +3750,8 @@
       updateClock();
       setInterval(updateClock, 1000);
       setInterval(() => {
-        if (AppState.activeTab === 'live' && AppState.liveRunning) {
+        const curLive = LIVE_MATCHES.find(x => x.id === AppState.liveMatchId) || LIVE_MATCHES[0];
+        if (AppState.activeTab === 'live' && AppState.liveRunning && curLive && !curLive.isReal) {
           stepLiveEvent(false);
         }
       }, 3500);
