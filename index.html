@@ -2785,6 +2785,76 @@
     function toggleNewsItem(id) { AppState.expandedNews = AppState.expandedNews === id ? null : id; renderNewsTab(); }
 
     /* ========================================================================
+       GLOSSARY & QUICK TERM POPUP (波友術語字典)
+       ======================================================================== */
+    function openTermPopup(id) {
+      const item = GLOSSARY.find(g => g.id === id) || GLOSSARY[0];
+      const body = document.getElementById('termPopupBody');
+      if (!item || !body) return;
+      body.innerHTML = `
+        <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:10px; border-bottom:var(--border-thin); padding-bottom:8px; margin-bottom:10px;">
+          <div>
+            <div class="font-mono" style="font-size:calc(10px * var(--fs-scale)); color:var(--cobalt);">${item.cat}</div>
+            <div class="font-condensed" style="font-size:calc(26px * var(--fs-scale)); line-height:1.05;">${item.term}</div>
+          </div>
+          <button class="btn-sm pressable-sm" style="background:var(--tomato); color:var(--surface);" onclick="closeTermPopup()">✕</button>
+        </div>
+        <div style="font-size:calc(13.5px * var(--fs-scale)); line-height:1.55; font-weight:700;">${item.short}</div>
+        <div class="term-example-box">
+          <div class="font-mono" style="font-size:calc(10px * var(--fs-scale)); margin-bottom:4px;">例子</div>
+          <div>${item.example}</div>
+        </div>
+        <div style="margin-top:12px; display:flex; gap:8px;">
+          <button class="btn-sm pressable-sm" style="flex:1; background:var(--pink);" onclick="closeTermPopup(); openGlossary();">睇完整字典</button>
+          <button class="btn-sm pressable-sm" style="background:var(--ink); color:var(--yellow);" onclick="closeTermPopup()">明晒</button>
+        </div>
+      `;
+      document.getElementById('termPopup').classList.add('open');
+    }
+
+    function closeTermPopup(e) {
+      if (e && e.target !== document.getElementById('termPopup')) return;
+      document.getElementById('termPopup').classList.remove('open');
+    }
+
+    function openGlossary(cat) {
+      if (cat) AppState.glossaryCat = cat;
+      renderGlossaryChips();
+      renderGlossaryList();
+      document.getElementById('glossaryModal').classList.add('open');
+    }
+
+    function closeGlossary(e) {
+      if (e && e.target !== document.getElementById('glossaryModal')) return;
+      document.getElementById('glossaryModal').classList.remove('open');
+    }
+
+    function renderGlossaryChips() {
+      const el = document.getElementById('glossaryChips');
+      if (!el) return;
+      const cats = ['全部', ...Array.from(new Set(GLOSSARY.map(g => g.cat)))];
+      el.innerHTML = cats.map(c => `
+        <button class="chip pressable-sm ${AppState.glossaryCat === c ? 'active' : ''}" onclick="openGlossary('${c}')">${c}</button>
+      `).join('');
+    }
+
+    function renderGlossaryList() {
+      const el = document.getElementById('glossaryList');
+      if (!el) return;
+      const items = GLOSSARY.filter(g => AppState.glossaryCat === '全部' || g.cat === AppState.glossaryCat);
+      el.innerHTML = items.map(g => `
+        <div class="glossary-card">
+          <div class="glossary-term-head">
+            <span class="glossary-term-title">${g.term}</span>
+            <span class="mini-badge" style="background:var(--yellow);">${g.cat}</span>
+          </div>
+          <div class="glossary-term-desc">${g.short}</div>
+          <div class="term-example-box" style="margin-top:8px;">${g.example}</div>
+        </div>
+      `).join('');
+    }
+
+    /* ========================================================================
        TAB 3: SINGLES + CASH OUT + AUTO-SETTLE + HKJC ALL-UP CALCULATOR
        ======================================================================== */
     function updateCalcBadge() {
