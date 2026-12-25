@@ -364,13 +364,42 @@
       color: var(--ink);
     }
     .news-preview-summary {
+      font-size: calc(12.5px * var(--fs-scale));
+      line-height: 1.55;
+      color: var(--ink);
+      margin-top: 5px;
+    }
+    .news-highlights-box {
+      margin-top: 8px;
+      padding: 8px 10px;
+      background: var(--canvas);
+      border: 1.5px solid var(--ink);
       font-size: calc(12px * var(--fs-scale));
+      line-height: 1.55;
+    }
+    .news-highlights-list {
+      margin: 4px 0 0 0;
+      padding-left: 16px;
+    }
+    .news-highlights-list li {
+      margin-bottom: 4px;
+    }
+    .news-highlights-list li:last-child {
+      margin-bottom: 0;
+    }
+    .pred-inline-card {
+      margin-top: 7px;
+      padding: 7px 9px;
+      background: var(--canvas);
+      border: 1.5px solid var(--ink);
+      font-size: calc(11.5px * var(--fs-scale));
       line-height: 1.45;
-      color: var(--secondary);
-      margin-top: 3px;
-      display: -webkit-box;
-      -webkit-line-clamp: 2;
-      -webkit-box-orient: vertical;
+    }
+    .pred-bar-track {
+      display: flex;
+      height: 8px;
+      border: 1.5px solid var(--ink);
+      margin: 4px 0 5px 0;
       overflow: hidden;
     }
     .poster-svg-bg {
@@ -2568,6 +2597,25 @@
         const isFav = AppState.favorites.includes(m.id);
         const ft = MATCH_FT_RESULTS[m.id];
         const ftBadge = ft && ft.finished ? `<span class="ft-score-badge">完場 ${ft.homeScore}-${ft.awayScore}</span>` : '';
+        const pd = m.predDetail;
+        const predHtml = pd ? `
+          <div class="pred-inline-card">
+            <div style="display:flex; justify-content:space-between; font-family:var(--font-mono); font-size:calc(10px * var(--fs-scale));">
+              <span style="color:var(--cobalt);">主 ${pd.homePct}</span>
+              <span>和 ${pd.drawPct}</span>
+              <span style="color:var(--tomato);">客 ${pd.awayPct}</span>
+            </div>
+            <div class="pred-bar-track">
+              <div style="width:${parseInt(pd.homePct, 10) || 33}%; background:var(--cobalt);"></div>
+              <div style="width:${parseInt(pd.drawPct, 10) || 33}%; background:var(--yellow);"></div>
+              <div style="width:${parseInt(pd.awayPct, 10) || 34}%; background:var(--tomato);"></div>
+            </div>
+            ${pd.advice ? `<div style="font-weight:900; color:var(--ink);">💡 建議：${pd.advice}</div>` : ''}
+            <div style="font-family:var(--font-mono); font-size:calc(10px * var(--fs-scale)); color:var(--secondary); margin-top:2px;">
+              攻力 ${pd.attH} vs ${pd.attA} · 防守 ${pd.defH} vs ${pd.defA} · 近況 ${pd.formH} vs ${pd.formA}
+            </div>
+          </div>
+        ` : '';
         return `
           <div class="setlist-row" style="cursor:pointer;" onclick="openMatchModal('${m.id}')">
             <div class="row-index">${String(idx + 1).padStart(2, '0')}</div>
@@ -2585,6 +2633,7 @@
                 <span style="font-size:calc(11px * var(--fs-scale)); font-weight:700; color:var(--cobalt);">${m.consensus}</span>
               </div>
               <div style="font-size:calc(11px * var(--fs-scale)); color:var(--secondary);">${m.injuryShort}</div>
+              ${predHtml}
               <div class="odds-strip">
                 ${(m.markets.had || []).map(o => {
                   const key = `${m.id}_had_${o.label}`;
@@ -2750,10 +2799,10 @@
       document.getElementById('newsCountLabel').textContent = `${String(list.length).padStart(2, '0')} ITEMS`;
 
       document.getElementById('newsListContainer').innerHTML = list.map((n, idx) => {
-        const open = AppState.expandedNews === n.id;
         const gUrl = `https://www.google.com/search?q=${encodeURIComponent(n.verifyQuery)}&tbm=nws`;
+        const highlights = Array.isArray(n.highlights) ? n.highlights : [];
         return `
-          <div class="setlist-row" style="cursor:pointer;" onclick="toggleNewsItem('${n.id}')">
+          <div class="setlist-row">
             <div class="row-index">${String(idx + 1).padStart(2, '0')}</div>
             <div class="row-main">
               <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap; margin-bottom:4px;">
@@ -2761,18 +2810,21 @@
                 <span class="font-mono" style="font-size:calc(9.5px * var(--fs-scale)); color:var(--secondary);">${n.source}</span>
               </div>
               <div class="row-title">${n.title}</div>
-              ${!open ? `<div class="news-preview-summary">${n.summary}</div>` : `
-                <div class="news-summary-body" onclick="event.stopPropagation()">
-                  <div>${n.summary}</div>
-                  <div class="source-box">
-                    <div class="font-mono" style="font-size:calc(9.5px * var(--fs-scale)); color:var(--secondary);">CROSS-CHECK SOURCES // 原始出處核對</div>
-                    <div class="source-links">
-                      ${n.sources.map(s => `<a class="source-link pressable-sm" href="${s.url}" target="_blank" rel="noopener noreferrer">${s.name}</a>`).join('')}
-                      <a class="source-link crosscheck pressable-sm" href="${gUrl}" target="_blank" rel="noopener noreferrer">一鍵去 Google 新聞核實 ↗</a>
-                    </div>
-                  </div>
+              <div class="news-preview-summary">${n.summary}</div>
+              ${highlights.length > 0 ? `
+                <div class="news-highlights-box">
+                  <div class="font-mono" style="font-size:calc(9.5px * var(--fs-scale)); color:var(--cobalt);">DETAILED BRIEF // 原文重點與預測摘錄</div>
+                  <ul class="news-highlights-list">
+                    ${highlights.map(h => `<li>${h}</li>`).join('')}
+                  </ul>
                 </div>
-              `}
+              ` : ''}
+              <div class="source-box">
+                <div class="source-links" style="margin-top:0;">
+                  ${(n.sources || []).map(s => `<a class="source-link pressable-sm" href="${s.url}" target="_blank" rel="noopener noreferrer">${s.name}</a>`).join('')}
+                  <a class="source-link crosscheck pressable-sm" href="${gUrl}" target="_blank" rel="noopener noreferrer">Google 新聞核實 ↗</a>
+                </div>
+              </div>
             </div>
             <div class="row-tag-sq ${n.impactClass}">${n.impact}</div>
           </div>
