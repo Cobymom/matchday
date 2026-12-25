@@ -166,6 +166,24 @@ def fetch_article_highlights(article_url, max_points=5):
     except Exception:
         return []
 
+
+def status_rank(st):
+    """排序權重：未開波(0) -> 直播中(1) -> 已完場(2) -> 其他(3)"""
+    if st in ("NS", "TBD"):
+        return 0
+    if st in ("1H", "2H", "HT", "ET", "P", "BT", "LIVE"):
+        return 1
+    if st in ("FT", "AET", "PEN"):
+        return 2
+    return 3
+
+
+def fetch_api_fixtures():
+    """向 API-Football 抓取今明兩日賽程並過濾馬會常開聯賽"""
+    if not API_FOOTBALL_KEY:
+        print("[WARN] 未設定 API_FOOTBALL_KEY，跳過 API-Football 抓取")
+        return []
+
     now_hkt = datetime.now(HKT)
     dates = [
         now_hkt.strftime("%Y-%m-%d"),
