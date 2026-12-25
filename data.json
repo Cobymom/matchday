@@ -1,17 +1,18 @@
 {
-  "updatedAt": "2026-12-25 13:30 HKT",
+  "updatedAt": "2026-12-25 13:47 HKT",
+  "liveIsReal": true,
   "matches": [
     {
-      "id": "api_1647261",
-      "timestamp": 1798182000,
-      "league": "Senior S",
-      "leagueEn": "SENIOR SHI",
-      "code": "API-1647261",
-      "home": "Wofoo Tai Po",
-      "away": "Eastern",
-      "homeEn": "Wofoo Tai Po",
-      "awayEn": "Eastern",
-      "kickoff": "15:00 HKT",
+      "id": "api_1593726",
+      "timestamp": 1798274400,
+      "league": "澳職",
+      "leagueEn": "A-LEAGUE",
+      "code": "API-1593726",
+      "home": "悉尼FC",
+      "away": "紐卡素",
+      "homeEn": "Western Sydney Wanderers",
+      "awayEn": "Newcastle Jets",
+      "kickoff": "12/26 16:40 HKT",
       "countdown": "未開波",
       "oddsDrop": false,
       "aiPick": false,
@@ -23,8 +24,8 @@
         "D"
       ],
       "consensus": "API 勝率：主 45% · 和 45% · 客 10%",
-      "injuryShort": "真實賽事",
-      "injuryFull": "聯賽：Senior Shield · 球場：待定 · 數據建議：Combo Double chance : Wofoo Tai Po or draw and +3.5 goals",
+      "injuryShort": "CommBank Stadium",
+      "injuryFull": "聯賽：澳職 · 球場：CommBank Stadium · 數據建議：Combo Double chance : Western Sydney Wanderers or draw and +1.5 goals",
       "markets": {
         "had": [
           {
@@ -48,11 +49,11 @@
         ],
         "hdc": [
           {
-            "label": "Wofoo Tai Po -0.5",
+            "label": "悉尼FC -0.5",
             "odd": 1.9
           },
           {
-            "label": "Eastern +0.5",
+            "label": "紐卡素 +0.5",
             "odd": 1.9
           }
         ],
@@ -107,19 +108,19 @@
       }
     },
     {
-      "id": "api_1640149",
-      "timestamp": 1798187400,
-      "league": "Premier ",
+      "id": "api_1557527",
+      "timestamp": 1798288200,
+      "league": "英超",
       "leagueEn": "PREMIER LE",
-      "code": "API-1640149",
-      "home": "Dhaka Wanderers",
-      "away": "Bangladesh Police",
-      "homeEn": "Dhaka Wanderers",
-      "awayEn": "Bangladesh Police",
-      "kickoff": "16:30 HKT",
+      "code": "API-1557527",
+      "home": "阿士東維拉",
+      "away": "列斯聯",
+      "homeEn": "Aston Villa",
+      "awayEn": "Leeds",
+      "kickoff": "12/26 20:30 HKT",
       "countdown": "未開波",
       "oddsDrop": false,
-      "aiPick": false,
+      "aiPick": true,
       "formHome": [
         "W",
         "D",
@@ -127,9 +128,9 @@
         "W",
         "D"
       ],
-      "consensus": "API 勝率：主 10% · 和 45% · 客 45%",
-      "injuryShort": "Shahid Barkat Stadium",
-      "injuryFull": "聯賽：Premier League · 球場：Shahid Barkat Stadium · 數據建議：Winner : Bangladesh Police",
+      "consensus": "API 勝率：主 45% · 和 45% · 客 10%",
+      "injuryShort": "Villa Park",
+      "injuryFull": "聯賽：英超 · 球場：Villa Park · 數據建議：Double chance : Aston Villa or draw",
       "markets": {
         "had": [
           {
@@ -153,11 +154,11 @@
         ],
         "hdc": [
           {
-            "label": "Dhaka Wanderers -0.5",
+            "label": "阿士東維拉 -0.5",
             "odd": 1.9
           },
           {
-            "label": "Bangladesh Police +0.5",
+            "label": "列斯聯 +0.5",
             "odd": 1.9
           }
         ],
@@ -212,121 +213,16 @@
       }
     },
     {
-      "id": "api_1640150",
-      "timestamp": 1798187400,
-      "league": "Premier ",
-      "leagueEn": "PREMIER LE",
-      "code": "API-1640150",
-      "home": "PWD Sports Club",
-      "away": "Bashundhara Kings",
-      "homeEn": "PWD Sports Club",
-      "awayEn": "Bashundhara Kings",
-      "kickoff": "16:30 HKT",
-      "countdown": "未開波",
-      "oddsDrop": false,
-      "aiPick": false,
-      "formHome": [
-        "W",
-        "D",
-        "W",
-        "W",
-        "D"
-      ],
-      "consensus": "API 勝率：主 0% · 和 50% · 客 50%",
-      "injuryShort": "真實賽事",
-      "injuryFull": "聯賽：Premier League · 球場：待定 · 數據建議：Winner : Bashundhara Kings",
-      "markets": {
-        "had": [
-          {
-            "label": "主勝",
-            "odd": 2.0,
-            "oldOdd": 2.0,
-            "drop": false
-          },
-          {
-            "label": "和局",
-            "odd": 3.3,
-            "oldOdd": 3.3,
-            "drop": false
-          },
-          {
-            "label": "客勝",
-            "odd": 3.5,
-            "oldOdd": 3.5,
-            "drop": false
-          }
-        ],
-        "hdc": [
-          {
-            "label": "PWD Sports Club -0.5",
-            "odd": 1.9
-          },
-          {
-            "label": "Bashundhara Kings +0.5",
-            "odd": 1.9
-          }
-        ],
-        "hilo": [
-          {
-            "label": "大 2.5 球",
-            "odd": 1.85
-          },
-          {
-            "label": "細 2.5 球",
-            "odd": 1.85
-          }
-        ],
-        "corners": [
-          {
-            "label": "角球大 9.5",
-            "odd": 1.85
-          },
-          {
-            "label": "角球細 9.5",
-            "odd": 1.85
-          }
-        ],
-        "fha": [
-          {
-            "label": "主 / 主",
-            "odd": 3.1
-          },
-          {
-            "label": "和 / 主",
-            "odd": 4.5
-          },
-          {
-            "label": "客 / 客",
-            "odd": 5.5
-          }
-        ],
-        "crs": [
-          {
-            "label": "1 : 0",
-            "odd": 7.0
-          },
-          {
-            "label": "2 : 1",
-            "odd": 8.0
-          },
-          {
-            "label": "1 : 1",
-            "odd": 6.5
-          }
-        ]
-      }
-    },
-    {
-      "id": "api_1640153",
-      "timestamp": 1798187400,
-      "league": "Premier ",
-      "leagueEn": "PREMIER LE",
-      "code": "API-1640153",
-      "home": "Mohammedan Dhaka",
-      "away": "Chattogram",
-      "homeEn": "Mohammedan Dhaka",
-      "awayEn": "Chattogram",
-      "kickoff": "16:30 HKT",
+      "id": "api_1558717",
+      "timestamp": 1798288200,
+      "league": "比甲",
+      "leagueEn": "JUPILER PR",
+      "code": "API-1558717",
+      "home": "布魯日俱樂部 KV",
+      "away": "沙勒羅瓦",
+      "homeEn": "Club Brugge KV",
+      "awayEn": "Charleroi",
+      "kickoff": "12/26 20:30 HKT",
       "countdown": "未開波",
       "oddsDrop": false,
       "aiPick": false,
@@ -338,8 +234,8 @@
         "D"
       ],
       "consensus": "API 勝率：主 45% · 和 45% · 客 10%",
-      "injuryShort": "Rafiq Uddin Bhuiyan Stadium",
-      "injuryFull": "聯賽：Premier League · 球場：Rafiq Uddin Bhuiyan Stadium · 數據建議：Combo Winner : Mohammedan Dhaka and +1.5 goals",
+      "injuryShort": "Jan Breydel Stadium",
+      "injuryFull": "聯賽：比甲 · 球場：Jan Breydel Stadium · 數據建議：雙重機會：布魯日俱樂部 KV 或平局",
       "markets": {
         "had": [
           {
@@ -363,11 +259,11 @@
         ],
         "hdc": [
           {
-            "label": "Mohammedan Dhaka -0.5",
+            "label": "布魯日俱樂部 KV -0.5",
             "odd": 1.9
           },
           {
-            "label": "Chattogram +0.5",
+            "label": "沙勒羅瓦 +0.5",
             "odd": 1.9
           }
         ],
@@ -422,16 +318,121 @@
       }
     },
     {
-      "id": "api_1621440",
-      "timestamp": 1798191000,
-      "league": "Liga Ale",
-      "leagueEn": "LIGA ALEF",
-      "code": "API-1621440",
-      "home": "Maccabi K. Ata Bialik",
-      "away": "Beitar Nahariya",
-      "homeEn": "Maccabi K. Ata Bialik",
-      "awayEn": "Beitar Nahariya",
-      "kickoff": "17:30 HKT",
+      "id": "api_1563348",
+      "timestamp": 1798288200,
+      "league": "英冠",
+      "leagueEn": "CHAMPIONSH",
+      "code": "API-1563348",
+      "home": "博爾頓",
+      "away": "般尼",
+      "homeEn": "Bolton",
+      "awayEn": "Burnley",
+      "kickoff": "12/26 20:30 HKT",
+      "countdown": "未開波",
+      "oddsDrop": false,
+      "aiPick": false,
+      "formHome": [
+        "W",
+        "D",
+        "W",
+        "W",
+        "D"
+      ],
+      "consensus": "API 勝率：主 35% · 和 35% · 客 30%",
+      "injuryShort": "Toughsheet Community Stadium",
+      "injuryFull": "聯賽：英冠 · 球場：Toughsheet Community Stadium · 數據建議：Double chance : Bolton or draw",
+      "markets": {
+        "had": [
+          {
+            "label": "主勝",
+            "odd": 2.0,
+            "oldOdd": 2.0,
+            "drop": false
+          },
+          {
+            "label": "和局",
+            "odd": 3.3,
+            "oldOdd": 3.3,
+            "drop": false
+          },
+          {
+            "label": "客勝",
+            "odd": 3.5,
+            "oldOdd": 3.5,
+            "drop": false
+          }
+        ],
+        "hdc": [
+          {
+            "label": "博爾頓 -0.5",
+            "odd": 1.9
+          },
+          {
+            "label": "般尼 +0.5",
+            "odd": 1.9
+          }
+        ],
+        "hilo": [
+          {
+            "label": "大 2.5 球",
+            "odd": 1.85
+          },
+          {
+            "label": "細 2.5 球",
+            "odd": 1.85
+          }
+        ],
+        "corners": [
+          {
+            "label": "角球大 9.5",
+            "odd": 1.85
+          },
+          {
+            "label": "角球細 9.5",
+            "odd": 1.85
+          }
+        ],
+        "fha": [
+          {
+            "label": "主 / 主",
+            "odd": 3.1
+          },
+          {
+            "label": "和 / 主",
+            "odd": 4.5
+          },
+          {
+            "label": "客 / 客",
+            "odd": 5.5
+          }
+        ],
+        "crs": [
+          {
+            "label": "1 : 0",
+            "odd": 7.0
+          },
+          {
+            "label": "2 : 1",
+            "odd": 8.0
+          },
+          {
+            "label": "1 : 1",
+            "odd": 6.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "api_1563355",
+      "timestamp": 1798288200,
+      "league": "英冠",
+      "leagueEn": "CHAMPIONSH",
+      "code": "API-1563355",
+      "home": "錫菲聯",
+      "away": "米德爾斯堡",
+      "homeEn": "Sheffield Utd",
+      "awayEn": "Middlesbrough",
+      "kickoff": "12/26 20:30 HKT",
       "countdown": "未開波",
       "oddsDrop": false,
       "aiPick": false,
@@ -443,8 +444,8 @@
         "D"
       ],
       "consensus": "API 勝率：主 10% · 和 45% · 客 45%",
-      "injuryShort": "真實賽事",
-      "injuryFull": "聯賽：Liga Alef · 球場：待定 · 數據建議：Double chance : draw or Beitar Nahariya",
+      "injuryShort": "Bramall Lane",
+      "injuryFull": "聯賽：英冠 · 球場：Bramall Lane · 數據建議：雙重機會：平局或米德爾斯堡",
       "markets": {
         "had": [
           {
@@ -468,11 +469,11 @@
         ],
         "hdc": [
           {
-            "label": "Maccabi K. Ata Bialik -0.5",
+            "label": "錫菲聯 -0.5",
             "odd": 1.9
           },
           {
-            "label": "Beitar Nahariya +0.5",
+            "label": "米德爾斯堡 +0.5",
             "odd": 1.9
           }
         ],
@@ -527,16 +528,16 @@
       }
     },
     {
-      "id": "api_1621723",
-      "timestamp": 1798192800,
-      "league": "Liga Ale",
-      "leagueEn": "LIGA ALEF",
-      "code": "API-1621723",
-      "home": "Hapoel Marmorek",
-      "away": "FC Jerusalem",
-      "homeEn": "Hapoel Marmorek",
-      "awayEn": "FC Jerusalem",
-      "kickoff": "18:00 HKT",
+      "id": "api_1556742",
+      "timestamp": 1798297200,
+      "league": "蘇超",
+      "leagueEn": "PREMIERSHI",
+      "code": "API-1556742",
+      "home": "些路迪",
+      "away": "馬瑟韋爾",
+      "homeEn": "Celtic",
+      "awayEn": "Motherwell",
+      "kickoff": "12/26 23:00 HKT",
       "countdown": "未開波",
       "oddsDrop": false,
       "aiPick": false,
@@ -547,9 +548,9 @@
         "W",
         "D"
       ],
-      "consensus": "真實賽程",
-      "injuryShort": "真實賽事",
-      "injuryFull": "聯賽：Liga Alef · 球場：待定",
+      "consensus": "馬會常開聯賽 · 真實賽程",
+      "injuryShort": "Celtic Park",
+      "injuryFull": "聯賽：蘇超 · 球場：Celtic Park",
       "markets": {
         "had": [
           {
@@ -573,11 +574,11 @@
         ],
         "hdc": [
           {
-            "label": "Hapoel Marmorek -0.5",
+            "label": "些路迪 -0.5",
             "odd": 1.9
           },
           {
-            "label": "FC Jerusalem +0.5",
+            "label": "馬瑟韋爾 +0.5",
             "odd": 1.9
           }
         ],
@@ -632,16 +633,16 @@
       }
     },
     {
-      "id": "api_1621726",
-      "timestamp": 1798192800,
-      "league": "Liga Ale",
-      "leagueEn": "LIGA ALEF",
-      "code": "API-1621726",
-      "home": "Nordia Jerusalem",
-      "away": "Hapoel Sderot",
-      "homeEn": "Nordia Jerusalem",
-      "awayEn": "Hapoel Sderot",
-      "kickoff": "18:00 HKT",
+      "id": "api_1556743",
+      "timestamp": 1798297200,
+      "league": "蘇超",
+      "leagueEn": "PREMIERSHI",
+      "code": "API-1556743",
+      "home": "鄧迪",
+      "away": "聖米倫",
+      "homeEn": "Dundee",
+      "awayEn": "ST Mirren",
+      "kickoff": "12/26 23:00 HKT",
       "countdown": "未開波",
       "oddsDrop": false,
       "aiPick": false,
@@ -652,9 +653,9 @@
         "W",
         "D"
       ],
-      "consensus": "真實賽程",
-      "injuryShort": "真實賽事",
-      "injuryFull": "聯賽：Liga Alef · 球場：待定",
+      "consensus": "馬會常開聯賽 · 真實賽程",
+      "injuryShort": "Dens Park",
+      "injuryFull": "聯賽：蘇超 · 球場：Dens Park",
       "markets": {
         "had": [
           {
@@ -678,11 +679,11 @@
         ],
         "hdc": [
           {
-            "label": "Nordia Jerusalem -0.5",
+            "label": "鄧迪 -0.5",
             "odd": 1.9
           },
           {
-            "label": "Hapoel Sderot +0.5",
+            "label": "聖米倫 +0.5",
             "odd": 1.9
           }
         ],
@@ -737,16 +738,16 @@
       }
     },
     {
-      "id": "api_1630489",
-      "timestamp": 1798192800,
-      "league": "Birinci ",
-      "leagueEn": "BIRINCI DA",
-      "code": "API-1630489",
-      "home": "Zaqatala",
-      "away": "Şahdağ",
-      "homeEn": "Zaqatala",
-      "awayEn": "Şahdağ",
-      "kickoff": "18:00 HKT",
+      "id": "api_1556744",
+      "timestamp": 1798297200,
+      "league": "蘇超",
+      "leagueEn": "PREMIERSHI",
+      "code": "API-1556744",
+      "home": "福爾柯克",
+      "away": "鄧迪聯隊",
+      "homeEn": "Falkirk",
+      "awayEn": "Dundee Utd",
+      "kickoff": "12/26 23:00 HKT",
       "countdown": "未開波",
       "oddsDrop": false,
       "aiPick": false,
@@ -757,9 +758,9 @@
         "W",
         "D"
       ],
-      "consensus": "真實賽程",
-      "injuryShort": "真實賽事",
-      "injuryFull": "聯賽：Birinci Dasta · 球場：待定",
+      "consensus": "馬會常開聯賽 · 真實賽程",
+      "injuryShort": "Falkirk Stadium",
+      "injuryFull": "聯賽：蘇超 · 球場：Falkirk Stadium",
       "markets": {
         "had": [
           {
@@ -783,11 +784,11 @@
         ],
         "hdc": [
           {
-            "label": "Zaqatala -0.5",
+            "label": "福爾柯克 -0.5",
             "odd": 1.9
           },
           {
-            "label": "Şahdağ +0.5",
+            "label": "鄧迪聯隊 +0.5",
             "odd": 1.9
           }
         ],
@@ -842,16 +843,16 @@
       }
     },
     {
-      "id": "api_1621436",
-      "timestamp": 1798194600,
-      "league": "Liga Ale",
-      "leagueEn": "LIGA ALEF",
-      "code": "API-1621436",
-      "home": "Hapoel Migdal HaEmek",
-      "away": "Tira",
-      "homeEn": "Hapoel Migdal HaEmek",
-      "awayEn": "Tira",
-      "kickoff": "18:30 HKT",
+      "id": "api_1556747",
+      "timestamp": 1798297200,
+      "league": "蘇超",
+      "leagueEn": "PREMIERSHI",
+      "code": "API-1556747",
+      "home": "聖約翰斯通",
+      "away": "香港仔",
+      "homeEn": "ST Johnstone",
+      "awayEn": "Aberdeen",
+      "kickoff": "12/26 23:00 HKT",
       "countdown": "未開波",
       "oddsDrop": false,
       "aiPick": false,
@@ -862,9 +863,9 @@
         "W",
         "D"
       ],
-      "consensus": "真實賽程",
-      "injuryShort": "真實賽事",
-      "injuryFull": "聯賽：Liga Alef · 球場：待定",
+      "consensus": "馬會常開聯賽 · 真實賽程",
+      "injuryShort": "McDiarmid Park",
+      "injuryFull": "聯賽：蘇超 · 球場：McDiarmid Park",
       "markets": {
         "had": [
           {
@@ -888,11 +889,11 @@
         ],
         "hdc": [
           {
-            "label": "Hapoel Migdal HaEmek -0.5",
+            "label": "聖約翰斯通 -0.5",
             "odd": 1.9
           },
           {
-            "label": "Tira +0.5",
+            "label": "香港仔 +0.5",
             "odd": 1.9
           }
         ],
@@ -947,1069 +948,19 @@
       }
     },
     {
-      "id": "api_1621728",
-      "timestamp": 1798194600,
-      "league": "Liga Ale",
-      "leagueEn": "LIGA ALEF",
-      "code": "API-1621728",
-      "home": "Shimshon Tel Aviv",
-      "away": "Hapoel Herzliya",
-      "homeEn": "Shimshon Tel Aviv",
-      "awayEn": "Hapoel Herzliya",
-      "kickoff": "18:30 HKT",
-      "countdown": "未開波",
-      "oddsDrop": false,
-      "aiPick": false,
-      "formHome": [
-        "W",
-        "D",
-        "W",
-        "W",
-        "D"
-      ],
-      "consensus": "真實賽程",
-      "injuryShort": "真實賽事",
-      "injuryFull": "聯賽：Liga Alef · 球場：待定",
-      "markets": {
-        "had": [
-          {
-            "label": "主勝",
-            "odd": 2.0,
-            "oldOdd": 2.0,
-            "drop": false
-          },
-          {
-            "label": "和局",
-            "odd": 3.3,
-            "oldOdd": 3.3,
-            "drop": false
-          },
-          {
-            "label": "客勝",
-            "odd": 3.5,
-            "oldOdd": 3.5,
-            "drop": false
-          }
-        ],
-        "hdc": [
-          {
-            "label": "Shimshon Tel Aviv -0.5",
-            "odd": 1.9
-          },
-          {
-            "label": "Hapoel Herzliya +0.5",
-            "odd": 1.9
-          }
-        ],
-        "hilo": [
-          {
-            "label": "大 2.5 球",
-            "odd": 1.85
-          },
-          {
-            "label": "細 2.5 球",
-            "odd": 1.85
-          }
-        ],
-        "corners": [
-          {
-            "label": "角球大 9.5",
-            "odd": 1.85
-          },
-          {
-            "label": "角球細 9.5",
-            "odd": 1.85
-          }
-        ],
-        "fha": [
-          {
-            "label": "主 / 主",
-            "odd": 3.1
-          },
-          {
-            "label": "和 / 主",
-            "odd": 4.5
-          },
-          {
-            "label": "客 / 客",
-            "odd": 5.5
-          }
-        ],
-        "crs": [
-          {
-            "label": "1 : 0",
-            "odd": 7.0
-          },
-          {
-            "label": "2 : 1",
-            "odd": 8.0
-          },
-          {
-            "label": "1 : 1",
-            "odd": 6.5
-          }
-        ]
-      }
-    },
-    {
-      "id": "api_1628911",
-      "timestamp": 1798195200,
-      "league": "Liga Ale",
-      "leagueEn": "LIGA ALEF",
-      "code": "API-1628911",
-      "home": "Holon Yermiyahu",
-      "away": "Ironi Beit Shemesh",
-      "homeEn": "Holon Yermiyahu",
-      "awayEn": "Ironi Beit Shemesh",
-      "kickoff": "18:40 HKT",
-      "countdown": "未開波",
-      "oddsDrop": false,
-      "aiPick": false,
-      "formHome": [
-        "W",
-        "D",
-        "W",
-        "W",
-        "D"
-      ],
-      "consensus": "真實賽程",
-      "injuryShort": "真實賽事",
-      "injuryFull": "聯賽：Liga Alef · 球場：待定",
-      "markets": {
-        "had": [
-          {
-            "label": "主勝",
-            "odd": 2.0,
-            "oldOdd": 2.0,
-            "drop": false
-          },
-          {
-            "label": "和局",
-            "odd": 3.3,
-            "oldOdd": 3.3,
-            "drop": false
-          },
-          {
-            "label": "客勝",
-            "odd": 3.5,
-            "oldOdd": 3.5,
-            "drop": false
-          }
-        ],
-        "hdc": [
-          {
-            "label": "Holon Yermiyahu -0.5",
-            "odd": 1.9
-          },
-          {
-            "label": "Ironi Beit Shemesh +0.5",
-            "odd": 1.9
-          }
-        ],
-        "hilo": [
-          {
-            "label": "大 2.5 球",
-            "odd": 1.85
-          },
-          {
-            "label": "細 2.5 球",
-            "odd": 1.85
-          }
-        ],
-        "corners": [
-          {
-            "label": "角球大 9.5",
-            "odd": 1.85
-          },
-          {
-            "label": "角球細 9.5",
-            "odd": 1.85
-          }
-        ],
-        "fha": [
-          {
-            "label": "主 / 主",
-            "odd": 3.1
-          },
-          {
-            "label": "和 / 主",
-            "odd": 4.5
-          },
-          {
-            "label": "客 / 客",
-            "odd": 5.5
-          }
-        ],
-        "crs": [
-          {
-            "label": "1 : 0",
-            "odd": 7.0
-          },
-          {
-            "label": "2 : 1",
-            "odd": 8.0
-          },
-          {
-            "label": "1 : 1",
-            "odd": 6.5
-          }
-        ]
-      }
-    },
-    {
-      "id": "api_1621439",
-      "timestamp": 1798196400,
-      "league": "Liga Ale",
-      "leagueEn": "LIGA ALEF",
-      "code": "API-1621439",
-      "home": "Maccabi Nujeidat Ahmed",
-      "away": "Hapoel Ironi Karmiel",
-      "homeEn": "Maccabi Nujeidat Ahmed",
-      "awayEn": "Hapoel Ironi Karmiel",
-      "kickoff": "19:00 HKT",
-      "countdown": "未開波",
-      "oddsDrop": false,
-      "aiPick": false,
-      "formHome": [
-        "W",
-        "D",
-        "W",
-        "W",
-        "D"
-      ],
-      "consensus": "真實賽程",
-      "injuryShort": "真實賽事",
-      "injuryFull": "聯賽：Liga Alef · 球場：待定",
-      "markets": {
-        "had": [
-          {
-            "label": "主勝",
-            "odd": 2.0,
-            "oldOdd": 2.0,
-            "drop": false
-          },
-          {
-            "label": "和局",
-            "odd": 3.3,
-            "oldOdd": 3.3,
-            "drop": false
-          },
-          {
-            "label": "客勝",
-            "odd": 3.5,
-            "oldOdd": 3.5,
-            "drop": false
-          }
-        ],
-        "hdc": [
-          {
-            "label": "Maccabi Nujeidat Ahmed -0.5",
-            "odd": 1.9
-          },
-          {
-            "label": "Hapoel Ironi Karmiel +0.5",
-            "odd": 1.9
-          }
-        ],
-        "hilo": [
-          {
-            "label": "大 2.5 球",
-            "odd": 1.85
-          },
-          {
-            "label": "細 2.5 球",
-            "odd": 1.85
-          }
-        ],
-        "corners": [
-          {
-            "label": "角球大 9.5",
-            "odd": 1.85
-          },
-          {
-            "label": "角球細 9.5",
-            "odd": 1.85
-          }
-        ],
-        "fha": [
-          {
-            "label": "主 / 主",
-            "odd": 3.1
-          },
-          {
-            "label": "和 / 主",
-            "odd": 4.5
-          },
-          {
-            "label": "客 / 客",
-            "odd": 5.5
-          }
-        ],
-        "crs": [
-          {
-            "label": "1 : 0",
-            "odd": 7.0
-          },
-          {
-            "label": "2 : 1",
-            "odd": 8.0
-          },
-          {
-            "label": "1 : 1",
-            "odd": 6.5
-          }
-        ]
-      }
-    },
-    {
-      "id": "api_1621906",
-      "timestamp": 1798196400,
-      "league": "Liga Ale",
-      "leagueEn": "LIGA ALEF",
-      "code": "API-1621906",
-      "home": "Hapoel Ihud Bnei Jatt",
-      "away": "Ironi Baka El Garbiya",
-      "homeEn": "Hapoel Ihud Bnei Jatt",
-      "awayEn": "Ironi Baka El Garbiya",
-      "kickoff": "19:00 HKT",
-      "countdown": "未開波",
-      "oddsDrop": false,
-      "aiPick": false,
-      "formHome": [
-        "W",
-        "D",
-        "W",
-        "W",
-        "D"
-      ],
-      "consensus": "真實賽程",
-      "injuryShort": "真實賽事",
-      "injuryFull": "聯賽：Liga Alef · 球場：待定",
-      "markets": {
-        "had": [
-          {
-            "label": "主勝",
-            "odd": 2.0,
-            "oldOdd": 2.0,
-            "drop": false
-          },
-          {
-            "label": "和局",
-            "odd": 3.3,
-            "oldOdd": 3.3,
-            "drop": false
-          },
-          {
-            "label": "客勝",
-            "odd": 3.5,
-            "oldOdd": 3.5,
-            "drop": false
-          }
-        ],
-        "hdc": [
-          {
-            "label": "Hapoel Ihud Bnei Jatt -0.5",
-            "odd": 1.9
-          },
-          {
-            "label": "Ironi Baka El Garbiya +0.5",
-            "odd": 1.9
-          }
-        ],
-        "hilo": [
-          {
-            "label": "大 2.5 球",
-            "odd": 1.85
-          },
-          {
-            "label": "細 2.5 球",
-            "odd": 1.85
-          }
-        ],
-        "corners": [
-          {
-            "label": "角球大 9.5",
-            "odd": 1.85
-          },
-          {
-            "label": "角球細 9.5",
-            "odd": 1.85
-          }
-        ],
-        "fha": [
-          {
-            "label": "主 / 主",
-            "odd": 3.1
-          },
-          {
-            "label": "和 / 主",
-            "odd": 4.5
-          },
-          {
-            "label": "客 / 客",
-            "odd": 5.5
-          }
-        ],
-        "crs": [
-          {
-            "label": "1 : 0",
-            "odd": 7.0
-          },
-          {
-            "label": "2 : 1",
-            "odd": 8.0
-          },
-          {
-            "label": "1 : 1",
-            "odd": 6.5
-          }
-        ]
-      }
-    },
-    {
-      "id": "api_1628081",
-      "timestamp": 1798196400,
-      "league": "Iraqi Le",
-      "leagueEn": "IRAQI LEAG",
-      "code": "API-1628081",
-      "home": "Al Shorta",
-      "away": "Al Quwa Al Jawiya",
-      "homeEn": "Al Shorta",
-      "awayEn": "Al Quwa Al Jawiya",
-      "kickoff": "19:00 HKT",
-      "countdown": "未開波",
-      "oddsDrop": false,
-      "aiPick": false,
-      "formHome": [
-        "W",
-        "D",
-        "W",
-        "W",
-        "D"
-      ],
-      "consensus": "真實賽程",
-      "injuryShort": "Al-Shorta Stadium",
-      "injuryFull": "聯賽：Iraqi League · 球場：Al-Shorta Stadium",
-      "markets": {
-        "had": [
-          {
-            "label": "主勝",
-            "odd": 2.0,
-            "oldOdd": 2.0,
-            "drop": false
-          },
-          {
-            "label": "和局",
-            "odd": 3.3,
-            "oldOdd": 3.3,
-            "drop": false
-          },
-          {
-            "label": "客勝",
-            "odd": 3.5,
-            "oldOdd": 3.5,
-            "drop": false
-          }
-        ],
-        "hdc": [
-          {
-            "label": "Al Shorta -0.5",
-            "odd": 1.9
-          },
-          {
-            "label": "Al Quwa Al Jawiya +0.5",
-            "odd": 1.9
-          }
-        ],
-        "hilo": [
-          {
-            "label": "大 2.5 球",
-            "odd": 1.85
-          },
-          {
-            "label": "細 2.5 球",
-            "odd": 1.85
-          }
-        ],
-        "corners": [
-          {
-            "label": "角球大 9.5",
-            "odd": 1.85
-          },
-          {
-            "label": "角球細 9.5",
-            "odd": 1.85
-          }
-        ],
-        "fha": [
-          {
-            "label": "主 / 主",
-            "odd": 3.1
-          },
-          {
-            "label": "和 / 主",
-            "odd": 4.5
-          },
-          {
-            "label": "客 / 客",
-            "odd": 5.5
-          }
-        ],
-        "crs": [
-          {
-            "label": "1 : 0",
-            "odd": 7.0
-          },
-          {
-            "label": "2 : 1",
-            "odd": 8.0
-          },
-          {
-            "label": "1 : 1",
-            "odd": 6.5
-          }
-        ]
-      }
-    },
-    {
-      "id": "api_1649626",
-      "timestamp": 1798198200,
-      "league": "Persian ",
-      "leagueEn": "PERSIAN GU",
-      "code": "API-1649626",
-      "home": "Nassaji Mazandaran",
-      "away": "Sanat Naft",
-      "homeEn": "Nassaji Mazandaran",
-      "awayEn": "Sanat Naft",
-      "kickoff": "19:30 HKT",
-      "countdown": "未開波",
-      "oddsDrop": false,
-      "aiPick": false,
-      "formHome": [
-        "W",
-        "D",
-        "W",
-        "W",
-        "D"
-      ],
-      "consensus": "真實賽程",
-      "injuryShort": "Vatani Stadium",
-      "injuryFull": "聯賽：Persian Gulf Pro League · 球場：Vatani Stadium",
-      "markets": {
-        "had": [
-          {
-            "label": "主勝",
-            "odd": 2.0,
-            "oldOdd": 2.0,
-            "drop": false
-          },
-          {
-            "label": "和局",
-            "odd": 3.3,
-            "oldOdd": 3.3,
-            "drop": false
-          },
-          {
-            "label": "客勝",
-            "odd": 3.5,
-            "oldOdd": 3.5,
-            "drop": false
-          }
-        ],
-        "hdc": [
-          {
-            "label": "Nassaji Mazandaran -0.5",
-            "odd": 1.9
-          },
-          {
-            "label": "Sanat Naft +0.5",
-            "odd": 1.9
-          }
-        ],
-        "hilo": [
-          {
-            "label": "大 2.5 球",
-            "odd": 1.85
-          },
-          {
-            "label": "細 2.5 球",
-            "odd": 1.85
-          }
-        ],
-        "corners": [
-          {
-            "label": "角球大 9.5",
-            "odd": 1.85
-          },
-          {
-            "label": "角球細 9.5",
-            "odd": 1.85
-          }
-        ],
-        "fha": [
-          {
-            "label": "主 / 主",
-            "odd": 3.1
-          },
-          {
-            "label": "和 / 主",
-            "odd": 4.5
-          },
-          {
-            "label": "客 / 客",
-            "odd": 5.5
-          }
-        ],
-        "crs": [
-          {
-            "label": "1 : 0",
-            "odd": 7.0
-          },
-          {
-            "label": "2 : 1",
-            "odd": 8.0
-          },
-          {
-            "label": "1 : 1",
-            "odd": 6.5
-          }
-        ]
-      }
-    },
-    {
-      "id": "api_1634515",
-      "timestamp": 1798199700,
-      "league": "Division",
-      "leagueEn": "DIVISION 2",
-      "code": "API-1634515",
-      "home": "Al Sahel",
-      "away": "Al Qalah",
-      "homeEn": "Al Sahel",
-      "awayEn": "Al Qalah",
-      "kickoff": "19:55 HKT",
-      "countdown": "未開波",
-      "oddsDrop": false,
-      "aiPick": false,
-      "formHome": [
-        "W",
-        "D",
-        "W",
-        "W",
-        "D"
-      ],
-      "consensus": "真實賽程",
-      "injuryShort": "真實賽事",
-      "injuryFull": "聯賽：Division 2 · 球場：待定",
-      "markets": {
-        "had": [
-          {
-            "label": "主勝",
-            "odd": 2.0,
-            "oldOdd": 2.0,
-            "drop": false
-          },
-          {
-            "label": "和局",
-            "odd": 3.3,
-            "oldOdd": 3.3,
-            "drop": false
-          },
-          {
-            "label": "客勝",
-            "odd": 3.5,
-            "oldOdd": 3.5,
-            "drop": false
-          }
-        ],
-        "hdc": [
-          {
-            "label": "Al Sahel -0.5",
-            "odd": 1.9
-          },
-          {
-            "label": "Al Qalah +0.5",
-            "odd": 1.9
-          }
-        ],
-        "hilo": [
-          {
-            "label": "大 2.5 球",
-            "odd": 1.85
-          },
-          {
-            "label": "細 2.5 球",
-            "odd": 1.85
-          }
-        ],
-        "corners": [
-          {
-            "label": "角球大 9.5",
-            "odd": 1.85
-          },
-          {
-            "label": "角球細 9.5",
-            "odd": 1.85
-          }
-        ],
-        "fha": [
-          {
-            "label": "主 / 主",
-            "odd": 3.1
-          },
-          {
-            "label": "和 / 主",
-            "odd": 4.5
-          },
-          {
-            "label": "客 / 客",
-            "odd": 5.5
-          }
-        ],
-        "crs": [
-          {
-            "label": "1 : 0",
-            "odd": 7.0
-          },
-          {
-            "label": "2 : 1",
-            "odd": 8.0
-          },
-          {
-            "label": "1 : 1",
-            "odd": 6.5
-          }
-        ]
-      }
-    },
-    {
-      "id": "api_1602790",
-      "timestamp": 1798200000,
-      "league": "Thai Lea",
-      "leagueEn": "THAI LEAGU",
-      "code": "API-1602790",
-      "home": "Chainat",
-      "away": "Police Tero",
-      "homeEn": "Chainat",
-      "awayEn": "Police Tero",
-      "kickoff": "20:00 HKT",
-      "countdown": "未開波",
-      "oddsDrop": false,
-      "aiPick": false,
-      "formHome": [
-        "W",
-        "D",
-        "W",
-        "W",
-        "D"
-      ],
-      "consensus": "真實賽程",
-      "injuryShort": "Chai Nat Provincial Stadium",
-      "injuryFull": "聯賽：Thai League 2 · 球場：Chai Nat Provincial Stadium",
-      "markets": {
-        "had": [
-          {
-            "label": "主勝",
-            "odd": 2.0,
-            "oldOdd": 2.0,
-            "drop": false
-          },
-          {
-            "label": "和局",
-            "odd": 3.3,
-            "oldOdd": 3.3,
-            "drop": false
-          },
-          {
-            "label": "客勝",
-            "odd": 3.5,
-            "oldOdd": 3.5,
-            "drop": false
-          }
-        ],
-        "hdc": [
-          {
-            "label": "Chainat -0.5",
-            "odd": 1.9
-          },
-          {
-            "label": "Police Tero +0.5",
-            "odd": 1.9
-          }
-        ],
-        "hilo": [
-          {
-            "label": "大 2.5 球",
-            "odd": 1.85
-          },
-          {
-            "label": "細 2.5 球",
-            "odd": 1.85
-          }
-        ],
-        "corners": [
-          {
-            "label": "角球大 9.5",
-            "odd": 1.85
-          },
-          {
-            "label": "角球細 9.5",
-            "odd": 1.85
-          }
-        ],
-        "fha": [
-          {
-            "label": "主 / 主",
-            "odd": 3.1
-          },
-          {
-            "label": "和 / 主",
-            "odd": 4.5
-          },
-          {
-            "label": "客 / 客",
-            "odd": 5.5
-          }
-        ],
-        "crs": [
-          {
-            "label": "1 : 0",
-            "odd": 7.0
-          },
-          {
-            "label": "2 : 1",
-            "odd": 8.0
-          },
-          {
-            "label": "1 : 1",
-            "odd": 6.5
-          }
-        ]
-      }
-    },
-    {
-      "id": "api_1621434",
-      "timestamp": 1798200000,
-      "league": "Liga Ale",
-      "leagueEn": "LIGA ALEF",
-      "code": "API-1621434",
-      "home": "Hapoel Bnei Musmus",
-      "away": "Tzeirey Tamra",
-      "homeEn": "Hapoel Bnei Musmus",
-      "awayEn": "Tzeirey Tamra",
-      "kickoff": "20:00 HKT",
-      "countdown": "未開波",
-      "oddsDrop": false,
-      "aiPick": false,
-      "formHome": [
-        "W",
-        "D",
-        "W",
-        "W",
-        "D"
-      ],
-      "consensus": "真實賽程",
-      "injuryShort": "真實賽事",
-      "injuryFull": "聯賽：Liga Alef · 球場：待定",
-      "markets": {
-        "had": [
-          {
-            "label": "主勝",
-            "odd": 2.0,
-            "oldOdd": 2.0,
-            "drop": false
-          },
-          {
-            "label": "和局",
-            "odd": 3.3,
-            "oldOdd": 3.3,
-            "drop": false
-          },
-          {
-            "label": "客勝",
-            "odd": 3.5,
-            "oldOdd": 3.5,
-            "drop": false
-          }
-        ],
-        "hdc": [
-          {
-            "label": "Hapoel Bnei Musmus -0.5",
-            "odd": 1.9
-          },
-          {
-            "label": "Tzeirey Tamra +0.5",
-            "odd": 1.9
-          }
-        ],
-        "hilo": [
-          {
-            "label": "大 2.5 球",
-            "odd": 1.85
-          },
-          {
-            "label": "細 2.5 球",
-            "odd": 1.85
-          }
-        ],
-        "corners": [
-          {
-            "label": "角球大 9.5",
-            "odd": 1.85
-          },
-          {
-            "label": "角球細 9.5",
-            "odd": 1.85
-          }
-        ],
-        "fha": [
-          {
-            "label": "主 / 主",
-            "odd": 3.1
-          },
-          {
-            "label": "和 / 主",
-            "odd": 4.5
-          },
-          {
-            "label": "客 / 客",
-            "odd": 5.5
-          }
-        ],
-        "crs": [
-          {
-            "label": "1 : 0",
-            "odd": 7.0
-          },
-          {
-            "label": "2 : 1",
-            "odd": 8.0
-          },
-          {
-            "label": "1 : 1",
-            "odd": 6.5
-          }
-        ]
-      }
-    },
-    {
-      "id": "api_1634517",
-      "timestamp": 1798200000,
-      "league": "Division",
-      "leagueEn": "DIVISION 2",
-      "code": "API-1634517",
-      "home": "Al Nairyah",
-      "away": "Arar",
-      "homeEn": "Al Nairyah",
-      "awayEn": "Arar",
-      "kickoff": "20:00 HKT",
-      "countdown": "未開波",
-      "oddsDrop": false,
-      "aiPick": false,
-      "formHome": [
-        "W",
-        "D",
-        "W",
-        "W",
-        "D"
-      ],
-      "consensus": "真實賽程",
-      "injuryShort": "真實賽事",
-      "injuryFull": "聯賽：Division 2 · 球場：待定",
-      "markets": {
-        "had": [
-          {
-            "label": "主勝",
-            "odd": 2.0,
-            "oldOdd": 2.0,
-            "drop": false
-          },
-          {
-            "label": "和局",
-            "odd": 3.3,
-            "oldOdd": 3.3,
-            "drop": false
-          },
-          {
-            "label": "客勝",
-            "odd": 3.5,
-            "oldOdd": 3.5,
-            "drop": false
-          }
-        ],
-        "hdc": [
-          {
-            "label": "Al Nairyah -0.5",
-            "odd": 1.9
-          },
-          {
-            "label": "Arar +0.5",
-            "odd": 1.9
-          }
-        ],
-        "hilo": [
-          {
-            "label": "大 2.5 球",
-            "odd": 1.85
-          },
-          {
-            "label": "細 2.5 球",
-            "odd": 1.85
-          }
-        ],
-        "corners": [
-          {
-            "label": "角球大 9.5",
-            "odd": 1.85
-          },
-          {
-            "label": "角球細 9.5",
-            "odd": 1.85
-          }
-        ],
-        "fha": [
-          {
-            "label": "主 / 主",
-            "odd": 3.1
-          },
-          {
-            "label": "和 / 主",
-            "odd": 4.5
-          },
-          {
-            "label": "客 / 客",
-            "odd": 5.5
-          }
-        ],
-        "crs": [
-          {
-            "label": "1 : 0",
-            "odd": 7.0
-          },
-          {
-            "label": "2 : 1",
-            "odd": 8.0
-          },
-          {
-            "label": "1 : 1",
-            "odd": 6.5
-          }
-        ]
-      }
-    },
-    {
-      "id": "api_1645734",
-      "timestamp": 1798200000,
-      "league": "Premier ",
+      "id": "api_1557530",
+      "timestamp": 1798297200,
+      "league": "英超",
       "leagueEn": "PREMIER LE",
-      "code": "API-1645734",
-      "home": "Al Ittihad",
-      "away": "Damascus Al-Ahli",
-      "homeEn": "Al Ittihad",
-      "awayEn": "Damascus Al-Ahli",
-      "kickoff": "20:00 HKT",
+      "code": "API-1557530",
+      "home": "愛華頓",
+      "away": "新特蘭",
+      "homeEn": "Everton",
+      "awayEn": "Sunderland",
+      "kickoff": "12/26 23:00 HKT",
       "countdown": "未開波",
       "oddsDrop": false,
-      "aiPick": false,
+      "aiPick": true,
       "formHome": [
         "W",
         "D",
@@ -2017,9 +968,9 @@
         "W",
         "D"
       ],
-      "consensus": "真實賽程",
-      "injuryShort": "Aleppo International Stadium",
-      "injuryFull": "聯賽：Premier League · 球場：Aleppo International Stadium",
+      "consensus": "馬會常開聯賽 · 真實賽程",
+      "injuryShort": "Hill Dickinson Stadium",
+      "injuryFull": "聯賽：英超 · 球場：Hill Dickinson Stadium",
       "markets": {
         "had": [
           {
@@ -2043,11 +994,11 @@
         ],
         "hdc": [
           {
-            "label": "Al Ittihad -0.5",
+            "label": "愛華頓 -0.5",
             "odd": 1.9
           },
           {
-            "label": "Damascus Al-Ahli +0.5",
+            "label": "新特蘭 +0.5",
             "odd": 1.9
           }
         ],
@@ -2102,19 +1053,19 @@
       }
     },
     {
-      "id": "api_1645735",
-      "timestamp": 1798200000,
-      "league": "Premier ",
+      "id": "api_1557531",
+      "timestamp": 1798297200,
+      "league": "英超",
       "leagueEn": "PREMIER LE",
-      "code": "API-1645735",
-      "home": "Al Karama",
-      "away": "Shorta",
-      "homeEn": "Al Karama",
-      "awayEn": "Shorta",
-      "kickoff": "20:00 HKT",
+      "code": "API-1557531",
+      "home": "富咸",
+      "away": "白禮頓",
+      "homeEn": "Fulham",
+      "awayEn": "Brighton",
+      "kickoff": "12/26 23:00 HKT",
       "countdown": "未開波",
       "oddsDrop": false,
-      "aiPick": false,
+      "aiPick": true,
       "formHome": [
         "W",
         "D",
@@ -2122,9 +1073,9 @@
         "W",
         "D"
       ],
-      "consensus": "真實賽程",
-      "injuryShort": "Khaled bin Walid Stadium",
-      "injuryFull": "聯賽：Premier League · 球場：Khaled bin Walid Stadium",
+      "consensus": "馬會常開聯賽 · 真實賽程",
+      "injuryShort": "Craven Cottage",
+      "injuryFull": "聯賽：英超 · 球場：Craven Cottage",
       "markets": {
         "had": [
           {
@@ -2148,11 +1099,11 @@
         ],
         "hdc": [
           {
-            "label": "Al Karama -0.5",
+            "label": "富咸 -0.5",
             "odd": 1.9
           },
           {
-            "label": "Shorta +0.5",
+            "label": "白禮頓 +0.5",
             "odd": 1.9
           }
         ],
@@ -2207,19 +1158,19 @@
       }
     },
     {
-      "id": "api_1645736",
-      "timestamp": 1798200000,
-      "league": "Premier ",
+      "id": "api_1557533",
+      "timestamp": 1798297200,
+      "league": "英超",
       "leagueEn": "PREMIER LE",
-      "code": "API-1645736",
-      "home": "Al Nawaeir",
-      "away": "Foutoua",
-      "homeEn": "Al Nawaeir",
-      "awayEn": "Foutoua",
-      "kickoff": "20:00 HKT",
+      "code": "API-1557533",
+      "home": "葉士域治",
+      "away": "賓福特",
+      "homeEn": "Ipswich",
+      "awayEn": "Brentford",
+      "kickoff": "12/26 23:00 HKT",
       "countdown": "未開波",
       "oddsDrop": false,
-      "aiPick": false,
+      "aiPick": true,
       "formHome": [
         "W",
         "D",
@@ -2227,9 +1178,9 @@
         "W",
         "D"
       ],
-      "consensus": "真實賽程",
-      "injuryShort": "真實賽事",
-      "injuryFull": "聯賽：Premier League · 球場：待定",
+      "consensus": "馬會常開聯賽 · 真實賽程",
+      "injuryShort": "Portman Road Stadium",
+      "injuryFull": "聯賽：英超 · 球場：Portman Road Stadium",
       "markets": {
         "had": [
           {
@@ -2253,11 +1204,11 @@
         ],
         "hdc": [
           {
-            "label": "Al Nawaeir -0.5",
+            "label": "葉士域治 -0.5",
             "odd": 1.9
           },
           {
-            "label": "Foutoua +0.5",
+            "label": "賓福特 +0.5",
             "odd": 1.9
           }
         ],
@@ -2312,19 +1263,19 @@
       }
     },
     {
-      "id": "api_1645737",
-      "timestamp": 1798200000,
-      "league": "Premier ",
+      "id": "api_1557536",
+      "timestamp": 1798297200,
+      "league": "英超",
       "leagueEn": "PREMIER LE",
-      "code": "API-1645737",
-      "home": "Al Wahda",
-      "away": "Horriya",
-      "homeEn": "Al Wahda",
-      "awayEn": "Horriya",
-      "kickoff": "20:00 HKT",
+      "code": "API-1557536",
+      "home": "熱刺",
+      "away": "般尼茅夫",
+      "homeEn": "Tottenham",
+      "awayEn": "Bournemouth",
+      "kickoff": "12/26 23:00 HKT",
       "countdown": "未開波",
       "oddsDrop": false,
-      "aiPick": false,
+      "aiPick": true,
       "formHome": [
         "W",
         "D",
@@ -2332,9 +1283,9 @@
         "W",
         "D"
       ],
-      "consensus": "真實賽程",
-      "injuryShort": "真實賽事",
-      "injuryFull": "聯賽：Premier League · 球場：待定",
+      "consensus": "馬會常開聯賽 · 真實賽程",
+      "injuryShort": "Tottenham Hotspur Stadium",
+      "injuryFull": "聯賽：英超 · 球場：Tottenham Hotspur Stadium",
       "markets": {
         "had": [
           {
@@ -2358,11 +1309,11 @@
         ],
         "hdc": [
           {
-            "label": "Al Wahda -0.5",
+            "label": "熱刺 -0.5",
             "odd": 1.9
           },
           {
-            "label": "Horriya +0.5",
+            "label": "般尼茅夫 +0.5",
             "odd": 1.9
           }
         ],
@@ -2417,16 +1368,16 @@
       }
     },
     {
-      "id": "api_1645738",
-      "timestamp": 1798200000,
-      "league": "Premier ",
-      "leagueEn": "PREMIER LE",
-      "code": "API-1645738",
-      "home": "Hottin",
-      "away": "Al Taliya",
-      "homeEn": "Hottin",
-      "awayEn": "Al Taliya",
-      "kickoff": "20:00 HKT",
+      "id": "api_1558720",
+      "timestamp": 1798297200,
+      "league": "比甲",
+      "leagueEn": "JUPILER PR",
+      "code": "API-1558720",
+      "home": "科特賴克",
+      "away": "布魯日圓環",
+      "homeEn": "Kortrijk",
+      "awayEn": "Cercle Brugge",
+      "kickoff": "12/26 23:00 HKT",
       "countdown": "未開波",
       "oddsDrop": false,
       "aiPick": false,
@@ -2437,9 +1388,9 @@
         "W",
         "D"
       ],
-      "consensus": "真實賽程",
-      "injuryShort": "真實賽事",
-      "injuryFull": "聯賽：Premier League · 球場：待定",
+      "consensus": "馬會常開聯賽 · 真實賽程",
+      "injuryShort": "Guldensporen Stadion",
+      "injuryFull": "聯賽：比甲 · 球場：Guldensporen Stadion",
       "markets": {
         "had": [
           {
@@ -2463,11 +1414,11 @@
         ],
         "hdc": [
           {
-            "label": "Hottin -0.5",
+            "label": "科特賴克 -0.5",
             "odd": 1.9
           },
           {
-            "label": "Al Taliya +0.5",
+            "label": "布魯日圓環 +0.5",
             "odd": 1.9
           }
         ],
@@ -2522,16 +1473,16 @@
       }
     },
     {
-      "id": "api_1648063",
-      "timestamp": 1798200000,
-      "league": "State Cu",
-      "leagueEn": "STATE CUP",
-      "code": "API-1648063",
-      "home": "Hapoel Katamon",
-      "away": "Hapoel Haifa",
-      "homeEn": "Hapoel Katamon",
-      "awayEn": "Hapoel Haifa",
-      "kickoff": "20:00 HKT",
+      "id": "api_1563347",
+      "timestamp": 1798297200,
+      "league": "英冠",
+      "leagueEn": "CHAMPIONSH",
+      "code": "API-1563347",
+      "home": "布萊克本",
+      "away": "伯明罕",
+      "homeEn": "Blackburn",
+      "awayEn": "Birmingham",
+      "kickoff": "12/26 23:00 HKT",
       "countdown": "未開波",
       "oddsDrop": false,
       "aiPick": false,
@@ -2542,9 +1493,9 @@
         "W",
         "D"
       ],
-      "consensus": "真實賽程",
-      "injuryShort": "Taddi Malcha",
-      "injuryFull": "聯賽：State Cup · 球場：Taddi Malcha",
+      "consensus": "馬會常開聯賽 · 真實賽程",
+      "injuryShort": "Ewood Park",
+      "injuryFull": "聯賽：英冠 · 球場：Ewood Park",
       "markets": {
         "had": [
           {
@@ -2568,11 +1519,11 @@
         ],
         "hdc": [
           {
-            "label": "Hapoel Katamon -0.5",
+            "label": "布萊克本 -0.5",
             "odd": 1.9
           },
           {
-            "label": "Hapoel Haifa +0.5",
+            "label": "伯明罕 +0.5",
             "odd": 1.9
           }
         ],
@@ -2627,16 +1578,16 @@
       }
     },
     {
-      "id": "api_1648064",
-      "timestamp": 1798200000,
-      "league": "State Cu",
-      "leagueEn": "STATE CUP",
-      "code": "API-1648064",
-      "home": "Hapoel Kfar Shalem",
-      "away": "Hapoel Afula",
-      "homeEn": "Hapoel Kfar Shalem",
-      "awayEn": "Hapoel Afula",
-      "kickoff": "20:00 HKT",
+      "id": "api_1563349",
+      "timestamp": 1798297200,
+      "league": "英冠",
+      "leagueEn": "CHAMPIONSH",
+      "code": "API-1563349",
+      "home": "卡迪夫",
+      "away": "米爾沃爾",
+      "homeEn": "Cardiff",
+      "awayEn": "Millwall",
+      "kickoff": "12/26 23:00 HKT",
       "countdown": "未開波",
       "oddsDrop": false,
       "aiPick": false,
@@ -2647,9 +1598,9 @@
         "W",
         "D"
       ],
-      "consensus": "真實賽程",
-      "injuryShort": "Hatikva Neighborhood Stadium",
-      "injuryFull": "聯賽：State Cup · 球場：Hatikva Neighborhood Stadium",
+      "consensus": "馬會常開聯賽 · 真實賽程",
+      "injuryShort": "Cardiff City Stadium",
+      "injuryFull": "聯賽：英冠 · 球場：Cardiff City Stadium",
       "markets": {
         "had": [
           {
@@ -2673,11 +1624,11 @@
         ],
         "hdc": [
           {
-            "label": "Hapoel Kfar Shalem -0.5",
+            "label": "卡迪夫 -0.5",
             "odd": 1.9
           },
           {
-            "label": "Hapoel Afula +0.5",
+            "label": "米爾沃爾 +0.5",
             "odd": 1.9
           }
         ],
@@ -2732,16 +1683,16 @@
       }
     },
     {
-      "id": "api_1648066",
-      "timestamp": 1798200000,
-      "league": "State Cu",
-      "leagueEn": "STATE CUP",
-      "code": "API-1648066",
-      "home": "Hapoel Rishon LeZion",
-      "away": "Hapoel Petah Tikva",
-      "homeEn": "Hapoel Rishon LeZion",
-      "awayEn": "Hapoel Petah Tikva",
-      "kickoff": "20:00 HKT",
+      "id": "api_1563350",
+      "timestamp": 1798297200,
+      "league": "英冠",
+      "leagueEn": "CHAMPIONSH",
+      "code": "API-1563350",
+      "home": "查爾頓",
+      "away": "修咸頓",
+      "homeEn": "Charlton",
+      "awayEn": "Southampton",
+      "kickoff": "12/26 23:00 HKT",
       "countdown": "未開波",
       "oddsDrop": false,
       "aiPick": false,
@@ -2752,9 +1703,9 @@
         "W",
         "D"
       ],
-      "consensus": "真實賽程",
-      "injuryShort": "Haberfeld Stadium",
-      "injuryFull": "聯賽：State Cup · 球場：Haberfeld Stadium",
+      "consensus": "馬會常開聯賽 · 真實賽程",
+      "injuryShort": "The Valley",
+      "injuryFull": "聯賽：英冠 · 球場：The Valley",
       "markets": {
         "had": [
           {
@@ -2778,11 +1729,11 @@
         ],
         "hdc": [
           {
-            "label": "Hapoel Rishon LeZion -0.5",
+            "label": "查爾頓 -0.5",
             "odd": 1.9
           },
           {
-            "label": "Hapoel Petah Tikva +0.5",
+            "label": "修咸頓 +0.5",
             "odd": 1.9
           }
         ],
@@ -2837,16 +1788,16 @@
       }
     },
     {
-      "id": "api_1648067",
-      "timestamp": 1798200000,
-      "league": "State Cu",
-      "leagueEn": "STATE CUP",
-      "code": "API-1648067",
-      "home": "Ironi Modi'in",
-      "away": "Hapoel Ramat Gan",
-      "homeEn": "Ironi Modi'in",
-      "awayEn": "Hapoel Ramat Gan",
-      "kickoff": "20:00 HKT",
+      "id": "api_1563351",
+      "timestamp": 1798297200,
+      "league": "英冠",
+      "leagueEn": "CHAMPIONSH",
+      "code": "API-1563351",
+      "home": "林肯",
+      "away": "西布朗",
+      "homeEn": "Lincoln",
+      "awayEn": "West Brom",
+      "kickoff": "12/26 23:00 HKT",
       "countdown": "未開波",
       "oddsDrop": false,
       "aiPick": false,
@@ -2857,9 +1808,9 @@
         "W",
         "D"
       ],
-      "consensus": "真實賽程",
-      "injuryShort": "真實賽事",
-      "injuryFull": "聯賽：State Cup · 球場：待定",
+      "consensus": "馬會常開聯賽 · 真實賽程",
+      "injuryShort": "Sincil Bank",
+      "injuryFull": "聯賽：英冠 · 球場：Sincil Bank",
       "markets": {
         "had": [
           {
@@ -2883,11 +1834,11 @@
         ],
         "hdc": [
           {
-            "label": "Ironi Modi'in -0.5",
+            "label": "林肯 -0.5",
             "odd": 1.9
           },
           {
-            "label": "Hapoel Ramat Gan +0.5",
+            "label": "西布朗 +0.5",
             "odd": 1.9
           }
         ],
@@ -2942,16 +1893,16 @@
       }
     },
     {
-      "id": "api_1648069",
-      "timestamp": 1798200000,
-      "league": "State Cu",
-      "leagueEn": "STATE CUP",
-      "code": "API-1648069",
-      "home": "Kiryat Yam SC",
-      "away": "Ironi Kiryat Shmona",
-      "homeEn": "Kiryat Yam SC",
-      "awayEn": "Ironi Kiryat Shmona",
-      "kickoff": "20:00 HKT",
+      "id": "api_1563352",
+      "timestamp": 1798297200,
+      "league": "英冠",
+      "leagueEn": "CHAMPIONSH",
+      "code": "API-1563352",
+      "home": "朴茨茅斯",
+      "away": "沃特福德",
+      "homeEn": "Portsmouth",
+      "awayEn": "Watford",
+      "kickoff": "12/26 23:00 HKT",
       "countdown": "未開波",
       "oddsDrop": false,
       "aiPick": false,
@@ -2962,9 +1913,9 @@
         "W",
         "D"
       ],
-      "consensus": "真實賽程",
-      "injuryShort": "真實賽事",
-      "injuryFull": "聯賽：State Cup · 球場：待定",
+      "consensus": "馬會常開聯賽 · 真實賽程",
+      "injuryShort": "Fratton Park",
+      "injuryFull": "聯賽：英冠 · 球場：Fratton Park",
       "markets": {
         "had": [
           {
@@ -2988,11 +1939,11 @@
         ],
         "hdc": [
           {
-            "label": "Kiryat Yam SC -0.5",
+            "label": "朴茨茅斯 -0.5",
             "odd": 1.9
           },
           {
-            "label": "Ironi Kiryat Shmona +0.5",
+            "label": "沃特福德 +0.5",
             "odd": 1.9
           }
         ],
@@ -3047,16 +1998,16 @@
       }
     },
     {
-      "id": "api_1648073",
-      "timestamp": 1798200000,
-      "league": "State Cu",
-      "leagueEn": "STATE CUP",
-      "code": "API-1648073",
-      "home": "Kafr Qasim",
-      "away": "Maccabi Petah Tikva",
-      "homeEn": "Kafr Qasim",
-      "awayEn": "Maccabi Petah Tikva",
-      "kickoff": "20:00 HKT",
+      "id": "api_1563353",
+      "timestamp": 1798297200,
+      "league": "英冠",
+      "leagueEn": "CHAMPIONSH",
+      "code": "API-1563353",
+      "home": "普雷斯頓",
+      "away": "德比",
+      "homeEn": "Preston",
+      "awayEn": "Derby",
+      "kickoff": "12/26 23:00 HKT",
       "countdown": "未開波",
       "oddsDrop": false,
       "aiPick": false,
@@ -3067,9 +2018,9 @@
         "W",
         "D"
       ],
-      "consensus": "真實賽程",
-      "injuryShort": "Bat Yam Toto Stadium",
-      "injuryFull": "聯賽：State Cup · 球場：Bat Yam Toto Stadium",
+      "consensus": "馬會常開聯賽 · 真實賽程",
+      "injuryShort": "Deepdale Stadium",
+      "injuryFull": "聯賽：英冠 · 球場：Deepdale Stadium",
       "markets": {
         "had": [
           {
@@ -3093,11 +2044,1061 @@
         ],
         "hdc": [
           {
-            "label": "Kafr Qasim -0.5",
+            "label": "普雷斯頓 -0.5",
             "odd": 1.9
           },
           {
-            "label": "Maccabi Petah Tikva +0.5",
+            "label": "德比 +0.5",
+            "odd": 1.9
+          }
+        ],
+        "hilo": [
+          {
+            "label": "大 2.5 球",
+            "odd": 1.85
+          },
+          {
+            "label": "細 2.5 球",
+            "odd": 1.85
+          }
+        ],
+        "corners": [
+          {
+            "label": "角球大 9.5",
+            "odd": 1.85
+          },
+          {
+            "label": "角球細 9.5",
+            "odd": 1.85
+          }
+        ],
+        "fha": [
+          {
+            "label": "主 / 主",
+            "odd": 3.1
+          },
+          {
+            "label": "和 / 主",
+            "odd": 4.5
+          },
+          {
+            "label": "客 / 客",
+            "odd": 5.5
+          }
+        ],
+        "crs": [
+          {
+            "label": "1 : 0",
+            "odd": 7.0
+          },
+          {
+            "label": "2 : 1",
+            "odd": 8.0
+          },
+          {
+            "label": "1 : 1",
+            "odd": 6.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "api_1563354",
+      "timestamp": 1798297200,
+      "league": "英冠",
+      "leagueEn": "CHAMPIONSH",
+      "code": "API-1563354",
+      "home": "QPR",
+      "away": "布里斯托市",
+      "homeEn": "QPR",
+      "awayEn": "Bristol City",
+      "kickoff": "12/26 23:00 HKT",
+      "countdown": "未開波",
+      "oddsDrop": false,
+      "aiPick": false,
+      "formHome": [
+        "W",
+        "D",
+        "W",
+        "W",
+        "D"
+      ],
+      "consensus": "馬會常開聯賽 · 真實賽程",
+      "injuryShort": "Loftus Road",
+      "injuryFull": "聯賽：英冠 · 球場：Loftus Road",
+      "markets": {
+        "had": [
+          {
+            "label": "主勝",
+            "odd": 2.0,
+            "oldOdd": 2.0,
+            "drop": false
+          },
+          {
+            "label": "和局",
+            "odd": 3.3,
+            "oldOdd": 3.3,
+            "drop": false
+          },
+          {
+            "label": "客勝",
+            "odd": 3.5,
+            "oldOdd": 3.5,
+            "drop": false
+          }
+        ],
+        "hdc": [
+          {
+            "label": "QPR -0.5",
+            "odd": 1.9
+          },
+          {
+            "label": "布里斯托市 +0.5",
+            "odd": 1.9
+          }
+        ],
+        "hilo": [
+          {
+            "label": "大 2.5 球",
+            "odd": 1.85
+          },
+          {
+            "label": "細 2.5 球",
+            "odd": 1.85
+          }
+        ],
+        "corners": [
+          {
+            "label": "角球大 9.5",
+            "odd": 1.85
+          },
+          {
+            "label": "角球細 9.5",
+            "odd": 1.85
+          }
+        ],
+        "fha": [
+          {
+            "label": "主 / 主",
+            "odd": 3.1
+          },
+          {
+            "label": "和 / 主",
+            "odd": 4.5
+          },
+          {
+            "label": "客 / 客",
+            "odd": 5.5
+          }
+        ],
+        "crs": [
+          {
+            "label": "1 : 0",
+            "odd": 7.0
+          },
+          {
+            "label": "2 : 1",
+            "odd": 8.0
+          },
+          {
+            "label": "1 : 1",
+            "odd": 6.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "api_1563356",
+      "timestamp": 1798297200,
+      "league": "英冠",
+      "leagueEn": "CHAMPIONSH",
+      "code": "API-1563356",
+      "home": "斯托克城",
+      "away": "雷克瑟姆",
+      "homeEn": "Stoke City",
+      "awayEn": "Wrexham",
+      "kickoff": "12/26 23:00 HKT",
+      "countdown": "未開波",
+      "oddsDrop": false,
+      "aiPick": false,
+      "formHome": [
+        "W",
+        "D",
+        "W",
+        "W",
+        "D"
+      ],
+      "consensus": "馬會常開聯賽 · 真實賽程",
+      "injuryShort": "bet365 Stadium",
+      "injuryFull": "聯賽：英冠 · 球場：bet365 Stadium",
+      "markets": {
+        "had": [
+          {
+            "label": "主勝",
+            "odd": 2.0,
+            "oldOdd": 2.0,
+            "drop": false
+          },
+          {
+            "label": "和局",
+            "odd": 3.3,
+            "oldOdd": 3.3,
+            "drop": false
+          },
+          {
+            "label": "客勝",
+            "odd": 3.5,
+            "oldOdd": 3.5,
+            "drop": false
+          }
+        ],
+        "hdc": [
+          {
+            "label": "斯托克城 -0.5",
+            "odd": 1.9
+          },
+          {
+            "label": "雷克瑟姆 +0.5",
+            "odd": 1.9
+          }
+        ],
+        "hilo": [
+          {
+            "label": "大 2.5 球",
+            "odd": 1.85
+          },
+          {
+            "label": "細 2.5 球",
+            "odd": 1.85
+          }
+        ],
+        "corners": [
+          {
+            "label": "角球大 9.5",
+            "odd": 1.85
+          },
+          {
+            "label": "角球細 9.5",
+            "odd": 1.85
+          }
+        ],
+        "fha": [
+          {
+            "label": "主 / 主",
+            "odd": 3.1
+          },
+          {
+            "label": "和 / 主",
+            "odd": 4.5
+          },
+          {
+            "label": "客 / 客",
+            "odd": 5.5
+          }
+        ],
+        "crs": [
+          {
+            "label": "1 : 0",
+            "odd": 7.0
+          },
+          {
+            "label": "2 : 1",
+            "odd": 8.0
+          },
+          {
+            "label": "1 : 1",
+            "odd": 6.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "api_1563357",
+      "timestamp": 1798297200,
+      "league": "英冠",
+      "leagueEn": "CHAMPIONSH",
+      "code": "API-1563357",
+      "home": "韋斯咸",
+      "away": "諾里奇",
+      "homeEn": "West Ham",
+      "awayEn": "Norwich",
+      "kickoff": "12/26 23:00 HKT",
+      "countdown": "未開波",
+      "oddsDrop": false,
+      "aiPick": false,
+      "formHome": [
+        "W",
+        "D",
+        "W",
+        "W",
+        "D"
+      ],
+      "consensus": "馬會常開聯賽 · 真實賽程",
+      "injuryShort": "London Stadium",
+      "injuryFull": "聯賽：英冠 · 球場：London Stadium",
+      "markets": {
+        "had": [
+          {
+            "label": "主勝",
+            "odd": 2.0,
+            "oldOdd": 2.0,
+            "drop": false
+          },
+          {
+            "label": "和局",
+            "odd": 3.3,
+            "oldOdd": 3.3,
+            "drop": false
+          },
+          {
+            "label": "客勝",
+            "odd": 3.5,
+            "oldOdd": 3.5,
+            "drop": false
+          }
+        ],
+        "hdc": [
+          {
+            "label": "韋斯咸 -0.5",
+            "odd": 1.9
+          },
+          {
+            "label": "諾里奇 +0.5",
+            "odd": 1.9
+          }
+        ],
+        "hilo": [
+          {
+            "label": "大 2.5 球",
+            "odd": 1.85
+          },
+          {
+            "label": "細 2.5 球",
+            "odd": 1.85
+          }
+        ],
+        "corners": [
+          {
+            "label": "角球大 9.5",
+            "odd": 1.85
+          },
+          {
+            "label": "角球細 9.5",
+            "odd": 1.85
+          }
+        ],
+        "fha": [
+          {
+            "label": "主 / 主",
+            "odd": 3.1
+          },
+          {
+            "label": "和 / 主",
+            "odd": 4.5
+          },
+          {
+            "label": "客 / 客",
+            "odd": 5.5
+          }
+        ],
+        "crs": [
+          {
+            "label": "1 : 0",
+            "odd": 7.0
+          },
+          {
+            "label": "2 : 1",
+            "odd": 8.0
+          },
+          {
+            "label": "1 : 1",
+            "odd": 6.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "api_1563358",
+      "timestamp": 1798297200,
+      "league": "英冠",
+      "leagueEn": "CHAMPIONSH",
+      "code": "API-1563358",
+      "home": "狼隊",
+      "away": "Swansea",
+      "homeEn": "Wolves",
+      "awayEn": "Swansea",
+      "kickoff": "12/26 23:00 HKT",
+      "countdown": "未開波",
+      "oddsDrop": false,
+      "aiPick": false,
+      "formHome": [
+        "W",
+        "D",
+        "W",
+        "W",
+        "D"
+      ],
+      "consensus": "馬會常開聯賽 · 真實賽程",
+      "injuryShort": "Molineux Stadium",
+      "injuryFull": "聯賽：英冠 · 球場：Molineux Stadium",
+      "markets": {
+        "had": [
+          {
+            "label": "主勝",
+            "odd": 2.0,
+            "oldOdd": 2.0,
+            "drop": false
+          },
+          {
+            "label": "和局",
+            "odd": 3.3,
+            "oldOdd": 3.3,
+            "drop": false
+          },
+          {
+            "label": "客勝",
+            "odd": 3.5,
+            "oldOdd": 3.5,
+            "drop": false
+          }
+        ],
+        "hdc": [
+          {
+            "label": "狼隊 -0.5",
+            "odd": 1.9
+          },
+          {
+            "label": "Swansea +0.5",
+            "odd": 1.9
+          }
+        ],
+        "hilo": [
+          {
+            "label": "大 2.5 球",
+            "odd": 1.85
+          },
+          {
+            "label": "細 2.5 球",
+            "odd": 1.85
+          }
+        ],
+        "corners": [
+          {
+            "label": "角球大 9.5",
+            "odd": 1.85
+          },
+          {
+            "label": "角球細 9.5",
+            "odd": 1.85
+          }
+        ],
+        "fha": [
+          {
+            "label": "主 / 主",
+            "odd": 3.1
+          },
+          {
+            "label": "和 / 主",
+            "odd": 4.5
+          },
+          {
+            "label": "客 / 客",
+            "odd": 5.5
+          }
+        ],
+        "crs": [
+          {
+            "label": "1 : 0",
+            "odd": 7.0
+          },
+          {
+            "label": "2 : 1",
+            "odd": 8.0
+          },
+          {
+            "label": "1 : 1",
+            "odd": 6.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "api_1564475",
+      "timestamp": 1798297200,
+      "league": "英甲",
+      "leagueEn": "LEAGUE ONE",
+      "code": "API-1564475",
+      "home": "布拉德福德",
+      "away": "斯托克波特縣",
+      "homeEn": "Bradford",
+      "awayEn": "Stockport County",
+      "kickoff": "12/26 23:00 HKT",
+      "countdown": "未開波",
+      "oddsDrop": false,
+      "aiPick": false,
+      "formHome": [
+        "W",
+        "D",
+        "W",
+        "W",
+        "D"
+      ],
+      "consensus": "馬會常開聯賽 · 真實賽程",
+      "injuryShort": "Valley Parade",
+      "injuryFull": "聯賽：英甲 · 球場：Valley Parade",
+      "markets": {
+        "had": [
+          {
+            "label": "主勝",
+            "odd": 2.0,
+            "oldOdd": 2.0,
+            "drop": false
+          },
+          {
+            "label": "和局",
+            "odd": 3.3,
+            "oldOdd": 3.3,
+            "drop": false
+          },
+          {
+            "label": "客勝",
+            "odd": 3.5,
+            "oldOdd": 3.5,
+            "drop": false
+          }
+        ],
+        "hdc": [
+          {
+            "label": "布拉德福德 -0.5",
+            "odd": 1.9
+          },
+          {
+            "label": "斯托克波特縣 +0.5",
+            "odd": 1.9
+          }
+        ],
+        "hilo": [
+          {
+            "label": "大 2.5 球",
+            "odd": 1.85
+          },
+          {
+            "label": "細 2.5 球",
+            "odd": 1.85
+          }
+        ],
+        "corners": [
+          {
+            "label": "角球大 9.5",
+            "odd": 1.85
+          },
+          {
+            "label": "角球細 9.5",
+            "odd": 1.85
+          }
+        ],
+        "fha": [
+          {
+            "label": "主 / 主",
+            "odd": 3.1
+          },
+          {
+            "label": "和 / 主",
+            "odd": 4.5
+          },
+          {
+            "label": "客 / 客",
+            "odd": 5.5
+          }
+        ],
+        "crs": [
+          {
+            "label": "1 : 0",
+            "odd": 7.0
+          },
+          {
+            "label": "2 : 1",
+            "odd": 8.0
+          },
+          {
+            "label": "1 : 1",
+            "odd": 6.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "api_1564476",
+      "timestamp": 1798297200,
+      "league": "英甲",
+      "leagueEn": "LEAGUE ONE",
+      "code": "API-1564476",
+      "home": "伯頓阿爾比恩",
+      "away": "雪菲爾星期三",
+      "homeEn": "Burton Albion",
+      "awayEn": "Sheffield Wednesday",
+      "kickoff": "12/26 23:00 HKT",
+      "countdown": "未開波",
+      "oddsDrop": false,
+      "aiPick": false,
+      "formHome": [
+        "W",
+        "D",
+        "W",
+        "W",
+        "D"
+      ],
+      "consensus": "馬會常開聯賽 · 真實賽程",
+      "injuryShort": "Pirelli Stadium",
+      "injuryFull": "聯賽：英甲 · 球場：Pirelli Stadium",
+      "markets": {
+        "had": [
+          {
+            "label": "主勝",
+            "odd": 2.0,
+            "oldOdd": 2.0,
+            "drop": false
+          },
+          {
+            "label": "和局",
+            "odd": 3.3,
+            "oldOdd": 3.3,
+            "drop": false
+          },
+          {
+            "label": "客勝",
+            "odd": 3.5,
+            "oldOdd": 3.5,
+            "drop": false
+          }
+        ],
+        "hdc": [
+          {
+            "label": "伯頓阿爾比恩 -0.5",
+            "odd": 1.9
+          },
+          {
+            "label": "雪菲爾星期三 +0.5",
+            "odd": 1.9
+          }
+        ],
+        "hilo": [
+          {
+            "label": "大 2.5 球",
+            "odd": 1.85
+          },
+          {
+            "label": "細 2.5 球",
+            "odd": 1.85
+          }
+        ],
+        "corners": [
+          {
+            "label": "角球大 9.5",
+            "odd": 1.85
+          },
+          {
+            "label": "角球細 9.5",
+            "odd": 1.85
+          }
+        ],
+        "fha": [
+          {
+            "label": "主 / 主",
+            "odd": 3.1
+          },
+          {
+            "label": "和 / 主",
+            "odd": 4.5
+          },
+          {
+            "label": "客 / 客",
+            "odd": 5.5
+          }
+        ],
+        "crs": [
+          {
+            "label": "1 : 0",
+            "odd": 7.0
+          },
+          {
+            "label": "2 : 1",
+            "odd": 8.0
+          },
+          {
+            "label": "1 : 1",
+            "odd": 6.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "api_1564477",
+      "timestamp": 1798297200,
+      "league": "英甲",
+      "leagueEn": "LEAGUE ONE",
+      "code": "API-1564477",
+      "home": "唐卡斯特",
+      "away": "維岡",
+      "homeEn": "Doncaster",
+      "awayEn": "Wigan",
+      "kickoff": "12/26 23:00 HKT",
+      "countdown": "未開波",
+      "oddsDrop": false,
+      "aiPick": false,
+      "formHome": [
+        "W",
+        "D",
+        "W",
+        "W",
+        "D"
+      ],
+      "consensus": "馬會常開聯賽 · 真實賽程",
+      "injuryShort": "Keepmoat Stadium",
+      "injuryFull": "聯賽：英甲 · 球場：Keepmoat Stadium",
+      "markets": {
+        "had": [
+          {
+            "label": "主勝",
+            "odd": 2.0,
+            "oldOdd": 2.0,
+            "drop": false
+          },
+          {
+            "label": "和局",
+            "odd": 3.3,
+            "oldOdd": 3.3,
+            "drop": false
+          },
+          {
+            "label": "客勝",
+            "odd": 3.5,
+            "oldOdd": 3.5,
+            "drop": false
+          }
+        ],
+        "hdc": [
+          {
+            "label": "唐卡斯特 -0.5",
+            "odd": 1.9
+          },
+          {
+            "label": "維岡 +0.5",
+            "odd": 1.9
+          }
+        ],
+        "hilo": [
+          {
+            "label": "大 2.5 球",
+            "odd": 1.85
+          },
+          {
+            "label": "細 2.5 球",
+            "odd": 1.85
+          }
+        ],
+        "corners": [
+          {
+            "label": "角球大 9.5",
+            "odd": 1.85
+          },
+          {
+            "label": "角球細 9.5",
+            "odd": 1.85
+          }
+        ],
+        "fha": [
+          {
+            "label": "主 / 主",
+            "odd": 3.1
+          },
+          {
+            "label": "和 / 主",
+            "odd": 4.5
+          },
+          {
+            "label": "客 / 客",
+            "odd": 5.5
+          }
+        ],
+        "crs": [
+          {
+            "label": "1 : 0",
+            "odd": 7.0
+          },
+          {
+            "label": "2 : 1",
+            "odd": 8.0
+          },
+          {
+            "label": "1 : 1",
+            "odd": 6.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "api_1564478",
+      "timestamp": 1798297200,
+      "league": "英甲",
+      "leagueEn": "LEAGUE ONE",
+      "code": "API-1564478",
+      "home": "哈德斯菲爾德",
+      "away": "Blackpool",
+      "homeEn": "Huddersfield",
+      "awayEn": "Blackpool",
+      "kickoff": "12/26 23:00 HKT",
+      "countdown": "未開波",
+      "oddsDrop": false,
+      "aiPick": false,
+      "formHome": [
+        "W",
+        "D",
+        "W",
+        "W",
+        "D"
+      ],
+      "consensus": "馬會常開聯賽 · 真實賽程",
+      "injuryShort": "John Smith's Stadium",
+      "injuryFull": "聯賽：英甲 · 球場：John Smith's Stadium",
+      "markets": {
+        "had": [
+          {
+            "label": "主勝",
+            "odd": 2.0,
+            "oldOdd": 2.0,
+            "drop": false
+          },
+          {
+            "label": "和局",
+            "odd": 3.3,
+            "oldOdd": 3.3,
+            "drop": false
+          },
+          {
+            "label": "客勝",
+            "odd": 3.5,
+            "oldOdd": 3.5,
+            "drop": false
+          }
+        ],
+        "hdc": [
+          {
+            "label": "哈德斯菲爾德 -0.5",
+            "odd": 1.9
+          },
+          {
+            "label": "Blackpool +0.5",
+            "odd": 1.9
+          }
+        ],
+        "hilo": [
+          {
+            "label": "大 2.5 球",
+            "odd": 1.85
+          },
+          {
+            "label": "細 2.5 球",
+            "odd": 1.85
+          }
+        ],
+        "corners": [
+          {
+            "label": "角球大 9.5",
+            "odd": 1.85
+          },
+          {
+            "label": "角球細 9.5",
+            "odd": 1.85
+          }
+        ],
+        "fha": [
+          {
+            "label": "主 / 主",
+            "odd": 3.1
+          },
+          {
+            "label": "和 / 主",
+            "odd": 4.5
+          },
+          {
+            "label": "客 / 客",
+            "odd": 5.5
+          }
+        ],
+        "crs": [
+          {
+            "label": "1 : 0",
+            "odd": 7.0
+          },
+          {
+            "label": "2 : 1",
+            "odd": 8.0
+          },
+          {
+            "label": "1 : 1",
+            "odd": 6.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "api_1564479",
+      "timestamp": 1798297200,
+      "league": "英甲",
+      "leagueEn": "LEAGUE ONE",
+      "code": "API-1564479",
+      "home": "李斯特城",
+      "away": "亞足聯溫布頓",
+      "homeEn": "Leicester",
+      "awayEn": "AFC Wimbledon",
+      "kickoff": "12/26 23:00 HKT",
+      "countdown": "未開波",
+      "oddsDrop": false,
+      "aiPick": false,
+      "formHome": [
+        "W",
+        "D",
+        "W",
+        "W",
+        "D"
+      ],
+      "consensus": "馬會常開聯賽 · 真實賽程",
+      "injuryShort": "King Power Stadium",
+      "injuryFull": "聯賽：英甲 · 球場：King Power Stadium",
+      "markets": {
+        "had": [
+          {
+            "label": "主勝",
+            "odd": 2.0,
+            "oldOdd": 2.0,
+            "drop": false
+          },
+          {
+            "label": "和局",
+            "odd": 3.3,
+            "oldOdd": 3.3,
+            "drop": false
+          },
+          {
+            "label": "客勝",
+            "odd": 3.5,
+            "oldOdd": 3.5,
+            "drop": false
+          }
+        ],
+        "hdc": [
+          {
+            "label": "李斯特城 -0.5",
+            "odd": 1.9
+          },
+          {
+            "label": "亞足聯溫布頓 +0.5",
+            "odd": 1.9
+          }
+        ],
+        "hilo": [
+          {
+            "label": "大 2.5 球",
+            "odd": 1.85
+          },
+          {
+            "label": "細 2.5 球",
+            "odd": 1.85
+          }
+        ],
+        "corners": [
+          {
+            "label": "角球大 9.5",
+            "odd": 1.85
+          },
+          {
+            "label": "角球細 9.5",
+            "odd": 1.85
+          }
+        ],
+        "fha": [
+          {
+            "label": "主 / 主",
+            "odd": 3.1
+          },
+          {
+            "label": "和 / 主",
+            "odd": 4.5
+          },
+          {
+            "label": "客 / 客",
+            "odd": 5.5
+          }
+        ],
+        "crs": [
+          {
+            "label": "1 : 0",
+            "odd": 7.0
+          },
+          {
+            "label": "2 : 1",
+            "odd": 8.0
+          },
+          {
+            "label": "1 : 1",
+            "odd": 6.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "api_1564480",
+      "timestamp": 1798297200,
+      "league": "英甲",
+      "leagueEn": "LEAGUE ONE",
+      "code": "API-1564480",
+      "home": "盧頓",
+      "away": "布羅姆利",
+      "homeEn": "Luton",
+      "awayEn": "Bromley",
+      "kickoff": "12/26 23:00 HKT",
+      "countdown": "未開波",
+      "oddsDrop": false,
+      "aiPick": false,
+      "formHome": [
+        "W",
+        "D",
+        "W",
+        "W",
+        "D"
+      ],
+      "consensus": "馬會常開聯賽 · 真實賽程",
+      "injuryShort": "Kenilworth Road",
+      "injuryFull": "聯賽：英甲 · 球場：Kenilworth Road",
+      "markets": {
+        "had": [
+          {
+            "label": "主勝",
+            "odd": 2.0,
+            "oldOdd": 2.0,
+            "drop": false
+          },
+          {
+            "label": "和局",
+            "odd": 3.3,
+            "oldOdd": 3.3,
+            "drop": false
+          },
+          {
+            "label": "客勝",
+            "odd": 3.5,
+            "oldOdd": 3.5,
+            "drop": false
+          }
+        ],
+        "hdc": [
+          {
+            "label": "盧頓 -0.5",
+            "odd": 1.9
+          },
+          {
+            "label": "布羅姆利 +0.5",
             "odd": 1.9
           }
         ],
@@ -3153,7 +3154,7 @@
     }
   ],
   "ftResults": {
-    "api_1647261": {
+    "api_1593726": {
       "finished": false,
       "homeScore": 0,
       "awayScore": 0,
@@ -3161,7 +3162,7 @@
       "htAway": 0,
       "corners": 0
     },
-    "api_1640149": {
+    "api_1557527": {
       "finished": false,
       "homeScore": 0,
       "awayScore": 0,
@@ -3169,7 +3170,7 @@
       "htAway": 0,
       "corners": 0
     },
-    "api_1640150": {
+    "api_1558717": {
       "finished": false,
       "homeScore": 0,
       "awayScore": 0,
@@ -3177,7 +3178,7 @@
       "htAway": 0,
       "corners": 0
     },
-    "api_1640153": {
+    "api_1563348": {
       "finished": false,
       "homeScore": 0,
       "awayScore": 0,
@@ -3185,7 +3186,7 @@
       "htAway": 0,
       "corners": 0
     },
-    "api_1621440": {
+    "api_1563355": {
       "finished": false,
       "homeScore": 0,
       "awayScore": 0,
@@ -3193,7 +3194,7 @@
       "htAway": 0,
       "corners": 0
     },
-    "api_1621723": {
+    "api_1556742": {
       "finished": false,
       "homeScore": 0,
       "awayScore": 0,
@@ -3201,7 +3202,7 @@
       "htAway": 0,
       "corners": 0
     },
-    "api_1621726": {
+    "api_1556743": {
       "finished": false,
       "homeScore": 0,
       "awayScore": 0,
@@ -3209,7 +3210,7 @@
       "htAway": 0,
       "corners": 0
     },
-    "api_1630489": {
+    "api_1556744": {
       "finished": false,
       "homeScore": 0,
       "awayScore": 0,
@@ -3217,7 +3218,7 @@
       "htAway": 0,
       "corners": 0
     },
-    "api_1621436": {
+    "api_1556747": {
       "finished": false,
       "homeScore": 0,
       "awayScore": 0,
@@ -3225,7 +3226,7 @@
       "htAway": 0,
       "corners": 0
     },
-    "api_1621728": {
+    "api_1557530": {
       "finished": false,
       "homeScore": 0,
       "awayScore": 0,
@@ -3233,7 +3234,7 @@
       "htAway": 0,
       "corners": 0
     },
-    "api_1628911": {
+    "api_1557531": {
       "finished": false,
       "homeScore": 0,
       "awayScore": 0,
@@ -3241,7 +3242,7 @@
       "htAway": 0,
       "corners": 0
     },
-    "api_1621439": {
+    "api_1557533": {
       "finished": false,
       "homeScore": 0,
       "awayScore": 0,
@@ -3249,7 +3250,7 @@
       "htAway": 0,
       "corners": 0
     },
-    "api_1621906": {
+    "api_1557536": {
       "finished": false,
       "homeScore": 0,
       "awayScore": 0,
@@ -3257,7 +3258,7 @@
       "htAway": 0,
       "corners": 0
     },
-    "api_1628081": {
+    "api_1558720": {
       "finished": false,
       "homeScore": 0,
       "awayScore": 0,
@@ -3265,7 +3266,7 @@
       "htAway": 0,
       "corners": 0
     },
-    "api_1649626": {
+    "api_1563347": {
       "finished": false,
       "homeScore": 0,
       "awayScore": 0,
@@ -3273,7 +3274,7 @@
       "htAway": 0,
       "corners": 0
     },
-    "api_1634515": {
+    "api_1563349": {
       "finished": false,
       "homeScore": 0,
       "awayScore": 0,
@@ -3281,7 +3282,7 @@
       "htAway": 0,
       "corners": 0
     },
-    "api_1602790": {
+    "api_1563350": {
       "finished": false,
       "homeScore": 0,
       "awayScore": 0,
@@ -3289,7 +3290,7 @@
       "htAway": 0,
       "corners": 0
     },
-    "api_1621434": {
+    "api_1563351": {
       "finished": false,
       "homeScore": 0,
       "awayScore": 0,
@@ -3297,7 +3298,7 @@
       "htAway": 0,
       "corners": 0
     },
-    "api_1634517": {
+    "api_1563352": {
       "finished": false,
       "homeScore": 0,
       "awayScore": 0,
@@ -3305,7 +3306,7 @@
       "htAway": 0,
       "corners": 0
     },
-    "api_1645734": {
+    "api_1563353": {
       "finished": false,
       "homeScore": 0,
       "awayScore": 0,
@@ -3313,7 +3314,7 @@
       "htAway": 0,
       "corners": 0
     },
-    "api_1645735": {
+    "api_1563354": {
       "finished": false,
       "homeScore": 0,
       "awayScore": 0,
@@ -3321,7 +3322,7 @@
       "htAway": 0,
       "corners": 0
     },
-    "api_1645736": {
+    "api_1563356": {
       "finished": false,
       "homeScore": 0,
       "awayScore": 0,
@@ -3329,7 +3330,7 @@
       "htAway": 0,
       "corners": 0
     },
-    "api_1645737": {
+    "api_1563357": {
       "finished": false,
       "homeScore": 0,
       "awayScore": 0,
@@ -3337,7 +3338,7 @@
       "htAway": 0,
       "corners": 0
     },
-    "api_1645738": {
+    "api_1563358": {
       "finished": false,
       "homeScore": 0,
       "awayScore": 0,
@@ -3345,7 +3346,7 @@
       "htAway": 0,
       "corners": 0
     },
-    "api_1648063": {
+    "api_1564475": {
       "finished": false,
       "homeScore": 0,
       "awayScore": 0,
@@ -3353,7 +3354,7 @@
       "htAway": 0,
       "corners": 0
     },
-    "api_1648064": {
+    "api_1564476": {
       "finished": false,
       "homeScore": 0,
       "awayScore": 0,
@@ -3361,7 +3362,7 @@
       "htAway": 0,
       "corners": 0
     },
-    "api_1648066": {
+    "api_1564477": {
       "finished": false,
       "homeScore": 0,
       "awayScore": 0,
@@ -3369,7 +3370,7 @@
       "htAway": 0,
       "corners": 0
     },
-    "api_1648067": {
+    "api_1564478": {
       "finished": false,
       "homeScore": 0,
       "awayScore": 0,
@@ -3377,7 +3378,7 @@
       "htAway": 0,
       "corners": 0
     },
-    "api_1648069": {
+    "api_1564479": {
       "finished": false,
       "homeScore": 0,
       "awayScore": 0,
@@ -3385,7 +3386,7 @@
       "htAway": 0,
       "corners": 0
     },
-    "api_1648073": {
+    "api_1564480": {
       "finished": false,
       "homeScore": 0,
       "awayScore": 0,
@@ -3402,13 +3403,13 @@
       "impact": "參考",
       "impactClass": "tag-green",
       "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 RSS",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯",
       "source": "BBC SPORT · REAL RSS",
-      "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
-      "summary": "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.",
+      "title": "誰將成為 2027 年足球界的贏家和輸家？ BBC體育預測",
+      "summary": "BBC體育預測誰將成為本賽季英超、WSL、歐洲和女子世界盃的大贏家和大輸家。",
       "sources": [
         {
-          "name": "BBC SPORT 原文 ↗",
+          "name": "BBC SPORT 英文原文 ↗",
           "url": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo?at_medium=RSS&at_campaign=rss"
         }
       ],
@@ -3420,13 +3421,13 @@
       "impact": "參考",
       "impactClass": "tag-green",
       "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 RSS",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯",
       "source": "BBC SPORT · REAL RSS",
-      "title": "Barry to remain with England as Ipswich move off",
-      "summary": "Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.",
+      "title": "伊普斯維奇離開後巴里將留在英格蘭",
+      "summary": "安東尼·巴里成為伊普斯維奇新任主教練的談判結束後，他將繼續擔任英格蘭隊助理教練。",
       "sources": [
         {
-          "name": "BBC SPORT 原文 ↗",
+          "name": "BBC SPORT 英文原文 ↗",
           "url": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss"
         }
       ],
@@ -3438,13 +3439,13 @@
       "impact": "參考",
       "impactClass": "tag-green",
       "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 RSS",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯",
       "source": "BBC SPORT · REAL RSS",
-      "title": "Sutton's predictions v Everything Everything drummer Michael Spearman",
-      "summary": "BBC Sport football expert Chris Sutton takes on Everything Everything drummer Michael Spearman, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.",
+      "title": "薩頓的預測 v Everything Everything 鼓手邁克爾·斯皮爾曼",
+      "summary": "BBC 體育足球專家 Chris Sutton 與 Everything Everything 鼓手 Michael Spearman 以及 BBC 讀者和 AI 進行了較量，預測了本週末的英超比賽。",
       "sources": [
         {
-          "name": "BBC SPORT 原文 ↗",
+          "name": "BBC SPORT 英文原文 ↗",
           "url": "https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo?at_medium=RSS&at_campaign=rss"
         }
       ],
@@ -3456,13 +3457,13 @@
       "impact": "參考",
       "impactClass": "tag-green",
       "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 RSS",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯",
       "source": "BBC SPORT · REAL RSS",
-      "title": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
-      "summary": "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to £10m on 1 January.",
+      "title": "「四年的高潮與低潮」—理查利森以 1000 萬英鎊的價格離開熱刺",
+      "summary": "巴西前鋒理查利森將於 1 月 1 日從托特納姆熱刺加盟特拉布宗體育，這筆交易價值高達 1000 萬英鎊。",
       "sources": [
         {
-          "name": "BBC SPORT 原文 ↗",
+          "name": "BBC SPORT 英文原文 ↗",
           "url": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss"
         }
       ],
@@ -3474,13 +3475,13 @@
       "impact": "參考",
       "impactClass": "tag-green",
       "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 RSS",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯",
       "source": "BBC SPORT · REAL RSS",
-      "title": "Norwich appoint Tomasson head coach in Clement's absence",
-      "summary": "Norwich City appoint Jon Dahl Tomasson as head coach while Philippe Clement undergoes treatment for cancer.",
+      "title": "諾維奇在克萊門特缺席的情況下任命托馬森為主教練",
+      "summary": "諾維奇城任命喬恩·達爾·托馬森為主教練，而菲利普·克萊門特正在接受癌症治療。",
       "sources": [
         {
-          "name": "BBC SPORT 原文 ↗",
+          "name": "BBC SPORT 英文原文 ↗",
           "url": "https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do?at_medium=RSS&at_campaign=rss"
         }
       ],
@@ -3488,39 +3489,39 @@
     },
     {
       "id": "rss_6",
-      "cat": "傷停速報",
-      "impact": "高影響",
-      "impactClass": "tag-tomato",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 RSS",
-      "source": "SKY SPORTS · REAL RSS",
-      "title": "Draper to skip Australian Open as comeback delayed",
-      "summary": "Jack Draper has decided to skip the Australian Open in January as he continues his recovery from a left arm injury that forced him to miss all four Grand Slams in 2026.",
-      "sources": [
-        {
-          "name": "SKY SPORTS 原文 ↗",
-          "url": "https://www.skysports.com/tennis/news/12040/13627322/jack-draper-british-tennis-player-to-miss-australian-open-as-comeback-from-arm-injury-delayed"
-        }
-      ],
-      "verifyQuery": "Draper to skip Australian Open as comeback delayed"
-    },
-    {
-      "id": "rss_7",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
       "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 RSS",
-      "source": "SKY SPORTS · REAL RSS",
-      "title": "Sinckler eligible for England at 2027 World Cup after joining Saracens",
-      "summary": "Kyle Sinckler has become eligible for England's Rugby World Cup campaign next year after signing for Saracens for the 2027/28 season.",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "2026 年底足球最熱門球隊：誰能阻止皇家馬德里或巴塞隆納？",
+      "summary": "現在世界足壇還有比皇馬更熱門的球隊嗎？比爾康納利透過數據分析告訴我們聖誕節期間狀態最好的歐洲球隊。",
       "sources": [
         {
-          "name": "SKY SPORTS 原文 ↗",
-          "url": "https://www.skysports.com/rugby-union/news/12040/13627319/england-rugby-union-kyle-sinckler-eligible-for-2027-world-cup-after-joining-saracens-from-french-club-toulon"
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50872830/europe-top-soccer-teams-real-madrid-barcelona"
         }
       ],
-      "verifyQuery": "Sinckler eligible for England at 2027 World Cup after joining Saracens"
+      "verifyQuery": "Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?"
+    },
+    {
+      "id": "rss_7",
+      "cat": "傷停速報",
+      "impact": "高影響",
+      "impactClass": "tag-tomato",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "USWNT 球星威爾遜七年後離開波特蘭：是時候說再見了",
+      "summary": "波特蘭荊棘隊前鋒索菲亞威爾森 (Sophia Wilson) 週三宣布，她將不會在 2027 賽季重返俱樂部。",
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50869878/sophia-wilson-leaving-portland-thorns"
+        }
+      ],
+      "verifyQuery": "USWNT star Wilson leaving Portland after 7 years: Time to say goodbye"
     },
     {
       "id": "rss_8",
@@ -3528,17 +3529,17 @@
       "impact": "參考",
       "impactClass": "tag-green",
       "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 RSS",
-      "source": "SKY SPORTS · REAL RSS",
-      "title": "Disciplined England target statement series win to end year of chaos",
-      "summary": "What a difference a year makes, eh?",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "波切蒂諾要求曼聯一月轉會推動中“勇士”",
+      "summary": "毛里西奧·波切蒂諾只想簽下“勇士”，因為墊底的曼聯希望在一月份的轉會窗口上幫助扭轉他們的賽季。",
       "sources": [
         {
-          "name": "SKY SPORTS 原文 ↗",
-          "url": "https://www.skysports.com/cricket/news/12040/13626927/england-enter-boxing-day-test-match-against-south-africa-eyeing-series-victory-after-year-of-complete-convulsion"
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers"
         }
       ],
-      "verifyQuery": "Disciplined England target statement series win to end year of chaos"
+      "verifyQuery": "Pochettino demands 'warriors' in Man United January transfer push"
     },
     {
       "id": "rss_9",
@@ -3546,17 +3547,17 @@
       "impact": "高影響",
       "impactClass": "tag-tomato",
       "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 RSS",
-      "source": "SKY SPORTS · REAL RSS",
-      "title": "Tribe a doubt for England's Boxing Day Test against South Africa",
-      "summary": "Asa Tribe is a doubt for England's second Test against South Africa from Boxing Day - a situation that could ease a selection dilemma for the tourists.",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "南非足球賽遭雷擊6人死亡、11人受傷",
+      "summary": "在南非北部舉行的一場錦標賽期間，雷擊造成 6 人死亡，其中包括業餘足球員，並造成至少 11 人受傷。",
       "sources": [
         {
-          "name": "SKY SPORTS 原文 ↗",
-          "url": "https://www.skysports.com/cricket/news/12040/13627272/south-africa-vs-england-cricket-asa-tribe-a-doubt-for-second-test-at-centurion-from-boxing-day-due-to-illness"
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50873499/lightning-strike-soccer-south-africa"
         }
       ],
-      "verifyQuery": "Tribe a doubt for England's Boxing Day Test against South Africa"
+      "verifyQuery": "Lightning strike kills 6, injures 11 at South Africa soccer tournament"
     },
     {
       "id": "rss_10",
@@ -3564,17 +3565,17 @@
       "impact": "參考",
       "impactClass": "tag-green",
       "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 RSS",
-      "source": "SKY SPORTS · REAL RSS",
-      "title": "Price, Clayton, Aspinall... why the exodus of star names at the Worlds?",
-      "summary": "'The seeds have not played well enough' - Sky Sports' pundit Mark Webster explains why there have been so many upsets at this year's World Darts Championship.",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "馬雷斯卡：曼城需要恢復賽季初狀態才能挑戰阿森納",
+      "summary": "Manchester City manager Enzo Maresca admits his side need to rediscover their early-season consistency if they are to challenge for honours.",
       "sources": [
         {
-          "name": "SKY SPORTS 原文 ↗",
-          "url": "https://www.skysports.com/darts/news/12040/13627180/world-darts-championship-sky-sports-pundit-mark-webster-on-luke-littler-and-luke-humphries-and-he-explains-the-mass-exodus-of-star-names"
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50875022/enzo-maresca-man-city-recover-form-challenge-arsenal"
         }
       ],
-      "verifyQuery": "Price, Clayton, Aspinall... why the exodus of star names at the Worlds?"
+      "verifyQuery": "Maresca: City need to recover early-season form to challenge Arsenal"
     }
   ]
 }
