@@ -1475,7 +1475,6 @@
           <span class="live-clock-date" id="hktDate">--/--</span>
           <span id="hktTime">--:--:--</span>
         </div>
-        <button id="syncTopBtn" class="font-size-btn pressable-sm" style="background:var(--green);" onclick="openSyncModal()" aria-label="駁真實數據" title="駁真實數據 (API / 馬會)">⚙</button>
         <button id="glossaryTopBtn" class="font-size-btn pressable-sm" style="background:var(--pink);" onclick="openGlossary()" aria-label="波友術語字典" title="波友術語字典">?</button>
         <button id="fontSizeBtn" class="font-size-btn pressable-sm" onclick="toggleFontDrawer()" aria-label="調節字體大小" title="調節字體大小">字</button>
       </div>
@@ -1752,7 +1751,7 @@
           <!-- Honest Live Data Notice -->
           <div id="liveNoticeBanner" class="demo-banner">
             <span class="mini-badge" style="background:var(--green); flex-shrink:0;">互動示範</span>
-            <span>球場畫面正自動模擬即時攻防走位。駁上 <b>data.json</b> 或 <b>API-Football Key</b> 後，會自動切換為真實比數、真實控球／射門／角球數據及真實入球紅黃牌戰報。</span>
+            <span>球場畫面正自動模擬即時攻防走位。雲端更新後會自動切換為真實比數、真實控球／射門／角球數據及真實入球紅黃牌戰報。</span>
           </div>
         </div>
       </div>
@@ -1843,66 +1842,6 @@
 
       <div id="glossaryList">
         <!-- Rendered by JS -->
-      </div>
-    </div>
-  </div>
-
-  <!-- ========================================================================
-       REAL DATA SYNC MODAL (API-FOOTBALL & PYTHON data.json)
-       ======================================================================== -->
-  <div id="syncModal" class="modal-backdrop" onclick="closeSyncModal(event)">
-    <div class="modal-sheet" onclick="event.stopPropagation()">
-      <div style="display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:12px; border-bottom:var(--border-thick); padding-bottom:10px;">
-        <div>
-          <div class="font-mono" style="font-size:calc(10px * var(--fs-scale)); color:var(--cobalt);">LIVE DATA BRIDGE // 駁接真實數據</div>
-          <div class="font-condensed" style="font-size:calc(28px * var(--fs-scale)); line-height:1.05;">真實賽程 · 比數 · 馬會賠率設定</div>
-        </div>
-        <button class="btn-sm pressable-sm" style="background:var(--tomato); color:var(--surface);" onclick="closeSyncModal()">✕ 關閉</button>
-      </div>
-
-      <div id="syncStatusBox" class="demo-banner" style="background:var(--yellow);">
-        <span class="mini-badge" style="background:var(--ink); color:var(--yellow); flex-shrink:0;">目前模式</span>
-        <span id="syncStatusText">示範模式（未連接外部數據）。可選擇以下任一方式載入今日真實賽事與自動對飛。</span>
-      </div>
-
-      <div class="desktop-two-col-equal">
-        <!-- Method 1: Python / GitHub Actions data.json (Includes HKJC Odds) -->
-        <div class="setlist-box" style="padding:14px;">
-          <div class="section-title" style="margin-bottom:6px;">
-            <span>方案 A · 駁 Python data.json (含馬會賠率)</span>
-            <span class="mini-badge" style="background:var(--green);">推薦</span>
-          </div>
-          <div style="font-size:calc(12px * var(--fs-scale)); color:var(--secondary); line-height:1.45; margin-bottom:10px;">
-            配合 <code>fetch_data.py</code>（放 GitHub Actions 免費每 15 分鐘自動跑，唔使開電腦），同步真實賽程、完場自動對飛及馬會賠率。
-          </div>
-          <label class="mini-input-label">data.json 網址（同目錄填 ./data.json）</label>
-          <input type="text" id="syncJsonUrlInput" class="input-box" style="margin-bottom:10px; font-size:calc(12px * var(--fs-scale));" placeholder="./data.json 或 https://你的帳號.github.io/.../data.json">
-          <button class="btn-slab cobalt pressable" style="padding:11px;" onclick="syncFromJsonUrl()">
-            🔄 同步 data.json 數據
-          </button>
-        </div>
-
-        <!-- Method 2: Direct API-Football Key -->
-        <div class="setlist-box" style="padding:14px;">
-          <div class="section-title" style="margin-bottom:6px;">
-            <span>方案 B · 直接貼 API-Football Key</span>
-            <span class="mini-badge" style="background:var(--pink);">零伺服器</span>
-          </div>
-          <div style="font-size:calc(12px * var(--fs-scale)); color:var(--secondary); line-height:1.45; margin-bottom:10px;">
-            去 <code>dashboard.api-football.com</code> 免費註冊（每日 100 次，免信用卡），貼 Key 即刻拎今日真實賽程、即時比數同完場自動對飛。Key 只會儲喺你呢部機。
-          </div>
-          <label class="mini-input-label">API-FOOTBALL KEY (x-apisports-key)</label>
-          <input type="password" id="syncApiKeyInput" class="input-box" style="margin-bottom:10px; font-size:calc(12px * var(--fs-scale));" placeholder="貼上你的免費 API Key">
-          <button class="btn-slab yellow pressable" style="padding:11px;" onclick="syncFromApiFootball()">
-            ⚡ 立即拉取今日真實賽程與完場比數
-          </button>
-        </div>
-      </div>
-
-      <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:4px;">
-        <button class="btn-sm pressable-sm" style="background:var(--steel); padding:9px 14px;" onclick="resetToDemoData()">
-          ↺ 恢復原本示範數據
-        </button>
       </div>
     </div>
   </div>
@@ -2241,8 +2180,6 @@
        ======================================================================== */
     const STORAGE_KEY_FAVS = 'matchday_stomp_favs_v1';
     const STORAGE_KEY_FONT = 'matchday_stomp_font_v1';
-    const STORAGE_KEY_API = 'matchday_stomp_api_key_v1';
-    const STORAGE_KEY_JSON = 'matchday_stomp_json_url_v1';
 
     const STOMP_FONT_PRESETS = [
       { label: '小 90%', scale: 0.9 },
@@ -2519,7 +2456,7 @@
         body.innerHTML = `
           <div class="poster-eyebrow">MATCHDAY HEADLINER</div>
           <div class="poster-headline">暫無賽事<span class="accent-line">稍後更新</span></div>
-          <div class="poster-meta">請按右上角 ⚙ 刷新最新數據</div>
+          <div class="poster-meta">系統每 15 分鐘自動更新最新賽程</div>
           <div class="poster-summary">今日暫時未有開盤賽事資料。</div>
           <span class="sticker">待更新</span>
         `;
@@ -2747,9 +2684,6 @@
           <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; margin-bottom:4px;">
             <span class="font-mono" style="font-size:calc(10px * var(--fs-scale));">PREDICTION &amp; INJURY REPORT // 數據預測與傷停</span>
             <div style="display:flex; gap:6px; flex-wrap:wrap;">
-              ${m.id.startsWith('api_') ? `
-                <button class="btn-sm pressable-sm" style="background:var(--ink); color:var(--yellow);" onclick="fetchSingleMatchPrediction('${m.id}')">⚡ 載入這場真實數據預測</button>
-              ` : ''}
               <a href="https://www.google.com/search?q=${encodeURIComponent((m.homeEn || m.home) + ' ' + (m.awayEn || m.away) + ' injury lineup news')}&tbm=nws"
                  target="_blank" rel="noopener noreferrer"
                  class="btn-sm pressable-sm" style="background:var(--surface); text-decoration:none;">📰 查呢場最新傷停新聞 ↗</a>
@@ -3338,7 +3272,7 @@
           ? `<span class="mini-badge" style="background:var(--green); flex-shrink:0;">真實數據</span>
              <span>目前顯示 <b>API-Football 真實數據</b>（真實比數、控球／射門／角球統計、入球／紅黃牌／換人紀錄）。2D 球場位置會跟隨最新一單真實事件跳動，唔會自己作假攻勢。</span>`
           : `<span class="mini-badge" style="background:var(--yellow); flex-shrink:0;">互動示範</span>
-             <span>目前為模擬示範模式。駁上 <b>data.json</b> 或 <b>API-Football Key</b> 後，將自動切換為真實即時戰況。</span>`;
+             <span>目前為互動示範模式，雲端有真實賽事數據時會自動切換。</span>`;
       }
 
       document.getElementById('liveMatchChips').innerHTML = LIVE_MATCHES.map(m => `
@@ -3451,174 +3385,14 @@
     }
 
     /* ========================================================================
-       GLOSSARY MODAL & INLINE QUICK TERM POPUP
+       AUTO DATA SYNC (SILENT LOAD FROM ./data.json)
        ======================================================================== */
-    function openTermPopup(termId) {
-      const item = GLOSSARY.find(g => g.id === termId) || GLOSSARY[0];
-      document.getElementById('termPopupBody').innerHTML = `
-        <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:8px; margin-bottom:8px;">
-          <div>
-            <div class="font-mono" style="font-size:calc(10px * var(--fs-scale)); color:var(--cobalt);">${item.cat} · 術語速解</div>
-            <div class="font-condensed" style="font-size:calc(26px * var(--fs-scale)); line-height:1.1;">${item.term}</div>
-          </div>
-          <button class="btn-sm pressable-sm" style="background:var(--tomato); color:var(--surface);" onclick="closeTermPopup()">✕</button>
-        </div>
-        <div style="font-size:calc(13.5px * var(--fs-scale)); font-weight:700; line-height:1.5;">${item.short}</div>
-        <div class="term-example-box">
-          <b>例子：</b>${item.example}
-        </div>
-        <div style="margin-top:12px; display:flex; justify-content:space-between; align-items:center;">
-          <button class="btn-sm pressable-sm" style="background:var(--pink);" onclick="closeTermPopup(); openGlossary();">打開完整術語字典 →</button>
-          <button class="btn-sm pressable-sm" style="background:var(--ink); color:var(--yellow);" onclick="closeTermPopup()">明白！</button>
-        </div>
-      `;
-      document.getElementById('termPopup').classList.add('open');
-    }
-
-    function closeTermPopup(e) {
-      if (e && e.target !== document.getElementById('termPopup')) return;
-      document.getElementById('termPopup').classList.remove('open');
-    }
-
-    function openGlossary() {
-      renderGlossary();
-      document.getElementById('glossaryModal').classList.add('open');
-    }
-
-    function closeGlossary(e) {
-      if (e && e.target !== document.getElementById('glossaryModal')) return;
-      document.getElementById('glossaryModal').classList.remove('open');
-    }
-
-    function setGlossaryCat(cat) {
-      AppState.glossaryCat = cat;
-      renderGlossary();
-    }
-
-    function renderGlossary() {
-      const cats = ['全部', '盤口異動', '基本盤口', '進階盤口', '過關玩法', '注碼結算'];
-      document.getElementById('glossaryChips').innerHTML = cats.map(c => `
-        <button class="chip pressable-sm ${AppState.glossaryCat === c ? 'active' : ''}" onclick="setGlossaryCat('${c}')">${c}</button>
-      `).join('');
-
-      const list = GLOSSARY.filter(g => AppState.glossaryCat === '全部' || g.cat === AppState.glossaryCat);
-      document.getElementById('glossaryList').innerHTML = list.map(g => `
-        <div class="glossary-card">
-          <div class="glossary-term-head">
-            <span class="glossary-term-title">${g.term}</span>
-            <span class="mini-badge" style="background:var(--pink);">${g.cat}</span>
-          </div>
-          <div class="glossary-term-desc">${g.short}</div>
-          <div class="term-example-box"><b>例子：</b>${g.example}</div>
-        </div>
-      `).join('');
-    }
-
-    /* ========================================================================
-       REAL DATA SYNC ENGINE (PYTHON data.json & API-FOOTBALL DIRECT)
-       ======================================================================== */
-    const DEMO_MATCHES_BACKUP = JSON.parse(JSON.stringify(MATCHES));
-    const DEMO_FT_BACKUP = JSON.parse(JSON.stringify(MATCH_FT_RESULTS));
-    const DEMO_LIVE_BACKUP = JSON.parse(JSON.stringify(LIVE_MATCHES));
-
-    /* 香港波友常用球隊中文譯名表（讓 API-Football 英文隊名自動轉繁體中文） */
-    const TEAM_ZH_MAP = {
-      'Arsenal': '阿仙奴', 'Liverpool': '利物浦', 'Manchester City': '曼城', 'Manchester United': '曼聯',
-      'Chelsea': '車路士', 'Tottenham': '熱刺', 'Aston Villa': '阿士東維拉', 'Newcastle': '紐卡素',
-      'Brighton': '白禮頓', 'West Ham': '韋斯咸', 'Brentford': '賓福特', 'Fulham': '富咸',
-      'Crystal Palace': '水晶宮', 'Everton': '愛華頓', 'Wolves': '狼隊', 'Bournemouth': '般尼茅夫',
-      'Nottingham Forest': '諾定咸森林', 'Leicester': '李斯特城', 'Ipswich': '葉士域治', 'Southampton': '修咸頓',
-      'Leeds': '列斯聯', 'Burnley': '般尼', 'Sheffield Utd': '錫菲聯', 'Sunderland': '新特蘭',
-      'Real Madrid': '皇家馬德里', 'Barcelona': '巴塞隆拿', 'Atletico Madrid': '馬德里體育會',
-      'Sevilla': '西維爾', 'Valencia': '華倫西亞', 'Villarreal': '維拉利爾', 'Real Sociedad': '皇家蘇斯達',
-      'Real Betis': '貝迪斯', 'Athletic Club': '畢爾包', 'Girona': '基羅納',
-      'Inter': '國際米蘭', 'AC Milan': 'AC米蘭', 'Juventus': '祖雲達斯', 'Napoli': '拿玻里',
-      'AS Roma': '羅馬', 'Roma': '羅馬', 'Lazio': '拉素', 'Atalanta': '阿特蘭大', 'Fiorentina': '費倫天拿', 'Bologna': '博洛尼亞',
-      'Bayern Munich': '拜仁慕尼黑', 'Bayern München': '拜仁慕尼黑', 'Borussia Dortmund': '多蒙特',
-      'Bayer Leverkusen': '利華古遜', 'RB Leipzig': 'RB萊比錫', 'Eintracht Frankfurt': '法蘭克福', 'VfB Stuttgart': '史特加',
-      'Paris Saint Germain': '巴黎聖日耳門', 'PSG': '巴黎聖日耳門', 'Marseille': '馬賽', 'Lyon': '里昂', 'Monaco': '摩納哥', 'Lille': '里爾',
-      'Ajax': '阿積士', 'PSV Eindhoven': '燕豪芬', 'Feyenoord': '飛燕諾',
-      'Benfica': '賓菲加', 'FC Porto': '波圖', 'Sporting CP': '士砵亭', 'Celtic': '些路迪', 'Rangers': '格拉斯哥流浪',
-      'Galatasaray': '加拉塔沙雷', 'Fenerbahce': '費倫巴治', 'Besiktas': '比錫達斯', 'Trabzonspor': '特拉布宗',
-      'Al-Hilal Saudi FC': '希拉爾', 'Al-Nassr': '艾納斯', 'Al-Ittihad FC': '伊蒂哈德',
-      'Vissel Kobe': '神戶勝利船', 'Yokohama F. Marinos': '橫濱水手', 'Kawasaki Frontale': '川崎前鋒', 'Urawa': '浦和紅鑽',
-      'Melbourne City': '墨爾本城', 'Sydney': '悉尼FC', 'Melbourne Victory': '墨爾本勝利'
-    };
-
-    function translateTeamToHK(nameEn) {
-      if (!nameEn) return '';
-      if (TEAM_ZH_MAP[nameEn]) return TEAM_ZH_MAP[nameEn];
-      for (const [en, zh] of Object.entries(TEAM_ZH_MAP)) {
-        if (nameEn.toLowerCase().includes(en.toLowerCase())) return zh;
-      }
-      return nameEn;
-    }
-
-    async function fetchSingleMatchPrediction(matchId) {
-      const m = MATCHES.find(x => x.id === matchId);
-      const key = localStorage.getItem(STORAGE_KEY_API);
-      if (!m || !key) {
-        showToast('請先按右上角 ⚙ 輸入 API-Football Key');
-        return;
-      }
-      const fixtureId = matchId.replace('api_', '');
-      showToast('正在向 API-Football 拉取這場數據預測...');
-      try {
-        const resp = await fetch(`https://v3.football.api-sports.io/predictions?fixture=${fixtureId}`, {
-          headers: { 'x-apisports-key': key }
-        });
-        if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
-        const json = await resp.json();
-        const pred = (json.response || [])[0];
-        if (!pred || !pred.predictions) {
-          showToast('這場暫時未有統計預測資料');
-          return;
-        }
-        const p = pred.predictions;
-        const pct = p.percent || {};
-        const advice = p.advice || '暫無建議';
-        const comp = pred.comparison || {};
-        m.consensus = `API 勝率：主 ${pct.home || '-'} · 和 ${pct.draw || '-'} · 客 ${pct.away || '-'}`;
-        m.injuryFull = `【數據建議】${advice}。攻力對比：主 ${comp.att?.home || '-'} vs 客 ${comp.att?.away || '-'}；防守對比：主 ${comp.def?.home || '-'} vs 客 ${comp.def?.away || '-'}；近況對比：主 ${comp.form?.home || '-'} vs 客 ${comp.form?.away || '-'}。`;
-        renderMatches();
-        renderMatchModalContent(m);
-        showToast('已更新這場真實數據預測！');
-      } catch (err) {
-        showToast(`拉取預測失敗：${err.message}`);
-      }
-    }
-
-    function openSyncModal() {
-      document.getElementById('syncApiKeyInput').value = localStorage.getItem(STORAGE_KEY_API) || '';
-      document.getElementById('syncJsonUrlInput').value = localStorage.getItem(STORAGE_KEY_JSON) || './data.json';
-      document.getElementById('syncModal').classList.add('open');
-    }
-
-    function closeSyncModal(e) {
-      if (e && e.target !== document.getElementById('syncModal')) return;
-      document.getElementById('syncModal').classList.remove('open');
-    }
-
-    function setSyncStatus(msg, isLive = false) {
-      const txt = document.getElementById('syncStatusText');
-      const box = document.getElementById('syncStatusBox');
-      if (txt) txt.textContent = msg;
-      if (box) box.style.background = isLive ? 'var(--green)' : 'var(--yellow)';
-    }
-
     async function syncFromJsonUrl(silent = false) {
-      const inputEl = document.getElementById('syncJsonUrlInput');
-      const url = (inputEl ? inputEl.value.trim() : '') || localStorage.getItem(STORAGE_KEY_JSON) || './data.json';
-      if (!url) {
-        if (!silent) showToast('請輸入 data.json 網址');
-        return;
-      }
-      localStorage.setItem(STORAGE_KEY_JSON, url);
-      if (!silent) showToast('正在同步 data.json...');
+      const url = './data.json';
+      if (!silent) showToast('正在刷新最新賽程與戰況...');
 
       try {
-        const sep = url.includes('?') ? '&' : '?';
-        const resp = await fetch(`${url}${sep}_t=${Date.now()}`);
+        const resp = await fetch(`${url}?_t=${Date.now()}`);
         if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
         const data = await resp.json();
 
@@ -3645,209 +3419,12 @@
         renderCalcTab();
         if (AppState.activeTab === 'live') renderLiveTab();
 
-        const updatedAt = data.updatedAt || new Date().toLocaleTimeString('en-GB', { timeZone: 'Asia/Hong_Kong' });
-        setSyncStatus(`已連接 data.json（共 ${MATCHES.length} 場賽事 · 最後更新 ${updatedAt}）`, true);
         if (!silent) {
-          showToast(`成功同步 ${MATCHES.length} 場真實賽事！`);
-          closeSyncModal();
+          showToast(`已更新最新數據（共 ${MATCHES.length} 場賽事）`);
         }
       } catch (err) {
-        setSyncStatus(`未能讀取 data.json (${err.message})，請確認檔案已上載或網址正確。`, false);
-        if (!silent) showToast('讀取 data.json 失敗，請檢查網址');
+        if (!silent) showToast('暫未能刷新最新數據，請稍後再試');
       }
-    }
-
-    async function syncFromApiFootball() {
-      const key = document.getElementById('syncApiKeyInput').value.trim();
-      if (!key) {
-        showToast('請先貼上 API-Football Key');
-        return;
-      }
-      localStorage.setItem(STORAGE_KEY_API, key);
-      showToast('正在向 API-Football 拎今日全球賽程...');
-
-      try {
-        // Compute today's date in HKT (YYYY-MM-DD)
-        const hktParts = new Intl.DateTimeFormat('en-CA', {
-          timeZone: 'Asia/Hong_Kong', year: 'numeric', month: '2-digit', day: '2-digit'
-        }).format(new Date());
-
-        const resp = await fetch(`https://v3.football.api-sports.io/fixtures?date=${hktParts}&timezone=Asia/Hong_Kong`, {
-          headers: { 'x-apisports-key': key }
-        });
-        if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
-        const json = await resp.json();
-        if (json.errors && Object.keys(json.errors).length > 0) {
-          throw new Error(Object.values(json.errors).join('; '));
-        }
-
-        const fixtures = json.response || [];
-        if (fixtures.length === 0) {
-          setSyncStatus(`API 連接成功，但今日 (${hktParts}) 暫無賽事資料。`, true);
-          showToast('今日暫無賽事資料');
-          return;
-        }
-
-        // 馬會常開聯賽白名單 (HKJC-covered leagues)
-        const hkjcLeagueMap = {
-          39: '英超', 40: '英冠', 41: '英甲', 45: '英足盃', 48: '英聯盃',
-          140: '西甲', 141: '西乙', 143: '西盃',
-          135: '意甲', 136: '意乙', 137: '意盃',
-          78: '德甲', 79: '德乙', 81: '德盃',
-          61: '法甲', 62: '法乙', 66: '法盃',
-          2: '歐聯', 3: '歐霸', 848: '歐協聯',
-          88: '荷甲', 94: '葡超', 179: '蘇超', 144: '比甲', 203: '土超',
-          188: '澳職', 98: '日職', 99: '日乙', 292: '韓職',
-          253: '美職', 71: '巴甲', 128: '阿甲', 262: '墨超', 307: '沙職',
-          17: '亞冠', 1: '世界盃', 4: '歐國盃', 5: '歐國聯', 6: '非國盃', 9: '美洲盃', 10: '國際賽'
-        };
-        const majorIds = [39, 140, 135, 78, 61, 2, 3, 45, 48];
-
-        // 只保留馬會常開聯賽
-        const hkjcOnly = fixtures.filter(fx => Boolean(hkjcLeagueMap[fx.league.id]));
-        const pool = hkjcOnly.length > 0 ? hkjcOnly : fixtures;
-
-        // 排序：未開波 (0) -> 直播中 (1) -> 已完場 (2) -> 其他 (3)，同組按最快開波時間排
-        const statusOrder = (st) => {
-          if (['NS', 'TBD'].includes(st)) return 0;
-          if (['1H', '2H', 'HT', 'ET', 'P', 'BT', 'LIVE'].includes(st)) return 1;
-          if (['FT', 'AET', 'PEN'].includes(st)) return 2;
-          return 3;
-        };
-
-        const sorted = [...pool].sort((a, b) => {
-          const sDiff = statusOrder(a.fixture.status.short) - statusOrder(b.fixture.status.short);
-          if (sDiff !== 0) return sDiff;
-          return a.fixture.timestamp - b.fixture.timestamp;
-        }).slice(0, 30);
-
-        const mappedMatches = [];
-        const mappedLive = [];
-
-        sorted.forEach(fx => {
-          const id = 'api_' + fx.fixture.id;
-          const lName = hkjcLeagueMap[fx.league.id] || fx.league.name.slice(0, 8);
-          const lEn = (fx.league.name || 'FOOTBALL').toUpperCase().slice(0, 10);
-          const koDate = new Date(fx.fixture.date);
-          const koStr = koDate.toLocaleTimeString('en-GB', {
-            timeZone: 'Asia/Hong_Kong', hour: '2-digit', minute: '2-digit', hour12: false
-          }) + ' HKT';
-          const statusShort = fx.fixture.status.short;
-          const isFT = ['FT', 'AET', 'PEN'].includes(statusShort);
-          const isLive = ['1H', '2H', 'HT', 'ET', 'P', 'BT', 'LIVE'].includes(statusShort);
-
-          MATCH_FT_RESULTS[id] = {
-            finished: isFT,
-            homeScore: fx.goals.home ?? 0,
-            awayScore: fx.goals.away ?? 0,
-            htHome: fx.score.halftime.home ?? 0,
-            htAway: fx.score.halftime.away ?? 0,
-            corners: 0
-          };
-
-          mappedMatches.push({
-            id,
-            timestamp: fx.fixture.timestamp,
-            league: lName,
-            leagueEn: lEn,
-            code: `API-${fx.fixture.id}`,
-            home: translateTeamToHK(fx.teams.home.name),
-            away: translateTeamToHK(fx.teams.away.name),
-            homeEn: fx.teams.home.name,
-            awayEn: fx.teams.away.name,
-            kickoff: koStr,
-            countdown: isLive ? `${fx.fixture.status.elapsed || 0}' 直播中` : (isFT ? '已完場' : '未開波'),
-            oddsDrop: false,
-            aiPick: majorIds.includes(fx.league.id),
-            formHome: ['W', 'D', 'W', 'W', 'D'],
-            consensus: isLive ? `即時比數 ${fx.goals.home ?? 0}-${fx.goals.away ?? 0}` : (isFT ? `完場比數 ${fx.goals.home ?? 0}-${fx.goals.away ?? 0}` : '馬會常開聯賽 · 點擊載入數據預測'),
-            injuryShort: fx.fixture.venue.name || '真實賽事',
-            injuryFull: `聯賽：${fx.league.name} (${fx.league.country}) · 球場：${fx.fixture.venue.name || '待定'}。可按上方「⚡ 載入這場真實數據預測」即時向 API-Football 拎勝率及攻防對比。`,
-            markets: {
-              had: [
-                { label: '主勝', odd: 2.00, oldOdd: 2.00, drop: false },
-                { label: '和局', odd: 3.30, oldOdd: 3.30, drop: false },
-                { label: '客勝', odd: 3.50, oldOdd: 3.50, drop: false }
-              ],
-              hdc: [
-                { label: `${fx.teams.home.name} -0.5`, odd: 1.90 },
-                { label: `${fx.teams.away.name} +0.5`, odd: 1.90 }
-              ],
-              hilo: [
-                { label: '大 2.5 球', odd: 1.85 },
-                { label: '細 2.5 球', odd: 1.85 }
-              ],
-              corners: [
-                { label: '角球大 9.5', odd: 1.85 },
-                { label: '角球細 9.5', odd: 1.85 }
-              ],
-              fha: [
-                { label: '主 / 主', odd: 3.10 },
-                { label: '和 / 主', odd: 4.50 },
-                { label: '客 / 客', odd: 5.50 }
-              ],
-              crs: [
-                { label: '1 : 0', odd: 7.00 },
-                { label: '2 : 1', odd: 8.00 },
-                { label: '1 : 1', odd: 6.50 }
-              ]
-            }
-          });
-
-          if (isLive) {
-            mappedLive.push({
-              id: 'live_' + fx.fixture.id,
-              league: lEn,
-              home: fx.teams.home.name,
-              away: fx.teams.away.name,
-              homeScore: fx.goals.home ?? 0,
-              awayScore: fx.goals.away ?? 0,
-              minute: fx.fixture.status.elapsed || 45,
-              ballX: 50, ballY: 50, side: 'home', phase: 'attack',
-              actionText: `真實直播進行中 (${statusShort} · ${fx.fixture.status.elapsed || 0}')`,
-              stats: { possH: 50, shotsH: 5, shotsA: 5, onTargetH: 2, onTargetA: 2, dangerH: 20, dangerA: 20, cornersH: 3, cornersA: 3 },
-              events: [
-                { min: `${fx.fixture.status.elapsed || 0}'`, tag: '直播', tagClass: 'tag-green', text: `即時比數 ${fx.teams.home.name} ${fx.goals.home ?? 0} - ${fx.goals.away ?? 0} ${fx.teams.away.name}` }
-              ]
-            });
-          }
-        });
-
-        MATCHES.splice(0, MATCHES.length, ...mappedMatches);
-        if (mappedLive.length > 0) {
-          LIVE_MATCHES.splice(0, LIVE_MATCHES.length, ...mappedLive);
-          AppState.liveMatchId = LIVE_MATCHES[0].id;
-        }
-
-        autoSettleFinishedMatches(true);
-        renderLeagueChips();
-        renderMatches();
-        renderCalcTab();
-        if (AppState.activeTab === 'live') renderLiveTab();
-
-        const upcomingCnt = mappedMatches.filter(m => m.countdown === '未開波').length;
-        const filterNote = hkjcOnly.length > 0 ? '已過濾只顯示馬會常開聯賽' : '今日馬會常開聯賽暫休，暫顯示全球賽事';
-        setSyncStatus(`已連接 API-Football（${mappedMatches.length} 場，未開波 ${upcomingCnt} 場 · ${filterNote}）`, true);
-        showToast(`成功載入 ${mappedMatches.length} 場賽事（未開波已排最前）！`);
-        closeSyncModal();
-      } catch (err) {
-        setSyncStatus(`API-Football 連接失敗：${err.message}`, false);
-        showToast(`拉取失敗：${err.message}`);
-      }
-    }
-
-    function resetToDemoData() {
-      MATCHES.splice(0, MATCHES.length, ...JSON.parse(JSON.stringify(DEMO_MATCHES_BACKUP)));
-      Object.keys(MATCH_FT_RESULTS).forEach(k => delete MATCH_FT_RESULTS[k]);
-      Object.assign(MATCH_FT_RESULTS, JSON.parse(JSON.stringify(DEMO_FT_BACKUP)));
-      LIVE_MATCHES.splice(0, LIVE_MATCHES.length, ...JSON.parse(JSON.stringify(DEMO_LIVE_BACKUP)));
-      AppState.liveMatchId = LIVE_MATCHES[0].id;
-      setSyncStatus('已恢復示範模式。', false);
-      renderMatches();
-      renderCalcTab();
-      if (AppState.activeTab === 'live') renderLiveTab();
-      showToast('已恢復原本示範數據');
-      closeSyncModal();
     }
 
     /* ========================================================================
