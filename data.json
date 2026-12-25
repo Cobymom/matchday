@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25 13:53 HKT",
+  "updatedAt": "2026-12-25 14:03 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -24,6 +24,18 @@
         "D"
       ],
       "consensus": "API 勝率：主 45% · 和 45% · 客 10%",
+      "predDetail": {
+        "homePct": "45%",
+        "drawPct": "45%",
+        "awayPct": "10%",
+        "advice": "組合雙重機會：西悉尼流浪者隊或平手且+1.5個進球",
+        "attH": "71%",
+        "attA": "29%",
+        "defH": "47%",
+        "defA": "53%",
+        "formH": "82%",
+        "formA": "18%"
+      },
       "injuryShort": "CommBank Stadium",
       "injuryFull": "聯賽：澳職 · 球場：CommBank Stadium · 數據建議：組合雙重機會：西悉尼流浪者隊或平手且+1.5個進球",
       "markets": {
@@ -129,8 +141,20 @@
         "D"
       ],
       "consensus": "API 勝率：主 45% · 和 45% · 客 10%",
+      "predDetail": {
+        "homePct": "45%",
+        "drawPct": "45%",
+        "awayPct": "10%",
+        "advice": "雙重機會：阿斯頓維拉或平局",
+        "attH": "65%",
+        "attA": "35%",
+        "defH": "33%",
+        "defA": "67%",
+        "formH": "52%",
+        "formA": "48%"
+      },
       "injuryShort": "Villa Park",
-      "injuryFull": "聯賽：英超 · 球場：Villa Park · 數據建議：Double chance : Aston Villa or draw",
+      "injuryFull": "聯賽：英超 · 球場：Villa Park · 數據建議：雙重機會：阿斯頓維拉或平局",
       "markets": {
         "had": [
           {
@@ -234,6 +258,18 @@
         "D"
       ],
       "consensus": "API 勝率：主 45% · 和 45% · 客 10%",
+      "predDetail": {
+        "homePct": "45%",
+        "drawPct": "45%",
+        "awayPct": "10%",
+        "advice": "雙重機會：布魯日俱樂部 KV 或平局",
+        "attH": "55%",
+        "attA": "45%",
+        "defH": "53%",
+        "defA": "47%",
+        "formH": "62%",
+        "formA": "38%"
+      },
       "injuryShort": "Jan Breydel Stadium",
       "injuryFull": "聯賽：比甲 · 球場：Jan Breydel Stadium · 數據建議：雙重機會：布魯日俱樂部 KV 或平局",
       "markets": {
@@ -339,8 +375,20 @@
         "D"
       ],
       "consensus": "API 勝率：主 35% · 和 35% · 客 30%",
+      "predDetail": {
+        "homePct": "35%",
+        "drawPct": "35%",
+        "awayPct": "30%",
+        "advice": "雙重機會：博爾頓或平局",
+        "attH": "67%",
+        "attA": "33%",
+        "defH": "53%",
+        "defA": "47%",
+        "formH": "67%",
+        "formA": "33%"
+      },
       "injuryShort": "Toughsheet Community Stadium",
-      "injuryFull": "聯賽：英冠 · 球場：Toughsheet Community Stadium · 數據建議：Double chance : Bolton or draw",
+      "injuryFull": "聯賽：英冠 · 球場：Toughsheet Community Stadium · 數據建議：雙重機會：博爾頓或平局",
       "markets": {
         "had": [
           {
@@ -444,6 +492,18 @@
         "D"
       ],
       "consensus": "API 勝率：主 10% · 和 45% · 客 45%",
+      "predDetail": {
+        "homePct": "10%",
+        "drawPct": "45%",
+        "awayPct": "45%",
+        "advice": "雙重機會：平局或米德爾斯堡",
+        "attH": "50%",
+        "attA": "50%",
+        "defH": "40%",
+        "defA": "60%",
+        "formH": "38%",
+        "formA": "63%"
+      },
       "injuryShort": "Bramall Lane",
       "injuryFull": "聯賽：英冠 · 球場：Bramall Lane · 數據建議：雙重機會：平局或米德爾斯堡",
       "markets": {
@@ -548,9 +608,21 @@
         "W",
         "D"
       ],
-      "consensus": "馬會常開聯賽 · 真實賽程",
+      "consensus": "API 勝率：主 45% · 和 45% · 客 10%",
+      "predDetail": {
+        "homePct": "45%",
+        "drawPct": "45%",
+        "awayPct": "10%",
+        "advice": "獲勝者：凱爾特人",
+        "attH": "73%",
+        "attA": "27%",
+        "defH": "45%",
+        "defA": "55%",
+        "formH": "63%",
+        "formA": "37%"
+      },
       "injuryShort": "Celtic Park",
-      "injuryFull": "聯賽：蘇超 · 球場：Celtic Park",
+      "injuryFull": "聯賽：蘇超 · 球場：Celtic Park · 數據建議：獲勝者：凱爾特人",
       "markets": {
         "had": [
           {
@@ -653,9 +725,21 @@
         "W",
         "D"
       ],
-      "consensus": "馬會常開聯賽 · 真實賽程",
+      "consensus": "API 勝率：主 10% · 和 45% · 客 45%",
+      "predDetail": {
+        "homePct": "10%",
+        "drawPct": "45%",
+        "awayPct": "45%",
+        "advice": "雙重機會：平局或 ST Mirren",
+        "attH": "25%",
+        "attA": "75%",
+        "defH": "55%",
+        "defA": "45%",
+        "formH": "30%",
+        "formA": "70%"
+      },
       "injuryShort": "Dens Park",
-      "injuryFull": "聯賽：蘇超 · 球場：Dens Park",
+      "injuryFull": "聯賽：蘇超 · 球場：Dens Park · 數據建議：雙重機會：平局或 ST Mirren",
       "markets": {
         "had": [
           {
@@ -758,9 +842,21 @@
         "W",
         "D"
       ],
-      "consensus": "馬會常開聯賽 · 真實賽程",
+      "consensus": "API 勝率：主 45% · 和 45% · 客 10%",
+      "predDetail": {
+        "homePct": "45%",
+        "drawPct": "45%",
+        "awayPct": "10%",
+        "advice": "雙重機會：福爾柯克或平局",
+        "attH": "44%",
+        "attA": "56%",
+        "defH": "68%",
+        "defA": "32%",
+        "formH": "33%",
+        "formA": "67%"
+      },
       "injuryShort": "Falkirk Stadium",
-      "injuryFull": "聯賽：蘇超 · 球場：Falkirk Stadium",
+      "injuryFull": "聯賽：蘇超 · 球場：Falkirk Stadium · 數據建議：雙重機會：福爾柯克或平局",
       "markets": {
         "had": [
           {
@@ -864,6 +960,7 @@
         "D"
       ],
       "consensus": "馬會常開聯賽 · 真實賽程",
+      "predDetail": null,
       "injuryShort": "McDiarmid Park",
       "injuryFull": "聯賽：蘇超 · 球場：McDiarmid Park",
       "markets": {
@@ -969,6 +1066,7 @@
         "D"
       ],
       "consensus": "馬會常開聯賽 · 真實賽程",
+      "predDetail": null,
       "injuryShort": "Hill Dickinson Stadium",
       "injuryFull": "聯賽：英超 · 球場：Hill Dickinson Stadium",
       "markets": {
@@ -1074,6 +1172,7 @@
         "D"
       ],
       "consensus": "馬會常開聯賽 · 真實賽程",
+      "predDetail": null,
       "injuryShort": "Craven Cottage",
       "injuryFull": "聯賽：英超 · 球場：Craven Cottage",
       "markets": {
@@ -1179,6 +1278,7 @@
         "D"
       ],
       "consensus": "馬會常開聯賽 · 真實賽程",
+      "predDetail": null,
       "injuryShort": "Portman Road Stadium",
       "injuryFull": "聯賽：英超 · 球場：Portman Road Stadium",
       "markets": {
@@ -1284,6 +1384,7 @@
         "D"
       ],
       "consensus": "馬會常開聯賽 · 真實賽程",
+      "predDetail": null,
       "injuryShort": "Tottenham Hotspur Stadium",
       "injuryFull": "聯賽：英超 · 球場：Tottenham Hotspur Stadium",
       "markets": {
@@ -1389,6 +1490,7 @@
         "D"
       ],
       "consensus": "馬會常開聯賽 · 真實賽程",
+      "predDetail": null,
       "injuryShort": "Guldensporen Stadion",
       "injuryFull": "聯賽：比甲 · 球場：Guldensporen Stadion",
       "markets": {
@@ -1494,6 +1596,7 @@
         "D"
       ],
       "consensus": "馬會常開聯賽 · 真實賽程",
+      "predDetail": null,
       "injuryShort": "Ewood Park",
       "injuryFull": "聯賽：英冠 · 球場：Ewood Park",
       "markets": {
@@ -1599,6 +1702,7 @@
         "D"
       ],
       "consensus": "馬會常開聯賽 · 真實賽程",
+      "predDetail": null,
       "injuryShort": "Cardiff City Stadium",
       "injuryFull": "聯賽：英冠 · 球場：Cardiff City Stadium",
       "markets": {
@@ -1704,6 +1808,7 @@
         "D"
       ],
       "consensus": "馬會常開聯賽 · 真實賽程",
+      "predDetail": null,
       "injuryShort": "The Valley",
       "injuryFull": "聯賽：英冠 · 球場：The Valley",
       "markets": {
@@ -1809,6 +1914,7 @@
         "D"
       ],
       "consensus": "馬會常開聯賽 · 真實賽程",
+      "predDetail": null,
       "injuryShort": "Sincil Bank",
       "injuryFull": "聯賽：英冠 · 球場：Sincil Bank",
       "markets": {
@@ -1914,6 +2020,7 @@
         "D"
       ],
       "consensus": "馬會常開聯賽 · 真實賽程",
+      "predDetail": null,
       "injuryShort": "Fratton Park",
       "injuryFull": "聯賽：英冠 · 球場：Fratton Park",
       "markets": {
@@ -2019,6 +2126,7 @@
         "D"
       ],
       "consensus": "馬會常開聯賽 · 真實賽程",
+      "predDetail": null,
       "injuryShort": "Deepdale Stadium",
       "injuryFull": "聯賽：英冠 · 球場：Deepdale Stadium",
       "markets": {
@@ -2124,6 +2232,7 @@
         "D"
       ],
       "consensus": "馬會常開聯賽 · 真實賽程",
+      "predDetail": null,
       "injuryShort": "Loftus Road",
       "injuryFull": "聯賽：英冠 · 球場：Loftus Road",
       "markets": {
@@ -2229,6 +2338,7 @@
         "D"
       ],
       "consensus": "馬會常開聯賽 · 真實賽程",
+      "predDetail": null,
       "injuryShort": "bet365 Stadium",
       "injuryFull": "聯賽：英冠 · 球場：bet365 Stadium",
       "markets": {
@@ -2334,6 +2444,7 @@
         "D"
       ],
       "consensus": "馬會常開聯賽 · 真實賽程",
+      "predDetail": null,
       "injuryShort": "London Stadium",
       "injuryFull": "聯賽：英冠 · 球場：London Stadium",
       "markets": {
@@ -2439,6 +2550,7 @@
         "D"
       ],
       "consensus": "馬會常開聯賽 · 真實賽程",
+      "predDetail": null,
       "injuryShort": "Molineux Stadium",
       "injuryFull": "聯賽：英冠 · 球場：Molineux Stadium",
       "markets": {
@@ -2544,6 +2656,7 @@
         "D"
       ],
       "consensus": "馬會常開聯賽 · 真實賽程",
+      "predDetail": null,
       "injuryShort": "Valley Parade",
       "injuryFull": "聯賽：英甲 · 球場：Valley Parade",
       "markets": {
@@ -2649,6 +2762,7 @@
         "D"
       ],
       "consensus": "馬會常開聯賽 · 真實賽程",
+      "predDetail": null,
       "injuryShort": "Pirelli Stadium",
       "injuryFull": "聯賽：英甲 · 球場：Pirelli Stadium",
       "markets": {
@@ -2754,6 +2868,7 @@
         "D"
       ],
       "consensus": "馬會常開聯賽 · 真實賽程",
+      "predDetail": null,
       "injuryShort": "Keepmoat Stadium",
       "injuryFull": "聯賽：英甲 · 球場：Keepmoat Stadium",
       "markets": {
@@ -2859,6 +2974,7 @@
         "D"
       ],
       "consensus": "馬會常開聯賽 · 真實賽程",
+      "predDetail": null,
       "injuryShort": "John Smith's Stadium",
       "injuryFull": "聯賽：英甲 · 球場：John Smith's Stadium",
       "markets": {
@@ -2964,6 +3080,7 @@
         "D"
       ],
       "consensus": "馬會常開聯賽 · 真實賽程",
+      "predDetail": null,
       "injuryShort": "King Power Stadium",
       "injuryFull": "聯賽：英甲 · 球場：King Power Stadium",
       "markets": {
@@ -3069,6 +3186,7 @@
         "D"
       ],
       "consensus": "馬會常開聯賽 · 真實賽程",
+      "predDetail": null,
       "injuryShort": "Kenilworth Road",
       "injuryFull": "聯賽：英甲 · 球場：Kenilworth Road",
       "markets": {
@@ -3403,10 +3521,17 @@
       "impact": "參考",
       "impactClass": "tag-green",
       "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
       "title": "誰將成為 2027 年足球界的贏家和輸家？ BBC體育預測",
       "summary": "BBC體育預測誰將成為本賽季英超、WSL、歐洲和女子世界盃的大贏家和大輸家。",
+      "highlights": [
+        "每個人都喜歡預測，不是嗎？",
+        "英超聯賽冠軍",
+        "阿森纳——作为英超联赛中最好、最稳定的球队，将保住冠军头衔。考虑到那些希望追赶他们的人的缺点，他们甚至可能不必处于最佳状态。",
+        "阿森納——槍手本賽季的表現可能不那麼高效，但他們已經達到了發展的最佳狀態，而他們的所有主要競爭對手要么正在重建，要么正在崩潰，要么正在等待可能導致他們降級的製裁。",
+        "阿森纳 - 由于没有真正的冠军挑战者，英超联赛冠军的命运即使在早期阶段也看起来已经流于形式。"
+      ],
       "sources": [
         {
           "name": "BBC SPORT 英文原文 ↗",
@@ -3421,10 +3546,17 @@
       "impact": "參考",
       "impactClass": "tag-green",
       "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
       "title": "伊普斯維奇離開後巴里將留在英格蘭",
       "summary": "安東尼·巴里成為伊普斯維奇新任主教練的談判結束後，他將繼續擔任英格蘭隊助理教練。",
+      "highlights": [
+        "安東尼·巴里成為伊普斯維奇新任主教練的談判結束後，他將繼續擔任英格蘭隊助理教練。",
+        "巴里曾在接替加里·奧尼爾的候選名單上，加里·奧尼爾在波特曼路工作六個月後於週日被解僱。",
+        "40 歲的巴里將繼續留在英格蘭隊，並於 2024 年 10 月與托馬斯·圖切爾一起離開英格蘭隊。",
+        "前狼隊和諾丁漢森林主教練維托·佩雷拉和去年九月離開瓦倫西亞的前西布羅姆維奇主教練卡洛斯·科貝蘭也在伊普斯維奇的候選名單中。",
+        "一線隊教練索內·阿魯科將在 12 月 26 日執掌伊普斯維奇主場對陣布倫特福德的比賽，技術人員包括斯圖爾特·劉易斯、雷內·吉爾馬丁和詹姆斯·布雷恩。"
+      ],
       "sources": [
         {
           "name": "BBC SPORT 英文原文 ↗",
@@ -3439,10 +3571,17 @@
       "impact": "參考",
       "impactClass": "tag-green",
       "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "Sutton's predictions v Everything Everything drummer Michael Spearman",
+      "title": "薩頓的預測 v Everything Everything 鼓手邁克爾·斯皮爾曼",
       "summary": "BBC 體育足球專家 Chris Sutton 與 Everything Everything 鼓手 Michael Spearman 以及 BBC 讀者和 AI 進行了較量，預測了本週末的英超比賽。",
+      "highlights": [
+        "你同意他們的預測嗎？您可以在下面選擇您自己的。",
+        "AI 預測是使用 Microsoft Copilot Chat 產生的 - 我們只是要求該工具「預測本週末的英超聯賽比分」。",
+        "英超聯賽預測",
+        "我們從這個測驗中收集什麼資訊？維拉公園，格林尼治標準時間 12:30",
+        "這個週末的預測將是薩頓家族的努力……所以如果我錯了，我可以責怪他們。"
+      ],
       "sources": [
         {
           "name": "BBC SPORT 英文原文 ↗",
@@ -3457,10 +3596,17 @@
       "impact": "參考",
       "impactClass": "tag-green",
       "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
       "title": "「四年的起起落落」—理查利森以 1000 萬英鎊的價格離開熱刺",
       "summary": "巴西前鋒理查利森將於 1 月 1 日從托特納姆熱刺加盟特拉布宗體育，這筆交易價值高達 1000 萬英鎊。",
+      "highlights": [
+        "「我永遠不會忘記那些比賽之夜，以及在畢爾巴鄂的冠軍頭銜，這在這麼久之後給我帶來了一些快樂，」他補充道。",
+        "「世界上最好的感覺之一就是（不顧保安的建議）在看台上和你一起慶祝冠軍……在把我所有的東西都留在球場上之後，就像我穿著這件球衣的每一秒一樣。”",
+        "土耳其超級聯賽球隊將為這名巴西前鋒支付1000萬歐元（840萬英鎊），另外還有200萬歐元（160萬英鎊）的附加費。",
+        "該交易還包括 20% 的銷售費。",
+        "這位29歲的球員在X外部寫道，他在熱刺的四年“充滿了挑戰、成就、高潮和低谷。就像現實生活一樣。”"
+      ],
       "sources": [
         {
           "name": "BBC SPORT 英文原文 ↗",
@@ -3475,10 +3621,17 @@
       "impact": "參考",
       "impactClass": "tag-green",
       "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
       "title": "諾維奇在克萊門特缺席的情況下任命托馬森為主教練",
       "summary": "諾維奇城任命喬恩·達爾·托馬森為主教練，而菲利普·克萊門特正在接受癌症治療。",
+      "highlights": [
+        "托馬森將與一線隊助理教練雷米·雷尼爾斯和一線隊教練兼分析師利亞姆·霍爾特一起加入，三人將在 2026-27 賽季剩餘時間內與俱樂部現有的技術教練組一起工作。",
+        "在接手艾伍德公園球場之前，他在瑞典俱樂部馬爾默執教了兩個賽季，幫助球隊連續兩年贏得聯賽冠軍。",
+        "諾維奇城任命喬恩·達爾·托馬森為主教練，而菲利普·克萊門特正在接受癌症治療。",
+        "52歲的加那利群島主帥克萊門特在被診斷出患有胰腺癌後，本月初辭去了自己的職務，返回祖國比利時接受治療。",
+        "一線隊教練瑞安·加里（Ryan Garry）監督了俱樂部過去四場冠軍賽，但托馬森（Tomasson）現在將負責本賽季剩餘的比賽。"
+      ],
       "sources": [
         {
           "name": "BBC SPORT 英文原文 ↗",
