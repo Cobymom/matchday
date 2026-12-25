@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25 14:44 HKT",
+  "updatedAt": "2026-12-25 14:54 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -23,12 +23,12 @@
         "W",
         "W"
       ],
-      "consensus": "API 勝率：主 50% · 和 50% · 客 0%",
+      "consensus": "API 勝率：主 50% · 和 50% · 客 0% · API大莊參考",
       "predDetail": {
         "homePct": "50%",
         "drawPct": "50%",
         "awayPct": "0%",
-        "advice": "獲勝者：半島電視台",
+        "advice": "Winner : 艾查捷拉",
         "attH": "62%",
         "attA": "38%",
         "defH": "67%",
@@ -37,25 +37,25 @@
         "formA": "21%"
       },
       "injuryShort": "Mohammad Bin Zayed Stadium",
-      "injuryFull": "聯賽：阿聯酋聯 · 球場：Mohammad Bin Zayed Stadium · 數據建議：獲勝者：半島電視台",
+      "injuryFull": "聯賽：阿聯酋聯 · 球場：Mohammad Bin Zayed Stadium · 數據建議：Winner : 艾查捷拉",
       "markets": {
         "had": [
           {
             "label": "主勝",
-            "odd": 2.0,
-            "oldOdd": 2.0,
+            "odd": 1.18,
+            "oldOdd": 1.18,
             "drop": false
           },
           {
             "label": "和局",
-            "odd": 3.3,
-            "oldOdd": 3.3,
+            "odd": 6.0,
+            "oldOdd": 6.0,
             "drop": false
           },
           {
             "label": "客勝",
-            "odd": 3.5,
-            "oldOdd": 3.5,
+            "odd": 13.0,
+            "oldOdd": 13.0,
             "drop": false
           }
         ],
@@ -72,11 +72,11 @@
         "hilo": [
           {
             "label": "大 2.5 球",
-            "odd": 1.85
+            "odd": 4.0
           },
           {
             "label": "細 2.5 球",
-            "odd": 1.85
+            "odd": 1.22
           }
         ],
         "corners": [
@@ -140,12 +140,12 @@
         "W",
         "W"
       ],
-      "consensus": "API 勝率：主 45% · 和 45% · 客 10%",
+      "consensus": "API 勝率：主 45% · 和 45% · 客 10% · API大莊參考",
       "predDetail": {
         "homePct": "45%",
         "drawPct": "45%",
         "awayPct": "10%",
-        "advice": "雙重機會：Shabab Al Ahli Dubai 或平局",
+        "advice": "雙倍機會：沙比阿爾阿里或平局",
         "attH": "64%",
         "attA": "36%",
         "defH": "64%",
@@ -154,7 +154,7 @@
         "formA": "29%"
       },
       "injuryShort": "Al-Rashid Stadium",
-      "injuryFull": "聯賽：阿聯酋聯 · 球場：Al-Rashid Stadium · 數據建議：雙重機會：Shabab Al Ahli Dubai 或平局",
+      "injuryFull": "聯賽：阿聯酋聯 · 球場：Al-Rashid Stadium · 數據建議：雙倍機會：沙比阿爾阿里或平局",
       "markets": {
         "had": [
           {
@@ -171,8 +171,8 @@
           },
           {
             "label": "客勝",
-            "odd": 3.5,
-            "oldOdd": 3.5,
+            "odd": 3.1,
+            "oldOdd": 3.1,
             "drop": false
           }
         ],
@@ -189,11 +189,11 @@
         "hilo": [
           {
             "label": "大 2.5 球",
-            "odd": 1.85
+            "odd": 5.0
           },
           {
             "label": "細 2.5 球",
-            "odd": 1.85
+            "odd": 1.14
           }
         ],
         "corners": [
@@ -257,12 +257,12 @@
         "W",
         "W"
       ],
-      "consensus": "API 勝率：主 45% · 和 45% · 客 10%",
+      "consensus": "API 勝率：主 45% · 和 45% · 客 10% · API大莊參考",
       "predDetail": {
         "homePct": "45%",
         "drawPct": "45%",
         "awayPct": "10%",
-        "advice": "組合雙重機會：西悉尼流浪者隊或平手且+1.5個進球",
+        "advice": "組合雙重機會：雪梨FC或平手且+1.5個進球",
         "attH": "71%",
         "attA": "29%",
         "defH": "47%",
@@ -271,25 +271,25 @@
         "formA": "18%"
       },
       "injuryShort": "CommBank Stadium",
-      "injuryFull": "聯賽：澳職 · 球場：CommBank Stadium · 數據建議：組合雙重機會：西悉尼流浪者隊或平手且+1.5個進球",
+      "injuryFull": "聯賽：澳職 · 球場：CommBank Stadium · 數據建議：組合雙重機會：雪梨FC或平手且+1.5個進球",
       "markets": {
         "had": [
           {
             "label": "主勝",
-            "odd": 2.0,
-            "oldOdd": 2.0,
+            "odd": 1.67,
+            "oldOdd": 1.67,
             "drop": false
           },
           {
             "label": "和局",
-            "odd": 3.3,
-            "oldOdd": 3.3,
+            "odd": 4.0,
+            "oldOdd": 4.0,
             "drop": false
           },
           {
             "label": "客勝",
-            "odd": 3.5,
-            "oldOdd": 3.5,
+            "odd": 4.0,
+            "oldOdd": 4.0,
             "drop": false
           }
         ],
@@ -306,11 +306,11 @@
         "hilo": [
           {
             "label": "大 2.5 球",
-            "odd": 1.85
+            "odd": 3.5
           },
           {
             "label": "細 2.5 球",
-            "odd": 1.85
+            "odd": 1.29
           }
         ],
         "corners": [
@@ -374,12 +374,12 @@
         "W",
         "W"
       ],
-      "consensus": "API 勝率：主 45% · 和 45% · 客 10%",
+      "consensus": "API 勝率：主 45% · 和 45% · 客 10% · API大莊參考",
       "predDetail": {
         "homePct": "45%",
         "drawPct": "45%",
         "awayPct": "10%",
-        "advice": "雙重機會：阿斯頓維拉或平局",
+        "advice": "雙倍機會：阿士東維拉或平局",
         "attH": "65%",
         "attA": "35%",
         "defH": "33%",
@@ -388,13 +388,13 @@
         "formA": "48%"
       },
       "injuryShort": "Villa Park",
-      "injuryFull": "聯賽：英超 · 球場：Villa Park · 數據建議：雙重機會：阿斯頓維拉或平局",
+      "injuryFull": "聯賽：英超 · 球場：Villa Park · 數據建議：雙倍機會：阿士東維拉或平局",
       "markets": {
         "had": [
           {
             "label": "主勝",
-            "odd": 2.0,
-            "oldOdd": 2.0,
+            "odd": 2.2,
+            "oldOdd": 2.2,
             "drop": false
           },
           {
@@ -405,8 +405,8 @@
           },
           {
             "label": "客勝",
-            "odd": 3.5,
-            "oldOdd": 3.5,
+            "odd": 3.1,
+            "oldOdd": 3.1,
             "drop": false
           }
         ],
@@ -423,11 +423,11 @@
         "hilo": [
           {
             "label": "大 2.5 球",
-            "odd": 1.85
+            "odd": 5.5
           },
           {
             "label": "細 2.5 球",
-            "odd": 1.85
+            "odd": 1.12
           }
         ],
         "corners": [
@@ -486,26 +486,15 @@
       "aiPick": false,
       "formHome": [
         "W",
-        "W",
         "D",
+        "L",
         "W",
-        "W"
+        "D"
       ],
-      "consensus": "API 勝率：主 45% · 和 45% · 客 10%",
-      "predDetail": {
-        "homePct": "45%",
-        "drawPct": "45%",
-        "awayPct": "10%",
-        "advice": "雙重機會：布魯日俱樂部 KV 或平局",
-        "attH": "55%",
-        "attA": "45%",
-        "defH": "53%",
-        "defA": "47%",
-        "formH": "62%",
-        "formA": "38%"
-      },
+      "consensus": "馬會常開聯賽 · 真實賽程",
+      "predDetail": null,
       "injuryShort": "Jan Breydel Stadium",
-      "injuryFull": "聯賽：比甲 · 球場：Jan Breydel Stadium · 數據建議：雙重機會：布魯日俱樂部 KV 或平局",
+      "injuryFull": "聯賽：比甲 · 球場：Jan Breydel Stadium",
       "markets": {
         "had": [
           {
@@ -608,21 +597,10 @@
         "W",
         "D"
       ],
-      "consensus": "API 勝率：主 35% · 和 35% · 客 30%",
-      "predDetail": {
-        "homePct": "35%",
-        "drawPct": "35%",
-        "awayPct": "30%",
-        "advice": "雙重機會：博爾頓或平局",
-        "attH": "67%",
-        "attA": "33%",
-        "defH": "53%",
-        "defA": "47%",
-        "formH": "67%",
-        "formA": "33%"
-      },
+      "consensus": "馬會常開聯賽 · 真實賽程",
+      "predDetail": null,
       "injuryShort": "Toughsheet Community Stadium",
-      "injuryFull": "聯賽：英冠 · 球場：Toughsheet Community Stadium · 數據建議：雙重機會：博爾頓或平局",
+      "injuryFull": "聯賽：英冠 · 球場：Toughsheet Community Stadium",
       "markets": {
         "had": [
           {
@@ -719,27 +697,16 @@
       "oddsDrop": false,
       "aiPick": false,
       "formHome": [
-        "L",
-        "D",
         "W",
+        "D",
         "L",
-        "L"
+        "W",
+        "D"
       ],
-      "consensus": "API 勝率：主 10% · 和 45% · 客 45%",
-      "predDetail": {
-        "homePct": "10%",
-        "drawPct": "45%",
-        "awayPct": "45%",
-        "advice": "雙重機會：平局或米德爾斯堡",
-        "attH": "50%",
-        "attA": "50%",
-        "defH": "40%",
-        "defA": "60%",
-        "formH": "38%",
-        "formA": "63%"
-      },
+      "consensus": "馬會常開聯賽 · 真實賽程",
+      "predDetail": null,
       "injuryShort": "Bramall Lane",
-      "injuryFull": "聯賽：英冠 · 球場：Bramall Lane · 數據建議：雙重機會：平局或米德爾斯堡",
+      "injuryFull": "聯賽：英冠 · 球場：Bramall Lane",
       "markets": {
         "had": [
           {
@@ -828,7 +795,7 @@
       "leagueEn": "PREMIERSHI",
       "code": "API-1556742",
       "home": "些路迪",
-      "away": "馬瑟韋爾",
+      "away": "Motherwell",
       "homeEn": "Celtic",
       "awayEn": "Motherwell",
       "kickoff": "12/26 23:00 HKT",
@@ -837,26 +804,15 @@
       "aiPick": false,
       "formHome": [
         "W",
-        "W",
         "D",
+        "L",
         "W",
-        "W"
+        "D"
       ],
-      "consensus": "API 勝率：主 45% · 和 45% · 客 10%",
-      "predDetail": {
-        "homePct": "45%",
-        "drawPct": "45%",
-        "awayPct": "10%",
-        "advice": "獲勝者：凱爾特人",
-        "attH": "73%",
-        "attA": "27%",
-        "defH": "45%",
-        "defA": "55%",
-        "formH": "63%",
-        "formA": "37%"
-      },
+      "consensus": "馬會常開聯賽 · 真實賽程",
+      "predDetail": null,
       "injuryShort": "Celtic Park",
-      "injuryFull": "聯賽：蘇超 · 球場：Celtic Park · 數據建議：獲勝者：凱爾特人",
+      "injuryFull": "聯賽：蘇超 · 球場：Celtic Park",
       "markets": {
         "had": [
           {
@@ -884,7 +840,7 @@
             "odd": 1.9
           },
           {
-            "label": "馬瑟韋爾 +0.5",
+            "label": "Motherwell +0.5",
             "odd": 1.9
           }
         ],
@@ -953,10 +909,10 @@
       "oddsDrop": false,
       "aiPick": false,
       "formHome": [
+        "W",
         "D",
-        "W",
-        "W",
         "L",
+        "W",
         "D"
       ],
       "consensus": "馬會常開聯賽 · 真實賽程",
@@ -1060,10 +1016,10 @@
       "aiPick": false,
       "formHome": [
         "W",
+        "D",
         "L",
         "W",
-        "D",
-        "W"
+        "D"
       ],
       "consensus": "馬會常開聯賽 · 真實賽程",
       "predDetail": null,
@@ -1166,10 +1122,10 @@
       "aiPick": false,
       "formHome": [
         "W",
-        "W",
         "D",
+        "L",
         "W",
-        "L"
+        "D"
       ],
       "consensus": "馬會常開聯賽 · 真實賽程",
       "predDetail": null,
@@ -1271,10 +1227,10 @@
       "oddsDrop": false,
       "aiPick": true,
       "formHome": [
+        "W",
         "D",
-        "W",
-        "W",
         "L",
+        "W",
         "D"
       ],
       "consensus": "馬會常開聯賽 · 真實賽程",
@@ -1378,10 +1334,10 @@
       "aiPick": true,
       "formHome": [
         "W",
+        "D",
         "L",
         "W",
-        "D",
-        "W"
+        "D"
       ],
       "consensus": "馬會常開聯賽 · 真實賽程",
       "predDetail": null,
@@ -1485,9 +1441,9 @@
       "formHome": [
         "W",
         "D",
-        "D",
+        "L",
         "W",
-        "L"
+        "D"
       ],
       "consensus": "馬會常開聯賽 · 真實賽程",
       "predDetail": null,
@@ -1590,10 +1546,10 @@
       "aiPick": true,
       "formHome": [
         "W",
+        "D",
         "L",
         "W",
-        "D",
-        "W"
+        "D"
       ],
       "consensus": "馬會常開聯賽 · 真實賽程",
       "predDetail": null,
@@ -1695,11 +1651,11 @@
       "oddsDrop": false,
       "aiPick": false,
       "formHome": [
-        "L",
         "W",
         "D",
         "L",
-        "W"
+        "W",
+        "D"
       ],
       "consensus": "馬會常開聯賽 · 真實賽程",
       "predDetail": null,
@@ -1803,9 +1759,9 @@
       "formHome": [
         "W",
         "D",
-        "D",
+        "L",
         "W",
-        "L"
+        "D"
       ],
       "consensus": "馬會常開聯賽 · 真實賽程",
       "predDetail": null,
@@ -1907,10 +1863,10 @@
       "oddsDrop": false,
       "aiPick": false,
       "formHome": [
+        "W",
         "D",
-        "W",
-        "W",
         "L",
+        "W",
         "D"
       ],
       "consensus": "馬會常開聯賽 · 真實賽程",
@@ -2013,11 +1969,11 @@
       "oddsDrop": false,
       "aiPick": false,
       "formHome": [
-        "L",
         "W",
         "D",
         "L",
-        "W"
+        "W",
+        "D"
       ],
       "consensus": "馬會常開聯賽 · 真實賽程",
       "predDetail": null,
@@ -2121,9 +2077,9 @@
       "formHome": [
         "W",
         "D",
-        "D",
+        "L",
         "W",
-        "L"
+        "D"
       ],
       "consensus": "馬會常開聯賽 · 真實賽程",
       "predDetail": null,
@@ -2226,10 +2182,10 @@
       "aiPick": false,
       "formHome": [
         "W",
-        "W",
         "D",
+        "L",
         "W",
-        "L"
+        "D"
       ],
       "consensus": "馬會常開聯賽 · 真實賽程",
       "predDetail": null,
@@ -2331,10 +2287,10 @@
       "oddsDrop": false,
       "aiPick": false,
       "formHome": [
+        "W",
         "D",
-        "W",
-        "W",
         "L",
+        "W",
         "D"
       ],
       "consensus": "馬會常開聯賽 · 真實賽程",
@@ -2438,10 +2394,10 @@
       "aiPick": false,
       "formHome": [
         "W",
+        "D",
         "L",
         "W",
-        "D",
-        "W"
+        "D"
       ],
       "consensus": "馬會常開聯賽 · 真實賽程",
       "predDetail": null,
@@ -2545,9 +2501,9 @@
       "formHome": [
         "W",
         "D",
-        "D",
+        "L",
         "W",
-        "L"
+        "D"
       ],
       "consensus": "馬會常開聯賽 · 真實賽程",
       "predDetail": null,
@@ -2650,10 +2606,10 @@
       "aiPick": false,
       "formHome": [
         "W",
-        "W",
         "D",
+        "L",
         "W",
-        "L"
+        "D"
       ],
       "consensus": "馬會常開聯賽 · 真實賽程",
       "predDetail": null,
@@ -2755,10 +2711,10 @@
       "oddsDrop": false,
       "aiPick": false,
       "formHome": [
+        "W",
         "D",
-        "W",
-        "W",
         "L",
+        "W",
         "D"
       ],
       "consensus": "馬會常開聯賽 · 真實賽程",
@@ -2862,10 +2818,10 @@
       "aiPick": false,
       "formHome": [
         "W",
+        "D",
         "L",
         "W",
-        "D",
-        "W"
+        "D"
       ],
       "consensus": "馬會常開聯賽 · 真實賽程",
       "predDetail": null,
@@ -2967,11 +2923,11 @@
       "oddsDrop": false,
       "aiPick": false,
       "formHome": [
-        "L",
         "W",
         "D",
         "L",
-        "W"
+        "W",
+        "D"
       ],
       "consensus": "馬會常開聯賽 · 真實賽程",
       "predDetail": null,
@@ -3075,9 +3031,9 @@
       "formHome": [
         "W",
         "D",
-        "D",
+        "L",
         "W",
-        "L"
+        "D"
       ],
       "consensus": "馬會常開聯賽 · 真實賽程",
       "predDetail": null,
@@ -3180,10 +3136,10 @@
       "aiPick": false,
       "formHome": [
         "W",
-        "W",
         "D",
+        "L",
         "W",
-        "L"
+        "D"
       ],
       "consensus": "馬會常開聯賽 · 真實賽程",
       "predDetail": null,
@@ -3523,14 +3479,14 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "誰將成為 2027 年足球界的贏家和輸家？ BBC體育預測",
+      "title": "誰將成為 2027 年足球的贏家和輸家？ BBC體育預測",
       "summary": "BBC體育預測誰將成為本賽季英超、WSL、歐洲和女子世界盃的大贏家和大輸家。",
       "highlights": [
-        "每個人都喜歡預測，不是嗎？",
-        "英超聯賽冠軍",
-        "阿森納——作為英超聯賽中最好、最穩定的球隊，將保住冠軍頭銜。考慮到那些希望追趕他們的人的缺點，他們甚至可能不必處於最佳狀態。",
-        "阿森納——槍手本賽季的表現可能不那麼高效，但他們已經達到了發展的最佳狀態，而他們的所有主要競爭對手要么正在重建，要么正在崩潰，要么正在等待可能導致他們降級的製裁。",
-        "阿森納 - 由於沒有真正的冠軍挑戰者，英超聯賽冠軍的命運即使在早期階段也看起來已經流於形式。"
+        "每个人都喜欢预测，不是吗？",
+        "英超联赛冠军",
+        "阿仙奴 - 将作为英超联赛中最好、最稳定的球队保住冠军头衔。考虑到那些希望追赶他们的人的缺点，他们甚至可能不必处于最佳状态。",
+        "阿森納 - 槍手本賽季的表現可能不那麼出色，但已經達到了發展的最佳狀態，而他們的主要競爭對手要么正在重建，要么正在崩潰，要么正在等待可能導致他們降級的製裁。",
+        "阿仙奴 - 由于没有真正的冠军挑战者，英超冠军的命运即使在早期阶段也已显得流于形式。"
       ],
       "sources": [
         {
@@ -3548,14 +3504,14 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "伊普斯維奇離開後巴里將留在英格蘭",
-      "summary": "安東尼·巴里成為伊普斯維奇新任主教練的談判結束後，他將繼續擔任英格蘭隊助理教練。",
+      "title": "葉士域治離開後巴里將留在英格蘭",
+      "summary": "安東尼·巴里（Anthony Barry）成為葉士域治鎮新任主教練的談判結束後，他將繼續擔任英格蘭隊助理教練。",
       "highlights": [
-        "安東尼·巴里成為伊普斯維奇新任主教練的談判結束後，他將繼續擔任英格蘭隊助理教練。",
-        "巴里曾在接替加里·奧尼爾的候選名單上，加里·奧尼爾在波特曼路工作六個月後於週日被解僱。",
+        "安東尼·巴里（Anthony Barry）成為葉士域治鎮新任主教練的談判結束後，他將繼續擔任英格蘭隊助理教練。",
+        "巴里曾在接替加里·奧尼爾的候選名單上，加里·奧尼爾在波特曼路工作了六個月後於週日被解僱。",
         "40 歲的巴里將繼續留在英格蘭隊，並於 2024 年 10 月與托馬斯·圖切爾一起離開英格蘭隊。",
-        "前狼隊和諾丁漢森林主教練維托·佩雷拉和去年九月離開瓦倫西亞的前西布羅姆維奇主教練卡洛斯·科貝蘭也在伊普斯維奇的候選名單中。",
-        "一線隊教練索內·阿魯科將在 12 月 26 日執掌伊普斯維奇主場對陣布倫特福德的比賽，技術人員包括斯圖爾特·劉易斯、雷內·吉爾馬丁和詹姆斯·布雷恩。"
+        "前狼隊和諾定鹹森林主教練維托·佩雷拉以及去年9月離開華倫西亞的前西布羅姆維奇主教練卡洛斯·科貝蘭也在葉士域治的候選名單中。",
+        "一線隊教練 Sone Aluko 將負責 12 月 26 日葉士域治主場對陣賓福特的比賽，技術人員包括 Stuart Lewis、Rene Gilmartin 和 James Brayne。"
       ],
       "sources": [
         {
@@ -3598,8 +3554,8 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "「四年的起起落落」—理查利森以 1000 萬英鎊的價格離開熱刺",
-      "summary": "巴西前鋒理查利森將於 1 月 1 日從托特納姆熱刺加盟特拉布宗體育，這筆交易價值高達 1000 萬英鎊。",
+      "title": "「四年的高潮與低潮」—理查利森以 1000 萬英鎊的價格離開熱刺",
+      "summary": "巴西前鋒理查利森將於 1 月 1 日加盟熱刺的特拉布宗，這筆交易價值高達 1000 萬英鎊。",
       "highlights": [
         "「我永遠不會忘記那些比賽之夜，以及在畢爾巴鄂的冠軍頭銜，這在這麼久之後給我帶來了一些快樂，」他補充道。",
         "「世界上最好的感覺之一就是（不顧保安的建議）在看台上和你一起慶祝冠軍……在把我所有的東西都留在球場上之後，就像我穿著這件球衣的每一秒一樣。”",
