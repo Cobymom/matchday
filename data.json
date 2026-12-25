@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25 14:54 HKT",
+  "updatedAt": "2026-12-25 15:37 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -28,7 +28,7 @@
         "homePct": "50%",
         "drawPct": "50%",
         "awayPct": "0%",
-        "advice": "Winner : 艾查捷拉",
+        "advice": "得獎者：艾查捷拉",
         "attH": "62%",
         "attA": "38%",
         "defH": "67%",
@@ -37,25 +37,25 @@
         "formA": "21%"
       },
       "injuryShort": "Mohammad Bin Zayed Stadium",
-      "injuryFull": "聯賽：阿聯酋聯 · 球場：Mohammad Bin Zayed Stadium · 數據建議：Winner : 艾查捷拉",
+      "injuryFull": "聯賽：阿聯酋聯 · 球場：Mohammad Bin Zayed Stadium · 數據建議：得獎者：艾查捷拉",
       "markets": {
         "had": [
           {
             "label": "主勝",
-            "odd": 1.18,
-            "oldOdd": 1.18,
+            "odd": 1.17,
+            "oldOdd": 1.17,
             "drop": false
           },
           {
             "label": "和局",
-            "odd": 6.0,
-            "oldOdd": 6.0,
+            "odd": 6.5,
+            "oldOdd": 6.5,
             "drop": false
           },
           {
             "label": "客勝",
-            "odd": 13.0,
-            "oldOdd": 13.0,
+            "odd": 11.0,
+            "oldOdd": 11.0,
             "drop": false
           }
         ],
@@ -145,7 +145,7 @@
         "homePct": "45%",
         "drawPct": "45%",
         "awayPct": "10%",
-        "advice": "雙倍機會：沙比阿爾阿里或平局",
+        "advice": "雙重機會：沙比阿爾阿里或平局",
         "attH": "64%",
         "attA": "36%",
         "defH": "64%",
@@ -154,7 +154,7 @@
         "formA": "29%"
       },
       "injuryShort": "Al-Rashid Stadium",
-      "injuryFull": "聯賽：阿聯酋聯 · 球場：Al-Rashid Stadium · 數據建議：雙倍機會：沙比阿爾阿里或平局",
+      "injuryFull": "聯賽：阿聯酋聯 · 球場：Al-Rashid Stadium · 數據建議：雙重機會：沙比阿爾阿里或平局",
       "markets": {
         "had": [
           {
@@ -795,7 +795,7 @@
       "leagueEn": "PREMIERSHI",
       "code": "API-1556742",
       "home": "些路迪",
-      "away": "Motherwell",
+      "away": "馬瑟韋爾",
       "homeEn": "Celtic",
       "awayEn": "Motherwell",
       "kickoff": "12/26 23:00 HKT",
@@ -840,7 +840,7 @@
             "odd": 1.9
           },
           {
-            "label": "Motherwell +0.5",
+            "label": "馬瑟韋爾 +0.5",
             "odd": 1.9
           }
         ],
@@ -3479,14 +3479,14 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "誰將成為 2027 年足球的贏家和輸家？ BBC體育預測",
+      "title": "誰將成為 2027 年足球界的贏家和輸家？ BBC體育預測",
       "summary": "BBC體育預測誰將成為本賽季英超、WSL、歐洲和女子世界盃的大贏家和大輸家。",
       "highlights": [
-        "每个人都喜欢预测，不是吗？",
-        "英超联赛冠军",
-        "阿仙奴 - 将作为英超联赛中最好、最稳定的球队保住冠军头衔。考虑到那些希望追赶他们的人的缺点，他们甚至可能不必处于最佳状态。",
+        "每個人都喜歡預測，不是嗎？",
+        "英超聯賽冠軍",
+        "阿森納 - 作為英超聯賽中最好、最穩定的球隊，他們將保住冠軍頭銜。考慮到那些希望追趕他們的人的缺點，他們甚至可能不必處於最佳狀態。",
         "阿森納 - 槍手本賽季的表現可能不那麼出色，但已經達到了發展的最佳狀態，而他們的主要競爭對手要么正在重建，要么正在崩潰，要么正在等待可能導致他們降級的製裁。",
-        "阿仙奴 - 由于没有真正的冠军挑战者，英超冠军的命运即使在早期阶段也已显得流于形式。"
+        "阿森納 - 由於沒有真正的冠軍挑戰者，英超冠軍的命運即使在早期階段也已顯得流於形式。"
       ],
       "sources": [
         {
@@ -3508,7 +3508,7 @@
       "summary": "安東尼·巴里（Anthony Barry）成為葉士域治鎮新任主教練的談判結束後，他將繼續擔任英格蘭隊助理教練。",
       "highlights": [
         "安東尼·巴里（Anthony Barry）成為葉士域治鎮新任主教練的談判結束後，他將繼續擔任英格蘭隊助理教練。",
-        "巴里曾在接替加里·奧尼爾的候選名單上，加里·奧尼爾在波特曼路工作了六個月後於週日被解僱。",
+        "巴里曾在接替加里·奧尼爾的候選名單上，加里·奧尼爾在波特曼路工作六個月後於週日被解僱。",
         "40 歲的巴里將繼續留在英格蘭隊，並於 2024 年 10 月與托馬斯·圖切爾一起離開英格蘭隊。",
         "前狼隊和諾定鹹森林主教練維托·佩雷拉以及去年9月離開華倫西亞的前西布羅姆維奇主教練卡洛斯·科貝蘭也在葉士域治的候選名單中。",
         "一線隊教練 Sone Aluko 將負責 12 月 26 日葉士域治主場對陣賓福特的比賽，技術人員包括 Stuart Lewis、Rene Gilmartin 和 James Brayne。"
@@ -3554,7 +3554,7 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "「四年的高潮與低潮」—理查利森以 1000 萬英鎊的價格離開熱刺",
+      "title": "「四年的起起落落」—理查利森以 1000 萬英鎊的價格離開熱刺",
       "summary": "巴西前鋒理查利森將於 1 月 1 日加盟熱刺的特拉布宗，這筆交易價值高達 1000 萬英鎊。",
       "highlights": [
         "「我永遠不會忘記那些比賽之夜，以及在畢爾巴鄂的冠軍頭銜，這在這麼久之後給我帶來了一些快樂，」他補充道。",
