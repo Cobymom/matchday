@@ -478,21 +478,36 @@ def fetch_hkjc_odds():
         "variables": {"fbOddsTypes": ["HAD", "HDC", "HIL", "CHL"]},
         "query": query,
     }
-    headers = {
-        "Content-Type": "application/json",
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
-        "Origin": "https://bet.hkjc.com",
-        "Referer": "https://bet.hkjc.com/",
-    }
-    try:
-        resp = requests.post(url, json=payload, headers=headers, timeout=15)
-        resp.raise_for_status()
-        matches = (resp.json().get("data") or {}).get("matches") or []
-        print(f"[OK] 成功連接馬會！抓到 {len(matches)} 場開盤賽事")
-        return matches
-    except Exception as e:
-        print(f"[WARN] 馬會介面暫未能連接（可能受雲端 IP 限制）: {e}")
-        return []
+    headers_list = [
+        {
+            "Content-Type": "application/json",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+            "Origin": "https://bet.hkjc.com",
+            "Referer": "https://bet.hkjc.com/",
+            "Accept": "application/json, text/plain, */*",
+        },
+        {
+            "Content-Type": "application/json",
+            "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15",
+            "Origin": "https://bet.hkjc.com",
+            "Referer": "https://bet.hkjc.com/ch/football/home",
+        },
+    ]
+    for idx, headers in enumerate(headers_list, 1):
+        try:
+            resp = requests.post(url, json=payload, headers=headers, timeout=15)
+            resp.raise_for_status()
+            body = resp.json()
+            if body.get("errors"):
+                print(f"[WARN] 馬會 GraphQL 第 {idx} 次回傳 errors: {str(body['errors'])[:180]}")
+                continue
+            matches = (body.get("data") or {}).get("matches") or []
+            if matches:
+                print(f"[OK] 成功連接馬會！抓到 {len(matches)} 場開盤賽事")
+                return matches
+        except Exception as e:
+            print(f"[WARN] 馬會介面第 {idx} 次嘗試失敗（可能受雲端 IP 限制）: {e}")
+    return []
 
 
 def norm_name(s):
