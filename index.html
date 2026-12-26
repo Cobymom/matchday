@@ -3371,7 +3371,7 @@
 
       document.getElementById('liveMatchChips').innerHTML = LIVE_MATCHES.map(m => `
         <button class="chip pressable-sm ${m.id === lm.id ? 'active' : ''}" onclick="selectLiveMatch('${m.id}')">
-          ${m.home} ${m.homeScore}-${m.awayScore} ${m.away} (${m.isFinished ? '完場' : m.minute + "'"})
+          ${m.home} ${m.homeScore}-${m.awayScore} ${m.away} (${m.isFinished ? '完場' : (m.isHalftime ? 'HT 中場' : String(m.minute).replace(/'+/g, "'"))})
         </button>
       `).join('');
 
@@ -3383,8 +3383,8 @@
           <div class="score-team">${lm.home}</div>
           <div>
             <div class="score-num">${lm.homeScore} - ${lm.awayScore}</div>
-            <div class="live-min-pill" style="${lm.isFinished ? 'background:var(--steel); color:var(--ink);' : ''}">
-              ${lm.isFinished ? 'FT 已完場' : `● ${lm.minute}' 進行中`}
+            <div class="live-min-pill" style="${lm.isFinished ? 'background:var(--steel); color:var(--ink);' : (lm.isHalftime ? 'background:var(--yellow); color:var(--ink);' : '')}">
+              ${lm.isFinished ? 'FT 已完場' : (lm.isHalftime ? 'HT 中場休息' : `● ${String(lm.minute).replace(/'+/g, "'")} 進行中`)}
             </div>
           </div>
           <div class="score-team">${lm.away}</div>
@@ -3501,12 +3501,27 @@
         renderMatches();
         renderNewsTab();
         if (AppState.activeTab === 'live') renderLiveTab();
-        if (AppState.activeTab === 'calc') renderCalcTab();
-        if (!silent) showToast(`已同步最新真實數據（${data.updatedAt || '剛剛'}）`);
+        if (!silent) showToast('已同步最新賽事數據！');
       } catch (e) {
-        console.warn('syncFromJsonUrl failed:', e);
-        if (!silent) showToast('讀取 data.json 失敗');
+        if (!silent) showToast('讀取 data.json 失敗，保留目前顯示');
       }
+    }
+
+    const _liveTransCache = {};
+    async function translateLiveEventToZh(txt) {
+      if (!txt || /^[\u4e00-\u9fff0-9\s\-\.\:\[\]'"+]+$/.test(txt)) return txt;
+      if (_liveTransCache[txt]) return _liveTransCache[txt];
+      try {
+        const r = await fetch(`https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=zh-TW&dt=t&q=${encodeURIComponent(txt)}`);
+        if (!r.ok) return txt;
+        const d = await r.json();
+        const zh = (d[0] || []).map(seg => seg && seg[0] ? seg[0] : '').join('').trim();
+        if (zh) {
+          _liveTransCache[txt] = zh;
+          return zh;
+        }
+      } catch (_) {}
+      return txt;
     }
 
     async function syncLiveFromEspnDirect(silent = true) {
@@ -3538,7 +3553,10 @@
               const eid = String(ev.id || '');
               const hScore = parseInt(hC.score || '0', 10) || 0;
               const aScore = parseInt(aC.score || '0', 10) || 0;
-              const clock = ((comp.status || {}).displayClock) || (state === 'post' ? 'FT' : "0'");
+              const stName = String(stObj.name || '').toUpperCase();
+              const shortDetail = String(stObj.shortDetail || stObj.detail || '').toUpperCase();
+              const isHalftime = stName.includes('HALFTIME') || shortDetail === 'HT' || shortDetail.includes('HALF');
+              const clock = isHalftime ? 'HT' : (((comp.status || {}).displayClock) || (state === 'post' ? 'FT' : "0'"));
               const isFt = state === 'post';
 
               const existing = LIVE_MATCHES.find(x => x.id === `espn_live_${eid}`);
@@ -3554,19 +3572,20 @@
                 away: awayName,
                 homeScore: hScore,
                 awayScore: aScore,
-                minute: isFt ? 90 : clock,
+                minute: isFt ? 90 : (isHalftime ? 'HT' : clock),
                 isReal: true,
                 isFinished: isFt,
+                isHalftime: isHalftime,
                 ballX: 50,
                 ballY: 50,
                 side: 'home',
                 phase: 'attack',
-                actionText: `真實${isFt ? '完場' : '直播'}比數：${homeName} ${hScore} - ${aScore} ${awayName} (${clock})`,
+                actionText: `真實${isFt ? '完場' : (isHalftime ? '中場休息' : '直播')}比數：${homeName} ${hScore} - ${aScore} ${awayName} (${clock})`,
                 stats: (existing && existing.stats) || { possH: 50, shotsH: 0, shotsA: 0, onTargetH: 0, onTargetA: 0, dangerH: 0, dangerA: 0, cornersH: 0, cornersA: 0 },
                 events: (existing && existing.events && existing.events.length > 0) ? existing.events : [{
-                  min: isFt ? 'FT' : String(clock),
-                  tag: isFt ? '完場' : '直播',
-                  tagClass: isFt ? 'tag-steel' : 'tag-green',
+                  min: isFt ? 'FT' : (isHalftime ? 'HT' : String(clock)),
+                  tag: isFt ? '完場' : (isHalftime ? '中場' : '直播'),
+                  tagClass: isFt ? 'tag-steel' : (isHalftime ? 'tag-yellow' : 'tag-green'),
                   text: `目前真實比數：${homeName} ${hScore} - ${aScore} ${awayName}`
                 }]
               };
@@ -3626,8 +3645,8 @@
                 }
                 const keyEvents = sd.keyEvents || [];
                 if (keyEvents.length > 0) {
-                  cur.events = keyEvents.slice(-12).reverse().map(ev => {
-                    const txt = String(ev.text || ev.shortText || '').trim();
+                  cur.events = await Promise.all(keyEvents.slice(-12).reverse().map(async ev => {
+                    const rawTxt = String(ev.text || ev.shortText || '').trim();
                     const typeTxt = String(((ev.type || {}).text) || '').toLowerCase();
                     const minTxt = ((ev.clock || {}).displayValue) || String(cur.minute);
                     let tag = '戰況', tagClass = 'tag-green';
@@ -3635,8 +3654,9 @@
                     else if (typeTxt.includes('red')) { tag = '紅牌'; tagClass = 'tag-tomato'; }
                     else if (typeTxt.includes('yellow') || typeTxt.includes('card')) { tag = '黃牌'; tagClass = 'tag-yellow'; }
                     else if (typeTxt.includes('sub')) { tag = '換人'; tagClass = 'tag-steel'; }
-                    return { min: minTxt, tag, tagClass, text: txt || `目前比數 ${cur.homeScore}-${cur.awayScore}` };
-                  });
+                    const zhTxt = rawTxt ? await translateLiveEventToZh(rawTxt) : `目前比數 ${cur.homeScore}-${cur.awayScore}`;
+                    return { min: minTxt, tag, tagClass, text: zhTxt };
+                  }));
                   cur.actionText = `[${cur.events[0].min}] ${cur.events[0].text}`;
                 }
               }
