@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26 13:28 HKT",
+  "updatedAt": "2026-12-26 14:05 HKT",
   "liveIsReal": true,
   "matches": [],
   "ftResults": {},
@@ -43,7 +43,7 @@
       "highlights": [
         "每個人都喜歡預測，不是嗎？",
         "英超聯賽冠軍",
-        "阿森納 - 將作為英超聯賽中最好、最穩定的球隊保住冠軍頭銜。考慮到那些希望追趕他們的人的缺點，他們甚至可能不必處於最佳狀態。",
+        "阿森納 - 作為英超聯賽中最好、最穩定的球隊，他們將保住冠軍頭銜。考慮到那些希望追趕他們的人的缺點，他們甚至可能不必處於最佳狀態。",
         "阿森納 - 槍手本賽季的表現可能不那麼出色，但已經達到了發展的最佳狀態，而他們的主要競爭對手要么正在重建，要么正在崩潰，要么正在等待可能導致他們降級的製裁。",
         "阿森納 - 由於沒有真正的冠軍挑戰者，英超冠軍的命運即使在早期階段也已顯得流於形式。"
       ],
@@ -113,7 +113,7 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "「四年的高潮與低潮」—理查利森以 1000 萬英鎊的價格離開熱刺",
+      "title": "「四年的起起落落」—理查利森以 1000 萬英鎊的價格離開熱刺",
       "summary": "巴西前鋒理查利森將於 1 月 1 日加盟熱刺的特拉布宗，這筆交易價值高達 1000 萬英鎊。",
       "highlights": [
         "「我永遠不會忘記那些比賽之夜，以及在畢爾巴鄂的冠軍頭銜，這在這麼久之後給我帶來了一些快樂，」他補充道。",
@@ -129,121 +129,6 @@
         }
       ],
       "verifyQuery": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal"
-    },
-    {
-      "id": "rss_6",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "由於這三個原因，聘請馬丁內斯擔任美國國家隊教練是一個很大的風險",
-      "summary": "如果馬丁內斯想要成為一名成功的美國國家隊教練，他需要做三件我們從未見過他做過的事情。",
-      "highlights": [
-        "頭條重點：由於這三個原因，聘請馬丁內斯擔任美國國家隊教練是一個很大的風險",
-        "摘要解讀：如果馬丁內斯想要成為一名成功的美國國家隊教練，他需要做三件我們從未見過他做過的事情。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50869812/usmnt-coach-roberto-martnez-risky-analysis-portugal"
-        }
-      ],
-      "verifyQuery": "Hiring Martínez as USMNT coach is a big risk for these three reasons"
-    },
-    {
-      "id": "rss_7",
-      "cat": "傷停速報",
-      "impact": "高影響",
-      "impactClass": "tag-tomato",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "USWNT 球星威爾遜七年後離開波特蘭：是時候說再見了",
-      "summary": "波特蘭荊棘隊前鋒索菲亞威爾森 (Sophia Wilson) 週三宣布，她將不會在 2027 賽季重返俱樂部。",
-      "highlights": [
-        "頭條重點：USWNT 球星威爾遜七年後離開波特蘭：是時候說再見了",
-        "摘要解讀：波特蘭荊棘隊前鋒索菲亞威爾森 (Sophia Wilson) 週三宣布，她將不會在 2027 賽季重返俱樂部。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50869878/sophia-wilson-leaving-portland-thorns"
-        }
-      ],
-      "verifyQuery": "USWNT star Wilson leaving Portland after 7 years: Time to say goodbye"
-    },
-    {
-      "id": "rss_8",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "波切蒂諾要求曼聯一月轉會推動中“勇士”",
-      "summary": "毛里西奧·波切蒂諾只想簽下“勇士”，因為墊底的曼聯希望在一月份的轉會窗口上幫助扭轉他們的賽季。",
-      "highlights": [
-        "頭條重點：波切蒂諾要求曼聯一月轉會推動中“勇士”",
-        "摘要解讀：毛里西奧·波切蒂諾只想簽下“勇士”，因為墊底的曼聯希望在一月份的轉會窗口上幫助扭轉他們的賽季。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers"
-        }
-      ],
-      "verifyQuery": "Pochettino demands 'warriors' in Man United January transfer push"
-    },
-    {
-      "id": "rss_9",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "熱刺球員德澤爾比談苦苦掙扎的索蘭克：“我擁抱了他很多次”",
-      "summary": "Roberto De Zerbi has acknowledged Tottenham forward Dominic Solanke is struggling for confidence after a run of one goal in nine matches.",
-      "highlights": [
-        "頭條重點：熱刺球員德澤爾比談苦苦掙扎的索蘭克：“我擁抱了他很多次”",
-        "摘要解讀：Roberto De Zerbi has acknowledged Tottenham forward Dominic Solanke is struggling for confidence after a run of one goal in nine matches.",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50880233/tottenham-roberto-de-zerbi-dominic-solanke"
-        }
-      ],
-      "verifyQuery": "Spurs' De Zerbi on struggling Solanke: 'I hugged him many times'"
-    },
-    {
-      "id": "rss_10",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "拉門斯堅稱曼聯對陣森林隊的比賽是“我們生命中最重要的比賽”",
-      "summary": "塞內·拉門斯表示，排名墊底的曼聯必須將諾定鹹森林的比賽視為「我們一生中最重要的比賽」。",
-      "highlights": [
-        "頭條重點：拉門斯堅稱曼聯對陣森林隊的比賽是“我們生命中最重要的比賽”",
-        "摘要解讀：塞內·拉門斯表示，排名墊底的曼聯必須將諾定鹹森林的比賽視為「我們一生中最重要的比賽」。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50866379/senne-lammens-manchester-united-nottingham-forest-premier-league"
-        }
-      ],
-      "verifyQuery": "Lammens insists Man United vs. Forest is 'most important of our lives'"
     }
   ]
 }
