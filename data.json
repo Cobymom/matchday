@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27 06:19 HKT",
+  "updatedAt": "2026-12-27 06:54 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -712,28 +712,27 @@
   "news": [
     {
       "id": "rss_1",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
+      "cat": "傷停速報",
+      "impact": "高影響",
+      "impactClass": "tag-tomato",
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "裁判「連續犯了很多錯誤」 - 利物浦對赫爾城的進球感到憤怒",
-      "summary": "安多尼·伊勞拉表示，裁判達倫·英格蘭“連續犯了很多錯誤”，導致赫爾城對陣利物浦的比賽扳平比分。",
+      "title": "曼城擊敗紐卡素，多庫讓多納魯馬臉紅",
+      "summary": "傑里米·多庫（Jeremy Doku）出色的冰壺射門抵消了吉安路易吉·多納魯馬（Gianluigi Donnarumma）的另一場咆哮，曼城以 2-1 擊敗紐卡素聯隊，自 10 月以來首次在英超聯賽中取得背靠背勝利。",
       "highlights": [
-        "約翰·伊根在1-1戰平的比賽中扳平比分，當時喬·戈麥斯不在場，紅軍隊長在馬特·克魯克斯的挑戰下倒地後被指示離開球場。",
-        "「如果我們必須審視自己，在那一刻之前我們應該已經以2-0或3-0獲勝了。我們有明顯的機會。我認為在那一刻之前我們打得真的很好，」伊勞拉說。",
-        "恩古莫哈表現出色，但伊薩克表現不佳——赫爾 v 利物浦的球員評分",
-        "衝突發生後，戈麥斯在球場上待了五秒鐘，當時赫爾城的傳中被送入禁區，隨後裁判選擇停止比賽。",
-        "裁判吹哨後不久，戈麥斯站了起來，當他被告知必須離開球場一分鐘時，他顯得很困惑。"
+        "傑里米·多庫（Jeremy Doku）出色的冰壺射門抵消了吉安路易吉·多納魯馬（Gianluigi Donnarumma）的另一場咆哮，曼城以 2-1 擊敗紐卡素聯隊，自 10 月以來首次在英超聯賽中取得背靠背勝利。",
+        "比賽報告：英超 - 紐卡素聯 1-2 曼城",
+        "出現錯誤",
+        "僅適用於英國用戶。"
       ],
       "sources": [
         {
           "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss"
         }
       ],
-      "verifyQuery": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal"
+      "verifyQuery": "Doku spares Donnarumma's blushes as Man City beat Newcastle"
     },
     {
       "id": "rss_2",
@@ -743,22 +742,21 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
-      "summary": "紐卡素和曼城球員在英超比賽後的評價。",
+      "title": "有爭議的赫爾城扳平比分，與利物浦戰平",
+      "summary": "赫爾城隊後來居上，1-1戰平利物浦，扳平比分，但由於喬·戈麥斯犯規，客隊暫時被迫以十人防守。",
       "highlights": [
-        "這是我對球員的評價以及你對球員的評價。",
-        "路易斯·麥利（Lewis Miley）：在右後衛位置上，他比阿米爾·德迪奇更受青睞，而且表現不錯。下半場送出一個漂亮的傳中，但沒有紐卡素球員能夠傳中。 6",
-        "馬利克·蒂奧（Malick Thiaw）：在國際米蘭做出了至關重要的傳球，阻止替補出場的尼科·奧萊利（Nico O’Reilly）進球。 6",
-        "丹·伯恩：隊長在曼城的第一個進球中措手不及，並被埃爾林·哈蘭德給了一場艱難的比賽。 6",
-        "霍爾（Lewis Hall）：糟糕的手感導致他的球隊在首場比賽中失利，並且經常與安托萬·塞梅尼奧（Antoine Semenyo）的步伐相抗衡。 5"
+        "赫爾城隊後來居上，1-1戰平利物浦，扳平比分，但由於喬·戈麥斯犯規，客隊暫時被迫以十人防守。",
+        "比賽報告：英超 - 赫爾城 1-1 利物浦",
+        "出現錯誤",
+        "僅適用於英國用戶。"
       ],
       "sources": [
         {
           "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo?at_medium=RSS&at_campaign=rss"
         }
       ],
-      "verifyQuery": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings"
+      "verifyQuery": "Contentious Hull equaliser earns draw with Liverpool"
     },
     {
       "id": "rss_3",
@@ -768,22 +766,21 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "魯尼表示莫耶斯的批評不公平，但他能挺過最近的低迷嗎？",
-      "summary": "布斯在愛華頓迎來終場哨聲，球隊輸給了新特蘭，連續七場不勝，但大衛莫耶斯能否扭轉局面呢？",
+      "title": "Hinshelwood stars as Brighton dominate struggling Fulham",
+      "summary": "Jack Hinshelwood scores twice as Brighton dispatch Fulham 4-0 at Craven Cottage to move up to second in the Premier League.",
       "highlights": [
-        "他的球隊狀態低迷，過去七場英超比賽沒有贏過任何一場，週六主場0-2輸給新特蘭讓他們離降級區越來越近。",
-        "“我確實認為他們會沒事的，但如果他們不改善球隊的話，他們將陷入保級之戰。這將是一個重要的一月。”",
-        "當他回歸時，俱樂部僅比降級區高出一分。他們最終領先倒數三名 23 分。",
-        "上賽季，愛華頓在還剩七場比賽的情況下僅比歐冠席位落後三分，但太妃糖隨後崩潰，未能贏得任何剩餘比賽，最終降級。",
-        "圖說明，莫耶斯賽後國際米蘭視圖 - 愛華頓 0-2 新特蘭"
+        "傑克·欣謝爾伍德 (Jack Hinshelwood) 梅開二度，白禮頓在克雷文小屋 (Craven Cottage) 4-0 擊敗富鹹。",
+        "比賽報告：英超 - 富鹹 0-4 白禮頓 & 霍夫阿爾比恩",
+        "出現錯誤",
+        "僅適用於英國用戶。"
       ],
       "sources": [
         {
           "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo?at_medium=RSS&at_campaign=rss"
         }
       ],
-      "verifyQuery": "Rooney says Moyes criticism is unfair, but can he survive latest slump?"
+      "verifyQuery": "Hinshelwood stars as Brighton dominate struggling Fulham"
     },
     {
       "id": "rss_4",
@@ -793,22 +790,21 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "羅瑟勒姆因粉絲對待音樂而道歉",
-      "summary": "在節禮日輸給羅奇代爾的比賽中，在醫療緊急情況下，羅瑟勒姆在單音琴上播放了聖誕節音樂，羅瑟勒姆對此表示歉意。",
+      "title": "格魯耶夫怒吼譴責列斯聯輸給維拉",
+      "summary": "伊利亞·格魯耶夫災難性的烏龍球幫助阿士東維拉在維拉公園以2-0擊敗列斯聯聯，烏奈·埃梅里的球隊超越對手躍居英超積分榜第五位。",
       "highlights": [
-        "羅瑟勒姆聯 2-3 羅奇代爾",
-        "羅瑟勒姆聯隊在節禮日輸給羅奇代爾隊期間，在看台上播放了聖誕節音樂，而一名球迷在看台上受到了款待，羅瑟勒姆聯隊對此表示歉意。",
-        "在紐約體育場舉行的乙級聯賽比賽在第 6 分鐘因醫療緊急情況暫停，比賽推遲了 38 分鐘。",
-        "事件發生時，體育場內暫時播放聖誕音樂。",
-        "羅瑟勒姆在一份俱樂部聲明中表示：“俱樂部誠摯地為在那段時間內通過天鼓播放的音樂表示歉意。” ， 外部的"
+        "伊利亞·格魯耶夫災難性的烏龍球幫助阿士東維拉在維拉公園以2-0擊敗列斯聯聯，烏奈·埃梅里的球隊超越對手躍居英超積分榜第五位。",
+        "比賽報告：英超 - 阿士東維拉 2-0 列斯聯聯",
+        "出現錯誤",
+        "僅適用於英國用戶。"
       ],
       "sources": [
         {
           "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c6vgg70ejvjlo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno?at_medium=RSS&at_campaign=rss"
         }
       ],
-      "verifyQuery": "Rotherham apologise after music played as fan treated"
+      "verifyQuery": "Gruev howler condemns Leeds to defeat at Villa"
     },
     {
       "id": "rss_5",
@@ -818,22 +814,21 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "恩古莫哈表現出色，但伊薩克表現不佳——赫爾 v 利物浦的球員評分",
-      "summary": "赫爾城和利物浦在英超聯賽1-1平手後球員的評價。",
+      "title": "麥迪遜早期進球讓熱刺險勝般尼茅夫",
+      "summary": "詹姆斯麥迪森在連續兩場比賽中進球，熱刺將般尼茅夫躍升至英超第 11 位，而馬可羅斯的球隊將所有比賽的不勝紀錄擴大到七場。",
       "highlights": [
-        "維爾茨（71歲，Frimpong）：因病坐在替補席上，並在利物浦尋找勝利者時被派上場，但德國人未能改變局面。 6",
-        "這是我對球員的評價，你可以在下面留下你自己的評價。",
-        "布魯克諾頓卡菲：右路防守出色，但因拉扯維克多穆尼奧斯的球衣而吃到黃牌，並將缺席週二赫爾城對陣列斯聯的比賽。 6",
-        "Semi Ajayi：四後衛的一部分，上半場表現下降太多，但中場休息後好多了。 5",
-        "約翰伊根：出色的跑動和射門為赫爾城扳平比分，但不久之後就錯失了一個絕佳的機會。 7"
+        "比賽報告：英超 - 熱刺 1-0 般尼茅夫",
+        "出現錯誤",
+        "詹姆斯麥迪森在連續兩場比賽中進球，熱刺將般尼茅夫躍升至英超第 11 位，而馬可羅斯的球隊將所有比賽的不勝紀錄擴大到七場。",
+        "僅適用於英國用戶。"
       ],
       "sources": [
         {
           "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/sport/football/videos/c8p3vlllnx72o?at_medium=RSS&at_campaign=rss"
         }
       ],
-      "verifyQuery": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool"
+      "verifyQuery": "Early Maddison strike gives Spurs narrow win over Bournemouth"
     }
   ]
 }
