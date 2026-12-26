@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27 03:55 HKT",
+  "updatedAt": "2026-12-27 04:17 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -712,38 +712,13 @@
   "news": [
     {
       "id": "rss_1",
-      "cat": "傷停速報",
-      "impact": "高影響",
-      "impactClass": "tag-tomato",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "BBC SPORT · REAL RSS",
-      "title": "恩古莫哈表現出色，但伊薩克表現不佳——赫爾 v 利物浦的球員評分",
-      "summary": "赫爾城和利物浦在英超聯賽1-1平手後球員的評價。",
-      "highlights": [
-        "維爾茨（71歲，Frimpong）：因病坐在替補席上，並在利物浦尋找勝利者時被派上場，但德國人未能改變局面。 6",
-        "這是我對球員的評價，你可以在下面留下你自己的評價。",
-        "布魯克諾頓卡菲：右路防守出色，但因拉扯維克多穆尼奧斯的球衣而吃到黃牌，並將缺席週二赫爾城對陣列斯聯的比賽。 6",
-        "Semi Ajayi：四後衛的一部分，上半場表現下降太多，但中場休息後好多了。 5",
-        "約翰·伊根：出色的跑動和射門為赫爾城扳平比分，但不久之後就錯過了一個絕佳的機會。 7"
-      ],
-      "sources": [
-        {
-          "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "verifyQuery": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool"
-    },
-    {
-      "id": "rss_2",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "Rooney says Moyes criticism is unfair, but can he survive latest slump?",
+      "title": "魯尼表示莫耶斯的批評不公平，但他能挺過最近的低迷嗎？",
       "summary": "布斯在愛華頓迎來終場哨聲，球隊輸給了新特蘭，連續七場不勝，但大衛莫耶斯能否扭轉局面呢？",
       "highlights": [
         "他的球隊狀態低迷，過去七場英超比賽沒有贏過任何一場，週六主場0-2輸給新特蘭讓他們離降級區越來越近。",
@@ -761,7 +736,7 @@
       "verifyQuery": "Rooney says Moyes criticism is unfair, but can he survive latest slump?"
     },
     {
-      "id": "rss_3",
+      "id": "rss_2",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -769,7 +744,7 @@
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
       "title": "羅瑟勒姆因粉絲對待音樂而道歉",
-      "summary": "Rotherham apologise after Christmas music is played over the tannoy during a medical emergency in Boxing Day's defeat by Rochdale.",
+      "summary": "在節禮日輸給羅奇代爾的比賽中，在醫療緊急情況下，羅瑟勒姆在單音琴上播放了聖誕節音樂，羅瑟勒姆對此表示歉意。",
       "highlights": [
         "羅瑟勒姆聯 2-3 羅奇代爾",
         "羅瑟勒姆聯隊在節禮日輸給羅奇代爾隊期間，在看台上播放了聖誕節音樂，而一名球迷在看台上受到了款待，羅瑟勒姆聯隊對此表示歉意。",
@@ -784,6 +759,31 @@
         }
       ],
       "verifyQuery": "Rotherham apologise after music played as fan treated"
+    },
+    {
+      "id": "rss_3",
+      "cat": "傷停速報",
+      "impact": "高影響",
+      "impactClass": "tag-tomato",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "BBC SPORT · REAL RSS",
+      "title": "恩古莫哈表現出色，但伊薩克表現不佳——赫爾 v 利物浦的球員評分",
+      "summary": "赫爾城和利物浦在英超聯賽1-1平手後球員的評價。",
+      "highlights": [
+        "維爾茨（71歲，Frimpong）：因病坐在替補席上，並在利物浦尋找勝利者時被派上場，但德國人未能改變局面。 6",
+        "這是我對球員的評價，你可以在下面留下你自己的評價。",
+        "布魯克諾頓卡菲：右路防守出色，但因拉扯維克多穆尼奧斯的球衣而吃到黃牌，並將缺席週二赫爾城對陣列斯聯的比賽。 6",
+        "Semi Ajayi：四後衛的一部分，上半場表現下降太多，但中場休息後好多了。 5",
+        "約翰伊根：出色的跑動和射門為赫爾城扳平比分，但不久之後就錯失了一個絕佳的機會。 7"
+      ],
+      "sources": [
+        {
+          "name": "BBC SPORT 英文原文 ↗",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "verifyQuery": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool"
     },
     {
       "id": "rss_4",
