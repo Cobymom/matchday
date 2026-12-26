@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26 16:29 HKT",
+  "updatedAt": "2026-12-26 17:04 HKT",
   "liveIsReal": true,
   "matches": [],
   "ftResults": {},
@@ -13,12 +13,37 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "The reasons behind Liverpool's curious running stats",
-      "summary": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?",
+      "title": "多納魯馬為何陷入困境——曼城該做什麼",
+      "summary": "Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season.",
+      "highlights": [
+        "例如，1995-96 年，當我在吉林漢姆首次晉升為主教練時，當時的球隊是現在的第二聯賽，吉姆·斯坦納德是我的守門員。我們在 46 場比賽的賽季中只丟了 20 球，創造了足球聯盟的記錄。",
+        "在斯托克城的日子裡，我決定在2010-11賽季阿斯米爾將成為我的首選英超門將，但托馬斯將參加所有杯賽，並告訴他們將會發生什麼。",
+        "我的秘訣始終是在球場中央保持強大的脊柱，並在邊路放出步伐，然後將盡可能多的具有獲勝心態的球員加入我的球隊，並在防守和進攻之間取得適當的平衡。",
+        "然而，即使我實現了上述所有目標，在球場兩端都有兩名能夠以不同方式贏得比賽的球員總是有助於找到獲勝公式。",
+        "無論你處於哪個級別，如果你有一個能夠射門的射手"
+      ],
+      "sources": [
+        {
+          "name": "BBC SPORT 英文原文 ↗",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "verifyQuery": "Why Donnarumma is struggling - and what Man City should do"
+    },
+    {
+      "id": "rss_2",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "BBC SPORT · REAL RSS",
+      "title": "利物浦令人好奇的跑步數據背後的原因",
+      "summary": "利物浦的跑步次數比英超對手少，但衝刺次數更多——他們是工作得更聰明還是安多尼·伊拉奧拉必須妥協？",
       "highlights": [
         "維爾茨的自由為球隊提供了各種不可預測的解決方案，儘管只需要一名球員離開球隊的常規結構。",
         "薩頓的預測 v Everything Everything 鼓手邁克爾·斯皮爾曼",
-        "当安多尼·伊劳拉 (Andoni Iraola) 接任利物浦主帅时，他的声誉与尤尔根·克洛普 (Jurgen Klopp) 所喜爱的安菲尔德球迷的声誉相似：强度、跑动和高强度足球。",
+        "當安多尼·伊勞拉 (Andoni Iraola) 接任利物浦主帥時，他的聲譽與尤爾根·克洛普 (Jurgen Klopp) 所喜愛的安菲爾德球迷的聲譽相似：強度、跑動和高強度足球。",
         "英超賽季已打了十六場比賽，利物浦隊在總跑動距離上排名墊底，但在衝刺次數上卻高居聯盟榜首。",
         "那麼這些數字背後的原因是什麼呢？利物浦為什麼要採取這種方法？"
       ],
@@ -31,7 +56,7 @@
       "verifyQuery": "The reasons behind Liverpool's curious running stats"
     },
     {
-      "id": "rss_2",
+      "id": "rss_3",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -56,7 +81,7 @@
       "verifyQuery": "66 goals in 10 games - the most remarkable day in English football history?"
     },
     {
-      "id": "rss_3",
+      "id": "rss_4",
       "cat": "傷停速報",
       "impact": "高影響",
       "impactClass": "tag-tomato",
@@ -64,13 +89,13 @@
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
       "title": "無牌投注贊助商將被禁止參加英超聯賽",
-      "summary": "Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.",
+      "summary": "作為政府打擊行動的一部分，未在英國獲得許可的賭博公司將被禁止贊助包括英超俱樂部在內的運動隊伍。",
       "highlights": [
         "這項針對所有行業的禁令將於 2027 年 8 月（2027-28 賽季開始前）生效，現有合約也不例外。",
         "上賽季有11傢俱樂部獲得了此類贊助，其中3傢俱樂部降級至英冠，因此本賽季有8傢俱樂部不得不尋找新的贊助商。",
         "作為政府打擊行動的一部分，未在英國獲得許可的賭博公司將被禁止贊助包括英超俱樂部在內的運動隊伍。",
         "今年二月，部長們制定了堵塞漏洞的計劃，該漏洞目前允許沒有賭博委員會頒發的英國許可證的公司利用運動隊和運動員來宣傳其網站。",
-        "政府表示，諮詢結果顯示該提案獲得壓倒性支持後，禁令得以推進。"
+        "政府表示，磋商結果顯示該提案獲得壓倒性支持後，禁令得以推進。"
       ],
       "sources": [
         {
@@ -81,7 +106,7 @@
       "verifyQuery": "Unlicensed betting sponsors to be banned from Premier League"
     },
     {
-      "id": "rss_4",
+      "id": "rss_5",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -94,7 +119,7 @@
         "不要错过每日比赛预测截止日期",
         "每次猜錯後，您都會解鎖一條新線索。獲得正確答案所需的線索越少，分數就越高。",
         "我們從這個測驗中收集什麼資訊？喜歡那個測驗嗎？接受五分之五 在五分鐘內給我們五個正確答案。",
-        "我們從這個測驗中收集什麼資訊？你能打败我们的脑筋急转弯吗？猜猜这个极其困难的问题。在答案揭晓之前，你有五次生命。",
+        "我們從這個測驗中收集什麼資訊？你能打败我们的脑筋急转弯吗？猜猜這個極度困難的問題。在答案揭晓之前，你有五次生命。",
         "聯絡我們 將您的測驗想法發送給我們"
       ],
       "sources": [
@@ -104,31 +129,6 @@
         }
       ],
       "verifyQuery": "Who am I? Plus today's other quizzes"
-    },
-    {
-      "id": "rss_5",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "BBC SPORT · REAL RSS",
-      "title": "誰將成為 2027 年足球界的贏家和輸家？ BBC體育預測",
-      "summary": "BBC體育預測誰將成為本賽季英超、WSL、歐洲和女子世界盃的大贏家和大輸家。",
-      "highlights": [
-        "每個人都喜歡預測，不是嗎？",
-        "英超聯賽冠軍",
-        "阿森納 - 將作為英超聯賽中最好、最穩定的球隊保住冠軍頭銜。考慮到那些希望追趕他們的人的缺點，他們甚至可能不必處於最佳狀態。",
-        "阿森納 - 槍手本賽季的表現可能不那麼出色，但已經達到了發展的最佳狀態，而他們的主要競爭對手要么正在重建，要么正在崩潰，要么正在等待可能導致他們降級的製裁。",
-        "阿森納 - 由於沒有真正的冠軍挑戰者，英超冠軍的命運即使在早期階段也已顯得流於形式。"
-      ],
-      "sources": [
-        {
-          "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "verifyQuery": "Who will be football's winners and losers in 2027? BBC Sport predictions"
     }
   ]
 }
