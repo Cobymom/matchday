@@ -723,9 +723,9 @@ def main():
     ft_results = {}
     live_out = []
     recent_ft_candidates = []
-    pred_quota = 10  # 每次為頭 10 場未開波抓詳細數據預測（勝率＋建議＋攻防對比）
-    odds_quota = 12  # 備援模式時，最多為 12 場未開波抓真實大莊賠率（慳 API 額度）
-    live_detail_quota = 3  # 每次最多為 3 場直播／剛完場賽事抓詳細真實統計與事件
+    pred_quota = 4  # 調低至 4 場，慳住 API-Football 免費每日 100 次額度
+    odds_quota = 6  # 備援模式時，最多為 6 場未開波抓真實大莊賠率
+    live_detail_quota = 2  # 每次最多為 2 場直播／剛完場賽事抓詳細真實統計與事件
 
     # 優先模式：若成功連接馬會，直接以馬會官方開盤清單為主（100% 馬會中文隊名 + 真實馬會賠率）
     if hkjc_list:
@@ -917,10 +917,23 @@ def main():
         "liveMatches": live_out,
         "news": news_out,
     }
+    # 保護機制：若今次抓到 0 場賽事（例如爆咗 API 額度），自動保留舊 data.json 賽事唔好洗走
+    if not matches_out and os.path.exists("data.json"):
+        try:
+            with open("data.json", "r", encoding="utf-8") as old_f:
+                old_data = json.load(old_f)
+            if old_data.get("matches"):
+                out["matches"] = old_data["matches"]
+                out["ftResults"] = old_data.get("ftResults", {})
+                out["liveMatches"] = old_data.get("liveMatches", [])
+                print(f"[KEEP] 今次抓到 0 場（可能爆額），已自動保留舊 data.json 的 {len(out['matches'])} 場賽事")
+        except Exception as e:
+            print(f"[WARN] 讀取舊 data.json 失敗: {e}")
+
     try:
         with open("data.json", "w", encoding="utf-8") as f:
             json.dump(out, f, ensure_ascii=False, indent=2)
-        print(f"[DONE] 已寫入 data.json（{len(matches_out)} 場賽事，{len(live_out)} 場真實戰況，{len(news_out)} 則真實新聞）")
+        print(f"[DONE] 已寫入 data.json（{len(out['matches'])} 場賽事，{len(out['liveMatches'])} 場真實戰況，{len(news_out)} 則真實新聞）")
     except Exception as e:
         print(f"[ERR] 寫入 data.json 失敗: {e}")
         raise
