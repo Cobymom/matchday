@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27 00:10 HKT",
+  "updatedAt": "2026-12-27 00:41 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -281,7 +281,7 @@
       ],
       "consensus": "聖克拉拉 主場略佔上風，建議留意半場走勢與入球大細",
       "injuryShort": "近況對比：聖克拉拉 近 5 場 DLDWL（1勝2和2負，5分）vs 埃斯特雷拉 DLWDW（2勝2和1負，8分）。",
-      "injuryFull": "近況對比：聖克拉拉 近 5 場 DLDWL（1勝2和2負，5分）vs 埃斯特雷拉 DLWDW（2勝2和1負，8分）。\n和味極濃：兩隊近 5 場夾埋打出 4 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 3.55，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：聖克拉拉 近 5 場 DLDWL（1勝2和2負，5分）vs 埃斯特雷拉 DLWDW（2勝2和1負，8分）。\n和味極濃：兩隊近 5 場夾埋打出 4 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 3.6，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "33%",
         "drawPct": "26%",
@@ -296,7 +296,7 @@
         "notes": [
           "近況對比：聖克拉拉 近 5 場 DLDWL（1勝2和2負，5分）vs 埃斯特雷拉 DLWDW（2勝2和1負，8分）。",
           "和味極濃：兩隊近 5 場夾埋打出 4 場和局，踢法偏保守，入球數可能偏低。",
-          "盤口備註：外圍暫僅回傳和局 3.55，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 3.6，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "主場加成：雖然 聖克拉拉 近 5 場僅得 5 分，但主場球迷氣氛有助穩住早段節奏。",
@@ -712,6 +712,31 @@
   "news": [
     {
       "id": "rss_1",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "BBC SPORT · REAL RSS",
+      "title": "「絕對的災難」——格魯耶夫在令人震驚的烏龍球排行榜上排名第幾？",
+      "summary": "Leeds United's Ilia Gruev scored a calamitous own goal in their defeat at Aston Villa - where does it rank in the list of shocking own goals?",
+      "highlights": [
+        "圖說明，法爾克賽後國際米蘭視圖 - 阿士東維拉 VS 列斯聯聯",
+        "列斯聯聯隊的伊利亞·格魯耶夫是主角，英格蘭隊門將詹姆斯·特拉福德也上演了這一喜劇時刻，幫助阿士東維拉在維拉公園球場以2-0戰勝對手，再獲三分。",
+        "「格魯耶夫必須表現出更多的意識」 格魯耶夫於2023年從雲達不萊梅加盟列斯聯，在俱樂部2024-25賽季晉級英超的過程中發揮了關鍵作用。",
+        "尼古拉斯傑克遜打進了英超第 10 粒進球，維拉已經以 1-0 領先，而格魯夫的恐怖時刻在兩支狀態出色的英超球隊之間的比賽中發揮了決定性作用。",
+        "首回合比賽，費南德斯在45碼外回傳錯位擊敗了自己的門將迪奧戈·科斯塔，將比分扳平，最終以1-1結束。"
+      ],
+      "sources": [
+        {
+          "name": "BBC SPORT 英文原文 ↗",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "verifyQuery": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?"
+    },
+    {
+      "id": "rss_2",
       "cat": "傷停速報",
       "impact": "高影響",
       "impactClass": "tag-tomato",
@@ -736,7 +761,7 @@
       "verifyQuery": "Pochettino wants Man Utd players to ignore transfer rumours"
     },
     {
-      "id": "rss_2",
+      "id": "rss_3",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -761,7 +786,7 @@
       "verifyQuery": "Why Donnarumma is struggling - and what Man City should do"
     },
     {
-      "id": "rss_3",
+      "id": "rss_4",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -786,31 +811,6 @@
       "verifyQuery": "The reasons behind Liverpool's curious running stats"
     },
     {
-      "id": "rss_4",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "BBC SPORT · REAL RSS",
-      "title": "布里斯托城與牛津大學老闆拉姆齊舉行會談",
-      "summary": "牛津聯隊主帥亞倫·拉姆齊與英冠球隊布里斯托爾城就主教練空缺問題進行了會談。",
-      "highlights": [
-        "牛津聯隊主帥亞倫·拉姆齊已與英冠球隊布里斯托爾城就主教練空缺問題進行了會談。",
-        "羅賓斯正在任命邁克爾·斯庫巴拉（Michael Skubala）的替代者，後者本月早些時候離開了俱樂部，並已確定拉姆齊為該職位的主要候選人。",
-        "前威爾斯、阿森納和祖雲達斯中場球員拉姆齊首次擔任牛津隊主教練，牛津隊在聯賽中排名第二。",
-        "這位 36 歲的球員是否準備離職還有待觀察，但羅賓斯已經開始討論，以確定他是否願意成為他們的下一任教練。",
-        "牛津大學在整個夏天都受到轉會禁運，並且最近英格蘭足球聯盟（EFL）對即將到來的一月轉會窗口進行了轉會費限制。"
-      ],
-      "sources": [
-        {
-          "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cx300n90d6p0o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "verifyQuery": "Bristol City hold talks with Oxford boss Ramsey"
-    },
-    {
       "id": "rss_5",
       "cat": "盤口風聲",
       "impact": "參考",
@@ -818,7 +818,7 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "Alexander-Arnold linked with Bayern move - Saturday's gossip",
+      "title": "亞歷山大-阿諾德與拜仁轉會聯繫在一起——週六的八卦",
       "summary": "特倫特·亞歷山大-阿諾德與轉會拜仁慕尼黑有關，曼聯的目標賈雷爾·誇薩赫和熱刺也加入了簽下國際米蘭前鋒馬庫斯·圖拉姆的競爭。",
       "highlights": [
         "特倫特·亞歷山大-阿諾德與轉會拜仁慕尼黑有關，曼聯的目標賈雷爾·誇薩赫和熱刺也加入了簽下國際米蘭前鋒馬庫斯·圖拉姆的競爭。",
