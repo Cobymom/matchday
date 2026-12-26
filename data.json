@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27 04:56 HKT",
+  "updatedAt": "2026-12-27 05:21 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -718,8 +718,33 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
+      "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
+      "summary": "安多尼·伊勞拉表示，裁判達倫·英格蘭“連續犯了很多錯誤”，導致赫爾城對陣利物浦的比賽扳平比分。",
+      "highlights": [
+        "約翰·伊根在1-1戰平的比賽中扳平比分，當時喬·戈麥斯不在場，紅軍隊長在馬特·克魯克斯的挑戰下倒地後被指示離開球場。",
+        "「如果我們必須審視自己，在那一刻之前我們應該已經以2-0或3-0獲勝了。我們有明顯的機會。我認為在那一刻之前我們打得真的很好，」伊勞拉說。",
+        "恩古莫哈表現出色，但伊薩克表現不佳——赫爾 v 利物浦的球員評分",
+        "衝突發生後，戈麥斯在球場上待了五秒鐘，當時赫爾城的傳中被送入禁區，隨後裁判選擇停止比賽。",
+        "裁判吹哨後不久，戈麥斯站了起來，當他被告知必須離開球場一分鐘時，他顯得很困惑。"
+      ],
+      "sources": [
+        {
+          "name": "BBC SPORT 英文原文 ↗",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "verifyQuery": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal"
+    },
+    {
+      "id": "rss_2",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "BBC SPORT · REAL RSS",
       "title": "魯尼表示莫耶斯的批評不公平，但他能挺過最近的低迷嗎？",
-      "summary": "布斯在愛華頓迎來終場哨聲，球隊輸給了新特蘭，連續七場不勝，但大衛莫耶斯能否扭轉局面？",
+      "summary": "布斯在愛華頓迎來終場哨聲，球隊輸給了新特蘭，連續七場不勝，但大衛莫耶斯能否扭轉局面呢？",
       "highlights": [
         "他的球隊狀態低迷，過去七場英超比賽沒有贏過任何一場，週六主場0-2輸給新特蘭讓他們離降級區越來越近。",
         "“我確實認為他們會沒事的，但如果他們不改善球隊的話，他們將陷入保級之戰。這將是一個重要的一月。”",
@@ -736,7 +761,7 @@
       "verifyQuery": "Rooney says Moyes criticism is unfair, but can he survive latest slump?"
     },
     {
-      "id": "rss_2",
+      "id": "rss_3",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -761,7 +786,7 @@
       "verifyQuery": "Rotherham apologise after music played as fan treated"
     },
     {
-      "id": "rss_3",
+      "id": "rss_4",
       "cat": "傷停速報",
       "impact": "高影響",
       "impactClass": "tag-tomato",
@@ -773,7 +798,7 @@
       "highlights": [
         "維爾茨（71歲，Frimpong）：因病坐在替補席上，並在利物浦尋找勝利者時被派上場，但德國人未能改變局面。 6",
         "這是我對球員的評價，你可以在下面留下你自己的評價。",
-        "布魯克諾頓卡菲：右路防守出色，但因拉扯維克托穆尼奧斯的球衣而吃到黃牌，並將缺席週二赫爾城對陣列斯聯的比賽。 6",
+        "布魯克諾頓卡菲：右路防守出色，但因拉扯維克多穆尼奧斯的球衣而吃到黃牌，並將缺席週二赫爾城對陣列斯聯的比賽。 6",
         "Semi Ajayi：四後衛的一部分，上半場表現下降太多，但中場休息後好多了。 5",
         "約翰伊根：出色的跑動和射門為赫爾城扳平比分，但不久之後就錯失了一個絕佳的機會。 7"
       ],
@@ -786,7 +811,7 @@
       "verifyQuery": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool"
     },
     {
-      "id": "rss_4",
+      "id": "rss_5",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -796,11 +821,11 @@
       "title": "「絕對的災難」——格魯耶夫在令人震驚的烏龍球排行榜上排名第幾？",
       "summary": "列斯聯聯隊的伊利亞·格魯耶夫在輸給阿士東維拉的比賽中打進了災難性的烏龍球——它在令人震驚的烏龍球排行榜上排名第幾？",
       "highlights": [
-        "圖標題，法爾克賽後國際米蘭視圖 - 阿士東維拉 VS 列斯聯聯",
+        "圖說明，法爾克賽後國際米蘭視圖 - 阿士東維拉 VS 列斯聯聯",
         "列斯聯聯隊的伊利亞·格魯耶夫是主角，英格蘭隊門將詹姆斯·特拉福德也上演了這一喜劇時刻，幫助阿士東維拉在維拉公園球場以2-0戰勝對手，再獲三分。",
         "格魯耶夫於2023年從雲達不萊梅加盟列斯聯，在俱樂部2024-25賽季晉級英超的過程中發揮了關鍵作用。",
         "尼古拉斯傑克遜打進了英超第 10 粒進球，維拉已經以 1-0 領先，而格魯夫的恐怖時刻在兩支狀態出色的英超球隊之間的比賽中發揮了決定性作用。",
-        "首回合比賽，費南德斯在45碼處回傳失誤，擊敗了自己的門將迪奧戈·科斯塔，將比分扳成1-1。"
+        "首回合比賽，費南德斯在45碼外回傳錯位擊敗了自己的門將迪奧戈·科斯塔，將比分扳平，最終以1-1結束。"
       ],
       "sources": [
         {
@@ -809,31 +834,6 @@
         }
       ],
       "verifyQuery": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?"
-    },
-    {
-      "id": "rss_5",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "BBC SPORT · REAL RSS",
-      "title": "曼聯和巴塞隆納關注馬塔——週日的八卦",
-      "summary": "曼聯和巴塞隆拿都是國際米蘭的水晶宮球員讓-菲利普·馬特塔，巴塞隆拿左後衛亞歷杭德羅·巴爾德熱衷於加盟利物浦、德國和克羅埃西亞等國的紐卡素前鋒。",
-      "highlights": [
-        "拉素希望租借車路士隊的22歲阿根廷中場球員瓦倫丁·巴爾科，以幫助他們爭奪意甲冠軍。 （《米蘭體育報》- 義大利文），外部",
-        "曼聯和巴塞隆拿國際米蘭的水晶宮球員讓-菲利普·馬特塔、巴塞隆拿左後衛亞歷杭德羅·巴爾德熱衷於轉會利物浦、紐卡素眼線前鋒效力於德國和克羅埃西亞。",
-        "宮水晶的法國前鋒讓-菲利普·馬特塔，29歲，是巴塞隆拿和曼聯的國際米蘭球員，他在塞爾赫斯特公園的合約將於今年夏天到期。 （El Nacional - 加泰隆尼亞語），外部",
-        "西班牙左後衛亞歷杭德羅·巴爾德（Alejandro Balde）對加盟利物浦持開放態度，此前他們表達了巴塞隆納後衛的國際米蘭風格，俱樂部將在未來幾天與這位23歲球員的經紀人進行談判。 （Foot Mercato - 法語），外部",
-        "紐卡素一直在監視 SF 的 23 歲德國前鋒 Younes Ebnoutalib 和薩格勒布迪納摩隊的克羅埃西亞前鋒 Dion Drena Beljo，24 歲。 （競技 - 需要訂閱），外部"
-      ],
-      "sources": [
-        {
-          "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c5m22errnkdxo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "verifyQuery": "Man Utd and Barcelona eye Mateta - Sunday's gossip"
     }
   ]
 }
