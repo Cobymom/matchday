@@ -3476,6 +3476,39 @@
       await syncLiveFromEspnDirect(false);
     }
 
+    async function syncFromJsonUrl(silent = true) {
+      try {
+        const res = await fetch(`./data.json?_t=${Date.now()}`, { cache: 'no-store' });
+        if (!res.ok) return;
+        const data = await res.json();
+        if (Array.isArray(data.matches) && data.matches.length > 0) {
+          MATCHES.splice(0, MATCHES.length, ...data.matches);
+        }
+        if (data.ftResults && typeof data.ftResults === 'object') {
+          Object.assign(MATCH_FT_RESULTS, data.ftResults);
+        }
+        if (Array.isArray(data.liveMatches) && data.liveMatches.length > 0) {
+          LIVE_MATCHES.splice(0, LIVE_MATCHES.length, ...data.liveMatches);
+          if (!LIVE_MATCHES.some(x => x.id === AppState.liveMatchId)) {
+            AppState.liveMatchId = LIVE_MATCHES[0].id;
+          }
+        }
+        if (Array.isArray(data.news) && data.news.length > 0) {
+          NEWS_ITEMS.splice(0, NEWS_ITEMS.length, ...data.news);
+        }
+        autoSettleFinishedMatches(false);
+        renderLeagueChips();
+        renderMatches();
+        renderNewsTab();
+        if (AppState.activeTab === 'live') renderLiveTab();
+        if (AppState.activeTab === 'calc') renderCalcTab();
+        if (!silent) showToast(`已同步最新真實數據（${data.updatedAt || '剛剛'}）`);
+      } catch (e) {
+        console.warn('syncFromJsonUrl failed:', e);
+        if (!silent) showToast('讀取 data.json 失敗');
+      }
+    }
+
     async function syncLiveFromEspnDirect(silent = true) {
       const slugs = [
         ['eng.1', '英超'], ['eng.2', '英冠'], ['esp.1', '西甲'], ['ita.1', '意甲'],
