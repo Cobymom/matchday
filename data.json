@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27 00:41 HKT",
+  "updatedAt": "2026-12-27 01:11 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -719,13 +719,13 @@
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
       "title": "「絕對的災難」——格魯耶夫在令人震驚的烏龍球排行榜上排名第幾？",
-      "summary": "Leeds United's Ilia Gruev scored a calamitous own goal in their defeat at Aston Villa - where does it rank in the list of shocking own goals?",
+      "summary": "列斯聯聯隊的伊利亞·格魯耶夫在輸給阿士東維拉的比賽中打進了災難性的烏龍球——它在令人震驚的烏龍球排行榜上排名第幾？",
       "highlights": [
-        "圖說明，法爾克賽後國際米蘭視圖 - 阿士東維拉 VS 列斯聯聯",
+        "圖標題，法爾克賽後國際米蘭視圖 - 阿士東維拉 VS 列斯聯聯",
         "列斯聯聯隊的伊利亞·格魯耶夫是主角，英格蘭隊門將詹姆斯·特拉福德也上演了這一喜劇時刻，幫助阿士東維拉在維拉公園球場以2-0戰勝對手，再獲三分。",
         "「格魯耶夫必須表現出更多的意識」 格魯耶夫於2023年從雲達不萊梅加盟列斯聯，在俱樂部2024-25賽季晉級英超的過程中發揮了關鍵作用。",
         "尼古拉斯傑克遜打進了英超第 10 粒進球，維拉已經以 1-0 領先，而格魯夫的恐怖時刻在兩支狀態出色的英超球隊之間的比賽中發揮了決定性作用。",
-        "首回合比賽，費南德斯在45碼外回傳錯位擊敗了自己的門將迪奧戈·科斯塔，將比分扳平，最終以1-1結束。"
+        "首回合比賽，費南德斯在45碼處回傳失誤，擊敗了自己的門將迪奧戈·科斯塔，將比分扳成1-1。"
       ],
       "sources": [
         {
@@ -737,6 +737,31 @@
     },
     {
       "id": "rss_2",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "BBC SPORT · REAL RSS",
+      "title": "艾梅里：加納喬希望在一月離開維拉",
+      "summary": "阿士東維拉主帥烏奈·埃梅里表示亞歷杭德羅·加納喬希望在一月轉會窗口中離開俱樂部。",
+      "highlights": [
+        "在過去的八場英超聯賽中，他都沒有出現在埃默里的陣容中，他最後一次出場——只是客串了三分鐘——是在10月31日1-1戰平富鹹的比賽中。",
+        "「很明顯他想離開，」節禮日維拉2-0擊敗列斯聯後，艾梅里在被問及加納喬時說道。",
+        "阿士東維拉主帥烏奈·埃梅里表示亞歷杭德羅·加納喬希望在一月轉會窗口中離開俱樂部。",
+        "自從7月份從車路士租借加盟阿士東維拉以來，這位22歲的球員在英超聯賽中只踢了34分鐘。",
+        "該計劃是，如果滿足某些標準，Garnacho 的貸款將成為永久性的 4,300 萬英鎊。"
+      ],
+      "sources": [
+        {
+          "name": "BBC SPORT 英文原文 ↗",
+          "url": "https://www.bbc.co.uk/sport/football/articles/ckx22vxv7l0xo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "verifyQuery": "Garnacho wants to leave Villa in January - Emery"
+    },
+    {
+      "id": "rss_3",
       "cat": "傷停速報",
       "impact": "高影響",
       "impactClass": "tag-tomato",
@@ -761,7 +786,7 @@
       "verifyQuery": "Pochettino wants Man Utd players to ignore transfer rumours"
     },
     {
-      "id": "rss_3",
+      "id": "rss_4",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -786,7 +811,7 @@
       "verifyQuery": "Why Donnarumma is struggling - and what Man City should do"
     },
     {
-      "id": "rss_4",
+      "id": "rss_5",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -809,31 +834,6 @@
         }
       ],
       "verifyQuery": "The reasons behind Liverpool's curious running stats"
-    },
-    {
-      "id": "rss_5",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "BBC SPORT · REAL RSS",
-      "title": "亞歷山大-阿諾德與拜仁轉會聯繫在一起——週六的八卦",
-      "summary": "特倫特·亞歷山大-阿諾德與轉會拜仁慕尼黑有關，曼聯的目標賈雷爾·誇薩赫和熱刺也加入了簽下國際米蘭前鋒馬庫斯·圖拉姆的競爭。",
-      "highlights": [
-        "特倫特·亞歷山大-阿諾德與轉會拜仁慕尼黑有關，曼聯的目標賈雷爾·誇薩赫和熱刺也加入了簽下國際米蘭前鋒馬庫斯·圖拉姆的競爭。",
-        "英格蘭球員特倫特·亞歷山大-阿諾德本賽季只為皇家馬德里首發七次，有可能轉會加盟德甲球隊拜仁慕尼黑。 （目標 - 需要訂閱，外部）",
-        "曼聯正在考慮在一月份從利華古遜轉會英格蘭球員賈雷爾·誇薩。 阿森納也是國際米蘭人，今年23歲。 (Football365) , 外部",
-        "熱刺已經加入了一月份轉會窗口簽下國際米蘭前鋒馬庫斯·圖拉姆的競爭。 阿森納、曼聯和車路士也在監視這位29歲的球員。 （Calciomercato - 義大利語，外部）",
-        "阿森納正在關注24歲的西班牙人前鋒羅伯托·費爾南德斯，而英超球隊曼聯則冷卻了他們的國際米蘭隊。 （越位，外部）"
-      ],
-      "sources": [
-        {
-          "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmgrrwdljenno?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "verifyQuery": "Alexander-Arnold linked with Bayern move - Saturday's gossip"
     }
   ]
 }
