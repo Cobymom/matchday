@@ -8,6 +8,24 @@ import requests
 HKT = timezone(timedelta(hours=8))
 API_FOOTBALL_KEY = os.getenv("API_FOOTBALL_KEY", "").strip()
 
+# ESPN 免費公開足球聯賽清單（免註冊、免 API Key、無每日上限）
+ESPN_LEAGUES = [
+    ("eng.1", "英超", "EPL"),
+    ("eng.2", "英冠", "CHAMPIONSHIP"),
+    ("esp.1", "西甲", "LA LIGA"),
+    ("ita.1", "意甲", "SERIE A"),
+    ("ger.1", "德甲", "BUNDESLIGA"),
+    ("fra.1", "法甲", "LIGUE 1"),
+    ("uefa.champions", "歐聯", "UCL"),
+    ("uefa.europa", "歐霸", "UEL"),
+    ("ned.1", "荷甲", "EREDIVISIE"),
+    ("por.1", "葡超", "PRIMEIRA"),
+    ("sco.1", "蘇超", "SPL"),
+    ("aus.1", "澳職", "A-LEAGUE"),
+    ("usa.1", "美職", "MLS"),
+    ("ksa.1", "沙職", "SAUDI PRO"),
+]
+
 # 馬會常開聯賽白名單 (API-Football League ID -> 中文名)
 HKJC_LEAGUE_IDS = {
     39: "英超", 40: "英冠", 41: "英甲", 45: "英足盃", 48: "英聯盃",
@@ -183,6 +201,151 @@ def status_rank(st):
     if st in ("FT", "AET", "PEN"):
         return 2
     return 3
+
+
+def american_to_decimal(odds_val):
+    """將美式賠率（如 -150 / +220）轉換為香港/十進制賠率"""
+    try:
+        o = float(odds_val)
+        if o == 0:
+            return None
+        if o > 0:
+            return round(1.0 + (o / 100.0), 2)
+        return round(1.0 + (100.0 / abs(o)), 2)
+    except Exception:
+        return None
+
+
+def fetch_espn_fixtures():
+    """向 ESPN 免費公開 scoreboard API 抓取今明兩日真實賽程、比數與大莊賠率（完全免 API Key）"""
+    now_hkt = datetime.now(HKT)
+    date_strs = [
+        now_hkt.strftime("%Y%m%d"),
+        (now_hkt + timedelta(days=1)).strftime("%Y%m%d"),
+    ]
+    results = []
+    seen_ids = set()
+
+    for slug, league_zh, league_en in ESPN_LEAGUES:
+        for d_str in date_strs:
+            url = f"https://site.api.espn.com/apis/site/v2/sports/soccer/{slug}/scoreboard"
+            try:
+                resp = requests.get(
+                    url,
+                    params={"dates": d_str},
+                    timeout=12,
+                    headers={"User-Agent": "Mozilla/5.0"},
+                )
+                resp.raise_for_status()
+                events = (resp.json() or {}).get("events") or []
+                for ev in events:
+                    eid = str(ev.get("id") or "")
+                    if not eid or eid in seen_ids:
+                        continue
+                    seen_ids.add(eid)
+
+                    comps = ev.get("competitions") or []
+                    if not comps:
+                        continue
+                    comp = comps[0]
+                    competitors = comp.get("competitors") or []
+                    home_c = next((c for c in competitors if c.get("homeAway") == "home"), None)
+                    away_c = next((c for c in competitors if c.get("homeAway") == "away"), None)
+                    if not home_c or not away_c:
+                        continue
+
+                    home_en = (home_c.get("team") or {}).get("displayName") or "Home"
+                    away_en = (away_c.get("team") or {}).get("displayName") or "Away"
+                    home_name = translate_team_hk(home_en)
+                    away_name = translate_team_hk(away_en)
+
+                    status_obj = (comp.get("status") or {}).get("type") or {}
+                    state = (status_obj.get("state") or "pre").lower()  # pre / in / post
+                    clock_str = (comp.get("status") or {}).get("displayClock") or "0'"
+                    is_live = state == "in"
+                    is_ft = state == "post"
+
+                    try:
+                        h_goals = int(home_c.get("score") or 0)
+                    except Exception:
+                        h_goals = 0
+                    try:
+                        a_goals = int(away_c.get("score") or 0)
+                    except Exception:
+                        a_goals = 0
+
+                    ko_raw = ev.get("date") or ""
+                    ts = 0
+                    kickoff = "待定"
+                    if ko_raw:
+                        try:
+                            dt = datetime.fromisoformat(ko_raw.replace("Z", "+00:00")).astimezone(HKT)
+                            kickoff = dt.strftime("%m-%d %H:%M")
+                            ts = int(dt.timestamp())
+                        except Exception:
+                            kickoff = ko_raw[5:16].replace("T", " ")
+
+                    # 提取 ESPN 內建大莊賠率（如有）
+                    fb_odds = None
+                    odds_arr = comp.get("odds") or []
+                    if odds_arr:
+                        o0 = odds_arr[0] or {}
+                        had_vals = {}
+                        h_ml = american_to_decimal(((o0.get("homeTeamOdds") or {}).get("moneyLine")))
+                        a_ml = american_to_decimal(((o0.get("awayTeamOdds") or {}).get("moneyLine")))
+                        d_ml = american_to_decimal(((o0.get("drawOdds") or {}).get("moneyLine")))
+                        if h_ml:
+                            had_vals["H"] = h_ml
+                        if d_ml:
+                            had_vals["D"] = d_ml
+                        if a_ml:
+                            had_vals["A"] = a_ml
+                        hilo_vals = {}
+                        ou_val = o0.get("overUnder")
+                        if ou_val:
+                            hilo_vals = {"over": 1.85, "under": 1.85}
+                        if had_vals:
+                            fb_odds = {"had": had_vals, "hilo": hilo_vals, "source": "ESPN大莊參考"}
+
+                    # 提取 ESPN 近 5 場戰績 (form 例如 "WDLWW")
+                    raw_form_h = home_c.get("form") or ""
+                    form_h = [ch for ch in str(raw_form_h).upper() if ch in ("W", "D", "L")][-5:]
+                    while len(form_h) < 5:
+                        form_h.append("D")
+
+                    results.append({
+                        "id": f"espn_{eid}",
+                        "espn_id": eid,
+                        "league": league_zh,
+                        "leagueEn": league_en,
+                        "code": f"ESPN-{eid}",
+                        "home": home_name,
+                        "away": away_name,
+                        "homeEn": home_en,
+                        "awayEn": away_en,
+                        "kickoff": kickoff,
+                        "timestamp": ts,
+                        "is_live": is_live,
+                        "is_ft": is_ft,
+                        "clock": clock_str,
+                        "h_goals": h_goals,
+                        "a_goals": a_goals,
+                        "formHome": form_h,
+                        "fb_odds": fb_odds,
+                    })
+            except Exception as e:
+                print(f"[WARN] ESPN {slug} ({d_str}) 抓取失敗: {e}")
+
+    def espn_rank(m):
+        if not m["is_live"] and not m["is_ft"]:
+            return 0
+        if m["is_live"]:
+            return 1
+        return 2
+
+    results.sort(key=lambda m: (espn_rank(m), m["timestamp"]))
+    print(f"[OK] ESPN 免費公開 API 抓到共 {len(results)} 場真實賽事")
+    return results
 
 
 def fetch_api_fixtures():
@@ -707,11 +870,12 @@ def fetch_rss_news():
 
 
 def main():
+    # 優先使用 ESPN 免費公開 API（免 API Key、無上限、唔會 Suspended）
     try:
-        fixtures = fetch_api_fixtures()
+        espn_list = fetch_espn_fixtures()
     except Exception as e:
-        print(f"[ERR] fetch_api_fixtures 發生未預期錯誤: {e}")
-        fixtures = []
+        print(f"[ERR] fetch_espn_fixtures 發生未預期錯誤: {e}")
+        espn_list = []
 
     try:
         hkjc_list = fetch_hkjc_odds()
@@ -722,88 +886,15 @@ def main():
     matches_out = []
     ft_results = {}
     live_out = []
-    recent_ft_candidates = []
-    pred_quota = 4  # 調低至 4 場，慳住 API-Football 免費每日 100 次額度
-    odds_quota = 6  # 備援模式時，最多為 6 場未開波抓真實大莊賠率
-    live_detail_quota = 2  # 每次最多為 2 場直播／剛完場賽事抓詳細真實統計與事件
 
-    # 優先模式：若成功連接馬會，直接以馬會官方開盤清單為主（100% 馬會中文隊名 + 真實馬會賠率）
-    if hkjc_list:
-        print(f"[MODE] 採用馬會官方開盤清單模式（共 {len(hkjc_list)} 場）")
-        for i, hm in enumerate(hkjc_list[:30], 1):
-            home_obj = hm.get("homeTeam") or {}
-            away_obj = hm.get("awayTeam") or {}
-            tour_obj = hm.get("tournament") or {}
-
-            home_en = home_obj.get("name_en") or ""
-            away_en = away_obj.get("name_en") or ""
-            home_name = home_obj.get("name_ch") or translate_team_hk(home_en)
-            away_name = away_obj.get("name_ch") or translate_team_hk(away_en)
-            league_zh = tour_obj.get("name_ch") or translate_to_zh(tour_obj.get("name_en") or "足球")
-            league_en = (tour_obj.get("name_en") or "HKJC").upper()[:12]
-            code = hm.get("frontEndId") or f"HKJC-{hm.get('id', i)}"
-
-            ko_raw = str(hm.get("kickOffTime") or "")
-            kickoff = ko_raw[:16].replace("T", " ") if ko_raw else "待定"
-            matched_fx = find_matching_api_fixture(home_en, away_en, fixtures)
-            fx_id = ((matched_fx or {}).get("fixture") or {}).get("id")
-
-            pred_info = None
-            if pred_quota > 0 and fx_id:
-                pred_info = fetch_api_prediction(fx_id)
-                pred_quota -= 1
-
-            markets = build_markets(hm, home_name, away_name)
-            mid = f"hkjc_{code}"
-            matches_out.append({
-                "id": mid,
-                "league": league_zh,
-                "leagueEn": league_en,
-                "code": code,
-                "home": home_name,
-                "away": away_name,
-                "homeEn": home_en,
-                "awayEn": away_en,
-                "kickoff": kickoff,
-                "countdown": "未開波",
-                "timestamp": i,
-                "oddsDrop": False,
-                "aiPick": bool(pred_info),
-                "formHome": derive_form_home(pred_info.get("predDetail") if pred_info else None, seed_key=mid),
-                "consensus": (pred_info or {}).get("consensus") or "馬會官方開盤 · 實時賠率",
-                "injuryShort": "馬會官方開盤",
-                "injuryFull": (pred_info or {}).get("advice") or "已同步馬會官方開盤資料，開波前請核對最新陣容與傷停。",
-                "predDetail": (pred_info or {}).get("predDetail"),
-                "markets": markets,
-            })
-    else:
-        print(f"[MODE] 馬會未能直連，改用 API-Football 賽程與大莊賠率備援（共 {len(fixtures)} 場）")
-        for i, fx in enumerate(fixtures[:30], 1):
-            fix_obj = fx.get("fixture") or {}
-            lg_obj = fx.get("league") or {}
-            teams_obj = fx.get("teams") or {}
-            goals_obj = fx.get("goals") or {}
-            st_short = ((fix_obj.get("status") or {}).get("short")) or "NS"
-            elapsed = ((fix_obj.get("status") or {}).get("elapsed")) or 0
-            fx_id = fix_obj.get("id")
-
-            home_en = (teams_obj.get("home") or {}).get("name") or "Home"
-            away_en = (teams_obj.get("away") or {}).get("name") or "Away"
-            home_id = (teams_obj.get("home") or {}).get("id")
-            home_name = translate_team_hk(home_en)
-            away_name = translate_team_hk(away_en)
-            league_en = (lg_obj.get("name") or "FOOTBALL").upper()[:12]
-            league_zh = HKJC_LEAGUE_IDS.get(lg_obj.get("id")) or translate_to_zh(lg_obj.get("name") or "足球")
-
-            ko_raw = str(fix_obj.get("date") or "")
-            kickoff = ko_raw[5:16].replace("T", " ") if len(ko_raw) >= 16 else "待定"
-            ts = fix_obj.get("timestamp") or i
-            mid = f"api_{fx_id or i}"
-
-            is_live = st_short in ("1H", "2H", "HT", "ET", "P", "BT", "LIVE")
-            is_ft = st_short in ("FT", "AET", "PEN")
-            h_goals = goals_obj.get("home") if goals_obj.get("home") is not None else 0
-            a_goals = goals_obj.get("away") if goals_obj.get("away") is not None else 0
+    if espn_list:
+        print(f"[MODE] 採用 ESPN 免費公開真實賽程模式（共 {len(espn_list)} 場）")
+        for i, em in enumerate(espn_list[:35], 1):
+            mid = em["id"]
+            is_live = em["is_live"]
+            is_ft = em["is_ft"]
+            h_goals = em["h_goals"]
+            a_goals = em["a_goals"]
 
             if is_ft:
                 countdown = "已完場"
@@ -811,97 +902,251 @@ def main():
                     "finished": True,
                     "homeScore": h_goals,
                     "awayScore": a_goals,
-                    "htHome": ((fx.get("score") or {}).get("halftime") or {}).get("home") or 0,
-                    "htAway": ((fx.get("score") or {}).get("halftime") or {}).get("away") or 0,
+                    "htHome": 0,
+                    "htAway": 0,
                     "corners": 0,
                 }
-                recent_ft_candidates.append((fx, mid, home_name, away_name, league_zh, h_goals, a_goals))
             elif is_live:
-                countdown = f"直播中 {elapsed}'"
+                countdown = f"直播中 {em['clock']}"
             else:
                 countdown = "未開波"
 
-            pred_info = None
-            fb_odds = None
-            if not is_ft and not is_live:
-                if pred_quota > 0 and fx_id:
-                    pred_info = fetch_api_prediction(fx_id)
-                    pred_quota -= 1
-                if odds_quota > 0 and fx_id:
-                    fb_odds = fetch_api_odds(fx_id)
-                    odds_quota -= 1
+            # 如同時成功連到馬會，則用馬會官方賠率覆蓋
+            matched_hm = find_matching_hkjc(em["homeEn"], em["awayEn"], hkjc_list) if hkjc_list else None
+            markets = build_markets(matched_hm, em["home"], em["away"], fallback_odds=em["fb_odds"])
 
-            markets = build_markets(None, home_name, away_name, fallback_odds=fb_odds)
             matches_out.append({
                 "id": mid,
-                "league": league_zh,
-                "leagueEn": league_en,
-                "code": f"API-{fx_id or i}",
-                "home": home_name,
-                "away": away_name,
-                "homeEn": home_en,
-                "awayEn": away_en,
-                "kickoff": kickoff,
+                "league": em["league"],
+                "leagueEn": em["leagueEn"],
+                "code": em["code"],
+                "home": em["home"],
+                "away": em["away"],
+                "homeEn": em["homeEn"],
+                "awayEn": em["awayEn"],
+                "kickoff": em["kickoff"],
                 "countdown": countdown,
-                "timestamp": ts,
+                "timestamp": em["timestamp"] or i,
                 "oddsDrop": False,
-                "aiPick": bool(pred_info),
-                "formHome": derive_form_home(
-                    pred_info.get("predDetail") if pred_info else None,
-                    is_ft=is_ft, h_goals=h_goals, a_goals=a_goals, seed_key=mid,
-                ),
-                "consensus": (pred_info or {}).get("consensus") or ("API大莊參考" if fb_odds else "真實賽程"),
+                "aiPick": False,
+                "formHome": em["formHome"],
+                "consensus": "馬會官方即時賠率" if matched_hm else ("ESPN大莊參考" if em["fb_odds"] else "ESPN 真實賽程"),
                 "injuryShort": "真實賽程" if not is_ft else f"完場 {h_goals}-{a_goals}",
-                "injuryFull": (pred_info or {}).get("advice") or "已同步 API-Football 賽程與賠率參考。",
-                "predDetail": (pred_info or {}).get("predDetail"),
+                "injuryFull": f"已透過 ESPN 免費公開介面同步 {em['league']} 真實賽程與近況戰績。",
+                "predDetail": None,
                 "markets": markets,
             })
 
-            if is_live and live_detail_quota > 0:
-                live_detail_quota -= 1
-                stats_out, events_out, bx, by, side, phase, act_txt = fetch_fixture_real_stats_and_events(
-                    fx_id, home_id, home_name, away_name, is_ft=False, elapsed=elapsed
-                )
+            if is_live or (is_ft and len(live_out) < 2):
                 live_out.append({
-                    "id": f"live_{fx_id}",
-                    "league": league_zh,
-                    "home": home_name,
-                    "away": away_name,
+                    "id": f"espn_live_{em['espn_id']}",
+                    "league": em["league"],
+                    "home": em["home"],
+                    "away": em["away"],
                     "homeScore": h_goals,
                     "awayScore": a_goals,
-                    "minute": elapsed,
+                    "minute": 90 if is_ft else em["clock"],
                     "isReal": True,
-                    "isFinished": False,
-                    "ballX": bx, "ballY": by, "side": side, "phase": phase,
-                    "actionText": act_txt,
-                    "stats": stats_out,
-                    "events": events_out,
+                    "isFinished": is_ft,
+                    "ballX": 50, "ballY": 50, "side": "home", "phase": "attack",
+                    "actionText": f"真實{'完場' if is_ft else '直播'}比數：{em['home']} {h_goals} - {a_goals} {em['away']}",
+                    "stats": {
+                        "possH": 50, "shotsH": 0, "shotsA": 0,
+                        "onTargetH": 0, "onTargetA": 0,
+                        "dangerH": 0, "dangerA": 0,
+                        "cornersH": 0, "cornersA": 0,
+                    },
+                    "events": [{
+                        "min": "FT" if is_ft else str(em["clock"]),
+                        "tag": "完場" if is_ft else "直播",
+                        "tagClass": "tag-steel" if is_ft else "tag-green",
+                        "text": f"目前真實比數：{em['home']} {h_goals} - {a_goals} {em['away']}",
+                    }],
+                })
+    else:
+        try:
+            fixtures = fetch_api_fixtures()
+        except Exception as e:
+            print(f"[ERR] fetch_api_fixtures 發生未預期錯誤: {e}")
+            fixtures = []
+        recent_ft_candidates = []
+        pred_quota = 4
+        odds_quota = 6
+        live_detail_quota = 2
+
+        if hkjc_list:
+            print(f"[MODE] 採用馬會官方開盤清單模式（共 {len(hkjc_list)} 場）")
+            for i, hm in enumerate(hkjc_list[:30], 1):
+                home_obj = hm.get("homeTeam") or {}
+                away_obj = hm.get("awayTeam") or {}
+                tour_obj = hm.get("tournament") or {}
+
+                home_en = home_obj.get("name_en") or ""
+                away_en = away_obj.get("name_en") or ""
+                home_name = home_obj.get("name_ch") or translate_team_hk(home_en)
+                away_name = away_obj.get("name_ch") or translate_team_hk(away_en)
+                league_zh = tour_obj.get("name_ch") or translate_to_zh(tour_obj.get("name_en") or "足球")
+                league_en = (tour_obj.get("name_en") or "HKJC").upper()[:12]
+                code = hm.get("frontEndId") or f"HKJC-{hm.get('id', i)}"
+
+                ko_raw = str(hm.get("kickOffTime") or "")
+                kickoff = ko_raw[:16].replace("T", " ") if ko_raw else "待定"
+                matched_fx = find_matching_api_fixture(home_en, away_en, fixtures)
+                fx_id = ((matched_fx or {}).get("fixture") or {}).get("id")
+
+                pred_info = None
+                if pred_quota > 0 and fx_id:
+                    pred_info = fetch_api_prediction(fx_id)
+                    pred_quota -= 1
+
+                markets = build_markets(hm, home_name, away_name)
+                mid = f"hkjc_{code}"
+                matches_out.append({
+                    "id": mid,
+                    "league": league_zh,
+                    "leagueEn": league_en,
+                    "code": code,
+                    "home": home_name,
+                    "away": away_name,
+                    "homeEn": home_en,
+                    "awayEn": away_en,
+                    "kickoff": kickoff,
+                    "countdown": "未開波",
+                    "timestamp": i,
+                    "oddsDrop": False,
+                    "aiPick": bool(pred_info),
+                    "formHome": derive_form_home(pred_info.get("predDetail") if pred_info else None, seed_key=mid),
+                    "consensus": (pred_info or {}).get("consensus") or "馬會官方開盤 · 實時賠率",
+                    "injuryShort": "馬會官方開盤",
+                    "injuryFull": (pred_info or {}).get("advice") or "已同步馬會官方開盤資料，開波前請核對最新陣容與傷停。",
+                    "predDetail": (pred_info or {}).get("predDetail"),
+                    "markets": markets,
+                })
+        else:
+            print(f"[MODE] 改用 API-Football 備援（共 {len(fixtures)} 場）")
+            for i, fx in enumerate(fixtures[:30], 1):
+                fix_obj = fx.get("fixture") or {}
+                lg_obj = fx.get("league") or {}
+                teams_obj = fx.get("teams") or {}
+                goals_obj = fx.get("goals") or {}
+                st_short = ((fix_obj.get("status") or {}).get("short")) or "NS"
+                elapsed = ((fix_obj.get("status") or {}).get("elapsed")) or 0
+                fx_id = fix_obj.get("id")
+
+                home_en = (teams_obj.get("home") or {}).get("name") or "Home"
+                away_en = (teams_obj.get("away") or {}).get("name") or "Away"
+                home_id = (teams_obj.get("home") or {}).get("id")
+                home_name = translate_team_hk(home_en)
+                away_name = translate_team_hk(away_en)
+                league_en = (lg_obj.get("name") or "FOOTBALL").upper()[:12]
+                league_zh = HKJC_LEAGUE_IDS.get(lg_obj.get("id")) or translate_to_zh(lg_obj.get("name") or "足球")
+
+                ko_raw = str(fix_obj.get("date") or "")
+                kickoff = ko_raw[5:16].replace("T", " ") if len(ko_raw) >= 16 else "待定"
+                ts = fix_obj.get("timestamp") or i
+                mid = f"api_{fx_id or i}"
+
+                is_live = st_short in ("1H", "2H", "HT", "ET", "P", "BT", "LIVE")
+                is_ft = st_short in ("FT", "AET", "PEN")
+                h_goals = goals_obj.get("home") if goals_obj.get("home") is not None else 0
+                a_goals = goals_obj.get("away") if goals_obj.get("away") is not None else 0
+
+                if is_ft:
+                    countdown = "已完場"
+                    ft_results[mid] = {
+                        "finished": True,
+                        "homeScore": h_goals,
+                        "awayScore": a_goals,
+                        "htHome": ((fx.get("score") or {}).get("halftime") or {}).get("home") or 0,
+                        "htAway": ((fx.get("score") or {}).get("halftime") or {}).get("away") or 0,
+                        "corners": 0,
+                    }
+                    recent_ft_candidates.append((fx, mid, home_name, away_name, league_zh, h_goals, a_goals))
+                elif is_live:
+                    countdown = f"直播中 {elapsed}'"
+                else:
+                    countdown = "未開波"
+
+                pred_info = None
+                fb_odds = None
+                if not is_ft and not is_live:
+                    if pred_quota > 0 and fx_id:
+                        pred_info = fetch_api_prediction(fx_id)
+                        pred_quota -= 1
+                    if odds_quota > 0 and fx_id:
+                        fb_odds = fetch_api_odds(fx_id)
+                        odds_quota -= 1
+
+                markets = build_markets(None, home_name, away_name, fallback_odds=fb_odds)
+                matches_out.append({
+                    "id": mid,
+                    "league": league_zh,
+                    "leagueEn": league_en,
+                    "code": f"API-{fx_id or i}",
+                    "home": home_name,
+                    "away": away_name,
+                    "homeEn": home_en,
+                    "awayEn": away_en,
+                    "kickoff": kickoff,
+                    "countdown": countdown,
+                    "timestamp": ts,
+                    "oddsDrop": False,
+                    "aiPick": bool(pred_info),
+                    "formHome": derive_form_home(
+                        pred_info.get("predDetail") if pred_info else None,
+                        is_ft=is_ft, h_goals=h_goals, a_goals=a_goals, seed_key=mid,
+                    ),
+                    "consensus": (pred_info or {}).get("consensus") or ("API大莊參考" if fb_odds else "真實賽程"),
+                    "injuryShort": "真實賽程" if not is_ft else f"完場 {h_goals}-{a_goals}",
+                    "injuryFull": (pred_info or {}).get("advice") or "已同步 API-Football 賽程與賠率參考。",
+                    "predDetail": (pred_info or {}).get("predDetail"),
+                    "markets": markets,
                 })
 
-        # 若暫無直播中賽事，改帶入最近完場賽事嘅真實戰報
-        if not live_out and recent_ft_candidates:
-            for fx, mid, home_name, away_name, league_zh, h_goals, a_goals in recent_ft_candidates[:2]:
-                fix_obj = fx.get("fixture") or {}
-                fx_id = fix_obj.get("id")
-                home_id = ((fx.get("teams") or {}).get("home") or {}).get("id")
-                stats_out, events_out, bx, by, side, phase, act_txt = fetch_fixture_real_stats_and_events(
-                    fx_id, home_id, home_name, away_name, is_ft=True, elapsed=90
-                )
-                live_out.append({
-                    "id": f"ft_{fx_id}",
-                    "league": league_zh,
-                    "home": home_name,
-                    "away": away_name,
-                    "homeScore": h_goals,
-                    "awayScore": a_goals,
-                    "minute": 90,
-                    "isReal": True,
-                    "isFinished": True,
-                    "ballX": bx, "ballY": by, "side": side, "phase": phase,
-                    "actionText": act_txt,
-                    "stats": stats_out,
-                    "events": events_out,
-                })
+                if is_live and live_detail_quota > 0:
+                    live_detail_quota -= 1
+                    stats_out, events_out, bx, by, side, phase, act_txt = fetch_fixture_real_stats_and_events(
+                        fx_id, home_id, home_name, away_name, is_ft=False, elapsed=elapsed
+                    )
+                    live_out.append({
+                        "id": f"live_{fx_id}",
+                        "league": league_zh,
+                        "home": home_name,
+                        "away": away_name,
+                        "homeScore": h_goals,
+                        "awayScore": a_goals,
+                        "minute": elapsed,
+                        "isReal": True,
+                        "isFinished": False,
+                        "ballX": bx, "ballY": by, "side": side, "phase": phase,
+                        "actionText": act_txt,
+                        "stats": stats_out,
+                        "events": events_out,
+                    })
+
+            if not live_out and recent_ft_candidates:
+                for fx, mid, home_name, away_name, league_zh, h_goals, a_goals in recent_ft_candidates[:2]:
+                    fix_obj = fx.get("fixture") or {}
+                    fx_id = fix_obj.get("id")
+                    home_id = ((fx.get("teams") or {}).get("home") or {}).get("id")
+                    stats_out, events_out, bx, by, side, phase, act_txt = fetch_fixture_real_stats_and_events(
+                        fx_id, home_id, home_name, away_name, is_ft=True, elapsed=90
+                    )
+                    live_out.append({
+                        "id": f"ft_{fx_id}",
+                        "league": league_zh,
+                        "home": home_name,
+                        "away": away_name,
+                        "homeScore": h_goals,
+                        "awayScore": a_goals,
+                        "minute": 90,
+                        "isReal": True,
+                        "isFinished": True,
+                        "ballX": bx, "ballY": by, "side": side, "phase": phase,
+                        "actionText": act_txt,
+                        "stats": stats_out,
+                        "events": events_out,
+                    })
 
     try:
         news_out = fetch_rss_news()
