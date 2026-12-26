@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26 17:53 HKT",
+  "updatedAt": "2026-12-26 17:54 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -12,7 +12,7 @@
       "homeEn": "Western Sydney Wanderers FC",
       "awayEn": "Newcastle Jets",
       "kickoff": "12-26 16:40",
-      "countdown": "直播中 55'",
+      "countdown": "直播中 57'",
       "timestamp": 1798274400,
       "oddsDrop": false,
       "aiPick": false,
@@ -2060,7 +2060,7 @@
       "away": "紐卡素",
       "homeScore": 2,
       "awayScore": 1,
-      "minute": "55'",
+      "minute": "57'",
       "isReal": true,
       "isFinished": false,
       "ballX": 38,
@@ -2069,13 +2069,13 @@
       "phase": "danger",
       "actionText": "[49'] 西悉尼流浪者隊迪倫·希克魯納因嚴重犯規而被出示黃牌。",
       "stats": {
-        "possH": 53,
-        "shotsH": 15,
-        "shotsA": 5,
+        "possH": 52,
+        "shotsH": 16,
+        "shotsA": 6,
         "onTargetH": 7,
         "onTargetA": 1,
-        "dangerH": 15,
-        "dangerA": 5,
+        "dangerH": 16,
+        "dangerA": 6,
         "cornersH": 2,
         "cornersA": 3
       },
