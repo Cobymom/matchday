@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26 17:26 HKT",
+  "updatedAt": "2026-12-26 17:31 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -12,7 +12,7 @@
       "homeEn": "Western Sydney Wanderers FC",
       "awayEn": "Newcastle Jets",
       "kickoff": "12-26 16:40",
-      "countdown": "直播中 45'+1'",
+      "countdown": "直播中 45'+2'",
       "timestamp": 1798274400,
       "oddsDrop": false,
       "aiPick": false,
@@ -2343,11 +2343,11 @@
       ],
       "consensus": "雙方勢均力敵，留意和局或入球細",
       "injuryShort": "近況對比：鄧迪 近 5 場 DLWLL（4 分）vs 聖米倫 近 5 場 DWLWL（7 分）。",
-      "injuryFull": "近況對比：鄧迪 近 5 場 DLWLL（4 分）vs 聖米倫 近 5 場 DWLWL（7 分）。\n狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。\n盤口參考：外圍大莊 1X2 開出 主 - / 和 3.4 / 客 -，開波前宜核對馬會即時賠率。",
+      "injuryFull": "近況對比：鄧迪 近 5 場 DLWLL（4 分）vs 聖米倫 近 5 場 DWLWL（7 分）。\n狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。\n盤口參考：外圍大莊 1X2 開出 主 - / 和 3.35 / 客 -，開波前宜核對馬會即時賠率。",
       "predDetail": {
         "homePct": "40%",
-        "drawPct": "28%",
-        "awayPct": "32%",
+        "drawPct": "29%",
+        "awayPct": "31%",
         "advice": "雙方勢均力敵，留意和局或入球細",
         "attH": "60",
         "attA": "60",
@@ -2358,7 +2358,7 @@
         "notes": [
           "近況對比：鄧迪 近 5 場 DLWLL（4 分）vs 聖米倫 近 5 場 DWLWL（7 分）。",
           "狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。",
-          "盤口參考：外圍大莊 1X2 開出 主 - / 和 3.4 / 客 -，開波前宜核對馬會即時賠率。"
+          "盤口參考：外圍大莊 1X2 開出 主 - / 和 3.35 / 客 -，開波前宜核對馬會即時賠率。"
         ]
       },
       "markets": {
@@ -2371,8 +2371,8 @@
           },
           {
             "label": "和局",
-            "odd": 3.4,
-            "oldOdd": 3.4,
+            "odd": 3.35,
+            "oldOdd": 3.35,
             "drop": false
           },
           {
@@ -3916,7 +3916,7 @@
       "away": "紐卡素",
       "homeScore": 2,
       "awayScore": 1,
-      "minute": "45'+1'",
+      "minute": "45'+2'",
       "isReal": true,
       "isFinished": false,
       "ballX": 12,
@@ -3925,12 +3925,12 @@
       "phase": "goal",
       "actionText": "[42'] 目標！西部雪梨流浪者隊球員布蘭登·博雷洛大禁區外右腳射門，球從右下角飛進球門，球進了！ 2-1 紐卡素噴射機隊。",
       "stats": {
-        "possH": 52,
-        "shotsH": 12,
+        "possH": 53,
+        "shotsH": 14,
         "shotsA": 4,
-        "onTargetH": 5,
+        "onTargetH": 6,
         "onTargetA": 0,
-        "dangerH": 12,
+        "dangerH": 14,
         "dangerA": 4,
         "cornersH": 2,
         "cornersA": 2
