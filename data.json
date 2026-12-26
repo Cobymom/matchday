@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27 05:55 HKT",
+  "updatedAt": "2026-12-27 06:19 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -718,7 +718,7 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
+      "title": "裁判「連續犯了很多錯誤」 - 利物浦對赫爾城的進球感到憤怒",
       "summary": "安多尼·伊勞拉表示，裁判達倫·英格蘭“連續犯了很多錯誤”，導致赫爾城對陣利物浦的比賽扳平比分。",
       "highlights": [
         "約翰·伊根在1-1戰平的比賽中扳平比分，當時喬·戈麥斯不在場，紅軍隊長在馬特·克魯克斯的挑戰下倒地後被指示離開球場。",
@@ -743,6 +743,31 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
+      "title": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
+      "summary": "紐卡素和曼城球員在英超比賽後的評價。",
+      "highlights": [
+        "這是我對球員的評價以及你對球員的評價。",
+        "路易斯·麥利（Lewis Miley）：在右後衛位置上，他比阿米爾·德迪奇更受青睞，而且表現不錯。下半場送出一個漂亮的傳中，但沒有紐卡素球員能夠傳中。 6",
+        "馬利克·蒂奧（Malick Thiaw）：在國際米蘭做出了至關重要的傳球，阻止替補出場的尼科·奧萊利（Nico O’Reilly）進球。 6",
+        "丹·伯恩：隊長在曼城的第一個進球中措手不及，並被埃爾林·哈蘭德給了一場艱難的比賽。 6",
+        "霍爾（Lewis Hall）：糟糕的手感導致他的球隊在首場比賽中失利，並且經常與安托萬·塞梅尼奧（Antoine Semenyo）的步伐相抗衡。 5"
+      ],
+      "sources": [
+        {
+          "name": "BBC SPORT 英文原文 ↗",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "verifyQuery": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings"
+    },
+    {
+      "id": "rss_3",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "BBC SPORT · REAL RSS",
       "title": "魯尼表示莫耶斯的批評不公平，但他能挺過最近的低迷嗎？",
       "summary": "布斯在愛華頓迎來終場哨聲，球隊輸給了新特蘭，連續七場不勝，但大衛莫耶斯能否扭轉局面呢？",
       "highlights": [
@@ -761,7 +786,7 @@
       "verifyQuery": "Rooney says Moyes criticism is unfair, but can he survive latest slump?"
     },
     {
-      "id": "rss_3",
+      "id": "rss_4",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -786,7 +811,7 @@
       "verifyQuery": "Rotherham apologise after music played as fan treated"
     },
     {
-      "id": "rss_4",
+      "id": "rss_5",
       "cat": "傷停速報",
       "impact": "高影響",
       "impactClass": "tag-tomato",
@@ -809,31 +834,6 @@
         }
       ],
       "verifyQuery": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool"
-    },
-    {
-      "id": "rss_5",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "BBC SPORT · REAL RSS",
-      "title": "「絕對的災難」——格魯耶夫在令人震驚的烏龍球排行榜上排名第幾？",
-      "summary": "列斯聯聯隊的伊利亞·格魯耶夫在輸給阿士東維拉的比賽中打進了災難性的烏龍球——它在令人震驚的烏龍球排行榜上排名第幾？",
-      "highlights": [
-        "圖說明，法爾克賽後國際米蘭視圖 - 阿士東維拉 VS 列斯聯聯",
-        "列斯聯聯隊的伊利亞·格魯耶夫是主角，英格蘭隊門將詹姆斯·特拉福德也上演了這一喜劇時刻，幫助阿士東維拉在維拉公園球場以2-0戰勝對手，再獲三分。",
-        "格魯耶夫於2023年從雲達不萊梅加盟列斯聯，在俱樂部2024-25賽季晉級英超的過程中發揮了關鍵作用。",
-        "尼古拉斯傑克遜打進了英超第 10 粒進球，維拉已經以 1-0 領先，而格魯夫的恐怖時刻在兩支狀態出色的英超球隊之間的比賽中發揮了決定性作用。",
-        "首回合比賽，費南德斯在45碼外回傳錯位擊敗了自己的門將迪奧戈·科斯塔，將比分扳平，最終以1-1結束。"
-      ],
-      "sources": [
-        {
-          "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "verifyQuery": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?"
     }
   ]
 }
