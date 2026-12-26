@@ -874,6 +874,23 @@ def build_espn_ai_prediction(home, away, league_zh, form_h, form_a, fb_odds=None
     else:
         notes.append(f"傷停提示：建議開波前 1 小時核對 {league_zh} 官方正選名單及最新傷停消息。")
 
+    # 正反兩面分析（每項至少 5 點）
+    pros = [
+        f"主場地利：{home} 今場佔主場之利，進攻組織與球迷氣氛較易建立優勢。",
+        f"近況得分：{home} 近 5 場 {fh_str}（得 {pts_h} 分），對比 {away} 近 5 場 {fa_str}（得 {pts_a} 分）。",
+        f"攻力評估：模型計算進攻評分 {home} 為 {att_h}，{'高於' if att_h >= att_a else '貼近'} {away} 的 {att_a}。",
+        f"防守穩健度：{home} 防守評分 {def_h}（{away} 為 {def_a}），{'較能壓制對手反擊' if def_h >= def_a else '需靠中場協防'}。",
+        f"市場/勝率傾向：綜合計算勝率為主 {hp}% / 和 {dp}% / 客 {ap}%，數據指向{'主勝機會較高' if hp >= max(dp, ap) else ('形勢膠著' if dp >= ap else '客隊搶分機會高')}。",
+    ]
+
+    cons = [
+        f"對手韌性：{away} 近 5 場錄得 {fa_str}，若先守穩防線打反擊將構成威脅。",
+        f"體能與輪換：留意 {league_zh} 賽程頻密，兩隊主力或有輪換及體能下滑風險。",
+        f"臨場變數：未公佈官方正選前，突發傷停或戰術調整會直接影響預期走勢。",
+        f"開局入球風險：若上半場未能先開紀錄，戰況易轉趨膠著並增加和局機會。",
+        f"盤口與賠率：{'外圍大莊暫未開出完整讓球/大細，落注前需再核對馬會即時賠率。' if not (fb_odds and fb_odds.get('had')) else '即時賠率仍會隨資金流向變動，不宜過早重注。'}",
+    ]
+
     pred_detail = {
         "homePct": f"{hp}%",
         "drawPct": f"{dp}%",
@@ -886,6 +903,8 @@ def build_espn_ai_prediction(home, away, league_zh, form_h, form_a, fb_odds=None
         "formH": fh_str[-3:],
         "formA": fa_str[-3:],
         "notes": notes,
+        "pros": pros,
+        "cons": cons,
     }
     return advice, notes, pred_detail
 
