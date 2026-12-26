@@ -203,6 +203,103 @@ def status_rank(st):
     return 3
 
 
+def fetch_espn_match_summary(slug, event_id, home_name, away_name, is_ft=False, clock_str="0'"):
+    """直接向 ESPN 免費 summary 接口抓取真實控球率、射門、射正、角球與全場文字戰報"""
+    stats_out = {
+        "possH": 50, "shotsH": 0, "shotsA": 0,
+        "onTargetH": 0, "onTargetA": 0,
+        "dangerH": 0, "dangerA": 0,
+        "cornersH": 0, "cornersA": 0,
+    }
+    events_out = []
+    ball_x, ball_y, side, phase = 50, 50, "home", "attack"
+    action_text = f"真實{'完場' if is_ft else '直播'}進行中 ({clock_str})"
+
+    if not slug or not event_id:
+        return stats_out, events_out, ball_x, ball_y, side, phase, action_text
+
+    url = f"https://site.api.espn.com/apis/site/v2/sports/soccer/{slug}/summary"
+    try:
+        resp = requests.get(url, params={"event": event_id}, timeout=12, headers={"User-Agent": "Mozilla/5.0"})
+        resp.raise_for_status()
+        data = resp.json() or {}
+
+        # 1. 解析真實比賽統計 (控球率 / 射門 / 射正 / 角球)
+        box_teams = ((data.get("boxscore") or {}).get("teams")) or []
+        for idx, t_obj in enumerate(box_teams[:2]):
+            is_h = idx == 0
+            smap = {}
+            for s in (t_obj.get("statistics") or []):
+                lbl = (s.get("name") or s.get("label") or "").lower()
+                val = s.get("displayValue") or s.get("value") or "0"
+                smap[lbl] = val
+
+            def to_int(keys):
+                for k in keys:
+                    if k in smap:
+                        try:
+                            return int(round(float(str(smap[k]).replace("%", "").strip())))
+                        except Exception:
+                            pass
+                return 0
+
+            if is_h:
+                stats_out["possH"] = to_int(["possessionpct", "possession"]) or 50
+                stats_out["shotsH"] = to_int(["totalshots", "shots"])
+                stats_out["onTargetH"] = to_int(["shotsontarget", "ontarget"])
+                stats_out["dangerH"] = stats_out["shotsH"]
+                stats_out["cornersH"] = to_int(["woncorners", "corners"])
+            else:
+                stats_out["shotsA"] = to_int(["totalshots", "shots"])
+                stats_out["onTargetA"] = to_int(["shotsontarget", "ontarget"])
+                stats_out["dangerA"] = stats_out["shotsA"]
+                stats_out["cornersA"] = to_int(["woncorners", "corners"])
+
+        # 2. 解析真實文字戰報 (keyEvents: 入球 / 紅黃牌 / 換人)
+        key_events = data.get("keyEvents") or []
+        for ev in reversed(key_events[-12:]):
+            min_txt = ((ev.get("clock") or {}).get("displayValue")) or (f"{clock_str}")
+            ev_text = (ev.get("text") or ev.get("shortText") or "").strip()
+            ev_type_txt = ((ev.get("type") or {}).get("text") or "").lower()
+            if not ev_text:
+                continue
+
+            if "goal" in ev_type_txt or "入球" in ev_text or "score" in ev_type_txt:
+                tag, tag_cls, e_kind = "入球", "tag-cobalt", "goal"
+            elif "red" in ev_type_txt:
+                tag, tag_cls, e_kind = "紅牌", "tag-tomato", "card"
+            elif "yellow" in ev_type_txt or "card" in ev_type_txt:
+                tag, tag_cls, e_kind = "黃牌", "tag-yellow", "card"
+            elif "sub" in ev_type_txt:
+                tag, tag_cls, e_kind = "換人", "tag-steel", "subst"
+            else:
+                tag, tag_cls, e_kind = "戰況", "tag-green", "info"
+
+            zh_txt = translate_to_zh(ev_text)
+            events_out.append({
+                "min": min_txt, "tag": tag, "tagClass": tag_cls, "text": zh_txt,
+                "side": "home" if home_name in zh_txt else "away", "evType": e_kind,
+            })
+
+        if events_out:
+            latest = events_out[0]
+            side = latest["side"]
+            action_text = f"[{latest['min']}] {latest['text']}"
+            if latest["evType"] == "goal":
+                phase = "goal"
+                ball_x, ball_y = (88, 50) if side == "home" else (12, 50)
+            elif latest["evType"] == "card":
+                phase = "danger"
+                ball_x, ball_y = (62, 36) if side == "home" else (38, 64)
+            else:
+                phase = "attack"
+                ball_x, ball_y = (64, 50) if side == "home" else (36, 50)
+    except Exception as e:
+        print(f"[WARN] ESPN summary ({slug}/{event_id}) 讀取失敗: {e}")
+
+    return stats_out, events_out, ball_x, ball_y, side, phase, action_text
+
+
 def american_to_decimal(odds_val):
     """將美式賠率（如 -150 / +220）轉換為香港/十進制賠率"""
     try:
@@ -312,10 +409,15 @@ def fetch_espn_fixtures():
                     form_h = [ch for ch in str(raw_form_h).upper() if ch in ("W", "D", "L")][-5:]
                     while len(form_h) < 5:
                         form_h.append("D")
+                    raw_form_a = away_c.get("form") or ""
+                    form_a = [ch for ch in str(raw_form_a).upper() if ch in ("W", "D", "L")][-5:]
+                    while len(form_a) < 5:
+                        form_a.append("D")
 
                     results.append({
                         "id": f"espn_{eid}",
                         "espn_id": eid,
+                        "espn_slug": slug,
                         "league": league_zh,
                         "leagueEn": league_en,
                         "code": f"ESPN-{eid}",
@@ -331,15 +433,16 @@ def fetch_espn_fixtures():
                         "h_goals": h_goals,
                         "a_goals": a_goals,
                         "formHome": form_h,
+                        "formAway": form_a,
                         "fb_odds": fb_odds,
                     })
             except Exception as e:
                 print(f"[WARN] ESPN {slug} ({d_str}) 抓取失敗: {e}")
 
     def espn_rank(m):
-        if not m["is_live"] and not m["is_ft"]:
-            return 0
         if m["is_live"]:
+            return 0
+        if not m["is_live"] and not m["is_ft"]:
             return 1
         return 2
 
@@ -708,6 +811,85 @@ def safe_float(val, default=2.0):
         return default
 
 
+def build_espn_ai_prediction(home, away, league_zh, form_h, form_a, fb_odds=None, is_live=False, is_ft=False, h_goals=0, a_goals=0):
+    """根據 ESPN 近況戰績與大莊賠率，生成每場獨立的 AI 預測勝率與多行需留意消息"""
+    def form_pts(arr):
+        return sum(3 if ch == "W" else (1 if ch == "D" else 0) for ch in (arr or []))
+
+    pts_h = form_pts(form_h)
+    pts_a = form_pts(form_a)
+    diff = pts_h - pts_a
+
+    # 計算基礎勝率（主場優勢 + 近況差距）
+    if fb_odds and fb_odds.get("had"):
+        had = fb_odds["had"]
+        inv_h = 1.0 / had.get("H", 2.4)
+        inv_d = 1.0 / had.get("D", 3.3)
+        inv_a = 1.0 / had.get("A", 3.1)
+        tot = inv_h + inv_d + inv_a
+        hp = int(round((inv_h / tot) * 100))
+        dp = int(round((inv_d / tot) * 100))
+        ap = max(0, 100 - hp - dp)
+    else:
+        hp = max(20, min(68, 42 + diff * 3))
+        dp = 26 if abs(diff) <= 3 else 22
+        ap = max(10, 100 - hp - dp)
+
+    att_h = max(42, min(88, 52 + pts_h * 2 + (hp - 40) // 2))
+    att_a = max(38, min(85, 48 + pts_a * 2 + (ap - 35) // 2))
+    def_h = max(40, min(86, 50 + (form_h.count("W") * 5) + (form_h.count("D") * 3)))
+    def_a = max(38, min(84, 48 + (form_a.count("W") * 5) + (form_a.count("D") * 3)))
+
+    fh_str = "".join(form_h or [])
+    fa_str = "".join(form_a or [])
+
+    if is_ft:
+        advice = f"完場賽果：{home} {h_goals}-{a_goals} {away}"
+    elif is_live:
+        advice = f"滾球進行中：現時 {home} {h_goals}-{a_goals} {away}，留意臨場控球與射門"
+    elif hp >= 55:
+        advice = f"AI 睇好 {home} 主勝（或讓球主勝）"
+    elif ap >= 48:
+        advice = f"AI 睇好 {away} 客隊不敗／搶分"
+    elif dp >= 27:
+        advice = f"雙方勢均力敵，留意和局或入球細"
+    else:
+        advice = f"{home} 主場略佔上風，建議留意半場走勢與入球大細"
+
+    notes = [
+        f"近況對比：{home} 近 5 場 {fh_str}（{pts_h} 分）vs {away} 近 5 場 {fa_str}（{pts_a} 分）。",
+    ]
+    if diff >= 5:
+        notes.append(f"狀態走勢：{home} 近期搶分明顯較強，攻守節奏佔優。")
+    elif diff <= -5:
+        notes.append(f"狀態走勢：{away} 近況火熱，作客亦有力反客為主。")
+    else:
+        notes.append("狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。")
+
+    if fb_odds and fb_odds.get("had"):
+        h_o = fb_odds["had"].get("H", "-")
+        d_o = fb_odds["had"].get("D", "-")
+        a_o = fb_odds["had"].get("A", "-")
+        notes.append(f"盤口參考：外圍大莊 1X2 開出 主 {h_o} / 和 {d_o} / 客 {a_o}，開波前宜核對馬會即時賠率。")
+    else:
+        notes.append(f"傷停提示：建議開波前 1 小時核對 {league_zh} 官方正選名單及最新傷停消息。")
+
+    pred_detail = {
+        "homePct": f"{hp}%",
+        "drawPct": f"{dp}%",
+        "awayPct": f"{ap}%",
+        "advice": advice,
+        "attH": str(att_h),
+        "attA": str(att_a),
+        "defH": str(def_h),
+        "defA": str(def_a),
+        "formH": fh_str[-3:],
+        "formA": fa_str[-3:],
+        "notes": notes,
+    }
+    return advice, notes, pred_detail
+
+
 def derive_form_home(pred_detail=None, is_ft=False, h_goals=0, a_goals=0, seed_key=""):
     """根據 API 真實近況字串或賽果/勝率生成每場獨立的近 5 場戰績 (W/D/L)"""
     if pred_detail and isinstance(pred_detail.get("formH"), str):
@@ -915,6 +1097,13 @@ def main():
             matched_hm = find_matching_hkjc(em["homeEn"], em["awayEn"], hkjc_list) if hkjc_list else None
             markets = build_markets(matched_hm, em["home"], em["away"], fallback_odds=em["fb_odds"])
 
+            ai_advice, ai_notes, pred_detail = build_espn_ai_prediction(
+                em["home"], em["away"], em["league"],
+                em["formHome"], em.get("formAway", ["D", "D", "D", "D", "D"]),
+                fb_odds=em["fb_odds"], is_live=is_live, is_ft=is_ft,
+                h_goals=h_goals, a_goals=a_goals,
+            )
+
             matches_out.append({
                 "id": mid,
                 "league": em["league"],
@@ -930,14 +1119,24 @@ def main():
                 "oddsDrop": False,
                 "aiPick": False,
                 "formHome": em["formHome"],
-                "consensus": "馬會官方即時賠率" if matched_hm else ("ESPN大莊參考" if em["fb_odds"] else "ESPN 真實賽程"),
-                "injuryShort": "真實賽程" if not is_ft else f"完場 {h_goals}-{a_goals}",
-                "injuryFull": f"已透過 ESPN 免費公開介面同步 {em['league']} 真實賽程與近況戰績。",
-                "predDetail": None,
+                "consensus": ai_advice,
+                "injuryShort": ai_notes[0] if ai_notes else "真實賽程",
+                "injuryFull": "\n".join(ai_notes),
+                "predDetail": pred_detail,
                 "markets": markets,
             })
 
             if is_live or (is_ft and len(live_out) < 2):
+                stats_out, events_out, bx, by, side, phase, act_txt = fetch_espn_match_summary(
+                    em.get("espn_slug"), em["espn_id"], em["home"], em["away"], is_ft=is_ft, clock_str=em["clock"]
+                )
+                if not events_out:
+                    events_out = [{
+                        "min": "FT" if is_ft else str(em["clock"]),
+                        "tag": "完場" if is_ft else "直播",
+                        "tagClass": "tag-steel" if is_ft else "tag-green",
+                        "text": f"目前真實比數：{em['home']} {h_goals} - {a_goals} {em['away']}",
+                    }]
                 live_out.append({
                     "id": f"espn_live_{em['espn_id']}",
                     "league": em["league"],
@@ -948,20 +1147,10 @@ def main():
                     "minute": 90 if is_ft else em["clock"],
                     "isReal": True,
                     "isFinished": is_ft,
-                    "ballX": 50, "ballY": 50, "side": "home", "phase": "attack",
-                    "actionText": f"真實{'完場' if is_ft else '直播'}比數：{em['home']} {h_goals} - {a_goals} {em['away']}",
-                    "stats": {
-                        "possH": 50, "shotsH": 0, "shotsA": 0,
-                        "onTargetH": 0, "onTargetA": 0,
-                        "dangerH": 0, "dangerA": 0,
-                        "cornersH": 0, "cornersA": 0,
-                    },
-                    "events": [{
-                        "min": "FT" if is_ft else str(em["clock"]),
-                        "tag": "完場" if is_ft else "直播",
-                        "tagClass": "tag-steel" if is_ft else "tag-green",
-                        "text": f"目前真實比數：{em['home']} {h_goals} - {a_goals} {em['away']}",
-                    }],
+                    "ballX": bx, "ballY": by, "side": side, "phase": phase,
+                    "actionText": act_txt if events_out else f"真實{'完場' if is_ft else '直播'}比數：{em['home']} {h_goals} - {a_goals} {em['away']}",
+                    "stats": stats_out,
+                    "events": events_out,
                 })
     else:
         try:
