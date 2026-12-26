@@ -812,16 +812,18 @@ def safe_float(val, default=2.0):
 
 
 def build_espn_ai_prediction(home, away, league_zh, form_h, form_a, fb_odds=None, is_live=False, is_ft=False, h_goals=0, a_goals=0):
-    """根據 ESPN 近況戰績與大莊賠率，生成每場獨立的 AI 預測勝率與多行需留意消息"""
+    """根據 ESPN 近況戰績與大莊賠率，生成每場獨立的 AI 預測勝率、多行需留意消息及動態正反分析"""
     def form_pts(arr):
         return sum(3 if ch == "W" else (1 if ch == "D" else 0) for ch in (arr or []))
 
     pts_h = form_pts(form_h)
     pts_a = form_pts(form_a)
     diff = pts_h - pts_a
+    w_h, d_h, l_h = form_h.count("W"), form_h.count("D"), form_h.count("L")
+    w_a, d_a, l_a = form_a.count("W"), form_a.count("D"), form_a.count("L")
 
     # 計算基礎勝率（主場優勢 + 近況差距）
-    if fb_odds and fb_odds.get("had"):
+    if fb_odds and fb_odds.get("had") and len(fb_odds["had"]) == 3:
         had = fb_odds["had"]
         inv_h = 1.0 / had.get("H", 2.4)
         inv_d = 1.0 / had.get("D", 3.3)
@@ -837,8 +839,8 @@ def build_espn_ai_prediction(home, away, league_zh, form_h, form_a, fb_odds=None
 
     att_h = max(42, min(88, 52 + pts_h * 2 + (hp - 40) // 2))
     att_a = max(38, min(85, 48 + pts_a * 2 + (ap - 35) // 2))
-    def_h = max(40, min(86, 50 + (form_h.count("W") * 5) + (form_h.count("D") * 3)))
-    def_a = max(38, min(84, 48 + (form_a.count("W") * 5) + (form_a.count("D") * 3)))
+    def_h = max(40, min(86, 50 + (w_h * 5) + (d_h * 3)))
+    def_a = max(38, min(84, 48 + (w_a * 5) + (d_a * 3)))
 
     fh_str = "".join(form_h or [])
     fa_str = "".join(form_a or [])
@@ -856,39 +858,48 @@ def build_espn_ai_prediction(home, away, league_zh, form_h, form_a, fb_odds=None
     else:
         advice = f"{home} 主場略佔上風，建議留意半場走勢與入球大細"
 
+    # 動態需留意消息（唔再場場一樣）
     notes = [
-        f"近況對比：{home} 近 5 場 {fh_str}（{pts_h} 分）vs {away} 近 5 場 {fa_str}（{pts_a} 分）。",
+        f"近況對比：{home} 近 5 場 {fh_str}（{w_h}勝{d_h}和{l_h}負，{pts_h}分）vs {away} {fa_str}（{w_a}勝{d_a}和{l_a}負，{pts_a}分）。",
     ]
-    if diff >= 5:
-        notes.append(f"狀態走勢：{home} 近期搶分明顯較強，攻守節奏佔優。")
-    elif diff <= -5:
-        notes.append(f"狀態走勢：{away} 近況火熱，作客亦有力反客為主。")
+    if w_h >= 3 and l_a >= 2:
+        notes.append(f"強弱懸殊：{home} 近期贏波率達 {w_h * 20}%，而 {away} 近 5 場輸足 {l_a} 場，主隊搶攻勢頭明顯。")
+    elif w_a >= 3 and l_h >= 2:
+        notes.append(f"反客為主：{away} 近 5 場豪取 {w_a} 勝，反觀 {home} 主場防線不穩（輸 {l_h} 場），需防冷門。")
+    elif d_h + d_a >= 4:
+        notes.append(f"和味極濃：兩隊近 5 場夾埋打出 {d_h + d_a} 場和局，踢法偏保守，入球數可能偏低。")
+    elif l_h >= 3 and l_a >= 3:
+        notes.append(f"低迷對決：兩隊近 5 場合計輸咗 {l_h + l_a} 場，狀態均欠佳，留意哪隊能率先打破悶局。")
+    elif diff >= 4:
+        notes.append(f"狀態走勢：{home} 近期搶分明顯快過 {away}，攻守節奏較為順暢。")
+    elif diff <= -4:
+        notes.append(f"狀態走勢：{away} 近期搶分效率更高，作客有力與 {home} 週旋甚至偷雞。")
     else:
-        notes.append("狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。")
+        notes.append(f"勢均力敵：雙方近 5 場得分差距僅 {abs(diff)} 分，預計中場爭奪激烈，勝負或在一球之間。")
 
-    if fb_odds and fb_odds.get("had"):
-        h_o = fb_odds["had"].get("H", "-")
-        d_o = fb_odds["had"].get("D", "-")
-        a_o = fb_odds["had"].get("A", "-")
-        notes.append(f"盤口參考：外圍大莊 1X2 開出 主 {h_o} / 和 {d_o} / 客 {a_o}，開波前宜核對馬會即時賠率。")
+    if fb_odds and fb_odds.get("had") and len(fb_odds["had"]) == 3:
+        h_o, d_o, a_o = fb_odds["had"]["H"], fb_odds["had"]["D"], fb_odds["had"]["A"]
+        notes.append(f"外圍盤口：1X2 開出 主 {h_o} / 和 {d_o} / 客 {a_o}，開波前宜再核對馬會即時水位。")
+    elif fb_odds and fb_odds.get("had") and fb_odds["had"].get("D"):
+        notes.append(f"盤口備註：外圍暫僅回傳和局 {fb_odds['had']['D']}，主客勝未齊，落注前請先看馬會官方賠率。")
     else:
-        notes.append(f"傷停提示：建議開波前 1 小時核對 {league_zh} 官方正選名單及最新傷停消息。")
+        notes.append(f"陣容提示：{league_zh} 臨場變數較大，建議開波前 1 小時確認兩隊正選名單。")
 
-    # 正反兩面分析（每項至少 5 點）
+    # 動態正反兩面分析（每項至少 5 點）
     pros = [
-        f"主場地利：{home} 今場佔主場之利，進攻組織與球迷氣氛較易建立優勢。",
-        f"近況得分：{home} 近 5 場 {fh_str}（得 {pts_h} 分），對比 {away} 近 5 場 {fa_str}（得 {pts_a} 分）。",
-        f"攻力評估：模型計算進攻評分 {home} 為 {att_h}，{'高於' if att_h >= att_a else '貼近'} {away} 的 {att_a}。",
-        f"防守穩健度：{home} 防守評分 {def_h}（{away} 為 {def_a}），{'較能壓制對手反擊' if def_h >= def_a else '需靠中場協防'}。",
-        f"市場/勝率傾向：綜合計算勝率為主 {hp}% / 和 {dp}% / 客 {ap}%，數據指向{'主勝機會較高' if hp >= max(dp, ap) else ('形勢膠著' if dp >= ap else '客隊搶分機會高')}。",
+        f"得分走勢：{home} 近 5 場取得 {pts_h} 分（{w_h}勝{d_h}和{l_h}負），主場作戰有利先聲奪人。" if pts_h >= pts_a else f"主場加成：雖然 {home} 近 5 場僅得 {pts_h} 分，但主場球迷氣氛有助穩住早段節奏。",
+        f"進攻效率：模型評估 {home} 進攻值為 {att_h}，比 {away}（{att_a}）{'高出 ' + str(att_h - att_a) + ' 點，創造機會能力較強' if att_h > att_a else '相若，需要靠把握力分勝負'}。",
+        f"防守表現：{home} 防守評分 {def_h}，對比 {away} 的 {def_a}，{'防線相對完整，失球風險較低' if def_h >= def_a else '主場若加強協防仍有得守'}。",
+        f"對手弱點：{away} 近 5 場錄得 {l_a} 場敗仗，作客防守專注力或受考驗。" if l_a >= 2 else f"戰意因素：{away} 近期只輸 {l_a} 場，{home} 今仗必須搶攻先可以撕開缺口。",
+        f"數據傾向：綜合模型勝率為主 {hp}% / 和 {dp}% / 客 {ap}%，{home} {'佔有明顯數據優勢' if hp >= max(dp, ap) + 8 else '具備搶分條件'}。",
     ]
 
     cons = [
-        f"對手韌性：{away} 近 5 場錄得 {fa_str}，若先守穩防線打反擊將構成威脅。",
-        f"體能與輪換：留意 {league_zh} 賽程頻密，兩隊主力或有輪換及體能下滑風險。",
-        f"臨場變數：未公佈官方正選前，突發傷停或戰術調整會直接影響預期走勢。",
-        f"開局入球風險：若上半場未能先開紀錄，戰況易轉趨膠著並增加和局機會。",
-        f"盤口與賠率：{'外圍大莊暫未開出完整讓球/大細，落注前需再核對馬會即時賠率。' if not (fb_odds and fb_odds.get('had')) else '即時賠率仍會隨資金流向變動，不宜過早重注。'}",
+        f"客隊近況：{away} 近 5 場 {fa_str}（{pts_a} 分），{'具備一定反擊威脅' if pts_a >= 5 else '雖然狀態一般，但穩守反擊仍可能偷襲得手'}。",
+        f"自身隱憂：{home} 近 5 場輸足 {l_h} 場，後防線穩定性令人擔心。" if l_h >= 2 else f"破密集難度：{home} 面對 {league_zh} 同級對手，若早段未能入球易陷入苦戰。",
+        f"和局風險：模型估算和局機會達 {dp}%，{'偏高，需提防兩隊互交白卷或小比分打和' if dp >= 26 else '一旦比賽拉鋸，補時階段仍有失分可能'}。",
+        f"賽程與體能：{league_zh} 密戰連場，下半場後段雙方體能下滑，容易因失誤失球。",
+        f"資訊限制：{'目前未有齊全主客和賠率，實際市場資金流向有待馬會官方核對。' if not (fb_odds and fb_odds.get('had') and len(fb_odds['had']) == 3) else '外圍賠率只作參考，臨場升跌水仍需配合最新傷停名單判斷。'}",
     ]
 
     pred_detail = {
