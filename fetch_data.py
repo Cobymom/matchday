@@ -925,51 +925,33 @@ def derive_form_home(pred_detail=None, is_ft=False, h_goals=0, a_goals=0, seed_k
 
 
 def build_markets(matched_hkjc, home_name, away_name, fallback_odds=None):
+    # 只保留真實抓到嘅賠率；冇真實數據就留空陣列，唔再自己推算或作假數字
     markets = {
-        "had": [
-            {"label": "主勝", "odd": 2.00, "oldOdd": 2.00, "drop": False},
-            {"label": "和局", "odd": 3.30, "oldOdd": 3.30, "drop": False},
-            {"label": "客勝", "odd": 3.50, "oldOdd": 3.50, "drop": False},
-        ],
-        "hdc": [
-            {"label": f"{home_name} -0.5", "odd": 1.90},
-            {"label": f"{away_name} +0.5", "odd": 1.90},
-        ],
-        "hilo": [
-            {"label": "大 2.5 球", "odd": 1.85},
-            {"label": "細 2.5 球", "odd": 1.85},
-        ],
-        "corners": [
-            {"label": "角球大 9.5", "odd": 1.85},
-            {"label": "角球細 9.5", "odd": 1.85},
-        ],
-        "fha": [
-            {"label": "主 / 主", "odd": 3.10},
-            {"label": "和 / 主", "odd": 4.50},
-            {"label": "客 / 客", "odd": 5.50},
-        ],
-        "crs": [
-            {"label": "1 : 0", "odd": 7.00},
-            {"label": "2 : 1", "odd": 8.00},
-            {"label": "1 : 1", "odd": 6.50},
-        ],
+        "had": [],
+        "hdc": [],
+        "hilo": [],
+        "corners": [],
+        "fha": [],
+        "crs": [],
     }
+
+    # 1. 若有 ESPN / API-Football 真實大莊 1X2 賠率，先填入主客和
     if fallback_odds and fallback_odds.get("had"):
         hv = fallback_odds["had"]
-        markets["had"] = [
-            {"label": "主勝", "odd": hv.get("H", 2.0), "oldOdd": hv.get("H", 2.0), "drop": False},
-            {"label": "和局", "odd": hv.get("D", 3.3), "oldOdd": hv.get("D", 3.3), "drop": False},
-            {"label": "客勝", "odd": hv.get("A", 3.5), "oldOdd": hv.get("A", 3.5), "drop": False},
-        ]
-        tv = fallback_odds.get("hilo") or {}
-        if tv.get("over") and tv.get("under"):
-            markets["hilo"] = [
-                {"label": "大 2.5 球", "odd": tv["over"]},
-                {"label": "細 2.5 球", "odd": tv["under"]},
-            ]
+        had_items = []
+        if hv.get("H"):
+            had_items.append({"label": "主勝", "odd": safe_float(hv["H"]), "oldOdd": safe_float(hv["H"]), "drop": False})
+        if hv.get("D"):
+            had_items.append({"label": "和局", "odd": safe_float(hv["D"]), "oldOdd": safe_float(hv["D"]), "drop": False})
+        if hv.get("A"):
+            had_items.append({"label": "客勝", "odd": safe_float(hv["A"]), "oldOdd": safe_float(hv["A"]), "drop": False})
+        if len(had_items) == 3:
+            markets["had"] = had_items
+
     if not matched_hkjc:
         return markets
 
+    # 2. 若成功連到香港賽馬會官方 GraphQL，則優先用馬會真實賠率覆蓋
     for pool in matched_hkjc.get("foPools") or []:
         otype = pool.get("oddsType")
         lines = pool.get("lines") or []
@@ -979,23 +961,23 @@ def build_markets(matched_hkjc, home_name, away_name, fallback_odds=None):
         cond = first_line.get("condition") or ""
         combos = {c.get("str"): safe_float(c.get("currentOdds")) for c in (first_line.get("combinations") or [])}
 
-        if otype == "HAD" and ("H" in combos or "D" in combos or "A" in combos):
+        if otype == "HAD" and ("H" in combos and "D" in combos and "A" in combos):
             markets["had"] = [
-                {"label": "主勝", "odd": combos.get("H", 2.0), "oldOdd": combos.get("H", 2.0), "drop": False},
-                {"label": "和局", "odd": combos.get("D", 3.3), "oldOdd": combos.get("D", 3.3), "drop": False},
-                {"label": "客勝", "odd": combos.get("A", 3.5), "oldOdd": combos.get("A", 3.5), "drop": False},
+                {"label": "主勝", "odd": combos["H"], "oldOdd": combos["H"], "drop": False},
+                {"label": "和局", "odd": combos["D"], "oldOdd": combos["D"], "drop": False},
+                {"label": "客勝", "odd": combos["A"], "oldOdd": combos["A"], "drop": False},
             ]
-        elif otype == "HIL" and ("H" in combos or "L" in combos):
+        elif otype == "HIL" and ("H" in combos and "L" in combos):
             line_txt = cond or "2.5"
             markets["hilo"] = [
-                {"label": f"大 {line_txt} 球", "odd": combos.get("H", 1.85)},
-                {"label": f"細 {line_txt} 球", "odd": combos.get("L", 1.85)},
+                {"label": f"大 {line_txt} 球", "odd": combos["H"]},
+                {"label": f"細 {line_txt} 球", "odd": combos["L"]},
             ]
-        elif otype == "CHL" and ("H" in combos or "L" in combos):
+        elif otype == "CHL" and ("H" in combos and "L" in combos):
             line_txt = cond or "9.5"
             markets["corners"] = [
-                {"label": f"角球大 {line_txt}", "odd": combos.get("H", 1.85)},
-                {"label": f"角球細 {line_txt}", "odd": combos.get("L", 1.85)},
+                {"label": f"角球大 {line_txt}", "odd": combos["H"]},
+                {"label": f"角球細 {line_txt}", "odd": combos["L"]},
             ]
     return markets
 
