@@ -2387,633 +2387,13 @@
       });
       window.scrollTo({ top: 0, behavior: 'instant' });
       if (tab === 'calc') renderCalcTab();
-      if (tab === 'live') renderLiveTab();
-    }
-
-    /* ========================================================================
-       TAB 1: FILTER PEDALS, LEAGUES, MATCHES & DETAIL MODAL
-       ======================================================================== */
-    function renderPedals() {
-      const cfg = [
-        { id: 'drop', name: '跌水異動', color: 'tomato', rot: [-40, 25, 65] },
-        { id: 'epl',  name: '英超焦點', color: 'yellow', rot: [15, -30, 50] },
-        { id: 'ai',   name: 'AI 重心',  color: 'green',  rot: [-20, 45, -10] }
-      ];
-      document.getElementById('pedalGrid').innerHTML = cfg.map(p => {
-        const on = AppState.pedals[p.id];
-        return `
-          <div class="pedal-card ${p.color} pressable" onclick="togglePedal('${p.id}')">
-            <div class="pedal-knobs">
-              ${p.rot.map(r => `<div class="mini-knob" style="transform:rotate(${on ? r + 45 : r}deg);"></div>`).join('')}
-            </div>
-            <div class="pedal-led-row">
-              <span class="pedal-led ${on ? 'on' : ''}"></span>
-              <span class="pedal-status">${on ? 'ON' : 'BYPASS'}</span>
-            </div>
-            <div class="pedal-name">${p.name}</div>
-            <div class="footswitch"></div>
-          </div>
-        `;
-      }).join('');
-    }
-
-    function togglePedal(id) {
-      AppState.pedals[id] = !AppState.pedals[id];
-      renderPedals();
-      renderMatches();
-    }
-
-    function renderLeagueChips() {
-      const dynamicLeagues = Array.from(new Set(MATCHES.map(m => m.league))).slice(0, 6);
-      const leagues = ['全部', '未開波', ...dynamicLeagues, '★ 收藏'];
-      if (!leagues.includes(AppState.leagueFilter)) AppState.leagueFilter = '全部';
-      document.getElementById('leagueChips').innerHTML = leagues.map(l => `
-        <button class="chip pressable-sm ${AppState.leagueFilter === l ? 'active' : ''}" onclick="setLeagueFilter('${l}')">${l}</button>
-      `).join('');
-    }
-
-    function setLeagueFilter(l) {
-      AppState.leagueFilter = l;
-      renderLeagueChips();
-      renderMatches();
-    }
-
-    function toggleFav(e, matchId) {
-      if (e) e.stopPropagation();
-      const idx = AppState.favorites.indexOf(matchId);
-      if (idx >= 0) AppState.favorites.splice(idx, 1);
-      else AppState.favorites.push(matchId);
-      localStorage.setItem(STORAGE_KEY_FAVS, JSON.stringify(AppState.favorites));
-      renderMatches();
-    }
-
-    function renderHeroPoster() {
-      const poster = document.getElementById('heroMatchPoster');
-      const body = document.getElementById('heroPosterBody');
-      if (!poster || !body) return;
-      if (!MATCHES || MATCHES.length === 0) {
-        poster.onclick = null;
-        body.innerHTML = `
-          <div class="poster-eyebrow">MATCHDAY HEADLINER</div>
-          <div class="poster-headline">暫無賽事<span class="accent-line">稍後更新</span></div>
-          <div class="poster-meta">系統每 15 分鐘自動更新最新賽程</div>
-          <div class="poster-summary">今日暫時未有開盤賽事資料。</div>
-          <span class="sticker">待更新</span>
-        `;
-        return;
-      }
-
-      // 優先揀未開波嘅焦點大賽，其次揀排最前嘅未開波賽事，最後退回第一場
-      const isUpcoming = (m) => {
-        const ft = MATCH_FT_RESULTS[m.id];
-        return !(ft && ft.finished) && m.countdown !== '已完場';
-      };
-      const featured =
-        MATCHES.find(m => isUpcoming(m) && (m.oddsDrop || m.aiPick)) ||
-        MATCHES.find(m => isUpcoming(m)) ||
-        MATCHES[0];
-
-      const had = (featured.markets && featured.markets.had) ? featured.markets.had : [];
-      const oddStr = had.length >= 3
-        ? `主勝 ${Number(had[0].odd).toFixed(2)} · 和 ${Number(had[1].odd).toFixed(2)} · 客勝 ${Number(had[2].odd).toFixed(2)}`
-        : '';
-      const stickerTxt = featured.oddsDrop
-        ? '跌水異動 · 必睇'
-        : (featured.aiPick ? '今日焦點 · 必睇' : (featured.countdown === '未開波' ? '未開波 · 頭場' : featured.countdown));
-
-      poster.onclick = () => openMatchModal(featured.id);
-      body.innerHTML = `
-        <div class="poster-eyebrow">${featured.league} · ${featured.leagueEn} · ${featured.kickoff}</div>
-        <div class="poster-headline">
-          ${featured.home} VS
-          <span class="accent-line">${featured.away}</span>
-        </div>
-        <div class="poster-meta">${featured.consensus}${oddStr ? ' · ' + oddStr : ''}</div>
-        <div class="poster-summary">${featured.injuryFull || featured.injuryShort || '點擊查看全部 6 種盤口與最新數據預測。'}</div>
-        <span class="sticker">${stickerTxt}</span>
-      `;
-    }
-
-    function renderMatches() {
-      renderHeroPoster();
-      const list = MATCHES.filter(m => {
-        const ft = MATCH_FT_RESULTS[m.id];
-        if (AppState.pedals.drop && !m.oddsDrop) return false;
-        if (AppState.pedals.epl && m.league !== '英超') return false;
-        if (AppState.pedals.ai && !m.aiPick) return false;
-        if (AppState.leagueFilter === '未開波') return !(ft && ft.finished) && m.countdown !== '已完場' && !String(m.countdown).includes('直播中');
-        if (AppState.leagueFilter === '★ 收藏') return AppState.favorites.includes(m.id);
-        if (AppState.leagueFilter !== '全部') return m.league === AppState.leagueFilter;
-        return true;
-      });
-
-      // Sort: 直播中 (0) -> 未開波 (1) -> 已完場 (2), then by kickoff timestamp
-      const getStatusRank = (m) => {
-        const ft = MATCH_FT_RESULTS[m.id];
-        if ((ft && ft.finished) || m.countdown === '已完場') return 2;
-        if (String(m.countdown).includes('直播中')) return 0;
-        return 1;
-      };
-      list.sort((a, b) => {
-        const diff = getStatusRank(a) - getStatusRank(b);
-        if (diff !== 0) return diff;
-        return (a.timestamp || 0) - (b.timestamp || 0);
-      });
-
-      document.getElementById('matchCountLabel').textContent = `${String(list.length).padStart(2, '0')} MATCHES`;
-
-      if (list.length === 0) {
-        document.getElementById('matchListContainer').innerHTML = `
-          <div style="padding:24px; text-align:center; font-weight:700; color:var(--secondary); grid-column:1 / -1;">
-            暫時無符合篩選條件嘅賽事，請撳返熄上方效果器踏板。
-          </div>`;
-        return;
-      }
-
-      document.getElementById('matchListContainer').innerHTML = list.map((m, idx) => {
-        const isFav = AppState.favorites.includes(m.id);
-        const ft = MATCH_FT_RESULTS[m.id];
-        const ftBadge = ft && ft.finished ? `<span class="ft-score-badge">完場 ${ft.homeScore}-${ft.awayScore}</span>` : '';
-        const pd = m.predDetail || {
-          homePct: m.oddsDrop ? '58%' : '45%',
-          drawPct: '24%',
-          awayPct: m.oddsDrop ? '18%' : '31%',
-          advice: m.consensus || '留意盤口走勢與傷停消息',
-          attH: '68',
-          attA: '54',
-          defH: '62',
-          defA: '50',
-          formH: (m.formHome || ['W', 'D', 'W']).slice(0, 3).join(''),
-          formA: 'WDL',
-          notes: m.injuryFull ? String(m.injuryFull).split('\n').filter(Boolean) : []
-        };
-        const aiNotes = Array.isArray(pd.notes) && pd.notes.length > 0
-          ? pd.notes
-          : (m.injuryFull ? String(m.injuryFull).split('\n').filter(Boolean) : []);
-        const predHtml = `
-          <div class="pred-inline-card">
-            <div style="display:flex; justify-content:space-between; font-family:var(--font-mono); font-size:calc(10px * var(--fs-scale));">
-              <span style="color:var(--cobalt);">主 ${pd.homePct}</span>
-              <span>和 ${pd.drawPct}</span>
-              <span style="color:var(--tomato);">客 ${pd.awayPct}</span>
-            </div>
-            <div class="pred-bar-track">
-              <div style="width:${parseInt(pd.homePct, 10) || 33}%; background:var(--cobalt);"></div>
-              <div style="width:${parseInt(pd.drawPct, 10) || 33}%; background:var(--yellow);"></div>
-              <div style="width:${parseInt(pd.awayPct, 10) || 34}%; background:var(--tomato);"></div>
-            </div>
-            ${pd.advice ? `<div style="font-weight:900; color:var(--ink);">💡 AI 預測：${pd.advice}</div>` : ''}
-            <div style="font-family:var(--font-mono); font-size:calc(10px * var(--fs-scale)); color:var(--secondary); margin-top:2px;">
-              攻力 ${pd.attH} vs ${pd.attA} · 防守 ${pd.defH} vs ${pd.defA} · 近況 ${pd.formH} vs ${pd.formA}
-            </div>
-            ${aiNotes.length > 0 ? `
-              <ul style="margin:6px 0 0 0; padding-left:16px; color:var(--ink); font-size:calc(11px * var(--fs-scale)); line-height:1.45;">
-                ${aiNotes.map(n => `<li style="margin-bottom:2px;">${n}</li>`).join('')}
-              </ul>
-            ` : ''}
-          </div>
-        `;
-        return `
-          <div class="setlist-row" style="cursor:pointer;" onclick="openMatchModal('${m.id}')">
-            <div class="row-index">${String(idx + 1).padStart(2, '0')}</div>
-            <div class="row-main">
-              <div class="row-title">
-                <span>${m.home} vs ${m.away}</span>
-                ${m.oddsDrop ? `<span class="mini-badge" style="background:var(--tomato); color:var(--surface);">跌水</span>` : ''}
-                ${ftBadge}
-              </div>
-              <div class="row-sub">${m.leagueEn} · ${m.code} · ${m.kickoff} · ${m.countdown}</div>
-              <div style="display:flex; align-items:center; flex-wrap:wrap; gap:4px; margin-bottom:4px;">
-                <span class="form-dots">
-                  ${(m.formHome || []).map(f => `<span class="form-dot form-${f}">${f}</span>`).join('')}
-                </span>
-                <span style="font-size:calc(11px * var(--fs-scale)); font-weight:700; color:var(--cobalt);">${m.consensus}</span>
-              </div>
-              <div style="font-size:calc(11px * var(--fs-scale)); color:var(--secondary);">${m.injuryShort}</div>
-              ${predHtml}
-              <div class="odds-strip">
-                ${(m.markets.had || []).map(o => {
-                  const key = `${m.id}_had_${o.label}`;
-                  const picked = AppState.slip.some(s => s.key === key);
-                  return `
-                    <div class="odd-pill pressable-sm ${picked ? 'selected' : (o.drop ? 'drop' : '')}"
-                         onclick="quickPickOdd(event, '${m.id}', 'had', '主客和', '${o.label}', ${o.odd})">
-                      <span>${o.label}</span>
-                      <span>${Number(o.odd).toFixed(2)}</span>
-                    </div>`;
-                }).join('')}
-              </div>
-            </div>
-            <div style="display:flex; flex-direction:column; gap:6px; align-items:center;">
-              <div class="row-tag-sq pressable-sm ${isFav ? 'tag-yellow' : 'tag-steel'}" onclick="toggleFav(event, '${m.id}')" title="收藏">★</div>
-              <div class="row-tag-sq tag-cobalt" title="查看全部 6 種盤口" style="font-size:calc(11px * var(--fs-scale));">盤口</div>
-            </div>
-          </div>
-        `;
-      }).join('');
-    }
-
-    function quickPickOdd(e, matchId, mKey, marketTitle, pickLabel, oddVal) {
-      if (e) e.stopPropagation();
-      const m = MATCHES.find(x => x.id === matchId);
-      if (!m) return;
-      const key = `${matchId}_${mKey}_${pickLabel}`;
-      const existing = AppState.slip.findIndex(s => s.key === key);
-
-      if (existing >= 0) {
-        AppState.slip.splice(existing, 1);
-        showToast(`已移除：${m.home} (${pickLabel})`);
-      } else {
-        AppState.slip.push({
-          key,
-          matchId,
-          matchName: `${m.home} vs ${m.away}`,
-          mKey,
-          pick: pickLabel,
-          market: `${marketTitle} · ${pickLabel}`,
-          odd: oddVal,
-          stake: 100,
-          status: 'OPEN',
-          cashoutVal: 0,
-          autoSettled: false
-        });
-        showToast(`已加入計數機：${m.home} ${pickLabel} @${Number(oddVal).toFixed(2)}`);
-      }
-      autoSettleFinishedMatches(false);
-      autoSelectValidFormula();
-      updateCalcBadge();
-      renderMatches();
-      if (AppState.modalMatchId === matchId) renderMatchModalContent(m);
-    }
-
-    function openMatchModal(matchId) {
-      const m = MATCHES.find(x => x.id === matchId);
-      if (!m) return;
-      AppState.modalMatchId = matchId;
-      renderMatchModalContent(m);
-      document.getElementById('matchModal').classList.add('open');
-    }
-
-    function closeMatchModal(e) {
-      if (e && e.target !== document.getElementById('matchModal')) return;
-      document.getElementById('matchModal').classList.remove('open');
-      AppState.modalMatchId = null;
-    }
-
-    function modalPickOdd(matchId, mKey, marketTitle, pickLabel, oddVal) {
-      quickPickOdd(null, matchId, mKey, marketTitle, pickLabel, oddVal);
-    }
-
-    function renderMatchModalContent(m) {
-      const ft = MATCH_FT_RESULTS[m.id];
-      const renderGroup = (title, helpId, mKey, items, cols2 = false) => `
-        <div>
-          <div class="section-title" style="margin-bottom:6px;">
-            <span>${title} <button class="inline-help-tag pressable-sm" onclick="openTermPopup('${helpId}')">?</button></span>
-            <span class="font-mono" style="font-size:calc(9.5px * var(--fs-scale)); color:var(--secondary);">點擊加入計數</span>
-          </div>
-          <div class="market-grid ${cols2 ? 'cols-2' : ''}">
-            ${(items || []).map(item => {
-              const key = `${m.id}_${mKey}_${item.label}`;
-              const picked = AppState.slip.some(s => s.key === key);
-              return `
-                <div class="market-btn pressable-sm ${picked ? 'picked' : ''}"
-                     onclick="modalPickOdd('${m.id}', '${mKey}', '${title.split(' ')[0]}', '${item.label}', ${item.odd})">
-                  <span class="m-lbl">${item.label}</span>
-                  <span class="m-odd">${Number(item.odd).toFixed(2)}</span>
-                  ${item.oldOdd && item.oldOdd !== item.odd ? `<span class="m-old">${Number(item.oldOdd).toFixed(2)}</span>` : ''}
-                </div>`;
-            }).join('')}
-          </div>
-        </div>
-      `;
-
-      document.getElementById('modalContent').innerHTML = `
-        <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:10px; margin-bottom:12px; border-bottom:var(--border-thick); padding-bottom:10px;">
-          <div>
-            <div class="font-mono" style="font-size:calc(10px * var(--fs-scale)); color:var(--cobalt);">${m.leagueEn} · ${m.code} · ${m.kickoff}</div>
-            <div class="font-condensed" style="font-size:calc(30px * var(--fs-scale)); line-height:1.05;">
-              ${m.home} VS ${m.away}
-              ${ft && ft.finished ? `<span class="ft-score-badge" style="vertical-align:middle; margin-left:6px;">完場 ${ft.homeScore}-${ft.awayScore}</span>` : ''}
-            </div>
-          </div>
-          <button class="btn-sm pressable-sm" style="background:var(--tomato); color:var(--surface);" onclick="closeMatchModal()">✕ 關閉</button>
-        </div>
-
-        <div style="background:var(--yellow); border:var(--border-thick); padding:10px 12px; margin-bottom:14px;">
-          <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; margin-bottom:4px;">
-            <span class="font-mono" style="font-size:calc(10px * var(--fs-scale));">PREDICTION &amp; INJURY REPORT // 數據預測與傷停</span>
-            <div style="display:flex; gap:6px; flex-wrap:wrap;">
-              <a href="https://www.google.com/search?q=${encodeURIComponent((m.homeEn || m.home) + ' ' + (m.awayEn || m.away) + ' injury lineup news')}&tbm=nws"
-                 target="_blank" rel="noopener noreferrer"
-                 class="btn-sm pressable-sm" style="background:var(--surface); text-decoration:none;">📰 查呢場最新傷停新聞 ↗</a>
-            </div>
-          </div>
-          <div style="font-weight:900; font-size:calc(14px * var(--fs-scale)); margin-bottom:4px;">${m.consensus}</div>
-          <div style="font-size:calc(12.5px * var(--fs-scale)); line-height:1.5;">${m.injuryFull}</div>
-        </div>
-
-        <div class="modal-markets-grid">
-          ${renderGroup('主客和 (HAD - 初盤 vs 即時)', 'had', 'had', m.markets.had, false)}
-          ${renderGroup('讓球 (HDC)', 'hdc', 'hdc', m.markets.hdc, true)}
-          ${renderGroup('入球大細 (HiLo)', 'hilo', 'hilo', m.markets.hilo, true)}
-          ${renderGroup('角球大細 (CORNERS)', 'corners', 'corners', m.markets.corners, true)}
-          ${renderGroup('半全場 (FHA)', 'fha', 'fha', m.markets.fha, false)}
-          ${renderGroup('波膽 (CRS)', 'crs', 'crs', m.markets.crs, false)}
-        </div>
-
-        <div class="modal-actions-row">
-          <button class="btn-slab pressable" onclick="closeMatchModal(); switchTab('calc');">
-            前往注碼計數機 (${AppState.slip.length} 場) →
-          </button>
-          <a href="https://bet.hkjc.com/ch/football/home" target="_blank" rel="noopener noreferrer"
-             class="btn-slab yellow pressable" style="display:block; text-decoration:none;">
-            馬會官網核對即時賠率 ↗
-          </a>
-        </div>
-      `;
-    }
-
-    /* ========================================================================
-       TAB 2: GLOBAL NEWS & CROSS-CHECK
-       ======================================================================== */
-    function renderNewsTab() {
-      const cats = ['全部', '傷停速報', '盤口風聲', '領隊言論'];
-      document.getElementById('newsChips').innerHTML = cats.map(c => `
-        <button class="chip pressable-sm ${AppState.newsFilter === c ? 'active' : ''}" onclick="setNewsFilter('${c}')">${c}</button>
-      `).join('');
-
-      const heroNewsEl = document.getElementById('newsHeroSummary');
-      if (heroNewsEl && NEWS_ITEMS.length > 0) {
-        const topTitles = NEWS_ITEMS.slice(0, 2).map((n, i) => `${i + 1}. ${n.title}`).join(' ｜ ');
-        heroNewsEl.textContent = `今日焦點頭條：${topTitles}`;
-      }
-
-      const list = NEWS_ITEMS.filter(n => AppState.newsFilter === '全部' || n.cat === AppState.newsFilter);
-      document.getElementById('newsCountLabel').textContent = `${String(list.length).padStart(2, '0')} ITEMS`;
-
-      document.getElementById('newsListContainer').innerHTML = list.map((n, idx) => {
-        const gUrl = `https://www.google.com/search?q=${encodeURIComponent(n.verifyQuery)}&tbm=nws`;
-        const highlights = Array.isArray(n.highlights) && n.highlights.length > 0
-          ? n.highlights
-          : [
-              `核心焦點：${n.title}`,
-              `重點摘要：${n.summary}`,
-              `核實提示：${n.verifyLabel}（可按下方連結核對原文與最新陣容）`
-            ];
-        return `
-          <div class="setlist-row">
-            <div class="row-index">${String(idx + 1).padStart(2, '0')}</div>
-            <div class="row-main">
-              <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap; margin-bottom:4px;">
-                <span class="verify-badge ${n.verifyStatus}">${n.verifyLabel}</span>
-                <span class="font-mono" style="font-size:calc(9.5px * var(--fs-scale)); color:var(--secondary);">${n.source}</span>
-              </div>
-              <div class="row-title">${n.title}</div>
-              <div class="news-preview-summary">${n.summary}</div>
-              <div class="news-highlights-box">
-                <div class="font-mono" style="font-size:calc(9.5px * var(--fs-scale)); color:var(--cobalt);">DETAILED BRIEF // 重點與預測展開</div>
-                <ul class="news-highlights-list">
-                  ${highlights.map(h => `<li>${h}</li>`).join('')}
-                </ul>
-              </div>
-              <div class="source-box">
-                <div class="source-links" style="margin-top:0;">
-                  ${(n.sources || []).map(s => `<a class="source-link pressable-sm" href="${s.url}" target="_blank" rel="noopener noreferrer">${s.name}</a>`).join('')}
-                  <a class="source-link crosscheck pressable-sm" href="${gUrl}" target="_blank" rel="noopener noreferrer">Google 新聞核實 ↗</a>
-                </div>
-              </div>
-            </div>
-            <div class="row-tag-sq ${n.impactClass}">${n.impact}</div>
-          </div>
-        `;
-      }).join('');
-    }
-
-    function setNewsFilter(c) { AppState.newsFilter = c; renderNewsTab(); }
-    function toggleNewsItem(id) { AppState.expandedNews = AppState.expandedNews === id ? null : id; renderNewsTab(); }
-
-    /* ========================================================================
-       GLOSSARY & QUICK TERM POPUP (波友術語字典)
-       ======================================================================== */
-    function openTermPopup(id) {
-      const item = GLOSSARY.find(g => g.id === id) || GLOSSARY[0];
-      const body = document.getElementById('termPopupBody');
-      if (!item || !body) return;
-      body.innerHTML = `
-        <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:10px; border-bottom:var(--border-thin); padding-bottom:8px; margin-bottom:10px;">
-          <div>
-            <div class="font-mono" style="font-size:calc(10px * var(--fs-scale)); color:var(--cobalt);">${item.cat}</div>
-            <div class="font-condensed" style="font-size:calc(26px * var(--fs-scale)); line-height:1.05;">${item.term}</div>
-          </div>
-          <button class="btn-sm pressable-sm" style="background:var(--tomato); color:var(--surface);" onclick="closeTermPopup()">✕</button>
-        </div>
-        <div style="font-size:calc(13.5px * var(--fs-scale)); line-height:1.55; font-weight:700;">${item.short}</div>
-        <div class="term-example-box">
-          <div class="font-mono" style="font-size:calc(10px * var(--fs-scale)); margin-bottom:4px;">例子</div>
-          <div>${item.example}</div>
-        </div>
-        <div style="margin-top:12px; display:flex; gap:8px;">
-          <button class="btn-sm pressable-sm" style="flex:1; background:var(--pink);" onclick="closeTermPopup(); openGlossary();">睇完整字典</button>
-          <button class="btn-sm pressable-sm" style="background:var(--ink); color:var(--yellow);" onclick="closeTermPopup()">明晒</button>
-        </div>
-      `;
-      document.getElementById('termPopup').classList.add('open');
-    }
-
-    function closeTermPopup(e) {
-      if (e && e.target !== document.getElementById('termPopup')) return;
-      document.getElementById('termPopup').classList.remove('open');
-    }
-
-    function openGlossary(cat) {
-      if (cat) AppState.glossaryCat = cat;
-      renderGlossaryChips();
-      renderGlossaryList();
-      document.getElementById('glossaryModal').classList.add('open');
-    }
-
-    function closeGlossary(e) {
-      if (e && e.target !== document.getElementById('glossaryModal')) return;
-      document.getElementById('glossaryModal').classList.remove('open');
-    }
-
-    function renderGlossaryChips() {
-      const el = document.getElementById('glossaryChips');
-      if (!el) return;
-      const cats = ['全部', ...Array.from(new Set(GLOSSARY.map(g => g.cat)))];
-      el.innerHTML = cats.map(c => `
-        <button class="chip pressable-sm ${AppState.glossaryCat === c ? 'active' : ''}" onclick="openGlossary('${c}')">${c}</button>
-      `).join('');
-    }
-
-    function renderGlossaryList() {
-      const el = document.getElementById('glossaryList');
-      if (!el) return;
-      const items = GLOSSARY.filter(g => AppState.glossaryCat === '全部' || g.cat === AppState.glossaryCat);
-      el.innerHTML = items.map(g => `
-        <div class="glossary-card">
-          <div class="glossary-term-head">
-            <span class="glossary-term-title">${g.term}</span>
-            <span class="mini-badge" style="background:var(--yellow);">${g.cat}</span>
-          </div>
-          <div class="glossary-term-desc">${g.short}</div>
-          <div class="term-example-box" style="margin-top:8px;">${g.example}</div>
-        </div>
-      `).join('');
-    }
-
-    /* ========================================================================
-       TAB 3: SINGLES + CASH OUT + AUTO-SETTLE + HKJC ALL-UP CALCULATOR
-       ======================================================================== */
-    function updateCalcBadge() {
-      const b = document.getElementById('calcBadge');
-      if (!b) return;
-      b.textContent = AppState.slip.length;
-      b.classList.toggle('hidden', AppState.slip.length === 0);
-    }
-
-    function setCalcMode(mode) {
-      AppState.calcMode = mode;
-      document.getElementById('modeBtn-singles').classList.toggle('active', mode === 'singles');
-      document.getElementById('modeBtn-allup').classList.toggle('active', mode === 'allup');
-      document.getElementById('calcSinglesRight').classList.toggle('hidden', mode !== 'singles');
-      document.getElementById('calcAllUpRight').classList.toggle('hidden', mode !== 'allup');
-      document.getElementById('ampHeaderTitle').textContent = mode === 'singles'
-        ? 'SINGLES & CASH OUT // 散買計數'
-        : 'HKJC ALL-UP AMP // 過關擴音器';
-      document.getElementById('slipHeaderTitle').textContent = mode === 'singles'
-        ? 'SINGLES SLIP // 今晚分開散買清單'
-        : 'ALL-UP LEGS // 過關已選場次';
-      renderCalcTab();
-    }
-
-    function buildAmpKnobSVG(color, ratio, label, readout) {
-      const clamped = Math.max(0, Math.min(1, ratio));
-      const angle = -135 + clamped * 270;
-      let ticks = '';
-      for (let i = 0; i <= 10; i++) {
-        const a = (-135 + i * 27) * (Math.PI / 180);
-        const lit = i / 10 <= clamped && clamped > 0;
-        const x1 = 36 + Math.sin(a) * 28;
-        const y1 = 36 - Math.cos(a) * 28;
-        const x2 = 36 + Math.sin(a) * 33;
-        const y2 = 36 - Math.cos(a) * 33;
-        ticks += `<line x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" stroke="${lit ? '#FFD21F' : '#5A574F'}" stroke-width="2.5"/>`;
-      }
-      return `
-        <div class="amp-knob-unit">
-          <svg width="72" height="72" viewBox="0 0 72 72" aria-hidden="true">
-            ${ticks}
-            <circle cx="36" cy="36" r="22" fill="${color}" stroke="#F4F0E4" stroke-width="2.5"/>
-            <g transform="rotate(${angle} 36 36)">
-              <line x1="36" y1="18" x2="36" y2="28" stroke="#111111" stroke-width="3.5"/>
-            </g>
-          </svg>
-          <div class="amp-knob-val">${readout}</div>
-          <div class="amp-knob-label">${label}</div>
-        </div>
-      `;
-    }
-
-    function combProducts(arr, k) {
-      const out = [];
-      function rec(start, depth, prod) {
-        if (depth === k) { out.push(prod); return; }
-        for (let i = start; i < arr.length; i++) rec(i + 1, depth + 1, prod * arr[i]);
-      }
-      rec(0, 0, 1);
-      return out;
-    }
-
-    function computeAllUp(odds, formula, unit) {
-      const n = odds.length;
-      if (n === 0) return { lines: 0, totalStake: 0, maxReturn: 0, mult: 0 };
-      let mults = [];
-      if (formula === '單場') mults = combProducts(odds, 1);
-      else if (formula === '2串1' && n >= 2) mults = combProducts(odds, 2);
-      else if (formula === '3串1' && n >= 3) mults = combProducts(odds, 3);
-      else if (formula === '3串4' && n >= 3) mults = [...combProducts(odds, 2), ...combProducts(odds, 3)];
-      else if (formula === '4串1' && n >= 4) mults = combProducts(odds, 4);
-      else if (formula === '4串11' && n >= 4) mults = [...combProducts(odds, 2), ...combProducts(odds, 3), ...combProducts(odds, 4)];
-      else mults = combProducts(odds, 1);
-
-      const lines = mults.length;
-      const totalStake = lines * unit;
-      const maxReturn = mults.reduce((a, b) => a + b, 0) * unit;
-      const mult = totalStake > 0 ? maxReturn / totalStake : 0;
-      return { lines, totalStake, maxReturn, mult };
-    }
-
-    function autoSelectValidFormula() {
-      const n = AppState.slip.length;
-      if (n <= 1) AppState.formula = '單場';
-      else if (n === 2) AppState.formula = '2串1';
-      else if (n === 3 && !['單場', '2串1', '3串1', '3串4'].includes(AppState.formula)) AppState.formula = '3串1';
-      else if (n >= 4 && !['單場', '2串1', '3串1', '3串4', '4串1', '4串11'].includes(AppState.formula)) AppState.formula = '4串1';
-    }
-
-    /* Auto-Settle Engine: Evaluates HAD / HDC / HiLo / Corners / FHA / CRS against FT Results */
-    function evaluateBetResult(leg, ft) {
-      const h = ft.homeScore, a = ft.awayScore;
-      const pick = leg.pick || '';
-      const mKey = leg.mKey || 'had';
-
-      if (mKey === 'had') {
-        if (pick.includes('主')) return h > a ? 'WIN' : 'LOSS';
-        if (pick.includes('和')) return h === a ? 'WIN' : 'LOSS';
-        if (pick.includes('客')) return a > h ? 'WIN' : 'LOSS';
-      } else if (mKey === 'hilo') {
-        const mNum = pick.match(/([\d.]+)/);
-        const line = mNum ? parseFloat(mNum[1]) : 2.5;
-        const tot = h + a;
-        if (pick.includes('大')) return tot > line ? 'WIN' : (tot === line ? 'VOID' : 'LOSS');
-        if (pick.includes('細')) return tot < line ? 'WIN' : (tot === line ? 'VOID' : 'LOSS');
-      } else if (mKey === 'corners') {
-        const mNum = pick.match(/([\d.]+)/);
-        const line = mNum ? parseFloat(mNum[1]) : 9.5;
-        const tot = ft.corners || 0;
-        if (tot === 0) return null;
-        if (pick.includes('大')) return tot > line ? 'WIN' : 'LOSS';
-        if (pick.includes('細')) return tot < line ? 'WIN' : 'LOSS';
-      } else if (mKey === 'hdc') {
-        const isHome = leg.matchName && pick.includes(leg.matchName.split(' ')[0]);
-        const nums = pick.match(/([+-]?[\d.]+)/g);
-        if (nums && nums.length > 0) {
-          const line = parseFloat(nums[0]);
-          const diff = isHome ? (h - a + line) : (a - h + line);
-          return diff > 0 ? 'WIN' : (diff === 0 ? 'VOID' : 'LOSS');
+      if (tab === 'live') {
+        renderLiveTab();
+        // 一撳入即時戰況頁即刻自動同步最新數據，並重置倒數
+        if (location.protocol.startsWith('http')) {
+          liveCountdown = LIVE_AUTO_INTERVAL;
+          syncLiveFromEspnDirect(true);
         }
-      } else if (mKey === 'fha') {
-        const htRes = ft.htHome > ft.htAway ? '主' : (ft.htHome === ft.htAway ? '和' : '客');
-        const ftRes = h > a ? '主' : (h === a ? '和' : '客');
-        const parts = pick.split('/').map(s => s.trim());
-        if (parts.length === 2) return (parts[0] === htRes && parts[1] === ftRes) ? 'WIN' : 'LOSS';
-      } else if (mKey === 'crs') {
-        const parts = pick.split(':').map(s => parseInt(s.trim(), 10));
-        if (parts.length === 2) return (parts[0] === h && parts[1] === a) ? 'WIN' : 'LOSS';
-      }
-      return null;
-    }
-
-    function autoSettleFinishedMatches(notify = false) {
-      let settledCount = 0;
-      AppState.slip.forEach(leg => {
-        const ft = MATCH_FT_RESULTS[leg.matchId];
-        if (!ft || !ft.finished) return;
-        // Respect manual Cash Out — never overwrite a cashed-out ticket!
-        if (leg.status === 'CASHOUT') return;
-        if (leg.status === 'OPEN') {
-          const outcome = evaluateBetResult(leg, ft);
-          if (outcome) {
-            leg.status = outcome;
-            leg.autoSettled = true;
-            settledCount++;
-          }
-        }
-      });
-      if (notify && settledCount > 0) {
-        showToast(`已自動對飛結算 ${settledCount} 場完場賽事！`);
       }
     }
 
@@ -3357,14 +2737,15 @@
       }
       if (ctrlEl) {
         ctrlEl.innerHTML = isReal
-          ? `<button class="btn-sm pressable-sm" style="background:var(--green);" onclick="refreshRealLiveMatch()">🔄 刷新真實戰況</button>`
+          ? `<span id="liveAutoTimer" class="font-mono" style="font-size:calc(10px * var(--fs-scale)); color:var(--cobalt); align-self:center;">自動 ${liveCountdown}s</span>
+             <button class="btn-sm pressable-sm" style="background:var(--green);" onclick="refreshRealLiveMatch()">🔄 刷新真實戰況</button>`
           : `<button id="liveToggleBtn" class="btn-sm pressable-sm" style="background:${AppState.liveRunning ? 'var(--green)' : 'var(--steel)'};" onclick="toggleLiveSim()">${AppState.liveRunning ? '⏸ 暫停實況' : '▶ 繼續實況'}</button>
              <button class="btn-sm pressable-sm" style="background:var(--yellow);" onclick="stepLiveEvent(true)">▶ 下一波攻勢</button>`;
       }
       if (noticeEl) {
         noticeEl.innerHTML = isReal
           ? `<span class="mini-badge" style="background:var(--green); flex-shrink:0;">真實數據</span>
-             <span>目前顯示 <b>API-Football 真實數據</b>（真實比數、控球／射門／角球統計、入球／紅黃牌／換人紀錄）。2D 球場位置會跟隨最新一單真實事件跳動，唔會自己作假攻勢。</span>`
+             <span>目前顯示 <b>ESPN 真實直播數據</b>（每 15 秒自動更新比數、控球／射門／角球統計及中文文字戰報）。</span>`
           : `<span class="mini-badge" style="background:var(--yellow); flex-shrink:0;">互動示範</span>
              <span>目前為互動示範模式，雲端有真實賽事數據時會自動切換。</span>`;
       }
@@ -3472,8 +2853,382 @@
     }
 
     async function refreshRealLiveMatch() {
+      liveCountdown = LIVE_AUTO_INTERVAL;
       showToast('正在直連 ESPN 刷新最新戰況...');
       await syncLiveFromEspnDirect(false);
+    }
+
+    function autoSettleFinishedMatches(showMsg = false) {
+      let settledCount = 0;
+      AppState.slip.forEach(leg => {
+        const ft = MATCH_FT_RESULTS[leg.matchId];
+        if (!ft || !ft.finished || leg.status !== 'OPEN') return;
+        if (leg.mKey === 'had') {
+          const res = ft.homeScore > ft.awayScore ? '主勝' : (ft.homeScore === ft.awayScore ? '和局' : '客勝');
+          leg.status = (leg.pick === res) ? 'WIN' : 'LOSS';
+          leg.autoSettled = true;
+          settledCount++;
+        }
+      });
+      if (showMsg && settledCount > 0) {
+        showToast(`已自動結算 ${settledCount} 場完場賽事！`);
+      }
+    }
+
+    function updateCalcBadge() {
+      const b = document.getElementById('calcBadge');
+      if (!b) return;
+      b.textContent = AppState.slip.length;
+      b.classList.toggle('hidden', AppState.slip.length === 0);
+    }
+
+    function autoSelectValidFormula() {
+      const n = AppState.slip.length;
+      if (n <= 1) AppState.formula = '單場';
+      else if (n === 2) AppState.formula = '2串1';
+      else if (n === 3 && !['單場', '2串1', '3串1', '3串4'].includes(AppState.formula)) AppState.formula = '3串1';
+      else if (n >= 4 && !['單場', '2串1', '3串1', '3串4', '4串1', '4串11'].includes(AppState.formula)) AppState.formula = '4串1';
+    }
+
+    function renderPedals() {
+      const grid = document.getElementById('pedalGrid');
+      if (!grid) return;
+      const items = [
+        { key: 'drop', name: '跌水異動', status: 'DROP', color: 'tomato' },
+        { key: 'epl', name: '英超專區', status: 'EPL', color: 'yellow' },
+        { key: 'ai', name: '焦點推薦', status: 'PICK', color: 'green' }
+      ];
+      grid.innerHTML = items.map(p => {
+        const on = AppState.pedals[p.key];
+        return `
+          <div class="pedal-card ${p.color} pressable-sm" onclick="togglePedal('${p.key}')">
+            <div class="pedal-knobs"><span class="mini-knob"></span><span class="mini-knob"></span></div>
+            <div class="pedal-led-row">
+              <span class="pedal-led ${on ? 'on' : ''}"></span>
+              <span class="pedal-status">${on ? 'ON' : p.status}</span>
+            </div>
+            <div class="pedal-name">${p.name}</div>
+            <div class="footswitch"></div>
+          </div>`;
+      }).join('');
+    }
+
+    function togglePedal(key) {
+      AppState.pedals[key] = !AppState.pedals[key];
+      renderPedals();
+      renderMatches();
+    }
+
+    function renderLeagueChips() {
+      const el = document.getElementById('leagueChips');
+      if (!el) return;
+      const leagues = ['全部', ...Array.from(new Set(MATCHES.map(m => m.league).filter(Boolean)))];
+      if (!leagues.includes(AppState.leagueFilter)) AppState.leagueFilter = '全部';
+      el.innerHTML = leagues.map(lg => `
+        <button class="chip pressable-sm ${AppState.leagueFilter === lg ? 'active' : ''}" onclick="setLeagueFilter('${lg}')">${lg}</button>
+      `).join('');
+    }
+
+    function setLeagueFilter(lg) {
+      AppState.leagueFilter = lg;
+      renderLeagueChips();
+      renderMatches();
+    }
+
+    function renderMatches() {
+      const container = document.getElementById('matchListContainer');
+      const countLbl = document.getElementById('matchCountLabel');
+      const heroBody = document.getElementById('heroPosterBody');
+      const heroPoster = document.getElementById('heroMatchPoster');
+      if (!container) return;
+
+      // 動態更新焦點大戰海報
+      const topM = MATCHES[0];
+      if (topM && heroBody && heroPoster) {
+        heroPoster.onclick = () => openMatchModal(topM.id);
+        heroBody.innerHTML = `
+          <div class="poster-eyebrow">${topM.league} · ${topM.kickoff} · ${topM.countdown}</div>
+          <div class="poster-headline">
+            ${topM.home}
+            <span class="accent-line">vs ${topM.away}</span>
+          </div>
+          <div class="poster-meta">${topM.code} · ${topM.injuryShort || '真實賽程'}</div>
+          <div class="poster-summary">${topM.consensus || '點擊查看詳細預測與盤口'}</div>
+          <span class="sticker">${topM.countdown.includes('直播') ? '● 直播中' : '焦點大戰'}</span>
+        `;
+      }
+
+      const list = MATCHES.filter(m => {
+        if (AppState.leagueFilter !== '全部' && m.league !== AppState.leagueFilter) return false;
+        if (AppState.pedals.drop && !m.oddsDrop) return false;
+        if (AppState.pedals.epl && m.league !== '英超') return false;
+        if (AppState.pedals.ai && !m.aiPick) return false;
+        return true;
+      });
+
+      if (countLbl) countLbl.textContent = `${String(list.length).padStart(2, '0')} MATCHES`;
+
+      if (list.length === 0) {
+        container.innerHTML = `<div style="padding:20px; text-align:center; color:var(--secondary); font-weight:700;">暫無符合篩選條件的賽事。</div>`;
+        return;
+      }
+
+      container.innerHTML = list.map((m, idx) => {
+        const isFav = AppState.favorites.includes(m.id);
+        const hadItems = (m.markets && Array.isArray(m.markets.had)) ? m.markets.had : [];
+        const notes = (m.predDetail && Array.isArray(m.predDetail.notes)) ? m.predDetail.notes : [];
+        const pros = (m.predDetail && Array.isArray(m.predDetail.pros)) ? m.predDetail.pros : [];
+        const cons = (m.predDetail && Array.isArray(m.predDetail.cons)) ? m.predDetail.cons : [];
+        const hp = (m.predDetail && m.predDetail.homePct) || '45%';
+        const dp = (m.predDetail && m.predDetail.drawPct) || '25%';
+        const ap = (m.predDetail && m.predDetail.awayPct) || '30%';
+        const formDots = (m.formHome || []).map(f => `<span class="form-dot form-${f}">${f}</span>`).join('');
+
+        return `
+          <div class="setlist-row">
+            <div class="row-index">${String(idx + 1).padStart(2, '0')}</div>
+            <div class="row-main">
+              <div class="row-title">
+                <span>${m.home} vs ${m.away}</span>
+                ${m.oddsDrop ? `<span class="mini-badge" style="background:var(--tomato); color:var(--surface);">跌水</span>` : ''}
+                ${m.countdown && m.countdown.includes('直播') ? `<span class="mini-badge" style="background:var(--green);">${m.countdown}</span>` : ''}
+              </div>
+              <div class="row-sub">${m.leagueEn} · ${m.code} · ${m.kickoff} · ${m.countdown}</div>
+              <div style="margin-bottom:4px;">
+                <span class="form-dots">${formDots}</span>
+                <span style="font-size:calc(11px * var(--fs-scale)); color:var(--cobalt); font-weight:900;">${m.consensus || ''}</span>
+              </div>
+              ${(notes.length > 0 || pros.length > 0) ? `
+                <div class="pred-inline-card">
+                  <div style="display:flex; justify-content:space-between; font-family:var(--font-mono); font-size:calc(10px * var(--fs-scale));">
+                    <span style="color:var(--cobalt);">主 ${hp}</span>
+                    <span>和 ${dp}</span>
+                    <span style="color:var(--tomato);">客 ${ap}</span>
+                  </div>
+                  <div class="pred-bar-track">
+                    <div style="width:${hp}; background:var(--cobalt);"></div>
+                    <div style="width:${dp}; background:var(--yellow);"></div>
+                    <div style="width:${ap}; background:var(--tomato);"></div>
+                  </div>
+                  ${notes.length > 0 ? `
+                    <div style="font-weight:900; font-size:calc(11px * var(--fs-scale)); margin-top:4px;">📌 需留意消息：</div>
+                    <ul class="news-highlights-list" style="font-size:calc(11px * var(--fs-scale));">
+                      ${notes.map(ln => `<li>${ln}</li>`).join('')}
+                    </ul>` : ''}
+                  ${(pros.length > 0 || cons.length > 0) ? `
+                    <div style="display:grid; grid-template-columns:1fr 1fr; gap:6px; margin-top:6px;">
+                      <div style="background:rgba(22,194,122,0.12); border:1.5px solid var(--ink); padding:5px 6px;">
+                        <div style="font-weight:900; font-size:calc(10.5px * var(--fs-scale)); color:var(--green); margin-bottom:2px;">✓ 有利 / 看好 (${pros.length}點)</div>
+                        <ul class="news-highlights-list" style="font-size:calc(10.5px * var(--fs-scale)); padding-left:14px;">
+                          ${pros.map(p => `<li>${p}</li>`).join('')}
+                        </ul>
+                      </div>
+                      <div style="background:rgba(255,90,54,0.12); border:1.5px solid var(--ink); padding:5px 6px;">
+                        <div style="font-weight:900; font-size:calc(10.5px * var(--fs-scale)); color:var(--tomato); margin-bottom:2px;">⚠ 隱憂 / 風險 (${cons.length}點)</div>
+                        <ul class="news-highlights-list" style="font-size:calc(10.5px * var(--fs-scale)); padding-left:14px;">
+                          ${cons.map(c => `<li>${c}</li>`).join('')}
+                        </ul>
+                      </div>
+                    </div>` : ''}
+                </div>` : ''}
+              ${hadItems.length > 0 ? `
+                <div class="odds-strip">
+                  ${hadItems.map(o => {
+                    const key = `${m.id}_had_${o.label}`;
+                    const sel = AppState.slip.some(s => s.key === key);
+                    return `
+                      <div class="odd-pill pressable-sm ${o.drop ? 'drop' : ''} ${sel ? 'selected' : ''}"
+                           onclick="toggleSlipLeg('${m.id}', 'had', '${o.label}', '主客和 · ${o.label}', ${o.odd})">
+                        <span>${o.label}</span>
+                        <span>${Number(o.odd).toFixed(2)}</span>
+                      </div>`;
+                  }).join('')}
+                </div>` : `<div style="margin-top:6px; font-size:calc(11px * var(--fs-scale)); color:var(--secondary);">暫無真實賠率數據</div>`}
+            </div>
+            <div style="display:flex; flex-direction:column; gap:6px; align-items:center;">
+              <button class="row-tag-sq pressable-sm" style="background:${isFav ? 'var(--yellow)' : 'var(--steel)'};" onclick="toggleFav('${m.id}')">★</button>
+              <button class="row-tag-sq tag-cobalt pressable-sm" onclick="openMatchModal('${m.id}')">盤口</button>
+            </div>
+          </div>`;
+      }).join('');
+    }
+
+    function toggleFav(mid) {
+      const i = AppState.favorites.indexOf(mid);
+      if (i >= 0) AppState.favorites.splice(i, 1);
+      else AppState.favorites.push(mid);
+      localStorage.setItem(STORAGE_KEY_FAVS, JSON.stringify(AppState.favorites));
+      renderMatches();
+    }
+
+    function toggleSlipLeg(matchId, mKey, pick, market, odd) {
+      const m = MATCHES.find(x => x.id === matchId);
+      if (!m) return;
+      const key = `${matchId}_${mKey}_${pick}`;
+      const idx = AppState.slip.findIndex(s => s.key === key);
+      if (idx >= 0) {
+        AppState.slip.splice(idx, 1);
+        showToast(`已移除：${m.home} ${pick}`);
+      } else {
+        AppState.slip.push({
+          key, matchId, matchName: `${m.home} vs ${m.away}`,
+          mKey, pick, market, odd: Number(odd) || 1.0,
+          stake: 100, status: 'OPEN', cashoutVal: 0, autoSettled: false
+        });
+        showToast(`已加入：${m.home} ${pick} @${Number(odd).toFixed(2)}`);
+      }
+      autoSelectValidFormula();
+      updateCalcBadge();
+      renderMatches();
+      if (AppState.modalMatchId === matchId) renderMatchModal(matchId);
+    }
+
+    function openMatchModal(matchId) {
+      AppState.modalMatchId = matchId;
+      renderMatchModal(matchId);
+      document.getElementById('matchModal').classList.add('open');
+    }
+
+    function closeMatchModal(e) {
+      if (e && e.target !== e.currentTarget) return;
+      document.getElementById('matchModal').classList.remove('open');
+      AppState.modalMatchId = null;
+    }
+
+    function renderMatchModal(matchId) {
+      const m = MATCHES.find(x => x.id === matchId);
+      if (!m) return;
+      const mk = m.markets || {};
+      const block = (title, mKey, items, cols2 = false) => {
+        if (!Array.isArray(items) || items.length === 0) return '';
+        return `
+          <div>
+            <div class="section-title" style="margin-bottom:6px;"><span>${title}</span></div>
+            <div class="market-grid ${cols2 ? 'cols-2' : ''}">
+              ${items.map(it => {
+                const key = `${m.id}_${mKey}_${it.label}`;
+                const picked = AppState.slip.some(s => s.key === key);
+                return `
+                  <button class="market-btn ${picked ? 'picked' : ''}"
+                          onclick="toggleSlipLeg('${m.id}', '${mKey}', '${it.label}', '${title} · ${it.label}', ${it.odd})">
+                    <span class="m-lbl">${it.label}</span>
+                    <span class="m-odd">${Number(it.odd).toFixed(2)}</span>
+                  </button>`;
+              }).join('')}
+            </div>
+          </div>`;
+      };
+
+      const hasAnyMarket = ['had', 'hdc', 'hilo', 'corners', 'fha', 'crs'].some(k => Array.isArray(mk[k]) && mk[k].length > 0);
+      document.getElementById('modalContent').innerHTML = `
+        <div style="display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:12px; border-bottom:var(--border-thick); padding-bottom:10px;">
+          <div>
+            <div class="font-mono" style="font-size:calc(10px * var(--fs-scale)); color:var(--cobalt);">${m.leagueEn} · ${m.code} · ${m.kickoff}</div>
+            <div class="font-condensed" style="font-size:calc(28px * var(--fs-scale)); line-height:1.05;">${m.home} VS ${m.away}</div>
+          </div>
+          <button class="btn-sm pressable-sm" style="background:var(--tomato); color:var(--surface);" onclick="closeMatchModal()">✕ 關閉</button>
+        </div>
+        <div style="background:var(--yellow); border:var(--border-thin); padding:10px 12px; margin-bottom:14px;">
+          <div style="font-weight:900; font-size:calc(13px * var(--fs-scale));">${m.consensus || ''}</div>
+          <div style="font-size:calc(12px * var(--fs-scale)); margin-top:4px; line-height:1.5;">${(m.injuryFull || '').replace(/\n/g, '<br>')}</div>
+        </div>
+        ${hasAnyMarket ? `
+          <div class="modal-markets-grid">
+            ${block('主客和 (HAD)', 'had', mk.had, false)}
+            ${block('讓球 (HDC)', 'hdc', mk.hdc, true)}
+            ${block('入球大細 (HiLo)', 'hilo', mk.hilo, true)}
+            ${block('角球大細 (CORNERS)', 'corners', mk.corners, true)}
+            ${block('半全場 (FHA)', 'fha', mk.fha, false)}
+            ${block('波膽 (CRS)', 'crs', mk.crs, false)}
+          </div>` : `<div style="padding:18px; text-align:center; background:var(--surface); border:var(--border-thin); font-weight:700;">此場暫無真實賠率數據，請點擊下方按鈕前往馬會官網核對。</div>`}
+        <div class="modal-actions-row">
+          <button class="btn-slab pressable-sm" onclick="closeMatchModal(); switchTab('calc');">前往注碼計數機 (${AppState.slip.length} 場) →</button>
+          <a class="btn-slab yellow pressable-sm" style="text-decoration:none;" href="https://bet.hkjc.com/ch/football/home" target="_blank" rel="noopener">馬會官網核對即時賠率 ↗</a>
+        </div>
+      `;
+    }
+
+    function renderNewsTab() {
+      const chipsEl = document.getElementById('newsChips');
+      const listEl = document.getElementById('newsListContainer');
+      const cntEl = document.getElementById('newsCountLabel');
+      const heroSum = document.getElementById('newsHeroSummary');
+      if (!listEl) return;
+
+      const cats = ['全部', '傷停速報', '盤口風聲', '領隊言論'];
+      if (chipsEl) {
+        chipsEl.innerHTML = cats.map(c => `
+          <button class="chip pressable-sm ${AppState.newsFilter === c ? 'active' : ''}" onclick="AppState.newsFilter='${c}'; renderNewsTab();">${c}</button>
+        `).join('');
+      }
+      const filtered = NEWS_ITEMS.filter(n => AppState.newsFilter === '全部' || n.cat === AppState.newsFilter);
+      if (cntEl) cntEl.textContent = `${String(filtered.length).padStart(2, '0')} ITEMS`;
+      if (heroSum && NEWS_ITEMS[0]) heroSum.textContent = NEWS_ITEMS[0].title;
+
+      listEl.innerHTML = filtered.map((n, i) => `
+        <div class="setlist-row">
+          <div class="row-index">${String(i + 1).padStart(2, '0')}</div>
+          <div class="row-main">
+            <div style="display:flex; gap:6px; align-items:center; flex-wrap:wrap; margin-bottom:4px;">
+              <span class="mini-badge ${n.impactClass}">${n.impact}</span>
+              <span class="verify-badge ${n.verifyStatus}">${n.verifyLabel}</span>
+            </div>
+            <div class="row-title">${n.title}</div>
+            <div class="news-preview-summary">${n.summary}</div>
+            ${Array.isArray(n.highlights) && n.highlights.length > 0 ? `
+              <div class="news-highlights-box">
+                <ul class="news-highlights-list">${n.highlights.map(h => `<li>${h}</li>`).join('')}</ul>
+              </div>` : ''}
+            <div class="source-links">
+              ${(n.sources || []).map(s => `<a class="source-link" href="${s.url}" target="_blank" rel="noopener">${s.name}</a>`).join('')}
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function openTermPopup(id) {
+      const t = GLOSSARY.find(x => x.id === id);
+      if (!t) return;
+      document.getElementById('termPopupBody').innerHTML = `
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+          <span class="font-condensed" style="font-size:calc(22px * var(--fs-scale));">${t.term}</span>
+          <button class="btn-sm pressable-sm" style="background:var(--tomato); color:var(--surface);" onclick="closeTermPopup()">✕</button>
+        </div>
+        <div style="font-size:calc(13px * var(--fs-scale)); line-height:1.55;">${t.short}</div>
+        <div class="term-example-box"><b>例子：</b>${t.example}</div>
+      `;
+      document.getElementById('termPopup').classList.add('open');
+    }
+
+    function closeTermPopup(e) {
+      if (e && e.target !== e.currentTarget) return;
+      document.getElementById('termPopup').classList.remove('open');
+    }
+
+    function openGlossary() {
+      document.getElementById('glossaryModal').classList.add('open');
+      renderGlossary();
+    }
+
+    function closeGlossary(e) {
+      if (e && e.target !== e.currentTarget) return;
+      document.getElementById('glossaryModal').classList.remove('open');
+    }
+
+    function renderGlossary() {
+      const el = document.getElementById('glossaryList');
+      if (!el) return;
+      el.innerHTML = GLOSSARY.map(t => `
+        <div class="glossary-card">
+          <div class="glossary-term-head">
+            <span class="glossary-term-title">${t.term}</span>
+            <span class="mini-badge" style="background:var(--yellow);">${t.cat}</span>
+          </div>
+          <div class="glossary-term-desc">${t.short}</div>
+          <div class="term-example-box">${t.example}</div>
+        </div>
+      `).join('');
     }
 
     async function syncFromJsonUrl(silent = true) {
@@ -3676,6 +3431,9 @@
     /* ========================================================================
        INITIALIZE APP ON LOAD
        ======================================================================== */
+    const LIVE_AUTO_INTERVAL = 15;
+    let liveCountdown = LIVE_AUTO_INTERVAL;
+
     window.onload = function () {
       applyStompFontScale(AppState.fontScale);
       updateClock();
@@ -3696,12 +3454,17 @@
       // 放上 GitHub Pages 後，自動靜默嘗試同步同目錄嘅 ./data.json
       if (location.protocol.startsWith('http')) {
         syncFromJsonUrl(true);
-        // 瀏覽器直連 ESPN 每 30 秒自動刷新滾球比數與統計，唔使等 GitHub Actions
+        // 瀏覽器直連 ESPN 每 15 秒自動倒數刷新滾球比數、統計與文字戰報
         setInterval(() => {
-          if (AppState.activeTab === 'live') {
+          if (AppState.activeTab !== 'live') return;
+          liveCountdown -= 1;
+          const timerEl = document.getElementById('liveAutoTimer');
+          if (liveCountdown <= 0) {
+            liveCountdown = LIVE_AUTO_INTERVAL;
             syncLiveFromEspnDirect(true);
           }
-        }, 30000);
+          if (timerEl) timerEl.textContent = `自動 ${liveCountdown}s`;
+        }, 1000);
       }
     };
   </script>
