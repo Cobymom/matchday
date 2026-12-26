@@ -1,9 +1,3438 @@
 {
-  "updatedAt": "2026-12-26 17:12 HKT",
+  "updatedAt": "2026-12-26 17:18 HKT",
   "liveIsReal": true,
-  "matches": [],
+  "matches": [
+    {
+      "id": "espn_401878737",
+      "league": "英超",
+      "leagueEn": "EPL",
+      "code": "ESPN-401878737",
+      "home": "阿士東維拉",
+      "away": "列斯聯",
+      "homeEn": "Aston Villa",
+      "awayEn": "Leeds United",
+      "kickoff": "12-26 20:30",
+      "countdown": "未開波",
+      "timestamp": 1798288200,
+      "oddsDrop": false,
+      "aiPick": false,
+      "formHome": [
+        "W",
+        "W",
+        "D",
+        "D",
+        "W"
+      ],
+      "consensus": "ESPN大莊參考",
+      "injuryShort": "真實賽程",
+      "injuryFull": "已透過 ESPN 免費公開介面同步 英超 真實賽程與近況戰績。",
+      "predDetail": null,
+      "markets": {
+        "had": [
+          {
+            "label": "主勝",
+            "odd": 2.0,
+            "oldOdd": 2.0,
+            "drop": false
+          },
+          {
+            "label": "和局",
+            "odd": 3.55,
+            "oldOdd": 3.55,
+            "drop": false
+          },
+          {
+            "label": "客勝",
+            "odd": 3.5,
+            "oldOdd": 3.5,
+            "drop": false
+          }
+        ],
+        "hdc": [
+          {
+            "label": "阿士東維拉 -0.5",
+            "odd": 1.9
+          },
+          {
+            "label": "列斯聯 +0.5",
+            "odd": 1.9
+          }
+        ],
+        "hilo": [
+          {
+            "label": "大 2.5 球",
+            "odd": 1.85
+          },
+          {
+            "label": "細 2.5 球",
+            "odd": 1.85
+          }
+        ],
+        "corners": [
+          {
+            "label": "角球大 9.5",
+            "odd": 1.85
+          },
+          {
+            "label": "角球細 9.5",
+            "odd": 1.85
+          }
+        ],
+        "fha": [
+          {
+            "label": "主 / 主",
+            "odd": 3.1
+          },
+          {
+            "label": "和 / 主",
+            "odd": 4.5
+          },
+          {
+            "label": "客 / 客",
+            "odd": 5.5
+          }
+        ],
+        "crs": [
+          {
+            "label": "1 : 0",
+            "odd": 7.0
+          },
+          {
+            "label": "2 : 1",
+            "odd": 8.0
+          },
+          {
+            "label": "1 : 1",
+            "odd": 6.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "espn_401880075",
+      "league": "英冠",
+      "leagueEn": "CHAMPIONSHIP",
+      "code": "ESPN-401880075",
+      "home": "博爾頓流浪者隊",
+      "away": "般尼",
+      "homeEn": "Bolton Wanderers",
+      "awayEn": "Burnley",
+      "kickoff": "12-26 20:30",
+      "countdown": "未開波",
+      "timestamp": 1798288200,
+      "oddsDrop": false,
+      "aiPick": false,
+      "formHome": [
+        "L",
+        "W",
+        "W",
+        "W",
+        "W"
+      ],
+      "consensus": "ESPN大莊參考",
+      "injuryShort": "真實賽程",
+      "injuryFull": "已透過 ESPN 免費公開介面同步 英冠 真實賽程與近況戰績。",
+      "predDetail": null,
+      "markets": {
+        "had": [
+          {
+            "label": "主勝",
+            "odd": 2.0,
+            "oldOdd": 2.0,
+            "drop": false
+          },
+          {
+            "label": "和局",
+            "odd": 3.75,
+            "oldOdd": 3.75,
+            "drop": false
+          },
+          {
+            "label": "客勝",
+            "odd": 3.5,
+            "oldOdd": 3.5,
+            "drop": false
+          }
+        ],
+        "hdc": [
+          {
+            "label": "博爾頓流浪者隊 -0.5",
+            "odd": 1.9
+          },
+          {
+            "label": "般尼 +0.5",
+            "odd": 1.9
+          }
+        ],
+        "hilo": [
+          {
+            "label": "大 2.5 球",
+            "odd": 1.85
+          },
+          {
+            "label": "細 2.5 球",
+            "odd": 1.85
+          }
+        ],
+        "corners": [
+          {
+            "label": "角球大 9.5",
+            "odd": 1.85
+          },
+          {
+            "label": "角球細 9.5",
+            "odd": 1.85
+          }
+        ],
+        "fha": [
+          {
+            "label": "主 / 主",
+            "odd": 3.1
+          },
+          {
+            "label": "和 / 主",
+            "odd": 4.5
+          },
+          {
+            "label": "客 / 客",
+            "odd": 5.5
+          }
+        ],
+        "crs": [
+          {
+            "label": "1 : 0",
+            "odd": 7.0
+          },
+          {
+            "label": "2 : 1",
+            "odd": 8.0
+          },
+          {
+            "label": "1 : 1",
+            "odd": 6.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "espn_401879681",
+      "league": "英冠",
+      "leagueEn": "CHAMPIONSHIP",
+      "code": "ESPN-401879681",
+      "home": "雪菲爾聯隊",
+      "away": "米德爾斯堡",
+      "homeEn": "Sheffield United",
+      "awayEn": "Middlesbrough",
+      "kickoff": "12-26 20:30",
+      "countdown": "未開波",
+      "timestamp": 1798288200,
+      "oddsDrop": false,
+      "aiPick": false,
+      "formHome": [
+        "L",
+        "W",
+        "D",
+        "D",
+        "D"
+      ],
+      "consensus": "ESPN大莊參考",
+      "injuryShort": "真實賽程",
+      "injuryFull": "已透過 ESPN 免費公開介面同步 英冠 真實賽程與近況戰績。",
+      "predDetail": null,
+      "markets": {
+        "had": [
+          {
+            "label": "主勝",
+            "odd": 2.0,
+            "oldOdd": 2.0,
+            "drop": false
+          },
+          {
+            "label": "和局",
+            "odd": 3.55,
+            "oldOdd": 3.55,
+            "drop": false
+          },
+          {
+            "label": "客勝",
+            "odd": 3.5,
+            "oldOdd": 3.5,
+            "drop": false
+          }
+        ],
+        "hdc": [
+          {
+            "label": "雪菲爾聯隊 -0.5",
+            "odd": 1.9
+          },
+          {
+            "label": "米德爾斯堡 +0.5",
+            "odd": 1.9
+          }
+        ],
+        "hilo": [
+          {
+            "label": "大 2.5 球",
+            "odd": 1.85
+          },
+          {
+            "label": "細 2.5 球",
+            "odd": 1.85
+          }
+        ],
+        "corners": [
+          {
+            "label": "角球大 9.5",
+            "odd": 1.85
+          },
+          {
+            "label": "角球細 9.5",
+            "odd": 1.85
+          }
+        ],
+        "fha": [
+          {
+            "label": "主 / 主",
+            "odd": 3.1
+          },
+          {
+            "label": "和 / 主",
+            "odd": 4.5
+          },
+          {
+            "label": "客 / 客",
+            "odd": 5.5
+          }
+        ],
+        "crs": [
+          {
+            "label": "1 : 0",
+            "odd": 7.0
+          },
+          {
+            "label": "2 : 1",
+            "odd": 8.0
+          },
+          {
+            "label": "1 : 1",
+            "odd": 6.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "espn_401879197",
+      "league": "英超",
+      "leagueEn": "EPL",
+      "code": "ESPN-401879197",
+      "home": "愛華頓",
+      "away": "新特蘭",
+      "homeEn": "Everton",
+      "awayEn": "Sunderland",
+      "kickoff": "12-26 23:00",
+      "countdown": "未開波",
+      "timestamp": 1798297200,
+      "oddsDrop": false,
+      "aiPick": false,
+      "formHome": [
+        "D",
+        "W",
+        "L",
+        "D",
+        "L"
+      ],
+      "consensus": "ESPN大莊參考",
+      "injuryShort": "真實賽程",
+      "injuryFull": "已透過 ESPN 免費公開介面同步 英超 真實賽程與近況戰績。",
+      "predDetail": null,
+      "markets": {
+        "had": [
+          {
+            "label": "主勝",
+            "odd": 2.0,
+            "oldOdd": 2.0,
+            "drop": false
+          },
+          {
+            "label": "和局",
+            "odd": 3.4,
+            "oldOdd": 3.4,
+            "drop": false
+          },
+          {
+            "label": "客勝",
+            "odd": 3.5,
+            "oldOdd": 3.5,
+            "drop": false
+          }
+        ],
+        "hdc": [
+          {
+            "label": "愛華頓 -0.5",
+            "odd": 1.9
+          },
+          {
+            "label": "新特蘭 +0.5",
+            "odd": 1.9
+          }
+        ],
+        "hilo": [
+          {
+            "label": "大 2.5 球",
+            "odd": 1.85
+          },
+          {
+            "label": "細 2.5 球",
+            "odd": 1.85
+          }
+        ],
+        "corners": [
+          {
+            "label": "角球大 9.5",
+            "odd": 1.85
+          },
+          {
+            "label": "角球細 9.5",
+            "odd": 1.85
+          }
+        ],
+        "fha": [
+          {
+            "label": "主 / 主",
+            "odd": 3.1
+          },
+          {
+            "label": "和 / 主",
+            "odd": 4.5
+          },
+          {
+            "label": "客 / 客",
+            "odd": 5.5
+          }
+        ],
+        "crs": [
+          {
+            "label": "1 : 0",
+            "odd": 7.0
+          },
+          {
+            "label": "2 : 1",
+            "odd": 8.0
+          },
+          {
+            "label": "1 : 1",
+            "odd": 6.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "espn_401878734",
+      "league": "英超",
+      "leagueEn": "EPL",
+      "code": "ESPN-401878734",
+      "home": "富咸",
+      "away": "白禮頓",
+      "homeEn": "Fulham",
+      "awayEn": "Brighton & Hove Albion",
+      "kickoff": "12-26 23:00",
+      "countdown": "未開波",
+      "timestamp": 1798297200,
+      "oddsDrop": false,
+      "aiPick": false,
+      "formHome": [
+        "L",
+        "L",
+        "D",
+        "D",
+        "L"
+      ],
+      "consensus": "ESPN大莊參考",
+      "injuryShort": "真實賽程",
+      "injuryFull": "已透過 ESPN 免費公開介面同步 英超 真實賽程與近況戰績。",
+      "predDetail": null,
+      "markets": {
+        "had": [
+          {
+            "label": "主勝",
+            "odd": 2.0,
+            "oldOdd": 2.0,
+            "drop": false
+          },
+          {
+            "label": "和局",
+            "odd": 3.75,
+            "oldOdd": 3.75,
+            "drop": false
+          },
+          {
+            "label": "客勝",
+            "odd": 3.5,
+            "oldOdd": 3.5,
+            "drop": false
+          }
+        ],
+        "hdc": [
+          {
+            "label": "富咸 -0.5",
+            "odd": 1.9
+          },
+          {
+            "label": "白禮頓 +0.5",
+            "odd": 1.9
+          }
+        ],
+        "hilo": [
+          {
+            "label": "大 2.5 球",
+            "odd": 1.85
+          },
+          {
+            "label": "細 2.5 球",
+            "odd": 1.85
+          }
+        ],
+        "corners": [
+          {
+            "label": "角球大 9.5",
+            "odd": 1.85
+          },
+          {
+            "label": "角球細 9.5",
+            "odd": 1.85
+          }
+        ],
+        "fha": [
+          {
+            "label": "主 / 主",
+            "odd": 3.1
+          },
+          {
+            "label": "和 / 主",
+            "odd": 4.5
+          },
+          {
+            "label": "客 / 客",
+            "odd": 5.5
+          }
+        ],
+        "crs": [
+          {
+            "label": "1 : 0",
+            "odd": 7.0
+          },
+          {
+            "label": "2 : 1",
+            "odd": 8.0
+          },
+          {
+            "label": "1 : 1",
+            "odd": 6.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "espn_401879196",
+      "league": "英超",
+      "leagueEn": "EPL",
+      "code": "ESPN-401879196",
+      "home": "葉士域治",
+      "away": "賓福特",
+      "homeEn": "Ipswich Town",
+      "awayEn": "Brentford",
+      "kickoff": "12-26 23:00",
+      "countdown": "未開波",
+      "timestamp": 1798297200,
+      "oddsDrop": false,
+      "aiPick": false,
+      "formHome": [
+        "L",
+        "L",
+        "L",
+        "L",
+        "D"
+      ],
+      "consensus": "ESPN大莊參考",
+      "injuryShort": "真實賽程",
+      "injuryFull": "已透過 ESPN 免費公開介面同步 英超 真實賽程與近況戰績。",
+      "predDetail": null,
+      "markets": {
+        "had": [
+          {
+            "label": "主勝",
+            "odd": 2.0,
+            "oldOdd": 2.0,
+            "drop": false
+          },
+          {
+            "label": "和局",
+            "odd": 4.1,
+            "oldOdd": 4.1,
+            "drop": false
+          },
+          {
+            "label": "客勝",
+            "odd": 3.5,
+            "oldOdd": 3.5,
+            "drop": false
+          }
+        ],
+        "hdc": [
+          {
+            "label": "葉士域治 -0.5",
+            "odd": 1.9
+          },
+          {
+            "label": "賓福特 +0.5",
+            "odd": 1.9
+          }
+        ],
+        "hilo": [
+          {
+            "label": "大 2.5 球",
+            "odd": 1.85
+          },
+          {
+            "label": "細 2.5 球",
+            "odd": 1.85
+          }
+        ],
+        "corners": [
+          {
+            "label": "角球大 9.5",
+            "odd": 1.85
+          },
+          {
+            "label": "角球細 9.5",
+            "odd": 1.85
+          }
+        ],
+        "fha": [
+          {
+            "label": "主 / 主",
+            "odd": 3.1
+          },
+          {
+            "label": "和 / 主",
+            "odd": 4.5
+          },
+          {
+            "label": "客 / 客",
+            "odd": 5.5
+          }
+        ],
+        "crs": [
+          {
+            "label": "1 : 0",
+            "odd": 7.0
+          },
+          {
+            "label": "2 : 1",
+            "odd": 8.0
+          },
+          {
+            "label": "1 : 1",
+            "odd": 6.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "espn_401878731",
+      "league": "英超",
+      "leagueEn": "EPL",
+      "code": "ESPN-401878731",
+      "home": "熱刺",
+      "away": "般尼茅夫",
+      "homeEn": "Tottenham Hotspur",
+      "awayEn": "AFC Bournemouth",
+      "kickoff": "12-26 23:00",
+      "countdown": "未開波",
+      "timestamp": 1798297200,
+      "oddsDrop": false,
+      "aiPick": false,
+      "formHome": [
+        "L",
+        "L",
+        "D",
+        "D",
+        "W"
+      ],
+      "consensus": "ESPN大莊參考",
+      "injuryShort": "真實賽程",
+      "injuryFull": "已透過 ESPN 免費公開介面同步 英超 真實賽程與近況戰績。",
+      "predDetail": null,
+      "markets": {
+        "had": [
+          {
+            "label": "主勝",
+            "odd": 2.0,
+            "oldOdd": 2.0,
+            "drop": false
+          },
+          {
+            "label": "和局",
+            "odd": 3.5,
+            "oldOdd": 3.5,
+            "drop": false
+          },
+          {
+            "label": "客勝",
+            "odd": 3.5,
+            "oldOdd": 3.5,
+            "drop": false
+          }
+        ],
+        "hdc": [
+          {
+            "label": "熱刺 -0.5",
+            "odd": 1.9
+          },
+          {
+            "label": "般尼茅夫 +0.5",
+            "odd": 1.9
+          }
+        ],
+        "hilo": [
+          {
+            "label": "大 2.5 球",
+            "odd": 1.85
+          },
+          {
+            "label": "細 2.5 球",
+            "odd": 1.85
+          }
+        ],
+        "corners": [
+          {
+            "label": "角球大 9.5",
+            "odd": 1.85
+          },
+          {
+            "label": "角球細 9.5",
+            "odd": 1.85
+          }
+        ],
+        "fha": [
+          {
+            "label": "主 / 主",
+            "odd": 3.1
+          },
+          {
+            "label": "和 / 主",
+            "odd": 4.5
+          },
+          {
+            "label": "客 / 客",
+            "odd": 5.5
+          }
+        ],
+        "crs": [
+          {
+            "label": "1 : 0",
+            "odd": 7.0
+          },
+          {
+            "label": "2 : 1",
+            "odd": 8.0
+          },
+          {
+            "label": "1 : 1",
+            "odd": 6.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "espn_401880076",
+      "league": "英冠",
+      "leagueEn": "CHAMPIONSHIP",
+      "code": "ESPN-401880076",
+      "home": "布萊克本流浪者隊",
+      "away": "伯明罕市",
+      "homeEn": "Blackburn Rovers",
+      "awayEn": "Birmingham City",
+      "kickoff": "12-26 23:00",
+      "countdown": "未開波",
+      "timestamp": 1798297200,
+      "oddsDrop": false,
+      "aiPick": false,
+      "formHome": [
+        "L",
+        "L",
+        "D",
+        "L",
+        "W"
+      ],
+      "consensus": "ESPN大莊參考",
+      "injuryShort": "真實賽程",
+      "injuryFull": "已透過 ESPN 免費公開介面同步 英冠 真實賽程與近況戰績。",
+      "predDetail": null,
+      "markets": {
+        "had": [
+          {
+            "label": "主勝",
+            "odd": 2.0,
+            "oldOdd": 2.0,
+            "drop": false
+          },
+          {
+            "label": "和局",
+            "odd": 3.55,
+            "oldOdd": 3.55,
+            "drop": false
+          },
+          {
+            "label": "客勝",
+            "odd": 3.5,
+            "oldOdd": 3.5,
+            "drop": false
+          }
+        ],
+        "hdc": [
+          {
+            "label": "布萊克本流浪者隊 -0.5",
+            "odd": 1.9
+          },
+          {
+            "label": "伯明罕市 +0.5",
+            "odd": 1.9
+          }
+        ],
+        "hilo": [
+          {
+            "label": "大 2.5 球",
+            "odd": 1.85
+          },
+          {
+            "label": "細 2.5 球",
+            "odd": 1.85
+          }
+        ],
+        "corners": [
+          {
+            "label": "角球大 9.5",
+            "odd": 1.85
+          },
+          {
+            "label": "角球細 9.5",
+            "odd": 1.85
+          }
+        ],
+        "fha": [
+          {
+            "label": "主 / 主",
+            "odd": 3.1
+          },
+          {
+            "label": "和 / 主",
+            "odd": 4.5
+          },
+          {
+            "label": "客 / 客",
+            "odd": 5.5
+          }
+        ],
+        "crs": [
+          {
+            "label": "1 : 0",
+            "odd": 7.0
+          },
+          {
+            "label": "2 : 1",
+            "odd": 8.0
+          },
+          {
+            "label": "1 : 1",
+            "odd": 6.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "espn_401880074",
+      "league": "英冠",
+      "leagueEn": "CHAMPIONSHIP",
+      "code": "ESPN-401880074",
+      "home": "卡迪夫城",
+      "away": "米爾沃爾",
+      "homeEn": "Cardiff City",
+      "awayEn": "Millwall",
+      "kickoff": "12-26 23:00",
+      "countdown": "未開波",
+      "timestamp": 1798297200,
+      "oddsDrop": false,
+      "aiPick": false,
+      "formHome": [
+        "W",
+        "W",
+        "D",
+        "W",
+        "L"
+      ],
+      "consensus": "ESPN大莊參考",
+      "injuryShort": "真實賽程",
+      "injuryFull": "已透過 ESPN 免費公開介面同步 英冠 真實賽程與近況戰績。",
+      "predDetail": null,
+      "markets": {
+        "had": [
+          {
+            "label": "主勝",
+            "odd": 2.0,
+            "oldOdd": 2.0,
+            "drop": false
+          },
+          {
+            "label": "和局",
+            "odd": 4.0,
+            "oldOdd": 4.0,
+            "drop": false
+          },
+          {
+            "label": "客勝",
+            "odd": 3.5,
+            "oldOdd": 3.5,
+            "drop": false
+          }
+        ],
+        "hdc": [
+          {
+            "label": "卡迪夫城 -0.5",
+            "odd": 1.9
+          },
+          {
+            "label": "米爾沃爾 +0.5",
+            "odd": 1.9
+          }
+        ],
+        "hilo": [
+          {
+            "label": "大 2.5 球",
+            "odd": 1.85
+          },
+          {
+            "label": "細 2.5 球",
+            "odd": 1.85
+          }
+        ],
+        "corners": [
+          {
+            "label": "角球大 9.5",
+            "odd": 1.85
+          },
+          {
+            "label": "角球細 9.5",
+            "odd": 1.85
+          }
+        ],
+        "fha": [
+          {
+            "label": "主 / 主",
+            "odd": 3.1
+          },
+          {
+            "label": "和 / 主",
+            "odd": 4.5
+          },
+          {
+            "label": "客 / 客",
+            "odd": 5.5
+          }
+        ],
+        "crs": [
+          {
+            "label": "1 : 0",
+            "odd": 7.0
+          },
+          {
+            "label": "2 : 1",
+            "odd": 8.0
+          },
+          {
+            "label": "1 : 1",
+            "odd": 6.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "espn_401880073",
+      "league": "英冠",
+      "leagueEn": "CHAMPIONSHIP",
+      "code": "ESPN-401880073",
+      "home": "查爾頓競技",
+      "away": "修咸頓",
+      "homeEn": "Charlton Athletic",
+      "awayEn": "Southampton",
+      "kickoff": "12-26 23:00",
+      "countdown": "未開波",
+      "timestamp": 1798297200,
+      "oddsDrop": false,
+      "aiPick": false,
+      "formHome": [
+        "D",
+        "D",
+        "L",
+        "W",
+        "L"
+      ],
+      "consensus": "ESPN大莊參考",
+      "injuryShort": "真實賽程",
+      "injuryFull": "已透過 ESPN 免費公開介面同步 英冠 真實賽程與近況戰績。",
+      "predDetail": null,
+      "markets": {
+        "had": [
+          {
+            "label": "主勝",
+            "odd": 2.0,
+            "oldOdd": 2.0,
+            "drop": false
+          },
+          {
+            "label": "和局",
+            "odd": 3.85,
+            "oldOdd": 3.85,
+            "drop": false
+          },
+          {
+            "label": "客勝",
+            "odd": 3.5,
+            "oldOdd": 3.5,
+            "drop": false
+          }
+        ],
+        "hdc": [
+          {
+            "label": "查爾頓競技 -0.5",
+            "odd": 1.9
+          },
+          {
+            "label": "修咸頓 +0.5",
+            "odd": 1.9
+          }
+        ],
+        "hilo": [
+          {
+            "label": "大 2.5 球",
+            "odd": 1.85
+          },
+          {
+            "label": "細 2.5 球",
+            "odd": 1.85
+          }
+        ],
+        "corners": [
+          {
+            "label": "角球大 9.5",
+            "odd": 1.85
+          },
+          {
+            "label": "角球細 9.5",
+            "odd": 1.85
+          }
+        ],
+        "fha": [
+          {
+            "label": "主 / 主",
+            "odd": 3.1
+          },
+          {
+            "label": "和 / 主",
+            "odd": 4.5
+          },
+          {
+            "label": "客 / 客",
+            "odd": 5.5
+          }
+        ],
+        "crs": [
+          {
+            "label": "1 : 0",
+            "odd": 7.0
+          },
+          {
+            "label": "2 : 1",
+            "odd": 8.0
+          },
+          {
+            "label": "1 : 1",
+            "odd": 6.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "espn_401880072",
+      "league": "英冠",
+      "leagueEn": "CHAMPIONSHIP",
+      "code": "ESPN-401880072",
+      "home": "林肯城",
+      "away": "西布羅姆維奇",
+      "homeEn": "Lincoln City",
+      "awayEn": "West Bromwich Albion",
+      "kickoff": "12-26 23:00",
+      "countdown": "未開波",
+      "timestamp": 1798297200,
+      "oddsDrop": false,
+      "aiPick": false,
+      "formHome": [
+        "D",
+        "D",
+        "W",
+        "L",
+        "D"
+      ],
+      "consensus": "ESPN大莊參考",
+      "injuryShort": "真實賽程",
+      "injuryFull": "已透過 ESPN 免費公開介面同步 英冠 真實賽程與近況戰績。",
+      "predDetail": null,
+      "markets": {
+        "had": [
+          {
+            "label": "主勝",
+            "odd": 2.0,
+            "oldOdd": 2.0,
+            "drop": false
+          },
+          {
+            "label": "和局",
+            "odd": 3.35,
+            "oldOdd": 3.35,
+            "drop": false
+          },
+          {
+            "label": "客勝",
+            "odd": 3.5,
+            "oldOdd": 3.5,
+            "drop": false
+          }
+        ],
+        "hdc": [
+          {
+            "label": "林肯城 -0.5",
+            "odd": 1.9
+          },
+          {
+            "label": "西布羅姆維奇 +0.5",
+            "odd": 1.9
+          }
+        ],
+        "hilo": [
+          {
+            "label": "大 2.5 球",
+            "odd": 1.85
+          },
+          {
+            "label": "細 2.5 球",
+            "odd": 1.85
+          }
+        ],
+        "corners": [
+          {
+            "label": "角球大 9.5",
+            "odd": 1.85
+          },
+          {
+            "label": "角球細 9.5",
+            "odd": 1.85
+          }
+        ],
+        "fha": [
+          {
+            "label": "主 / 主",
+            "odd": 3.1
+          },
+          {
+            "label": "和 / 主",
+            "odd": 4.5
+          },
+          {
+            "label": "客 / 客",
+            "odd": 5.5
+          }
+        ],
+        "crs": [
+          {
+            "label": "1 : 0",
+            "odd": 7.0
+          },
+          {
+            "label": "2 : 1",
+            "odd": 8.0
+          },
+          {
+            "label": "1 : 1",
+            "odd": 6.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "espn_401880071",
+      "league": "英冠",
+      "leagueEn": "CHAMPIONSHIP",
+      "code": "ESPN-401880071",
+      "home": "朴茨茅斯",
+      "away": "沃特福德",
+      "homeEn": "Portsmouth",
+      "awayEn": "Watford",
+      "kickoff": "12-26 23:00",
+      "countdown": "未開波",
+      "timestamp": 1798297200,
+      "oddsDrop": false,
+      "aiPick": false,
+      "formHome": [
+        "D",
+        "L",
+        "W",
+        "L",
+        "L"
+      ],
+      "consensus": "ESPN大莊參考",
+      "injuryShort": "真實賽程",
+      "injuryFull": "已透過 ESPN 免費公開介面同步 英冠 真實賽程與近況戰績。",
+      "predDetail": null,
+      "markets": {
+        "had": [
+          {
+            "label": "主勝",
+            "odd": 2.0,
+            "oldOdd": 2.0,
+            "drop": false
+          },
+          {
+            "label": "和局",
+            "odd": 3.55,
+            "oldOdd": 3.55,
+            "drop": false
+          },
+          {
+            "label": "客勝",
+            "odd": 3.5,
+            "oldOdd": 3.5,
+            "drop": false
+          }
+        ],
+        "hdc": [
+          {
+            "label": "朴茨茅斯 -0.5",
+            "odd": 1.9
+          },
+          {
+            "label": "沃特福德 +0.5",
+            "odd": 1.9
+          }
+        ],
+        "hilo": [
+          {
+            "label": "大 2.5 球",
+            "odd": 1.85
+          },
+          {
+            "label": "細 2.5 球",
+            "odd": 1.85
+          }
+        ],
+        "corners": [
+          {
+            "label": "角球大 9.5",
+            "odd": 1.85
+          },
+          {
+            "label": "角球細 9.5",
+            "odd": 1.85
+          }
+        ],
+        "fha": [
+          {
+            "label": "主 / 主",
+            "odd": 3.1
+          },
+          {
+            "label": "和 / 主",
+            "odd": 4.5
+          },
+          {
+            "label": "客 / 客",
+            "odd": 5.5
+          }
+        ],
+        "crs": [
+          {
+            "label": "1 : 0",
+            "odd": 7.0
+          },
+          {
+            "label": "2 : 1",
+            "odd": 8.0
+          },
+          {
+            "label": "1 : 1",
+            "odd": 6.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "espn_401880070",
+      "league": "英冠",
+      "leagueEn": "CHAMPIONSHIP",
+      "code": "ESPN-401880070",
+      "home": "普雷斯頓北端",
+      "away": "德比郡",
+      "homeEn": "Preston North End",
+      "awayEn": "Derby County",
+      "kickoff": "12-26 23:00",
+      "countdown": "未開波",
+      "timestamp": 1798297200,
+      "oddsDrop": false,
+      "aiPick": false,
+      "formHome": [
+        "D",
+        "L",
+        "L",
+        "D",
+        "D"
+      ],
+      "consensus": "ESPN大莊參考",
+      "injuryShort": "真實賽程",
+      "injuryFull": "已透過 ESPN 免費公開介面同步 英冠 真實賽程與近況戰績。",
+      "predDetail": null,
+      "markets": {
+        "had": [
+          {
+            "label": "主勝",
+            "odd": 2.0,
+            "oldOdd": 2.0,
+            "drop": false
+          },
+          {
+            "label": "和局",
+            "odd": 3.3,
+            "oldOdd": 3.3,
+            "drop": false
+          },
+          {
+            "label": "客勝",
+            "odd": 3.5,
+            "oldOdd": 3.5,
+            "drop": false
+          }
+        ],
+        "hdc": [
+          {
+            "label": "普雷斯頓北端 -0.5",
+            "odd": 1.9
+          },
+          {
+            "label": "德比郡 +0.5",
+            "odd": 1.9
+          }
+        ],
+        "hilo": [
+          {
+            "label": "大 2.5 球",
+            "odd": 1.85
+          },
+          {
+            "label": "細 2.5 球",
+            "odd": 1.85
+          }
+        ],
+        "corners": [
+          {
+            "label": "角球大 9.5",
+            "odd": 1.85
+          },
+          {
+            "label": "角球細 9.5",
+            "odd": 1.85
+          }
+        ],
+        "fha": [
+          {
+            "label": "主 / 主",
+            "odd": 3.1
+          },
+          {
+            "label": "和 / 主",
+            "odd": 4.5
+          },
+          {
+            "label": "客 / 客",
+            "odd": 5.5
+          }
+        ],
+        "crs": [
+          {
+            "label": "1 : 0",
+            "odd": 7.0
+          },
+          {
+            "label": "2 : 1",
+            "odd": 8.0
+          },
+          {
+            "label": "1 : 1",
+            "odd": 6.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "espn_401880069",
+      "league": "英冠",
+      "leagueEn": "CHAMPIONSHIP",
+      "code": "ESPN-401880069",
+      "home": "格拉斯哥流浪",
+      "away": "布里斯托市",
+      "homeEn": "Queens Park Rangers",
+      "awayEn": "Bristol City",
+      "kickoff": "12-26 23:00",
+      "countdown": "未開波",
+      "timestamp": 1798297200,
+      "oddsDrop": false,
+      "aiPick": false,
+      "formHome": [
+        "L",
+        "W",
+        "L",
+        "L",
+        "D"
+      ],
+      "consensus": "ESPN大莊參考",
+      "injuryShort": "真實賽程",
+      "injuryFull": "已透過 ESPN 免費公開介面同步 英冠 真實賽程與近況戰績。",
+      "predDetail": null,
+      "markets": {
+        "had": [
+          {
+            "label": "主勝",
+            "odd": 2.0,
+            "oldOdd": 2.0,
+            "drop": false
+          },
+          {
+            "label": "和局",
+            "odd": 4.1,
+            "oldOdd": 4.1,
+            "drop": false
+          },
+          {
+            "label": "客勝",
+            "odd": 3.5,
+            "oldOdd": 3.5,
+            "drop": false
+          }
+        ],
+        "hdc": [
+          {
+            "label": "格拉斯哥流浪 -0.5",
+            "odd": 1.9
+          },
+          {
+            "label": "布里斯托市 +0.5",
+            "odd": 1.9
+          }
+        ],
+        "hilo": [
+          {
+            "label": "大 2.5 球",
+            "odd": 1.85
+          },
+          {
+            "label": "細 2.5 球",
+            "odd": 1.85
+          }
+        ],
+        "corners": [
+          {
+            "label": "角球大 9.5",
+            "odd": 1.85
+          },
+          {
+            "label": "角球細 9.5",
+            "odd": 1.85
+          }
+        ],
+        "fha": [
+          {
+            "label": "主 / 主",
+            "odd": 3.1
+          },
+          {
+            "label": "和 / 主",
+            "odd": 4.5
+          },
+          {
+            "label": "客 / 客",
+            "odd": 5.5
+          }
+        ],
+        "crs": [
+          {
+            "label": "1 : 0",
+            "odd": 7.0
+          },
+          {
+            "label": "2 : 1",
+            "odd": 8.0
+          },
+          {
+            "label": "1 : 1",
+            "odd": 6.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "espn_401879680",
+      "league": "英冠",
+      "leagueEn": "CHAMPIONSHIP",
+      "code": "ESPN-401879680",
+      "home": "斯托克城",
+      "away": "雷克瑟姆",
+      "homeEn": "Stoke City",
+      "awayEn": "Wrexham",
+      "kickoff": "12-26 23:00",
+      "countdown": "未開波",
+      "timestamp": 1798297200,
+      "oddsDrop": false,
+      "aiPick": false,
+      "formHome": [
+        "D",
+        "W",
+        "L",
+        "W",
+        "L"
+      ],
+      "consensus": "ESPN大莊參考",
+      "injuryShort": "真實賽程",
+      "injuryFull": "已透過 ESPN 免費公開介面同步 英冠 真實賽程與近況戰績。",
+      "predDetail": null,
+      "markets": {
+        "had": [
+          {
+            "label": "主勝",
+            "odd": 2.0,
+            "oldOdd": 2.0,
+            "drop": false
+          },
+          {
+            "label": "和局",
+            "odd": 3.05,
+            "oldOdd": 3.05,
+            "drop": false
+          },
+          {
+            "label": "客勝",
+            "odd": 3.5,
+            "oldOdd": 3.5,
+            "drop": false
+          }
+        ],
+        "hdc": [
+          {
+            "label": "斯托克城 -0.5",
+            "odd": 1.9
+          },
+          {
+            "label": "雷克瑟姆 +0.5",
+            "odd": 1.9
+          }
+        ],
+        "hilo": [
+          {
+            "label": "大 2.5 球",
+            "odd": 1.85
+          },
+          {
+            "label": "細 2.5 球",
+            "odd": 1.85
+          }
+        ],
+        "corners": [
+          {
+            "label": "角球大 9.5",
+            "odd": 1.85
+          },
+          {
+            "label": "角球細 9.5",
+            "odd": 1.85
+          }
+        ],
+        "fha": [
+          {
+            "label": "主 / 主",
+            "odd": 3.1
+          },
+          {
+            "label": "和 / 主",
+            "odd": 4.5
+          },
+          {
+            "label": "客 / 客",
+            "odd": 5.5
+          }
+        ],
+        "crs": [
+          {
+            "label": "1 : 0",
+            "odd": 7.0
+          },
+          {
+            "label": "2 : 1",
+            "odd": 8.0
+          },
+          {
+            "label": "1 : 1",
+            "odd": 6.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "espn_401879679",
+      "league": "英冠",
+      "leagueEn": "CHAMPIONSHIP",
+      "code": "ESPN-401879679",
+      "home": "韋斯咸",
+      "away": "諾維奇城",
+      "homeEn": "West Ham United",
+      "awayEn": "Norwich City",
+      "kickoff": "12-26 23:00",
+      "countdown": "未開波",
+      "timestamp": 1798297200,
+      "oddsDrop": false,
+      "aiPick": false,
+      "formHome": [
+        "D",
+        "W",
+        "L",
+        "D",
+        "W"
+      ],
+      "consensus": "ESPN大莊參考",
+      "injuryShort": "真實賽程",
+      "injuryFull": "已透過 ESPN 免費公開介面同步 英冠 真實賽程與近況戰績。",
+      "predDetail": null,
+      "markets": {
+        "had": [
+          {
+            "label": "主勝",
+            "odd": 2.0,
+            "oldOdd": 2.0,
+            "drop": false
+          },
+          {
+            "label": "和局",
+            "odd": 4.0,
+            "oldOdd": 4.0,
+            "drop": false
+          },
+          {
+            "label": "客勝",
+            "odd": 3.5,
+            "oldOdd": 3.5,
+            "drop": false
+          }
+        ],
+        "hdc": [
+          {
+            "label": "韋斯咸 -0.5",
+            "odd": 1.9
+          },
+          {
+            "label": "諾維奇城 +0.5",
+            "odd": 1.9
+          }
+        ],
+        "hilo": [
+          {
+            "label": "大 2.5 球",
+            "odd": 1.85
+          },
+          {
+            "label": "細 2.5 球",
+            "odd": 1.85
+          }
+        ],
+        "corners": [
+          {
+            "label": "角球大 9.5",
+            "odd": 1.85
+          },
+          {
+            "label": "角球細 9.5",
+            "odd": 1.85
+          }
+        ],
+        "fha": [
+          {
+            "label": "主 / 主",
+            "odd": 3.1
+          },
+          {
+            "label": "和 / 主",
+            "odd": 4.5
+          },
+          {
+            "label": "客 / 客",
+            "odd": 5.5
+          }
+        ],
+        "crs": [
+          {
+            "label": "1 : 0",
+            "odd": 7.0
+          },
+          {
+            "label": "2 : 1",
+            "odd": 8.0
+          },
+          {
+            "label": "1 : 1",
+            "odd": 6.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "espn_401879678",
+      "league": "英冠",
+      "leagueEn": "CHAMPIONSHIP",
+      "code": "ESPN-401879678",
+      "home": "狼隊",
+      "away": "斯旺西市",
+      "homeEn": "Wolverhampton Wanderers",
+      "awayEn": "Swansea City",
+      "kickoff": "12-26 23:00",
+      "countdown": "未開波",
+      "timestamp": 1798297200,
+      "oddsDrop": false,
+      "aiPick": false,
+      "formHome": [
+        "D",
+        "D",
+        "W",
+        "W",
+        "D"
+      ],
+      "consensus": "ESPN大莊參考",
+      "injuryShort": "真實賽程",
+      "injuryFull": "已透過 ESPN 免費公開介面同步 英冠 真實賽程與近況戰績。",
+      "predDetail": null,
+      "markets": {
+        "had": [
+          {
+            "label": "主勝",
+            "odd": 2.0,
+            "oldOdd": 2.0,
+            "drop": false
+          },
+          {
+            "label": "和局",
+            "odd": 4.4,
+            "oldOdd": 4.4,
+            "drop": false
+          },
+          {
+            "label": "客勝",
+            "odd": 3.5,
+            "oldOdd": 3.5,
+            "drop": false
+          }
+        ],
+        "hdc": [
+          {
+            "label": "狼隊 -0.5",
+            "odd": 1.9
+          },
+          {
+            "label": "斯旺西市 +0.5",
+            "odd": 1.9
+          }
+        ],
+        "hilo": [
+          {
+            "label": "大 2.5 球",
+            "odd": 1.85
+          },
+          {
+            "label": "細 2.5 球",
+            "odd": 1.85
+          }
+        ],
+        "corners": [
+          {
+            "label": "角球大 9.5",
+            "odd": 1.85
+          },
+          {
+            "label": "角球細 9.5",
+            "odd": 1.85
+          }
+        ],
+        "fha": [
+          {
+            "label": "主 / 主",
+            "odd": 3.1
+          },
+          {
+            "label": "和 / 主",
+            "odd": 4.5
+          },
+          {
+            "label": "客 / 客",
+            "odd": 5.5
+          }
+        ],
+        "crs": [
+          {
+            "label": "1 : 0",
+            "odd": 7.0
+          },
+          {
+            "label": "2 : 1",
+            "odd": 8.0
+          },
+          {
+            "label": "1 : 1",
+            "odd": 6.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "espn_401878302",
+      "league": "蘇超",
+      "leagueEn": "SPL",
+      "code": "ESPN-401878302",
+      "home": "些路迪",
+      "away": "馬瑟韋爾",
+      "homeEn": "Celtic",
+      "awayEn": "Motherwell",
+      "kickoff": "12-26 23:00",
+      "countdown": "未開波",
+      "timestamp": 1798297200,
+      "oddsDrop": false,
+      "aiPick": false,
+      "formHome": [
+        "D",
+        "W",
+        "W",
+        "W",
+        "L"
+      ],
+      "consensus": "ESPN大莊參考",
+      "injuryShort": "真實賽程",
+      "injuryFull": "已透過 ESPN 免費公開介面同步 蘇超 真實賽程與近況戰績。",
+      "predDetail": null,
+      "markets": {
+        "had": [
+          {
+            "label": "主勝",
+            "odd": 2.0,
+            "oldOdd": 2.0,
+            "drop": false
+          },
+          {
+            "label": "和局",
+            "odd": 7.5,
+            "oldOdd": 7.5,
+            "drop": false
+          },
+          {
+            "label": "客勝",
+            "odd": 3.5,
+            "oldOdd": 3.5,
+            "drop": false
+          }
+        ],
+        "hdc": [
+          {
+            "label": "些路迪 -0.5",
+            "odd": 1.9
+          },
+          {
+            "label": "馬瑟韋爾 +0.5",
+            "odd": 1.9
+          }
+        ],
+        "hilo": [
+          {
+            "label": "大 2.5 球",
+            "odd": 1.85
+          },
+          {
+            "label": "細 2.5 球",
+            "odd": 1.85
+          }
+        ],
+        "corners": [
+          {
+            "label": "角球大 9.5",
+            "odd": 1.85
+          },
+          {
+            "label": "角球細 9.5",
+            "odd": 1.85
+          }
+        ],
+        "fha": [
+          {
+            "label": "主 / 主",
+            "odd": 3.1
+          },
+          {
+            "label": "和 / 主",
+            "odd": 4.5
+          },
+          {
+            "label": "客 / 客",
+            "odd": 5.5
+          }
+        ],
+        "crs": [
+          {
+            "label": "1 : 0",
+            "odd": 7.0
+          },
+          {
+            "label": "2 : 1",
+            "odd": 8.0
+          },
+          {
+            "label": "1 : 1",
+            "odd": 6.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "espn_401878301",
+      "league": "蘇超",
+      "leagueEn": "SPL",
+      "code": "ESPN-401878301",
+      "home": "鄧迪",
+      "away": "聖米倫",
+      "homeEn": "Dundee",
+      "awayEn": "St Mirren",
+      "kickoff": "12-26 23:00",
+      "countdown": "未開波",
+      "timestamp": 1798297200,
+      "oddsDrop": false,
+      "aiPick": false,
+      "formHome": [
+        "D",
+        "L",
+        "W",
+        "L",
+        "L"
+      ],
+      "consensus": "ESPN大莊參考",
+      "injuryShort": "真實賽程",
+      "injuryFull": "已透過 ESPN 免費公開介面同步 蘇超 真實賽程與近況戰績。",
+      "predDetail": null,
+      "markets": {
+        "had": [
+          {
+            "label": "主勝",
+            "odd": 2.0,
+            "oldOdd": 2.0,
+            "drop": false
+          },
+          {
+            "label": "和局",
+            "odd": 3.4,
+            "oldOdd": 3.4,
+            "drop": false
+          },
+          {
+            "label": "客勝",
+            "odd": 3.5,
+            "oldOdd": 3.5,
+            "drop": false
+          }
+        ],
+        "hdc": [
+          {
+            "label": "鄧迪 -0.5",
+            "odd": 1.9
+          },
+          {
+            "label": "聖米倫 +0.5",
+            "odd": 1.9
+          }
+        ],
+        "hilo": [
+          {
+            "label": "大 2.5 球",
+            "odd": 1.85
+          },
+          {
+            "label": "細 2.5 球",
+            "odd": 1.85
+          }
+        ],
+        "corners": [
+          {
+            "label": "角球大 9.5",
+            "odd": 1.85
+          },
+          {
+            "label": "角球細 9.5",
+            "odd": 1.85
+          }
+        ],
+        "fha": [
+          {
+            "label": "主 / 主",
+            "odd": 3.1
+          },
+          {
+            "label": "和 / 主",
+            "odd": 4.5
+          },
+          {
+            "label": "客 / 客",
+            "odd": 5.5
+          }
+        ],
+        "crs": [
+          {
+            "label": "1 : 0",
+            "odd": 7.0
+          },
+          {
+            "label": "2 : 1",
+            "odd": 8.0
+          },
+          {
+            "label": "1 : 1",
+            "odd": 6.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "espn_401878300",
+      "league": "蘇超",
+      "leagueEn": "SPL",
+      "code": "ESPN-401878300",
+      "home": "福爾柯克",
+      "away": "鄧迪聯",
+      "homeEn": "Falkirk",
+      "awayEn": "Dundee United",
+      "kickoff": "12-26 23:00",
+      "countdown": "未開波",
+      "timestamp": 1798297200,
+      "oddsDrop": false,
+      "aiPick": false,
+      "formHome": [
+        "D",
+        "D",
+        "L",
+        "D",
+        "L"
+      ],
+      "consensus": "ESPN大莊參考",
+      "injuryShort": "真實賽程",
+      "injuryFull": "已透過 ESPN 免費公開介面同步 蘇超 真實賽程與近況戰績。",
+      "predDetail": null,
+      "markets": {
+        "had": [
+          {
+            "label": "主勝",
+            "odd": 2.0,
+            "oldOdd": 2.0,
+            "drop": false
+          },
+          {
+            "label": "和局",
+            "odd": 3.65,
+            "oldOdd": 3.65,
+            "drop": false
+          },
+          {
+            "label": "客勝",
+            "odd": 3.5,
+            "oldOdd": 3.5,
+            "drop": false
+          }
+        ],
+        "hdc": [
+          {
+            "label": "福爾柯克 -0.5",
+            "odd": 1.9
+          },
+          {
+            "label": "鄧迪聯 +0.5",
+            "odd": 1.9
+          }
+        ],
+        "hilo": [
+          {
+            "label": "大 2.5 球",
+            "odd": 1.85
+          },
+          {
+            "label": "細 2.5 球",
+            "odd": 1.85
+          }
+        ],
+        "corners": [
+          {
+            "label": "角球大 9.5",
+            "odd": 1.85
+          },
+          {
+            "label": "角球細 9.5",
+            "odd": 1.85
+          }
+        ],
+        "fha": [
+          {
+            "label": "主 / 主",
+            "odd": 3.1
+          },
+          {
+            "label": "和 / 主",
+            "odd": 4.5
+          },
+          {
+            "label": "客 / 客",
+            "odd": 5.5
+          }
+        ],
+        "crs": [
+          {
+            "label": "1 : 0",
+            "odd": 7.0
+          },
+          {
+            "label": "2 : 1",
+            "odd": 8.0
+          },
+          {
+            "label": "1 : 1",
+            "odd": 6.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "espn_401878297",
+      "league": "蘇超",
+      "leagueEn": "SPL",
+      "code": "ESPN-401878297",
+      "home": "聖約翰斯通",
+      "away": "香港仔",
+      "homeEn": "St Johnstone",
+      "awayEn": "Aberdeen",
+      "kickoff": "12-26 23:00",
+      "countdown": "未開波",
+      "timestamp": 1798297200,
+      "oddsDrop": false,
+      "aiPick": false,
+      "formHome": [
+        "D",
+        "L",
+        "L",
+        "W",
+        "L"
+      ],
+      "consensus": "ESPN大莊參考",
+      "injuryShort": "真實賽程",
+      "injuryFull": "已透過 ESPN 免費公開介面同步 蘇超 真實賽程與近況戰績。",
+      "predDetail": null,
+      "markets": {
+        "had": [
+          {
+            "label": "主勝",
+            "odd": 2.0,
+            "oldOdd": 2.0,
+            "drop": false
+          },
+          {
+            "label": "和局",
+            "odd": 3.55,
+            "oldOdd": 3.55,
+            "drop": false
+          },
+          {
+            "label": "客勝",
+            "odd": 3.5,
+            "oldOdd": 3.5,
+            "drop": false
+          }
+        ],
+        "hdc": [
+          {
+            "label": "聖約翰斯通 -0.5",
+            "odd": 1.9
+          },
+          {
+            "label": "香港仔 +0.5",
+            "odd": 1.9
+          }
+        ],
+        "hilo": [
+          {
+            "label": "大 2.5 球",
+            "odd": 1.85
+          },
+          {
+            "label": "細 2.5 球",
+            "odd": 1.85
+          }
+        ],
+        "corners": [
+          {
+            "label": "角球大 9.5",
+            "odd": 1.85
+          },
+          {
+            "label": "角球細 9.5",
+            "odd": 1.85
+          }
+        ],
+        "fha": [
+          {
+            "label": "主 / 主",
+            "odd": 3.1
+          },
+          {
+            "label": "和 / 主",
+            "odd": 4.5
+          },
+          {
+            "label": "客 / 客",
+            "odd": 5.5
+          }
+        ],
+        "crs": [
+          {
+            "label": "1 : 0",
+            "odd": 7.0
+          },
+          {
+            "label": "2 : 1",
+            "odd": 8.0
+          },
+          {
+            "label": "1 : 1",
+            "odd": 6.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "espn_401878733",
+      "league": "英超",
+      "leagueEn": "EPL",
+      "code": "ESPN-401878733",
+      "home": "赫爾城",
+      "away": "利物浦",
+      "homeEn": "Hull City",
+      "awayEn": "Liverpool",
+      "kickoff": "12-27 01:30",
+      "countdown": "未開波",
+      "timestamp": 1798306200,
+      "oddsDrop": false,
+      "aiPick": false,
+      "formHome": [
+        "L",
+        "W",
+        "W",
+        "D",
+        "W"
+      ],
+      "consensus": "ESPN大莊參考",
+      "injuryShort": "真實賽程",
+      "injuryFull": "已透過 ESPN 免費公開介面同步 英超 真實賽程與近況戰績。",
+      "predDetail": null,
+      "markets": {
+        "had": [
+          {
+            "label": "主勝",
+            "odd": 2.0,
+            "oldOdd": 2.0,
+            "drop": false
+          },
+          {
+            "label": "和局",
+            "odd": 5.0,
+            "oldOdd": 5.0,
+            "drop": false
+          },
+          {
+            "label": "客勝",
+            "odd": 3.5,
+            "oldOdd": 3.5,
+            "drop": false
+          }
+        ],
+        "hdc": [
+          {
+            "label": "赫爾城 -0.5",
+            "odd": 1.9
+          },
+          {
+            "label": "利物浦 +0.5",
+            "odd": 1.9
+          }
+        ],
+        "hilo": [
+          {
+            "label": "大 2.5 球",
+            "odd": 1.85
+          },
+          {
+            "label": "細 2.5 球",
+            "odd": 1.85
+          }
+        ],
+        "corners": [
+          {
+            "label": "角球大 9.5",
+            "odd": 1.85
+          },
+          {
+            "label": "角球細 9.5",
+            "odd": 1.85
+          }
+        ],
+        "fha": [
+          {
+            "label": "主 / 主",
+            "odd": 3.1
+          },
+          {
+            "label": "和 / 主",
+            "odd": 4.5
+          },
+          {
+            "label": "客 / 客",
+            "odd": 5.5
+          }
+        ],
+        "crs": [
+          {
+            "label": "1 : 0",
+            "odd": 7.0
+          },
+          {
+            "label": "2 : 1",
+            "odd": 8.0
+          },
+          {
+            "label": "1 : 1",
+            "odd": 6.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "espn_401878298",
+      "league": "蘇超",
+      "leagueEn": "SPL",
+      "code": "ESPN-401878298",
+      "home": "基爾馬諾克",
+      "away": "格拉斯哥流浪",
+      "homeEn": "Kilmarnock",
+      "awayEn": "Rangers",
+      "kickoff": "12-27 01:45",
+      "countdown": "未開波",
+      "timestamp": 1798307100,
+      "oddsDrop": false,
+      "aiPick": false,
+      "formHome": [
+        "D",
+        "W",
+        "W",
+        "L",
+        "W"
+      ],
+      "consensus": "ESPN大莊參考",
+      "injuryShort": "真實賽程",
+      "injuryFull": "已透過 ESPN 免費公開介面同步 蘇超 真實賽程與近況戰績。",
+      "predDetail": null,
+      "markets": {
+        "had": [
+          {
+            "label": "主勝",
+            "odd": 2.0,
+            "oldOdd": 2.0,
+            "drop": false
+          },
+          {
+            "label": "和局",
+            "odd": 5.75,
+            "oldOdd": 5.75,
+            "drop": false
+          },
+          {
+            "label": "客勝",
+            "odd": 3.5,
+            "oldOdd": 3.5,
+            "drop": false
+          }
+        ],
+        "hdc": [
+          {
+            "label": "基爾馬諾克 -0.5",
+            "odd": 1.9
+          },
+          {
+            "label": "格拉斯哥流浪 +0.5",
+            "odd": 1.9
+          }
+        ],
+        "hilo": [
+          {
+            "label": "大 2.5 球",
+            "odd": 1.85
+          },
+          {
+            "label": "細 2.5 球",
+            "odd": 1.85
+          }
+        ],
+        "corners": [
+          {
+            "label": "角球大 9.5",
+            "odd": 1.85
+          },
+          {
+            "label": "角球細 9.5",
+            "odd": 1.85
+          }
+        ],
+        "fha": [
+          {
+            "label": "主 / 主",
+            "odd": 3.1
+          },
+          {
+            "label": "和 / 主",
+            "odd": 4.5
+          },
+          {
+            "label": "客 / 客",
+            "odd": 5.5
+          }
+        ],
+        "crs": [
+          {
+            "label": "1 : 0",
+            "odd": 7.0
+          },
+          {
+            "label": "2 : 1",
+            "odd": 8.0
+          },
+          {
+            "label": "1 : 1",
+            "odd": 6.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "espn_401878732",
+      "league": "英超",
+      "leagueEn": "EPL",
+      "code": "ESPN-401878732",
+      "home": "紐卡素",
+      "away": "曼城",
+      "homeEn": "Newcastle United",
+      "awayEn": "Manchester City",
+      "kickoff": "12-27 04:00",
+      "countdown": "未開波",
+      "timestamp": 1798315200,
+      "oddsDrop": false,
+      "aiPick": false,
+      "formHome": [
+        "D",
+        "W",
+        "L",
+        "W",
+        "W"
+      ],
+      "consensus": "ESPN大莊參考",
+      "injuryShort": "真實賽程",
+      "injuryFull": "已透過 ESPN 免費公開介面同步 英超 真實賽程與近況戰績。",
+      "predDetail": null,
+      "markets": {
+        "had": [
+          {
+            "label": "主勝",
+            "odd": 2.0,
+            "oldOdd": 2.0,
+            "drop": false
+          },
+          {
+            "label": "和局",
+            "odd": 3.85,
+            "oldOdd": 3.85,
+            "drop": false
+          },
+          {
+            "label": "客勝",
+            "odd": 3.5,
+            "oldOdd": 3.5,
+            "drop": false
+          }
+        ],
+        "hdc": [
+          {
+            "label": "紐卡素 -0.5",
+            "odd": 1.9
+          },
+          {
+            "label": "曼城 +0.5",
+            "odd": 1.9
+          }
+        ],
+        "hilo": [
+          {
+            "label": "大 2.5 球",
+            "odd": 1.85
+          },
+          {
+            "label": "細 2.5 球",
+            "odd": 1.85
+          }
+        ],
+        "corners": [
+          {
+            "label": "角球大 9.5",
+            "odd": 1.85
+          },
+          {
+            "label": "角球細 9.5",
+            "odd": 1.85
+          }
+        ],
+        "fha": [
+          {
+            "label": "主 / 主",
+            "odd": 3.1
+          },
+          {
+            "label": "和 / 主",
+            "odd": 4.5
+          },
+          {
+            "label": "客 / 客",
+            "odd": 5.5
+          }
+        ],
+        "crs": [
+          {
+            "label": "1 : 0",
+            "odd": 7.0
+          },
+          {
+            "label": "2 : 1",
+            "odd": 8.0
+          },
+          {
+            "label": "1 : 1",
+            "odd": 6.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "espn_401892115",
+      "league": "澳職",
+      "leagueEn": "A-LEAGUE",
+      "code": "ESPN-401892115",
+      "home": "墨爾本城",
+      "away": "奧克蘭足球俱樂部",
+      "homeEn": "Melbourne City FC",
+      "awayEn": "Auckland FC",
+      "kickoff": "12-27 15:00",
+      "countdown": "未開波",
+      "timestamp": 1798354800,
+      "oddsDrop": false,
+      "aiPick": false,
+      "formHome": [
+        "D",
+        "W",
+        "L",
+        "W",
+        "W"
+      ],
+      "consensus": "ESPN大莊參考",
+      "injuryShort": "真實賽程",
+      "injuryFull": "已透過 ESPN 免費公開介面同步 澳職 真實賽程與近況戰績。",
+      "predDetail": null,
+      "markets": {
+        "had": [
+          {
+            "label": "主勝",
+            "odd": 2.0,
+            "oldOdd": 2.0,
+            "drop": false
+          },
+          {
+            "label": "和局",
+            "odd": 3.65,
+            "oldOdd": 3.65,
+            "drop": false
+          },
+          {
+            "label": "客勝",
+            "odd": 3.5,
+            "oldOdd": 3.5,
+            "drop": false
+          }
+        ],
+        "hdc": [
+          {
+            "label": "墨爾本城 -0.5",
+            "odd": 1.9
+          },
+          {
+            "label": "奧克蘭足球俱樂部 +0.5",
+            "odd": 1.9
+          }
+        ],
+        "hilo": [
+          {
+            "label": "大 2.5 球",
+            "odd": 1.85
+          },
+          {
+            "label": "細 2.5 球",
+            "odd": 1.85
+          }
+        ],
+        "corners": [
+          {
+            "label": "角球大 9.5",
+            "odd": 1.85
+          },
+          {
+            "label": "角球細 9.5",
+            "odd": 1.85
+          }
+        ],
+        "fha": [
+          {
+            "label": "主 / 主",
+            "odd": 3.1
+          },
+          {
+            "label": "和 / 主",
+            "odd": 4.5
+          },
+          {
+            "label": "客 / 客",
+            "odd": 5.5
+          }
+        ],
+        "crs": [
+          {
+            "label": "1 : 0",
+            "odd": 7.0
+          },
+          {
+            "label": "2 : 1",
+            "odd": 8.0
+          },
+          {
+            "label": "1 : 1",
+            "odd": 6.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "espn_401892114",
+      "league": "澳職",
+      "leagueEn": "A-LEAGUE",
+      "code": "ESPN-401892114",
+      "home": "阿德萊德聯隊",
+      "away": "中央海岸水手隊",
+      "homeEn": "Adelaide United FC",
+      "awayEn": "Central Coast Mariners FC",
+      "kickoff": "12-27 17:00",
+      "countdown": "未開波",
+      "timestamp": 1798362000,
+      "oddsDrop": false,
+      "aiPick": false,
+      "formHome": [
+        "D",
+        "L",
+        "L",
+        "L",
+        "L"
+      ],
+      "consensus": "ESPN大莊參考",
+      "injuryShort": "真實賽程",
+      "injuryFull": "已透過 ESPN 免費公開介面同步 澳職 真實賽程與近況戰績。",
+      "predDetail": null,
+      "markets": {
+        "had": [
+          {
+            "label": "主勝",
+            "odd": 2.0,
+            "oldOdd": 2.0,
+            "drop": false
+          },
+          {
+            "label": "和局",
+            "odd": 4.3,
+            "oldOdd": 4.3,
+            "drop": false
+          },
+          {
+            "label": "客勝",
+            "odd": 3.5,
+            "oldOdd": 3.5,
+            "drop": false
+          }
+        ],
+        "hdc": [
+          {
+            "label": "阿德萊德聯隊 -0.5",
+            "odd": 1.9
+          },
+          {
+            "label": "中央海岸水手隊 +0.5",
+            "odd": 1.9
+          }
+        ],
+        "hilo": [
+          {
+            "label": "大 2.5 球",
+            "odd": 1.85
+          },
+          {
+            "label": "細 2.5 球",
+            "odd": 1.85
+          }
+        ],
+        "corners": [
+          {
+            "label": "角球大 9.5",
+            "odd": 1.85
+          },
+          {
+            "label": "角球細 9.5",
+            "odd": 1.85
+          }
+        ],
+        "fha": [
+          {
+            "label": "主 / 主",
+            "odd": 3.1
+          },
+          {
+            "label": "和 / 主",
+            "odd": 4.5
+          },
+          {
+            "label": "客 / 客",
+            "odd": 5.5
+          }
+        ],
+        "crs": [
+          {
+            "label": "1 : 0",
+            "odd": 7.0
+          },
+          {
+            "label": "2 : 1",
+            "odd": 8.0
+          },
+          {
+            "label": "1 : 1",
+            "odd": 6.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "espn_401878299",
+      "league": "蘇超",
+      "leagueEn": "SPL",
+      "code": "ESPN-401878299",
+      "home": "中洛錫安之心",
+      "away": "希伯尼安",
+      "homeEn": "Heart of Midlothian",
+      "awayEn": "Hibernian",
+      "kickoff": "12-27 20:00",
+      "countdown": "未開波",
+      "timestamp": 1798372800,
+      "oddsDrop": false,
+      "aiPick": false,
+      "formHome": [
+        "D",
+        "W",
+        "W",
+        "W",
+        "W"
+      ],
+      "consensus": "ESPN大莊參考",
+      "injuryShort": "真實賽程",
+      "injuryFull": "已透過 ESPN 免費公開介面同步 蘇超 真實賽程與近況戰績。",
+      "predDetail": null,
+      "markets": {
+        "had": [
+          {
+            "label": "主勝",
+            "odd": 2.0,
+            "oldOdd": 2.0,
+            "drop": false
+          },
+          {
+            "label": "和局",
+            "odd": 4.2,
+            "oldOdd": 4.2,
+            "drop": false
+          },
+          {
+            "label": "客勝",
+            "odd": 3.5,
+            "oldOdd": 3.5,
+            "drop": false
+          }
+        ],
+        "hdc": [
+          {
+            "label": "中洛錫安之心 -0.5",
+            "odd": 1.9
+          },
+          {
+            "label": "希伯尼安 +0.5",
+            "odd": 1.9
+          }
+        ],
+        "hilo": [
+          {
+            "label": "大 2.5 球",
+            "odd": 1.85
+          },
+          {
+            "label": "細 2.5 球",
+            "odd": 1.85
+          }
+        ],
+        "corners": [
+          {
+            "label": "角球大 9.5",
+            "odd": 1.85
+          },
+          {
+            "label": "角球細 9.5",
+            "odd": 1.85
+          }
+        ],
+        "fha": [
+          {
+            "label": "主 / 主",
+            "odd": 3.1
+          },
+          {
+            "label": "和 / 主",
+            "odd": 4.5
+          },
+          {
+            "label": "客 / 客",
+            "odd": 5.5
+          }
+        ],
+        "crs": [
+          {
+            "label": "1 : 0",
+            "odd": 7.0
+          },
+          {
+            "label": "2 : 1",
+            "odd": 8.0
+          },
+          {
+            "label": "1 : 1",
+            "odd": 6.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "espn_401878736",
+      "league": "英超",
+      "leagueEn": "EPL",
+      "code": "ESPN-401878736",
+      "home": "考文垂市",
+      "away": "車路士",
+      "homeEn": "Coventry City",
+      "awayEn": "Chelsea",
+      "kickoff": "12-27 22:00",
+      "countdown": "未開波",
+      "timestamp": 1798380000,
+      "oddsDrop": false,
+      "aiPick": false,
+      "formHome": [
+        "D",
+        "L",
+        "L",
+        "W",
+        "L"
+      ],
+      "consensus": "ESPN大莊參考",
+      "injuryShort": "真實賽程",
+      "injuryFull": "已透過 ESPN 免費公開介面同步 英超 真實賽程與近況戰績。",
+      "predDetail": null,
+      "markets": {
+        "had": [
+          {
+            "label": "主勝",
+            "odd": 2.0,
+            "oldOdd": 2.0,
+            "drop": false
+          },
+          {
+            "label": "和局",
+            "odd": 4.3,
+            "oldOdd": 4.3,
+            "drop": false
+          },
+          {
+            "label": "客勝",
+            "odd": 3.5,
+            "oldOdd": 3.5,
+            "drop": false
+          }
+        ],
+        "hdc": [
+          {
+            "label": "考文垂市 -0.5",
+            "odd": 1.9
+          },
+          {
+            "label": "車路士 +0.5",
+            "odd": 1.9
+          }
+        ],
+        "hilo": [
+          {
+            "label": "大 2.5 球",
+            "odd": 1.85
+          },
+          {
+            "label": "細 2.5 球",
+            "odd": 1.85
+          }
+        ],
+        "corners": [
+          {
+            "label": "角球大 9.5",
+            "odd": 1.85
+          },
+          {
+            "label": "角球細 9.5",
+            "odd": 1.85
+          }
+        ],
+        "fha": [
+          {
+            "label": "主 / 主",
+            "odd": 3.1
+          },
+          {
+            "label": "和 / 主",
+            "odd": 4.5
+          },
+          {
+            "label": "客 / 客",
+            "odd": 5.5
+          }
+        ],
+        "crs": [
+          {
+            "label": "1 : 0",
+            "odd": 7.0
+          },
+          {
+            "label": "2 : 1",
+            "odd": 8.0
+          },
+          {
+            "label": "1 : 1",
+            "odd": 6.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "espn_401885351",
+      "league": "葡超",
+      "leagueEn": "PRIMEIRA",
+      "code": "ESPN-401885351",
+      "home": "聖克拉拉",
+      "away": "埃斯特雷拉",
+      "homeEn": "Santa Clara",
+      "awayEn": "Estrela",
+      "kickoff": "12-27 23:30",
+      "countdown": "未開波",
+      "timestamp": 1798385400,
+      "oddsDrop": false,
+      "aiPick": false,
+      "formHome": [
+        "D",
+        "L",
+        "D",
+        "W",
+        "L"
+      ],
+      "consensus": "ESPN大莊參考",
+      "injuryShort": "真實賽程",
+      "injuryFull": "已透過 ESPN 免費公開介面同步 葡超 真實賽程與近況戰績。",
+      "predDetail": null,
+      "markets": {
+        "had": [
+          {
+            "label": "主勝",
+            "odd": 2.0,
+            "oldOdd": 2.0,
+            "drop": false
+          },
+          {
+            "label": "和局",
+            "odd": 3.45,
+            "oldOdd": 3.45,
+            "drop": false
+          },
+          {
+            "label": "客勝",
+            "odd": 3.5,
+            "oldOdd": 3.5,
+            "drop": false
+          }
+        ],
+        "hdc": [
+          {
+            "label": "聖克拉拉 -0.5",
+            "odd": 1.9
+          },
+          {
+            "label": "埃斯特雷拉 +0.5",
+            "odd": 1.9
+          }
+        ],
+        "hilo": [
+          {
+            "label": "大 2.5 球",
+            "odd": 1.85
+          },
+          {
+            "label": "細 2.5 球",
+            "odd": 1.85
+          }
+        ],
+        "corners": [
+          {
+            "label": "角球大 9.5",
+            "odd": 1.85
+          },
+          {
+            "label": "角球細 9.5",
+            "odd": 1.85
+          }
+        ],
+        "fha": [
+          {
+            "label": "主 / 主",
+            "odd": 3.1
+          },
+          {
+            "label": "和 / 主",
+            "odd": 4.5
+          },
+          {
+            "label": "客 / 客",
+            "odd": 5.5
+          }
+        ],
+        "crs": [
+          {
+            "label": "1 : 0",
+            "odd": 7.0
+          },
+          {
+            "label": "2 : 1",
+            "odd": 8.0
+          },
+          {
+            "label": "1 : 1",
+            "odd": 6.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "espn_401879195",
+      "league": "英超",
+      "leagueEn": "EPL",
+      "code": "ESPN-401879195",
+      "home": "曼聯",
+      "away": "諾定咸森林",
+      "homeEn": "Manchester United",
+      "awayEn": "Nottingham Forest",
+      "kickoff": "12-28 00:30",
+      "countdown": "未開波",
+      "timestamp": 1798389000,
+      "oddsDrop": false,
+      "aiPick": false,
+      "formHome": [
+        "L",
+        "L",
+        "D",
+        "W",
+        "L"
+      ],
+      "consensus": "ESPN大莊參考",
+      "injuryShort": "真實賽程",
+      "injuryFull": "已透過 ESPN 免費公開介面同步 英超 真實賽程與近況戰績。",
+      "predDetail": null,
+      "markets": {
+        "had": [
+          {
+            "label": "主勝",
+            "odd": 2.0,
+            "oldOdd": 2.0,
+            "drop": false
+          },
+          {
+            "label": "和局",
+            "odd": 3.75,
+            "oldOdd": 3.75,
+            "drop": false
+          },
+          {
+            "label": "客勝",
+            "odd": 3.5,
+            "oldOdd": 3.5,
+            "drop": false
+          }
+        ],
+        "hdc": [
+          {
+            "label": "曼聯 -0.5",
+            "odd": 1.9
+          },
+          {
+            "label": "諾定咸森林 +0.5",
+            "odd": 1.9
+          }
+        ],
+        "hilo": [
+          {
+            "label": "大 2.5 球",
+            "odd": 1.85
+          },
+          {
+            "label": "細 2.5 球",
+            "odd": 1.85
+          }
+        ],
+        "corners": [
+          {
+            "label": "角球大 9.5",
+            "odd": 1.85
+          },
+          {
+            "label": "角球細 9.5",
+            "odd": 1.85
+          }
+        ],
+        "fha": [
+          {
+            "label": "主 / 主",
+            "odd": 3.1
+          },
+          {
+            "label": "和 / 主",
+            "odd": 4.5
+          },
+          {
+            "label": "客 / 客",
+            "odd": 5.5
+          }
+        ],
+        "crs": [
+          {
+            "label": "1 : 0",
+            "odd": 7.0
+          },
+          {
+            "label": "2 : 1",
+            "odd": 8.0
+          },
+          {
+            "label": "1 : 1",
+            "odd": 6.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "espn_401878735",
+      "league": "英超",
+      "leagueEn": "EPL",
+      "code": "ESPN-401878735",
+      "home": "水晶宮",
+      "away": "阿仙奴",
+      "homeEn": "Crystal Palace",
+      "awayEn": "Arsenal",
+      "kickoff": "12-28 03:00",
+      "countdown": "未開波",
+      "timestamp": 1798398000,
+      "oddsDrop": false,
+      "aiPick": false,
+      "formHome": [
+        "D",
+        "W",
+        "W",
+        "D",
+        "D"
+      ],
+      "consensus": "ESPN大莊參考",
+      "injuryShort": "真實賽程",
+      "injuryFull": "已透過 ESPN 免費公開介面同步 英超 真實賽程與近況戰績。",
+      "predDetail": null,
+      "markets": {
+        "had": [
+          {
+            "label": "主勝",
+            "odd": 2.0,
+            "oldOdd": 2.0,
+            "drop": false
+          },
+          {
+            "label": "和局",
+            "odd": 5.0,
+            "oldOdd": 5.0,
+            "drop": false
+          },
+          {
+            "label": "客勝",
+            "odd": 3.5,
+            "oldOdd": 3.5,
+            "drop": false
+          }
+        ],
+        "hdc": [
+          {
+            "label": "水晶宮 -0.5",
+            "odd": 1.9
+          },
+          {
+            "label": "阿仙奴 +0.5",
+            "odd": 1.9
+          }
+        ],
+        "hilo": [
+          {
+            "label": "大 2.5 球",
+            "odd": 1.85
+          },
+          {
+            "label": "細 2.5 球",
+            "odd": 1.85
+          }
+        ],
+        "corners": [
+          {
+            "label": "角球大 9.5",
+            "odd": 1.85
+          },
+          {
+            "label": "角球細 9.5",
+            "odd": 1.85
+          }
+        ],
+        "fha": [
+          {
+            "label": "主 / 主",
+            "odd": 3.1
+          },
+          {
+            "label": "和 / 主",
+            "odd": 4.5
+          },
+          {
+            "label": "客 / 客",
+            "odd": 5.5
+          }
+        ],
+        "crs": [
+          {
+            "label": "1 : 0",
+            "odd": 7.0
+          },
+          {
+            "label": "2 : 1",
+            "odd": 8.0
+          },
+          {
+            "label": "1 : 1",
+            "odd": 6.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "espn_401892116",
+      "league": "澳職",
+      "leagueEn": "A-LEAGUE",
+      "code": "ESPN-401892116",
+      "home": "悉尼FC",
+      "away": "紐卡素",
+      "homeEn": "Western Sydney Wanderers FC",
+      "awayEn": "Newcastle Jets",
+      "kickoff": "12-26 16:40",
+      "countdown": "直播中 37'",
+      "timestamp": 1798274400,
+      "oddsDrop": false,
+      "aiPick": false,
+      "formHome": [
+        "W",
+        "L",
+        "W",
+        "W",
+        "L"
+      ],
+      "consensus": "ESPN大莊參考",
+      "injuryShort": "真實賽程",
+      "injuryFull": "已透過 ESPN 免費公開介面同步 澳職 真實賽程與近況戰績。",
+      "predDetail": null,
+      "markets": {
+        "had": [
+          {
+            "label": "主勝",
+            "odd": 2.0,
+            "oldOdd": 2.0,
+            "drop": false
+          },
+          {
+            "label": "和局",
+            "odd": 4.5,
+            "oldOdd": 4.5,
+            "drop": false
+          },
+          {
+            "label": "客勝",
+            "odd": 3.5,
+            "oldOdd": 3.5,
+            "drop": false
+          }
+        ],
+        "hdc": [
+          {
+            "label": "悉尼FC -0.5",
+            "odd": 1.9
+          },
+          {
+            "label": "紐卡素 +0.5",
+            "odd": 1.9
+          }
+        ],
+        "hilo": [
+          {
+            "label": "大 2.5 球",
+            "odd": 1.85
+          },
+          {
+            "label": "細 2.5 球",
+            "odd": 1.85
+          }
+        ],
+        "corners": [
+          {
+            "label": "角球大 9.5",
+            "odd": 1.85
+          },
+          {
+            "label": "角球細 9.5",
+            "odd": 1.85
+          }
+        ],
+        "fha": [
+          {
+            "label": "主 / 主",
+            "odd": 3.1
+          },
+          {
+            "label": "和 / 主",
+            "odd": 4.5
+          },
+          {
+            "label": "客 / 客",
+            "odd": 5.5
+          }
+        ],
+        "crs": [
+          {
+            "label": "1 : 0",
+            "odd": 7.0
+          },
+          {
+            "label": "2 : 1",
+            "odd": 8.0
+          },
+          {
+            "label": "1 : 1",
+            "odd": 6.5
+          }
+        ]
+      }
+    }
+  ],
   "ftResults": {},
-  "liveMatches": [],
+  "liveMatches": [
+    {
+      "id": "espn_live_401892116",
+      "league": "澳職",
+      "home": "悉尼FC",
+      "away": "紐卡素",
+      "homeScore": 1,
+      "awayScore": 1,
+      "minute": "37'",
+      "isReal": true,
+      "isFinished": false,
+      "ballX": 50,
+      "ballY": 50,
+      "side": "home",
+      "phase": "attack",
+      "actionText": "真實直播比數：悉尼FC 1 - 1 紐卡素",
+      "stats": {
+        "possH": 50,
+        "shotsH": 0,
+        "shotsA": 0,
+        "onTargetH": 0,
+        "onTargetA": 0,
+        "dangerH": 0,
+        "dangerA": 0,
+        "cornersH": 0,
+        "cornersA": 0
+      },
+      "events": [
+        {
+          "min": "37'",
+          "tag": "直播",
+          "tagClass": "tag-green",
+          "text": "目前真實比數：悉尼FC 1 - 1 紐卡素"
+        }
+      ]
+    }
+  ],
   "news": [
     {
       "id": "rss_1",
@@ -16,7 +3445,7 @@
       "title": "多納魯馬為何陷入困境——曼城該做什麼",
       "summary": "托尼·普利斯解釋了他將如何應對本賽季犯下與曼城球員吉安路易吉·多納魯馬一樣多錯誤的門將。",
       "highlights": [
-        "例如，當我在 1995-96 賽季在吉林漢姆首次晉升為主教練時，當時的球隊是現在的第二聯賽，吉姆·斯坦納德是我的門將。我們在 46 場比賽的賽季中只丟了 20 球，創造了足球聯盟的記錄。",
+        "例如，1995-96 年，當我在吉林漢姆首次晉升為主教練時，當時的球隊是現在的第二聯賽，吉姆·斯坦納德是我的守門員。我們在 46 場比賽的賽季中只丟了 20 球，創造了足球聯盟的記錄。",
         "在斯托克城的日子裡，我決定在2010-11賽季阿斯米爾將成為我的首選英超門將，但托馬斯將參加所有杯賽，並告訴他們將會發生什麼。",
         "我的秘訣始終是在球場中央保持強大的脊柱，並在邊路放出步伐，然後將盡可能多的具有獲勝心態的球員加入我的球隊，並在防守和進攻之間取得適當的平衡。",
         "然而，即使我實現了上述所有目標，在球場兩端都有兩名能夠以不同方式贏得比賽的球員總是有助於找到獲勝公式。",
@@ -43,7 +3472,7 @@
       "highlights": [
         "維爾茨的自由為球隊提供了各種不可預測的解決方案，儘管只需要一名球員離開球隊的常規結構。",
         "薩頓的預測 v Everything Everything 鼓手邁克爾·斯皮爾曼",
-        "當安多尼·伊勞拉 (Andoni Iraola) 接任利物浦主帥時，他的聲譽與尤爾根·克洛普 (Jurgen Klopp) 所喜愛的安菲爾德球迷的聲譽相似：強度、跑動和高強度足球。",
+        "當安多尼·伊勞拉 (Andoni Iraola) 接任利物浦主帥時，他的聲譽與尤爾根·克洛普 (Jurgen Klopp) 所鍾愛的安菲爾德球迷的聲譽相似：強度、艱苦的奔跑和高強度的足球。",
         "英超賽季已打了十六場比賽，利物浦隊在總跑動距離上排名墊底，但在衝刺次數上卻高居聯盟榜首。",
         "那麼這些數字背後的原因是什麼呢？利物浦為什麼要採取這種方法？"
       ],
@@ -88,14 +3517,14 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "無牌投注贊助商將被禁止參加英超聯賽",
+      "title": "Unlicensed betting sponsors to be banned from Premier League",
       "summary": "作為政府打擊行動的一部分，未在英國獲得許可的賭博公司將被禁止贊助包括英超俱樂部在內的運動隊伍。",
       "highlights": [
         "這項針對所有行業的禁令將於 2027 年 8 月（2027-28 賽季開始前）生效，現有合約也不例外。",
         "上賽季有11傢俱樂部獲得了此類贊助，其中3傢俱樂部降級至英冠，因此本賽季有8傢俱樂部不得不尋找新的贊助商。",
         "作為政府打擊行動的一部分，未在英國獲得許可的賭博公司將被禁止贊助包括英超俱樂部在內的運動隊伍。",
         "今年二月，部長們制定了堵塞漏洞的計劃，該漏洞目前允許沒有賭博委員會頒發的英國許可證的公司利用運動隊和運動員來宣傳其網站。",
-        "政府表示，諮詢結果顯示該提案獲得壓倒性支持後，禁令得以推進。"
+        "政府表示，磋商結果顯示該提案獲得壓倒性支持後，禁令得以推進。"
       ],
       "sources": [
         {
