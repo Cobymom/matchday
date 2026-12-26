@@ -1,7 +1,129 @@
 {
-  "updatedAt": "2026-12-26 17:18 HKT",
+  "updatedAt": "2026-12-26 17:26 HKT",
   "liveIsReal": true,
   "matches": [
+    {
+      "id": "espn_401892116",
+      "league": "澳職",
+      "leagueEn": "A-LEAGUE",
+      "code": "ESPN-401892116",
+      "home": "悉尼FC",
+      "away": "紐卡素",
+      "homeEn": "Western Sydney Wanderers FC",
+      "awayEn": "Newcastle Jets",
+      "kickoff": "12-26 16:40",
+      "countdown": "直播中 45'+1'",
+      "timestamp": 1798274400,
+      "oddsDrop": false,
+      "aiPick": false,
+      "formHome": [
+        "W",
+        "L",
+        "W",
+        "W",
+        "L"
+      ],
+      "consensus": "滾球進行中：現時 悉尼FC 2-1 紐卡素，留意臨場控球與射門",
+      "injuryShort": "近況對比：悉尼FC 近 5 場 WLWWL（9 分）vs 紐卡素 近 5 場 DLLLL（1 分）。",
+      "injuryFull": "近況對比：悉尼FC 近 5 場 WLWWL（9 分）vs 紐卡素 近 5 場 DLLLL（1 分）。\n狀態走勢：悉尼FC 近期搶分明顯較強，攻守節奏佔優。\n盤口參考：外圍大莊 1X2 開出 主 - / 和 4.5 / 客 -，開波前宜核對馬會即時賠率。",
+      "predDetail": {
+        "homePct": "43%",
+        "drawPct": "23%",
+        "awayPct": "34%",
+        "advice": "滾球進行中：現時 悉尼FC 2-1 紐卡素，留意臨場控球與射門",
+        "attH": "71",
+        "attA": "49",
+        "defH": "65",
+        "defA": "51",
+        "formH": "WWL",
+        "formA": "LLL",
+        "notes": [
+          "近況對比：悉尼FC 近 5 場 WLWWL（9 分）vs 紐卡素 近 5 場 DLLLL（1 分）。",
+          "狀態走勢：悉尼FC 近期搶分明顯較強，攻守節奏佔優。",
+          "盤口參考：外圍大莊 1X2 開出 主 - / 和 4.5 / 客 -，開波前宜核對馬會即時賠率。"
+        ]
+      },
+      "markets": {
+        "had": [
+          {
+            "label": "主勝",
+            "odd": 2.0,
+            "oldOdd": 2.0,
+            "drop": false
+          },
+          {
+            "label": "和局",
+            "odd": 4.5,
+            "oldOdd": 4.5,
+            "drop": false
+          },
+          {
+            "label": "客勝",
+            "odd": 3.5,
+            "oldOdd": 3.5,
+            "drop": false
+          }
+        ],
+        "hdc": [
+          {
+            "label": "悉尼FC -0.5",
+            "odd": 1.9
+          },
+          {
+            "label": "紐卡素 +0.5",
+            "odd": 1.9
+          }
+        ],
+        "hilo": [
+          {
+            "label": "大 2.5 球",
+            "odd": 1.85
+          },
+          {
+            "label": "細 2.5 球",
+            "odd": 1.85
+          }
+        ],
+        "corners": [
+          {
+            "label": "角球大 9.5",
+            "odd": 1.85
+          },
+          {
+            "label": "角球細 9.5",
+            "odd": 1.85
+          }
+        ],
+        "fha": [
+          {
+            "label": "主 / 主",
+            "odd": 3.1
+          },
+          {
+            "label": "和 / 主",
+            "odd": 4.5
+          },
+          {
+            "label": "客 / 客",
+            "odd": 5.5
+          }
+        ],
+        "crs": [
+          {
+            "label": "1 : 0",
+            "odd": 7.0
+          },
+          {
+            "label": "2 : 1",
+            "odd": 8.0
+          },
+          {
+            "label": "1 : 1",
+            "odd": 6.5
+          }
+        ]
+      }
+    },
     {
       "id": "espn_401878737",
       "league": "英超",
@@ -23,10 +145,26 @@
         "D",
         "W"
       ],
-      "consensus": "ESPN大莊參考",
-      "injuryShort": "真實賽程",
-      "injuryFull": "已透過 ESPN 免費公開介面同步 英超 真實賽程與近況戰績。",
-      "predDetail": null,
+      "consensus": "雙方勢均力敵，留意和局或入球細",
+      "injuryShort": "近況對比：阿士東維拉 近 5 場 WWDDW（11 分）vs 列斯聯 近 5 場 WDWLW（10 分）。",
+      "injuryFull": "近況對比：阿士東維拉 近 5 場 WWDDW（11 分）vs 列斯聯 近 5 場 WDWLW（10 分）。\n狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。\n盤口參考：外圍大莊 1X2 開出 主 - / 和 3.55 / 客 -，開波前宜核對馬會即時賠率。",
+      "predDetail": {
+        "homePct": "41%",
+        "drawPct": "28%",
+        "awayPct": "31%",
+        "advice": "雙方勢均力敵，留意和局或入球細",
+        "attH": "74",
+        "attA": "66",
+        "defH": "71",
+        "defA": "66",
+        "formH": "DDW",
+        "formA": "WLW",
+        "notes": [
+          "近況對比：阿士東維拉 近 5 場 WWDDW（11 分）vs 列斯聯 近 5 場 WDWLW（10 分）。",
+          "狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。",
+          "盤口參考：外圍大莊 1X2 開出 主 - / 和 3.55 / 客 -，開波前宜核對馬會即時賠率。"
+        ]
+      },
       "markets": {
         "had": [
           {
@@ -129,10 +267,26 @@
         "W",
         "W"
       ],
-      "consensus": "ESPN大莊參考",
-      "injuryShort": "真實賽程",
-      "injuryFull": "已透過 ESPN 免費公開介面同步 英冠 真實賽程與近況戰績。",
-      "predDetail": null,
+      "consensus": "雙方勢均力敵，留意和局或入球細",
+      "injuryShort": "近況對比：博爾頓流浪者隊 近 5 場 LWWWW（12 分）vs 般尼 近 5 場 DLDDW（6 分）。",
+      "injuryFull": "近況對比：博爾頓流浪者隊 近 5 場 LWWWW（12 分）vs 般尼 近 5 場 DLDDW（6 分）。\n狀態走勢：博爾頓流浪者隊 近期搶分明顯較強，攻守節奏佔優。\n盤口參考：外圍大莊 1X2 開出 主 - / 和 3.75 / 客 -，開波前宜核對馬會即時賠率。",
+      "predDetail": {
+        "homePct": "41%",
+        "drawPct": "27%",
+        "awayPct": "32%",
+        "advice": "雙方勢均力敵，留意和局或入球細",
+        "attH": "76",
+        "attA": "58",
+        "defH": "70",
+        "defA": "62",
+        "formH": "WWW",
+        "formA": "DDW",
+        "notes": [
+          "近況對比：博爾頓流浪者隊 近 5 場 LWWWW（12 分）vs 般尼 近 5 場 DLDDW（6 分）。",
+          "狀態走勢：博爾頓流浪者隊 近期搶分明顯較強，攻守節奏佔優。",
+          "盤口參考：外圍大莊 1X2 開出 主 - / 和 3.75 / 客 -，開波前宜核對馬會即時賠率。"
+        ]
+      },
       "markets": {
         "had": [
           {
@@ -235,10 +389,26 @@
         "D",
         "D"
       ],
-      "consensus": "ESPN大莊參考",
-      "injuryShort": "真實賽程",
-      "injuryFull": "已透過 ESPN 免費公開介面同步 英冠 真實賽程與近況戰績。",
-      "predDetail": null,
+      "consensus": "雙方勢均力敵，留意和局或入球細",
+      "injuryShort": "近況對比：雪菲爾聯隊 近 5 場 LWDDD（6 分）vs 米德爾斯堡 近 5 場 DWWDL（8 分）。",
+      "injuryFull": "近況對比：雪菲爾聯隊 近 5 場 LWDDD（6 分）vs 米德爾斯堡 近 5 場 DWWDL（8 分）。\n狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。\n盤口參考：外圍大莊 1X2 開出 主 - / 和 3.55 / 客 -，開波前宜核對馬會即時賠率。",
+      "predDetail": {
+        "homePct": "41%",
+        "drawPct": "28%",
+        "awayPct": "31%",
+        "advice": "雙方勢均力敵，留意和局或入球細",
+        "attH": "64",
+        "attA": "62",
+        "defH": "64",
+        "defA": "64",
+        "formH": "DDD",
+        "formA": "WDL",
+        "notes": [
+          "近況對比：雪菲爾聯隊 近 5 場 LWDDD（6 分）vs 米德爾斯堡 近 5 場 DWWDL（8 分）。",
+          "狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。",
+          "盤口參考：外圍大莊 1X2 開出 主 - / 和 3.55 / 客 -，開波前宜核對馬會即時賠率。"
+        ]
+      },
       "markets": {
         "had": [
           {
@@ -341,10 +511,26 @@
         "D",
         "L"
       ],
-      "consensus": "ESPN大莊參考",
-      "injuryShort": "真實賽程",
-      "injuryFull": "已透過 ESPN 免費公開介面同步 英超 真實賽程與近況戰績。",
-      "predDetail": null,
+      "consensus": "雙方勢均力敵，留意和局或入球細",
+      "injuryShort": "近況對比：愛華頓 近 5 場 DWLDL（5 分）vs 新特蘭 近 5 場 DLDLW（5 分）。",
+      "injuryFull": "近況對比：愛華頓 近 5 場 DWLDL（5 分）vs 新特蘭 近 5 場 DLDLW（5 分）。\n狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。\n盤口參考：外圍大莊 1X2 開出 主 - / 和 3.4 / 客 -，開波前宜核對馬會即時賠率。",
+      "predDetail": {
+        "homePct": "40%",
+        "drawPct": "28%",
+        "awayPct": "32%",
+        "advice": "雙方勢均力敵，留意和局或入球細",
+        "attH": "62",
+        "attA": "56",
+        "defH": "61",
+        "defA": "59",
+        "formH": "LDL",
+        "formA": "DLW",
+        "notes": [
+          "近況對比：愛華頓 近 5 場 DWLDL（5 分）vs 新特蘭 近 5 場 DLDLW（5 分）。",
+          "狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。",
+          "盤口參考：外圍大莊 1X2 開出 主 - / 和 3.4 / 客 -，開波前宜核對馬會即時賠率。"
+        ]
+      },
       "markets": {
         "had": [
           {
@@ -447,10 +633,26 @@
         "D",
         "L"
       ],
-      "consensus": "ESPN大莊參考",
-      "injuryShort": "真實賽程",
-      "injuryFull": "已透過 ESPN 免費公開介面同步 英超 真實賽程與近況戰績。",
-      "predDetail": null,
+      "consensus": "雙方勢均力敵，留意和局或入球細",
+      "injuryShort": "近況對比：富咸 近 5 場 LLDDL（2 分）vs 白禮頓 近 5 場 WDWDD（9 分）。",
+      "injuryFull": "近況對比：富咸 近 5 場 LLDDL（2 分）vs 白禮頓 近 5 場 WDWDD（9 分）。\n狀態走勢：白禮頓 近況火熱，作客亦有力反客為主。\n盤口參考：外圍大莊 1X2 開出 主 - / 和 3.75 / 客 -，開波前宜核對馬會即時賠率。",
+      "predDetail": {
+        "homePct": "41%",
+        "drawPct": "27%",
+        "awayPct": "32%",
+        "advice": "雙方勢均力敵，留意和局或入球細",
+        "attH": "56",
+        "attA": "64",
+        "defH": "56",
+        "defA": "67",
+        "formH": "DDL",
+        "formA": "WDD",
+        "notes": [
+          "近況對比：富咸 近 5 場 LLDDL（2 分）vs 白禮頓 近 5 場 WDWDD（9 分）。",
+          "狀態走勢：白禮頓 近況火熱，作客亦有力反客為主。",
+          "盤口參考：外圍大莊 1X2 開出 主 - / 和 3.75 / 客 -，開波前宜核對馬會即時賠率。"
+        ]
+      },
       "markets": {
         "had": [
           {
@@ -553,10 +755,26 @@
         "L",
         "D"
       ],
-      "consensus": "ESPN大莊參考",
-      "injuryShort": "真實賽程",
-      "injuryFull": "已透過 ESPN 免費公開介面同步 英超 真實賽程與近況戰績。",
-      "predDetail": null,
+      "consensus": "葉士域治 主場略佔上風，建議留意半場走勢與入球大細",
+      "injuryShort": "近況對比：葉士域治 近 5 場 LLLLD（1 分）vs 賓福特 近 5 場 DWDDW（9 分）。",
+      "injuryFull": "近況對比：葉士域治 近 5 場 LLLLD（1 分）vs 賓福特 近 5 場 DWDDW（9 分）。\n狀態走勢：賓福特 近況火熱，作客亦有力反客為主。\n盤口參考：外圍大莊 1X2 開出 主 - / 和 4.1 / 客 -，開波前宜核對馬會即時賠率。",
+      "predDetail": {
+        "homePct": "42%",
+        "drawPct": "25%",
+        "awayPct": "33%",
+        "advice": "葉士域治 主場略佔上風，建議留意半場走勢與入球大細",
+        "attH": "55",
+        "attA": "65",
+        "defH": "53",
+        "defA": "67",
+        "formH": "LLD",
+        "formA": "DDW",
+        "notes": [
+          "近況對比：葉士域治 近 5 場 LLLLD（1 分）vs 賓福特 近 5 場 DWDDW（9 分）。",
+          "狀態走勢：賓福特 近況火熱，作客亦有力反客為主。",
+          "盤口參考：外圍大莊 1X2 開出 主 - / 和 4.1 / 客 -，開波前宜核對馬會即時賠率。"
+        ]
+      },
       "markets": {
         "had": [
           {
@@ -659,10 +877,26 @@
         "D",
         "W"
       ],
-      "consensus": "ESPN大莊參考",
-      "injuryShort": "真實賽程",
-      "injuryFull": "已透過 ESPN 免費公開介面同步 英超 真實賽程與近況戰績。",
-      "predDetail": null,
+      "consensus": "雙方勢均力敵，留意和局或入球細",
+      "injuryShort": "近況對比：熱刺 近 5 場 LLDDW（5 分）vs 般尼茅夫 近 5 場 DLLLL（1 分）。",
+      "injuryFull": "近況對比：熱刺 近 5 場 LLDDW（5 分）vs 般尼茅夫 近 5 場 DLLLL（1 分）。\n狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。\n盤口參考：外圍大莊 1X2 開出 主 - / 和 3.5 / 客 -，開波前宜核對馬會即時賠率。",
+      "predDetail": {
+        "homePct": "41%",
+        "drawPct": "28%",
+        "awayPct": "31%",
+        "advice": "雙方勢均力敵，留意和局或入球細",
+        "attH": "62",
+        "attA": "48",
+        "defH": "61",
+        "defA": "51",
+        "formH": "DDW",
+        "formA": "LLL",
+        "notes": [
+          "近況對比：熱刺 近 5 場 LLDDW（5 分）vs 般尼茅夫 近 5 場 DLLLL（1 分）。",
+          "狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。",
+          "盤口參考：外圍大莊 1X2 開出 主 - / 和 3.5 / 客 -，開波前宜核對馬會即時賠率。"
+        ]
+      },
       "markets": {
         "had": [
           {
@@ -765,10 +999,26 @@
         "L",
         "W"
       ],
-      "consensus": "ESPN大莊參考",
-      "injuryShort": "真實賽程",
-      "injuryFull": "已透過 ESPN 免費公開介面同步 英冠 真實賽程與近況戰績。",
-      "predDetail": null,
+      "consensus": "雙方勢均力敵，留意和局或入球細",
+      "injuryShort": "近況對比：布萊克本流浪者隊 近 5 場 LLDLW（4 分）vs 伯明罕市 近 5 場 DWDLL（5 分）。",
+      "injuryFull": "近況對比：布萊克本流浪者隊 近 5 場 LLDLW（4 分）vs 伯明罕市 近 5 場 DWDLL（5 分）。\n狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。\n盤口參考：外圍大莊 1X2 開出 主 - / 和 3.55 / 客 -，開波前宜核對馬會即時賠率。",
+      "predDetail": {
+        "homePct": "41%",
+        "drawPct": "28%",
+        "awayPct": "31%",
+        "advice": "雙方勢均力敵，留意和局或入球細",
+        "attH": "60",
+        "attA": "56",
+        "defH": "58",
+        "defA": "59",
+        "formH": "DLW",
+        "formA": "DLL",
+        "notes": [
+          "近況對比：布萊克本流浪者隊 近 5 場 LLDLW（4 分）vs 伯明罕市 近 5 場 DWDLL（5 分）。",
+          "狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。",
+          "盤口參考：外圍大莊 1X2 開出 主 - / 和 3.55 / 客 -，開波前宜核對馬會即時賠率。"
+        ]
+      },
       "markets": {
         "had": [
           {
@@ -871,10 +1121,26 @@
         "W",
         "L"
       ],
-      "consensus": "ESPN大莊參考",
-      "injuryShort": "真實賽程",
-      "injuryFull": "已透過 ESPN 免費公開介面同步 英冠 真實賽程與近況戰績。",
-      "predDetail": null,
+      "consensus": "卡迪夫城 主場略佔上風，建議留意半場走勢與入球大細",
+      "injuryShort": "近況對比：卡迪夫城 近 5 場 WWDWL（10 分）vs 米爾沃爾 近 5 場 DDDWL（6 分）。",
+      "injuryFull": "近況對比：卡迪夫城 近 5 場 WWDWL（10 分）vs 米爾沃爾 近 5 場 DDDWL（6 分）。\n狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。\n盤口參考：外圍大莊 1X2 開出 主 - / 和 4.0 / 客 -，開波前宜核對馬會即時賠率。",
+      "predDetail": {
+        "homePct": "42%",
+        "drawPct": "25%",
+        "awayPct": "33%",
+        "advice": "卡迪夫城 主場略佔上風，建議留意半場走勢與入球大細",
+        "attH": "73",
+        "attA": "59",
+        "defH": "68",
+        "defA": "62",
+        "formH": "DWL",
+        "formA": "DWL",
+        "notes": [
+          "近況對比：卡迪夫城 近 5 場 WWDWL（10 分）vs 米爾沃爾 近 5 場 DDDWL（6 分）。",
+          "狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。",
+          "盤口參考：外圍大莊 1X2 開出 主 - / 和 4.0 / 客 -，開波前宜核對馬會即時賠率。"
+        ]
+      },
       "markets": {
         "had": [
           {
@@ -977,10 +1243,26 @@
         "W",
         "L"
       ],
-      "consensus": "ESPN大莊參考",
-      "injuryShort": "真實賽程",
-      "injuryFull": "已透過 ESPN 免費公開介面同步 英冠 真實賽程與近況戰績。",
-      "predDetail": null,
+      "consensus": "查爾頓競技 主場略佔上風，建議留意半場走勢與入球大細",
+      "injuryShort": "近況對比：查爾頓競技 近 5 場 DDLWL（5 分）vs 修咸頓 近 5 場 WLDLW（7 分）。",
+      "injuryFull": "近況對比：查爾頓競技 近 5 場 DDLWL（5 分）vs 修咸頓 近 5 場 WLDLW（7 分）。\n狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。\n盤口參考：外圍大莊 1X2 開出 主 - / 和 3.85 / 客 -，開波前宜核對馬會即時賠率。",
+      "predDetail": {
+        "homePct": "42%",
+        "drawPct": "26%",
+        "awayPct": "32%",
+        "advice": "查爾頓競技 主場略佔上風，建議留意半場走勢與入球大細",
+        "attH": "63",
+        "attA": "60",
+        "defH": "61",
+        "defA": "61",
+        "formH": "LWL",
+        "formA": "DLW",
+        "notes": [
+          "近況對比：查爾頓競技 近 5 場 DDLWL（5 分）vs 修咸頓 近 5 場 WLDLW（7 分）。",
+          "狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。",
+          "盤口參考：外圍大莊 1X2 開出 主 - / 和 3.85 / 客 -，開波前宜核對馬會即時賠率。"
+        ]
+      },
       "markets": {
         "had": [
           {
@@ -1083,10 +1365,26 @@
         "L",
         "D"
       ],
-      "consensus": "ESPN大莊參考",
-      "injuryShort": "真實賽程",
-      "injuryFull": "已透過 ESPN 免費公開介面同步 英冠 真實賽程與近況戰績。",
-      "predDetail": null,
+      "consensus": "雙方勢均力敵，留意和局或入球細",
+      "injuryShort": "近況對比：林肯城 近 5 場 DDWLD（6 分）vs 西布羅姆維奇 近 5 場 WLDWW（10 分）。",
+      "injuryFull": "近況對比：林肯城 近 5 場 DDWLD（6 分）vs 西布羅姆維奇 近 5 場 WLDWW（10 分）。\n狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。\n盤口參考：外圍大莊 1X2 開出 主 - / 和 3.35 / 客 -，開波前宜核對馬會即時賠率。",
+      "predDetail": {
+        "homePct": "40%",
+        "drawPct": "29%",
+        "awayPct": "31%",
+        "advice": "雙方勢均力敵，留意和局或入球細",
+        "attH": "64",
+        "attA": "66",
+        "defH": "64",
+        "defA": "66",
+        "formH": "WLD",
+        "formA": "DWW",
+        "notes": [
+          "近況對比：林肯城 近 5 場 DDWLD（6 分）vs 西布羅姆維奇 近 5 場 WLDWW（10 分）。",
+          "狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。",
+          "盤口參考：外圍大莊 1X2 開出 主 - / 和 3.35 / 客 -，開波前宜核對馬會即時賠率。"
+        ]
+      },
       "markets": {
         "had": [
           {
@@ -1189,10 +1487,26 @@
         "L",
         "L"
       ],
-      "consensus": "ESPN大莊參考",
-      "injuryShort": "真實賽程",
-      "injuryFull": "已透過 ESPN 免費公開介面同步 英冠 真實賽程與近況戰績。",
-      "predDetail": null,
+      "consensus": "雙方勢均力敵，留意和局或入球細",
+      "injuryShort": "近況對比：朴茨茅斯 近 5 場 DLWLL（4 分）vs 沃特福德 近 5 場 WLDLD（5 分）。",
+      "injuryFull": "近況對比：朴茨茅斯 近 5 場 DLWLL（4 分）vs 沃特福德 近 5 場 WLDLD（5 分）。\n狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。\n盤口參考：外圍大莊 1X2 開出 主 - / 和 3.55 / 客 -，開波前宜核對馬會即時賠率。",
+      "predDetail": {
+        "homePct": "41%",
+        "drawPct": "28%",
+        "awayPct": "31%",
+        "advice": "雙方勢均力敵，留意和局或入球細",
+        "attH": "60",
+        "attA": "56",
+        "defH": "58",
+        "defA": "59",
+        "formH": "WLL",
+        "formA": "DLD",
+        "notes": [
+          "近況對比：朴茨茅斯 近 5 場 DLWLL（4 分）vs 沃特福德 近 5 場 WLDLD（5 分）。",
+          "狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。",
+          "盤口參考：外圍大莊 1X2 開出 主 - / 和 3.55 / 客 -，開波前宜核對馬會即時賠率。"
+        ]
+      },
       "markets": {
         "had": [
           {
@@ -1295,10 +1609,26 @@
         "D",
         "D"
       ],
-      "consensus": "ESPN大莊參考",
-      "injuryShort": "真實賽程",
-      "injuryFull": "已透過 ESPN 免費公開介面同步 英冠 真實賽程與近況戰績。",
-      "predDetail": null,
+      "consensus": "雙方勢均力敵，留意和局或入球細",
+      "injuryShort": "近況對比：普雷斯頓北端 近 5 場 DLLDD（3 分）vs 德比郡 近 5 場 DWWDD（9 分）。",
+      "injuryFull": "近況對比：普雷斯頓北端 近 5 場 DLLDD（3 分）vs 德比郡 近 5 場 DWWDD（9 分）。\n狀態走勢：德比郡 近況火熱，作客亦有力反客為主。\n盤口參考：外圍大莊 1X2 開出 主 - / 和 3.3 / 客 -，開波前宜核對馬會即時賠率。",
+      "predDetail": {
+        "homePct": "40%",
+        "drawPct": "29%",
+        "awayPct": "31%",
+        "advice": "雙方勢均力敵，留意和局或入球細",
+        "attH": "58",
+        "attA": "64",
+        "defH": "59",
+        "defA": "67",
+        "formH": "LDD",
+        "formA": "WDD",
+        "notes": [
+          "近況對比：普雷斯頓北端 近 5 場 DLLDD（3 分）vs 德比郡 近 5 場 DWWDD（9 分）。",
+          "狀態走勢：德比郡 近況火熱，作客亦有力反客為主。",
+          "盤口參考：外圍大莊 1X2 開出 主 - / 和 3.3 / 客 -，開波前宜核對馬會即時賠率。"
+        ]
+      },
       "markets": {
         "had": [
           {
@@ -1401,10 +1731,26 @@
         "L",
         "D"
       ],
-      "consensus": "ESPN大莊參考",
-      "injuryShort": "真實賽程",
-      "injuryFull": "已透過 ESPN 免費公開介面同步 英冠 真實賽程與近況戰績。",
-      "predDetail": null,
+      "consensus": "格拉斯哥流浪 主場略佔上風，建議留意半場走勢與入球大細",
+      "injuryShort": "近況對比：格拉斯哥流浪 近 5 場 LWLLD（4 分）vs 布里斯托市 近 5 場 LLLLL（0 分）。",
+      "injuryFull": "近況對比：格拉斯哥流浪 近 5 場 LWLLD（4 分）vs 布里斯托市 近 5 場 LLLLL（0 分）。\n狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。\n盤口參考：外圍大莊 1X2 開出 主 - / 和 4.1 / 客 -，開波前宜核對馬會即時賠率。",
+      "predDetail": {
+        "homePct": "42%",
+        "drawPct": "25%",
+        "awayPct": "33%",
+        "advice": "格拉斯哥流浪 主場略佔上風，建議留意半場走勢與入球大細",
+        "attH": "61",
+        "attA": "47",
+        "defH": "58",
+        "defA": "48",
+        "formH": "LLD",
+        "formA": "LLL",
+        "notes": [
+          "近況對比：格拉斯哥流浪 近 5 場 LWLLD（4 分）vs 布里斯托市 近 5 場 LLLLL（0 分）。",
+          "狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。",
+          "盤口參考：外圍大莊 1X2 開出 主 - / 和 4.1 / 客 -，開波前宜核對馬會即時賠率。"
+        ]
+      },
       "markets": {
         "had": [
           {
@@ -1507,10 +1853,26 @@
         "W",
         "L"
       ],
-      "consensus": "ESPN大莊參考",
-      "injuryShort": "真實賽程",
-      "injuryFull": "已透過 ESPN 免費公開介面同步 英冠 真實賽程與近況戰績。",
-      "predDetail": null,
+      "consensus": "雙方勢均力敵，留意和局或入球細",
+      "injuryShort": "近況對比：斯托克城 近 5 場 DWLWL（7 分）vs 雷克瑟姆 近 5 場 WLWDW（10 分）。",
+      "injuryFull": "近況對比：斯托克城 近 5 場 DWLWL（7 分）vs 雷克瑟姆 近 5 場 WLWDW（10 分）。\n狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。\n盤口參考：外圍大莊 1X2 開出 主 - / 和 3.05 / 客 -，開波前宜核對馬會即時賠率。",
+      "predDetail": {
+        "homePct": "39%",
+        "drawPct": "31%",
+        "awayPct": "30%",
+        "advice": "雙方勢均力敵，留意和局或入球細",
+        "attH": "65",
+        "attA": "65",
+        "defH": "63",
+        "defA": "66",
+        "formH": "LWL",
+        "formA": "WDW",
+        "notes": [
+          "近況對比：斯托克城 近 5 場 DWLWL（7 分）vs 雷克瑟姆 近 5 場 WLWDW（10 分）。",
+          "狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。",
+          "盤口參考：外圍大莊 1X2 開出 主 - / 和 3.05 / 客 -，開波前宜核對馬會即時賠率。"
+        ]
+      },
       "markets": {
         "had": [
           {
@@ -1613,10 +1975,26 @@
         "D",
         "W"
       ],
-      "consensus": "ESPN大莊參考",
-      "injuryShort": "真實賽程",
-      "injuryFull": "已透過 ESPN 免費公開介面同步 英冠 真實賽程與近況戰績。",
-      "predDetail": null,
+      "consensus": "韋斯咸 主場略佔上風，建議留意半場走勢與入球大細",
+      "injuryShort": "近況對比：韋斯咸 近 5 場 DWLDW（8 分）vs 諾維奇城 近 5 場 DDDDD（5 分）。",
+      "injuryFull": "近況對比：韋斯咸 近 5 場 DWLDW（8 分）vs 諾維奇城 近 5 場 DDDDD（5 分）。\n狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。\n盤口參考：外圍大莊 1X2 開出 主 - / 和 4.0 / 客 -，開波前宜核對馬會即時賠率。",
+      "predDetail": {
+        "homePct": "42%",
+        "drawPct": "25%",
+        "awayPct": "33%",
+        "advice": "韋斯咸 主場略佔上風，建議留意半場走勢與入球大細",
+        "attH": "69",
+        "attA": "57",
+        "defH": "66",
+        "defA": "63",
+        "formH": "LDW",
+        "formA": "DDD",
+        "notes": [
+          "近況對比：韋斯咸 近 5 場 DWLDW（8 分）vs 諾維奇城 近 5 場 DDDDD（5 分）。",
+          "狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。",
+          "盤口參考：外圍大莊 1X2 開出 主 - / 和 4.0 / 客 -，開波前宜核對馬會即時賠率。"
+        ]
+      },
       "markets": {
         "had": [
           {
@@ -1719,10 +2097,26 @@
         "W",
         "D"
       ],
-      "consensus": "ESPN大莊參考",
-      "injuryShort": "真實賽程",
-      "injuryFull": "已透過 ESPN 免費公開介面同步 英冠 真實賽程與近況戰績。",
-      "predDetail": null,
+      "consensus": "狼隊 主場略佔上風，建議留意半場走勢與入球大細",
+      "injuryShort": "近況對比：狼隊 近 5 場 DDWWD（9 分）vs 斯旺西市 近 5 場 DDLWW（8 分）。",
+      "injuryFull": "近況對比：狼隊 近 5 場 DDWWD（9 分）vs 斯旺西市 近 5 場 DDLWW（8 分）。\n狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。\n盤口參考：外圍大莊 1X2 開出 主 - / 和 4.4 / 客 -，開波前宜核對馬會即時賠率。",
+      "predDetail": {
+        "homePct": "43%",
+        "drawPct": "24%",
+        "awayPct": "33%",
+        "advice": "狼隊 主場略佔上風，建議留意半場走勢與入球大細",
+        "attH": "71",
+        "attA": "63",
+        "defH": "69",
+        "defA": "64",
+        "formH": "WWD",
+        "formA": "LWW",
+        "notes": [
+          "近況對比：狼隊 近 5 場 DDWWD（9 分）vs 斯旺西市 近 5 場 DDLWW（8 分）。",
+          "狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。",
+          "盤口參考：外圍大莊 1X2 開出 主 - / 和 4.4 / 客 -，開波前宜核對馬會即時賠率。"
+        ]
+      },
       "markets": {
         "had": [
           {
@@ -1825,10 +2219,26 @@
         "W",
         "L"
       ],
-      "consensus": "ESPN大莊參考",
-      "injuryShort": "真實賽程",
-      "injuryFull": "已透過 ESPN 免費公開介面同步 蘇超 真實賽程與近況戰績。",
-      "predDetail": null,
+      "consensus": "些路迪 主場略佔上風，建議留意半場走勢與入球大細",
+      "injuryShort": "近況對比：些路迪 近 5 場 DWWWL（10 分）vs 馬瑟韋爾 近 5 場 DLLDW（5 分）。",
+      "injuryFull": "近況對比：些路迪 近 5 場 DWWWL（10 分）vs 馬瑟韋爾 近 5 場 DLLDW（5 分）。\n狀態走勢：些路迪 近期搶分明顯較強，攻守節奏佔優。\n盤口參考：外圍大莊 1X2 開出 主 - / 和 7.5 / 客 -，開波前宜核對馬會即時賠率。",
+      "predDetail": {
+        "homePct": "48%",
+        "drawPct": "15%",
+        "awayPct": "37%",
+        "advice": "些路迪 主場略佔上風，建議留意半場走勢與入球大細",
+        "attH": "76",
+        "attA": "59",
+        "defH": "68",
+        "defA": "59",
+        "formH": "WWL",
+        "formA": "LDW",
+        "notes": [
+          "近況對比：些路迪 近 5 場 DWWWL（10 分）vs 馬瑟韋爾 近 5 場 DLLDW（5 分）。",
+          "狀態走勢：些路迪 近期搶分明顯較強，攻守節奏佔優。",
+          "盤口參考：外圍大莊 1X2 開出 主 - / 和 7.5 / 客 -，開波前宜核對馬會即時賠率。"
+        ]
+      },
       "markets": {
         "had": [
           {
@@ -1931,10 +2341,26 @@
         "L",
         "L"
       ],
-      "consensus": "ESPN大莊參考",
-      "injuryShort": "真實賽程",
-      "injuryFull": "已透過 ESPN 免費公開介面同步 蘇超 真實賽程與近況戰績。",
-      "predDetail": null,
+      "consensus": "雙方勢均力敵，留意和局或入球細",
+      "injuryShort": "近況對比：鄧迪 近 5 場 DLWLL（4 分）vs 聖米倫 近 5 場 DWLWL（7 分）。",
+      "injuryFull": "近況對比：鄧迪 近 5 場 DLWLL（4 分）vs 聖米倫 近 5 場 DWLWL（7 分）。\n狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。\n盤口參考：外圍大莊 1X2 開出 主 - / 和 3.4 / 客 -，開波前宜核對馬會即時賠率。",
+      "predDetail": {
+        "homePct": "40%",
+        "drawPct": "28%",
+        "awayPct": "32%",
+        "advice": "雙方勢均力敵，留意和局或入球細",
+        "attH": "60",
+        "attA": "60",
+        "defH": "58",
+        "defA": "61",
+        "formH": "WLL",
+        "formA": "LWL",
+        "notes": [
+          "近況對比：鄧迪 近 5 場 DLWLL（4 分）vs 聖米倫 近 5 場 DWLWL（7 分）。",
+          "狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。",
+          "盤口參考：外圍大莊 1X2 開出 主 - / 和 3.4 / 客 -，開波前宜核對馬會即時賠率。"
+        ]
+      },
       "markets": {
         "had": [
           {
@@ -2037,10 +2463,26 @@
         "D",
         "L"
       ],
-      "consensus": "ESPN大莊參考",
-      "injuryShort": "真實賽程",
-      "injuryFull": "已透過 ESPN 免費公開介面同步 蘇超 真實賽程與近況戰績。",
-      "predDetail": null,
+      "consensus": "雙方勢均力敵，留意和局或入球細",
+      "injuryShort": "近況對比：福爾柯克 近 5 場 DDLDL（3 分）vs 鄧迪聯 近 5 場 DLWLL（4 分）。",
+      "injuryFull": "近況對比：福爾柯克 近 5 場 DDLDL（3 分）vs 鄧迪聯 近 5 場 DLWLL（4 分）。\n狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。\n盤口參考：外圍大莊 1X2 開出 主 - / 和 3.65 / 客 -，開波前宜核對馬會即時賠率。",
+      "predDetail": {
+        "homePct": "41%",
+        "drawPct": "27%",
+        "awayPct": "32%",
+        "advice": "雙方勢均力敵，留意和局或入球細",
+        "attH": "58",
+        "attA": "54",
+        "defH": "59",
+        "defA": "56",
+        "formH": "LDL",
+        "formA": "WLL",
+        "notes": [
+          "近況對比：福爾柯克 近 5 場 DDLDL（3 分）vs 鄧迪聯 近 5 場 DLWLL（4 分）。",
+          "狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。",
+          "盤口參考：外圍大莊 1X2 開出 主 - / 和 3.65 / 客 -，開波前宜核對馬會即時賠率。"
+        ]
+      },
       "markets": {
         "had": [
           {
@@ -2143,10 +2585,26 @@
         "W",
         "L"
       ],
-      "consensus": "ESPN大莊參考",
-      "injuryShort": "真實賽程",
-      "injuryFull": "已透過 ESPN 免費公開介面同步 蘇超 真實賽程與近況戰績。",
-      "predDetail": null,
+      "consensus": "雙方勢均力敵，留意和局或入球細",
+      "injuryShort": "近況對比：聖約翰斯通 近 5 場 DLLWL（4 分）vs 香港仔 近 5 場 DDLLW（5 分）。",
+      "injuryFull": "近況對比：聖約翰斯通 近 5 場 DLLWL（4 分）vs 香港仔 近 5 場 DDLLW（5 分）。\n狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。\n盤口參考：外圍大莊 1X2 開出 主 - / 和 3.55 / 客 -，開波前宜核對馬會即時賠率。",
+      "predDetail": {
+        "homePct": "41%",
+        "drawPct": "28%",
+        "awayPct": "31%",
+        "advice": "雙方勢均力敵，留意和局或入球細",
+        "attH": "60",
+        "attA": "56",
+        "defH": "58",
+        "defA": "59",
+        "formH": "LWL",
+        "formA": "LLW",
+        "notes": [
+          "近況對比：聖約翰斯通 近 5 場 DLLWL（4 分）vs 香港仔 近 5 場 DDLLW（5 分）。",
+          "狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。",
+          "盤口參考：外圍大莊 1X2 開出 主 - / 和 3.55 / 客 -，開波前宜核對馬會即時賠率。"
+        ]
+      },
       "markets": {
         "had": [
           {
@@ -2249,10 +2707,26 @@
         "D",
         "W"
       ],
-      "consensus": "ESPN大莊參考",
-      "injuryShort": "真實賽程",
-      "injuryFull": "已透過 ESPN 免費公開介面同步 英超 真實賽程與近況戰績。",
-      "predDetail": null,
+      "consensus": "赫爾城 主場略佔上風，建議留意半場走勢與入球大細",
+      "injuryShort": "近況對比：赫爾城 近 5 場 LWWDW（10 分）vs 利物浦 近 5 場 WWDLL（7 分）。",
+      "injuryFull": "近況對比：赫爾城 近 5 場 LWWDW（10 分）vs 利物浦 近 5 場 WWDLL（7 分）。\n狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。\n盤口參考：外圍大莊 1X2 開出 主 - / 和 5.0 / 客 -，開波前宜核對馬會即時賠率。",
+      "predDetail": {
+        "homePct": "44%",
+        "drawPct": "21%",
+        "awayPct": "35%",
+        "advice": "赫爾城 主場略佔上風，建議留意半場走勢與入球大細",
+        "attH": "74",
+        "attA": "62",
+        "defH": "68",
+        "defA": "61",
+        "formH": "WDW",
+        "formA": "DLL",
+        "notes": [
+          "近況對比：赫爾城 近 5 場 LWWDW（10 分）vs 利物浦 近 5 場 WWDLL（7 分）。",
+          "狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。",
+          "盤口參考：外圍大莊 1X2 開出 主 - / 和 5.0 / 客 -，開波前宜核對馬會即時賠率。"
+        ]
+      },
       "markets": {
         "had": [
           {
@@ -2355,10 +2829,26 @@
         "L",
         "W"
       ],
-      "consensus": "ESPN大莊參考",
-      "injuryShort": "真實賽程",
-      "injuryFull": "已透過 ESPN 免費公開介面同步 蘇超 真實賽程與近況戰績。",
-      "predDetail": null,
+      "consensus": "基爾馬諾克 主場略佔上風，建議留意半場走勢與入球大細",
+      "injuryShort": "近況對比：基爾馬諾克 近 5 場 DWWLW（10 分）vs 格拉斯哥流浪 近 5 場 DWWWW（13 分）。",
+      "injuryFull": "近況對比：基爾馬諾克 近 5 場 DWWLW（10 分）vs 格拉斯哥流浪 近 5 場 DWWWW（13 分）。\n狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。\n盤口參考：外圍大莊 1X2 開出 主 - / 和 5.75 / 客 -，開波前宜核對馬會即時賠率。",
+      "predDetail": {
+        "homePct": "46%",
+        "drawPct": "19%",
+        "awayPct": "35%",
+        "advice": "基爾馬諾克 主場略佔上風，建議留意半場走勢與入球大細",
+        "attH": "75",
+        "attA": "74",
+        "defH": "68",
+        "defA": "71",
+        "formH": "WLW",
+        "formA": "WWW",
+        "notes": [
+          "近況對比：基爾馬諾克 近 5 場 DWWLW（10 分）vs 格拉斯哥流浪 近 5 場 DWWWW（13 分）。",
+          "狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。",
+          "盤口參考：外圍大莊 1X2 開出 主 - / 和 5.75 / 客 -，開波前宜核對馬會即時賠率。"
+        ]
+      },
       "markets": {
         "had": [
           {
@@ -2461,10 +2951,26 @@
         "W",
         "W"
       ],
-      "consensus": "ESPN大莊參考",
-      "injuryShort": "真實賽程",
-      "injuryFull": "已透過 ESPN 免費公開介面同步 英超 真實賽程與近況戰績。",
-      "predDetail": null,
+      "consensus": "紐卡素 主場略佔上風，建議留意半場走勢與入球大細",
+      "injuryShort": "近況對比：紐卡素 近 5 場 DWLWW（10 分）vs 曼城 近 5 場 WWDLD（8 分）。",
+      "injuryFull": "近況對比：紐卡素 近 5 場 DWLWW（10 分）vs 曼城 近 5 場 WWDLD（8 分）。\n狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。\n盤口參考：外圍大莊 1X2 開出 主 - / 和 3.85 / 客 -，開波前宜核對馬會即時賠率。",
+      "predDetail": {
+        "homePct": "42%",
+        "drawPct": "26%",
+        "awayPct": "32%",
+        "advice": "紐卡素 主場略佔上風，建議留意半場走勢與入球大細",
+        "attH": "73",
+        "attA": "62",
+        "defH": "68",
+        "defA": "64",
+        "formH": "LWW",
+        "formA": "DLD",
+        "notes": [
+          "近況對比：紐卡素 近 5 場 DWLWW（10 分）vs 曼城 近 5 場 WWDLD（8 分）。",
+          "狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。",
+          "盤口參考：外圍大莊 1X2 開出 主 - / 和 3.85 / 客 -，開波前宜核對馬會即時賠率。"
+        ]
+      },
       "markets": {
         "had": [
           {
@@ -2567,10 +3073,26 @@
         "W",
         "W"
       ],
-      "consensus": "ESPN大莊參考",
-      "injuryShort": "真實賽程",
-      "injuryFull": "已透過 ESPN 免費公開介面同步 澳職 真實賽程與近況戰績。",
-      "predDetail": null,
+      "consensus": "雙方勢均力敵，留意和局或入球細",
+      "injuryShort": "近況對比：墨爾本城 近 5 場 DWLWW（10 分）vs 奧克蘭足球俱樂部 近 5 場 WLWDD（8 分）。",
+      "injuryFull": "近況對比：墨爾本城 近 5 場 DWLWW（10 分）vs 奧克蘭足球俱樂部 近 5 場 WLWDD（8 分）。\n狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。\n盤口參考：外圍大莊 1X2 開出 主 - / 和 3.65 / 客 -，開波前宜核對馬會即時賠率。",
+      "predDetail": {
+        "homePct": "41%",
+        "drawPct": "27%",
+        "awayPct": "32%",
+        "advice": "雙方勢均力敵，留意和局或入球細",
+        "attH": "72",
+        "attA": "62",
+        "defH": "68",
+        "defA": "64",
+        "formH": "LWW",
+        "formA": "WDD",
+        "notes": [
+          "近況對比：墨爾本城 近 5 場 DWLWW（10 分）vs 奧克蘭足球俱樂部 近 5 場 WLWDD（8 分）。",
+          "狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。",
+          "盤口參考：外圍大莊 1X2 開出 主 - / 和 3.65 / 客 -，開波前宜核對馬會即時賠率。"
+        ]
+      },
       "markets": {
         "had": [
           {
@@ -2673,10 +3195,26 @@
         "L",
         "L"
       ],
-      "consensus": "ESPN大莊參考",
-      "injuryShort": "真實賽程",
-      "injuryFull": "已透過 ESPN 免費公開介面同步 澳職 真實賽程與近況戰績。",
-      "predDetail": null,
+      "consensus": "阿德萊德聯隊 主場略佔上風，建議留意半場走勢與入球大細",
+      "injuryShort": "近況對比：阿德萊德聯隊 近 5 場 DLLLL（1 分）vs 中央海岸水手隊 近 5 場 WLLDL（4 分）。",
+      "injuryFull": "近況對比：阿德萊德聯隊 近 5 場 DLLLL（1 分）vs 中央海岸水手隊 近 5 場 WLLDL（4 分）。\n狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。\n盤口參考：外圍大莊 1X2 開出 主 - / 和 4.3 / 客 -，開波前宜核對馬會即時賠率。",
+      "predDetail": {
+        "homePct": "43%",
+        "drawPct": "24%",
+        "awayPct": "33%",
+        "advice": "阿德萊德聯隊 主場略佔上風，建議留意半場走勢與入球大細",
+        "attH": "55",
+        "attA": "55",
+        "defH": "53",
+        "defA": "56",
+        "formH": "LLL",
+        "formA": "LDL",
+        "notes": [
+          "近況對比：阿德萊德聯隊 近 5 場 DLLLL（1 分）vs 中央海岸水手隊 近 5 場 WLLDL（4 分）。",
+          "狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。",
+          "盤口參考：外圍大莊 1X2 開出 主 - / 和 4.3 / 客 -，開波前宜核對馬會即時賠率。"
+        ]
+      },
       "markets": {
         "had": [
           {
@@ -2779,10 +3317,26 @@
         "W",
         "W"
       ],
-      "consensus": "ESPN大莊參考",
-      "injuryShort": "真實賽程",
-      "injuryFull": "已透過 ESPN 免費公開介面同步 蘇超 真實賽程與近況戰績。",
-      "predDetail": null,
+      "consensus": "中洛錫安之心 主場略佔上風，建議留意半場走勢與入球大細",
+      "injuryShort": "近況對比：中洛錫安之心 近 5 場 DWWWW（13 分）vs 希伯尼安 近 5 場 DLLWL（4 分）。",
+      "injuryFull": "近況對比：中洛錫安之心 近 5 場 DWWWW（13 分）vs 希伯尼安 近 5 場 DLLWL（4 分）。\n狀態走勢：中洛錫安之心 近期搶分明顯較強，攻守節奏佔優。\n盤口參考：外圍大莊 1X2 開出 主 - / 和 4.2 / 客 -，開波前宜核對馬會即時賠率。",
+      "predDetail": {
+        "homePct": "43%",
+        "drawPct": "24%",
+        "awayPct": "33%",
+        "advice": "中洛錫安之心 主場略佔上風，建議留意半場走勢與入球大細",
+        "attH": "79",
+        "attA": "55",
+        "defH": "73",
+        "defA": "56",
+        "formH": "WWW",
+        "formA": "LWL",
+        "notes": [
+          "近況對比：中洛錫安之心 近 5 場 DWWWW（13 分）vs 希伯尼安 近 5 場 DLLWL（4 分）。",
+          "狀態走勢：中洛錫安之心 近期搶分明顯較強，攻守節奏佔優。",
+          "盤口參考：外圍大莊 1X2 開出 主 - / 和 4.2 / 客 -，開波前宜核對馬會即時賠率。"
+        ]
+      },
       "markets": {
         "had": [
           {
@@ -2885,10 +3439,26 @@
         "W",
         "L"
       ],
-      "consensus": "ESPN大莊參考",
-      "injuryShort": "真實賽程",
-      "injuryFull": "已透過 ESPN 免費公開介面同步 英超 真實賽程與近況戰績。",
-      "predDetail": null,
+      "consensus": "考文垂市 主場略佔上風，建議留意半場走勢與入球大細",
+      "injuryShort": "近況對比：考文垂市 近 5 場 DLLWL（4 分）vs 車路士 近 5 場 LDWWL（7 分）。",
+      "injuryFull": "近況對比：考文垂市 近 5 場 DLLWL（4 分）vs 車路士 近 5 場 LDWWL（7 分）。\n狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。\n盤口參考：外圍大莊 1X2 開出 主 - / 和 4.3 / 客 -，開波前宜核對馬會即時賠率。",
+      "predDetail": {
+        "homePct": "43%",
+        "drawPct": "24%",
+        "awayPct": "33%",
+        "advice": "考文垂市 主場略佔上風，建議留意半場走勢與入球大細",
+        "attH": "61",
+        "attA": "61",
+        "defH": "58",
+        "defA": "61",
+        "formH": "LWL",
+        "formA": "WWL",
+        "notes": [
+          "近況對比：考文垂市 近 5 場 DLLWL（4 分）vs 車路士 近 5 場 LDWWL（7 分）。",
+          "狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。",
+          "盤口參考：外圍大莊 1X2 開出 主 - / 和 4.3 / 客 -，開波前宜核對馬會即時賠率。"
+        ]
+      },
       "markets": {
         "had": [
           {
@@ -2991,10 +3561,26 @@
         "W",
         "L"
       ],
-      "consensus": "ESPN大莊參考",
-      "injuryShort": "真實賽程",
-      "injuryFull": "已透過 ESPN 免費公開介面同步 葡超 真實賽程與近況戰績。",
-      "predDetail": null,
+      "consensus": "雙方勢均力敵，留意和局或入球細",
+      "injuryShort": "近況對比：聖克拉拉 近 5 場 DLDWL（5 分）vs 埃斯特雷拉 近 5 場 DLWDW（8 分）。",
+      "injuryFull": "近況對比：聖克拉拉 近 5 場 DLDWL（5 分）vs 埃斯特雷拉 近 5 場 DLWDW（8 分）。\n狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。\n盤口參考：外圍大莊 1X2 開出 主 - / 和 3.45 / 客 -，開波前宜核對馬會即時賠率。",
+      "predDetail": {
+        "homePct": "40%",
+        "drawPct": "28%",
+        "awayPct": "32%",
+        "advice": "雙方勢均力敵，留意和局或入球細",
+        "attH": "62",
+        "attA": "62",
+        "defH": "61",
+        "defA": "64",
+        "formH": "DWL",
+        "formA": "WDW",
+        "notes": [
+          "近況對比：聖克拉拉 近 5 場 DLDWL（5 分）vs 埃斯特雷拉 近 5 場 DLWDW（8 分）。",
+          "狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。",
+          "盤口參考：外圍大莊 1X2 開出 主 - / 和 3.45 / 客 -，開波前宜核對馬會即時賠率。"
+        ]
+      },
       "markets": {
         "had": [
           {
@@ -3097,10 +3683,26 @@
         "W",
         "L"
       ],
-      "consensus": "ESPN大莊參考",
-      "injuryShort": "真實賽程",
-      "injuryFull": "已透過 ESPN 免費公開介面同步 英超 真實賽程與近況戰績。",
-      "predDetail": null,
+      "consensus": "雙方勢均力敵，留意和局或入球細",
+      "injuryShort": "近況對比：曼聯 近 5 場 LLDWL（4 分）vs 諾定咸森林 近 5 場 DDDDW（7 分）。",
+      "injuryFull": "近況對比：曼聯 近 5 場 LLDWL（4 分）vs 諾定咸森林 近 5 場 DDDDW（7 分）。\n狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。\n盤口參考：外圍大莊 1X2 開出 主 - / 和 3.75 / 客 -，開波前宜核對馬會即時賠率。",
+      "predDetail": {
+        "homePct": "41%",
+        "drawPct": "27%",
+        "awayPct": "32%",
+        "advice": "雙方勢均力敵，留意和局或入球細",
+        "attH": "60",
+        "attA": "60",
+        "defH": "58",
+        "defA": "65",
+        "formH": "DWL",
+        "formA": "DDW",
+        "notes": [
+          "近況對比：曼聯 近 5 場 LLDWL（4 分）vs 諾定咸森林 近 5 場 DDDDW（7 分）。",
+          "狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。",
+          "盤口參考：外圍大莊 1X2 開出 主 - / 和 3.75 / 客 -，開波前宜核對馬會即時賠率。"
+        ]
+      },
       "markets": {
         "had": [
           {
@@ -3203,10 +3805,26 @@
         "D",
         "D"
       ],
-      "consensus": "ESPN大莊參考",
-      "injuryShort": "真實賽程",
-      "injuryFull": "已透過 ESPN 免費公開介面同步 英超 真實賽程與近況戰績。",
-      "predDetail": null,
+      "consensus": "水晶宮 主場略佔上風，建議留意半場走勢與入球大細",
+      "injuryShort": "近況對比：水晶宮 近 5 場 DWWDD（9 分）vs 阿仙奴 近 5 場 WWLDD（8 分）。",
+      "injuryFull": "近況對比：水晶宮 近 5 場 DWWDD（9 分）vs 阿仙奴 近 5 場 WWLDD（8 分）。\n狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。\n盤口參考：外圍大莊 1X2 開出 主 - / 和 5.0 / 客 -，開波前宜核對馬會即時賠率。",
+      "predDetail": {
+        "homePct": "44%",
+        "drawPct": "21%",
+        "awayPct": "35%",
+        "advice": "水晶宮 主場略佔上風，建議留意半場走勢與入球大細",
+        "attH": "72",
+        "attA": "64",
+        "defH": "69",
+        "defA": "64",
+        "formH": "WDD",
+        "formA": "LDD",
+        "notes": [
+          "近況對比：水晶宮 近 5 場 DWWDD（9 分）vs 阿仙奴 近 5 場 WWLDD（8 分）。",
+          "狀態走勢：兩隊近 5 場得分接近，預期戰況偏膠著，留意臨場細節。",
+          "盤口參考：外圍大莊 1X2 開出 主 - / 和 5.0 / 客 -，開波前宜核對馬會即時賠率。"
+        ]
+      },
       "markets": {
         "had": [
           {
@@ -3287,112 +3905,6 @@
           }
         ]
       }
-    },
-    {
-      "id": "espn_401892116",
-      "league": "澳職",
-      "leagueEn": "A-LEAGUE",
-      "code": "ESPN-401892116",
-      "home": "悉尼FC",
-      "away": "紐卡素",
-      "homeEn": "Western Sydney Wanderers FC",
-      "awayEn": "Newcastle Jets",
-      "kickoff": "12-26 16:40",
-      "countdown": "直播中 37'",
-      "timestamp": 1798274400,
-      "oddsDrop": false,
-      "aiPick": false,
-      "formHome": [
-        "W",
-        "L",
-        "W",
-        "W",
-        "L"
-      ],
-      "consensus": "ESPN大莊參考",
-      "injuryShort": "真實賽程",
-      "injuryFull": "已透過 ESPN 免費公開介面同步 澳職 真實賽程與近況戰績。",
-      "predDetail": null,
-      "markets": {
-        "had": [
-          {
-            "label": "主勝",
-            "odd": 2.0,
-            "oldOdd": 2.0,
-            "drop": false
-          },
-          {
-            "label": "和局",
-            "odd": 4.5,
-            "oldOdd": 4.5,
-            "drop": false
-          },
-          {
-            "label": "客勝",
-            "odd": 3.5,
-            "oldOdd": 3.5,
-            "drop": false
-          }
-        ],
-        "hdc": [
-          {
-            "label": "悉尼FC -0.5",
-            "odd": 1.9
-          },
-          {
-            "label": "紐卡素 +0.5",
-            "odd": 1.9
-          }
-        ],
-        "hilo": [
-          {
-            "label": "大 2.5 球",
-            "odd": 1.85
-          },
-          {
-            "label": "細 2.5 球",
-            "odd": 1.85
-          }
-        ],
-        "corners": [
-          {
-            "label": "角球大 9.5",
-            "odd": 1.85
-          },
-          {
-            "label": "角球細 9.5",
-            "odd": 1.85
-          }
-        ],
-        "fha": [
-          {
-            "label": "主 / 主",
-            "odd": 3.1
-          },
-          {
-            "label": "和 / 主",
-            "odd": 4.5
-          },
-          {
-            "label": "客 / 客",
-            "odd": 5.5
-          }
-        ],
-        "crs": [
-          {
-            "label": "1 : 0",
-            "odd": 7.0
-          },
-          {
-            "label": "2 : 1",
-            "odd": 8.0
-          },
-          {
-            "label": "1 : 1",
-            "odd": 6.5
-          }
-        ]
-      }
     }
   ],
   "ftResults": {},
@@ -3402,33 +3914,67 @@
       "league": "澳職",
       "home": "悉尼FC",
       "away": "紐卡素",
-      "homeScore": 1,
+      "homeScore": 2,
       "awayScore": 1,
-      "minute": "37'",
+      "minute": "45'+1'",
       "isReal": true,
       "isFinished": false,
-      "ballX": 50,
+      "ballX": 12,
       "ballY": 50,
-      "side": "home",
-      "phase": "attack",
-      "actionText": "真實直播比數：悉尼FC 1 - 1 紐卡素",
+      "side": "away",
+      "phase": "goal",
+      "actionText": "[42'] 目標！西部雪梨流浪者隊球員布蘭登·博雷洛大禁區外右腳射門，球從右下角飛進球門，球進了！ 2-1 紐卡素噴射機隊。",
       "stats": {
-        "possH": 50,
-        "shotsH": 0,
-        "shotsA": 0,
-        "onTargetH": 0,
+        "possH": 52,
+        "shotsH": 12,
+        "shotsA": 4,
+        "onTargetH": 5,
         "onTargetA": 0,
-        "dangerH": 0,
-        "dangerA": 0,
-        "cornersH": 0,
-        "cornersA": 0
+        "dangerH": 12,
+        "dangerA": 4,
+        "cornersH": 2,
+        "cornersA": 2
       },
       "events": [
         {
-          "min": "37'",
-          "tag": "直播",
-          "tagClass": "tag-green",
-          "text": "目前真實比數：悉尼FC 1 - 1 紐卡素"
+          "min": "42'",
+          "tag": "入球",
+          "tagClass": "tag-cobalt",
+          "text": "目標！西部雪梨流浪者隊球員布蘭登·博雷洛大禁區外右腳射門，球從右下角飛進球門，球進了！ 2-1 紐卡素噴射機隊。",
+          "side": "away",
+          "evType": "goal"
+        },
+        {
+          "min": "32'",
+          "tag": "黃牌",
+          "tagClass": "tag-yellow",
+          "text": "喬·肖內西（紐卡素噴氣機隊）因嚴重犯規而被出示黃牌。",
+          "side": "away",
+          "evType": "card"
+        },
+        {
+          "min": "29'",
+          "tag": "黃牌",
+          "tagClass": "tag-yellow",
+          "text": "西悉尼流浪者隊球員米格爾·迪·皮齊奧因嚴重犯規被出示黃牌。",
+          "side": "away",
+          "evType": "card"
+        },
+        {
+          "min": "12'",
+          "tag": "入球",
+          "tagClass": "tag-cobalt",
+          "text": "西悉尼流浪者隊的傑曼·費雷拉烏龍球。西部雪梨 1 號流浪者隊、1 號紐卡素噴射機隊。",
+          "side": "away",
+          "evType": "goal"
+        },
+        {
+          "min": "4'",
+          "tag": "入球",
+          "tagClass": "tag-cobalt",
+          "text": "目標！西部雪梨流浪者隊球員布蘭登·博雷洛大禁區中央左腳射門，球從右下角飛進球門，球進了！迪倫·希克魯納 (Dylan Scicluna) 送出直塞球助攻。",
+          "side": "away",
+          "evType": "goal"
         }
       ]
     }
@@ -3445,7 +3991,7 @@
       "title": "多納魯馬為何陷入困境——曼城該做什麼",
       "summary": "托尼·普利斯解釋了他將如何應對本賽季犯下與曼城球員吉安路易吉·多納魯馬一樣多錯誤的門將。",
       "highlights": [
-        "例如，1995-96 年，當我在吉林漢姆首次晉升為主教練時，當時的球隊是現在的第二聯賽，吉姆·斯坦納德是我的守門員。我們在 46 場比賽的賽季中只丟了 20 球，創造了足球聯盟的記錄。",
+        "例如，當我在 1995-96 賽季在吉林漢姆首次晉升為主教練時，當時的球隊是現在的第二聯賽，吉姆·斯坦納德是我的門將。我們在 46 場比賽的賽季中只丟了 20 球，創造了足球聯盟的記錄。",
         "在斯托克城的日子裡，我決定在2010-11賽季阿斯米爾將成為我的首選英超門將，但托馬斯將參加所有杯賽，並告訴他們將會發生什麼。",
         "我的秘訣始終是在球場中央保持強大的脊柱，並在邊路放出步伐，然後將盡可能多的具有獲勝心態的球員加入我的球隊，並在防守和進攻之間取得適當的平衡。",
         "然而，即使我實現了上述所有目標，在球場兩端都有兩名能夠以不同方式贏得比賽的球員總是有助於找到獲勝公式。",
@@ -3472,7 +4018,7 @@
       "highlights": [
         "維爾茨的自由為球隊提供了各種不可預測的解決方案，儘管只需要一名球員離開球隊的常規結構。",
         "薩頓的預測 v Everything Everything 鼓手邁克爾·斯皮爾曼",
-        "當安多尼·伊勞拉 (Andoni Iraola) 接任利物浦主帥時，他的聲譽與尤爾根·克洛普 (Jurgen Klopp) 所鍾愛的安菲爾德球迷的聲譽相似：強度、艱苦的奔跑和高強度的足球。",
+        "當安多尼·伊勞拉 (Andoni Iraola) 接任利物浦主帥時，他的聲譽與尤爾根·克洛普 (Jurgen Klopp) 所喜愛的安菲爾德球迷的聲譽相似：強度、跑動和高強度足球。",
         "英超賽季已打了十六場比賽，利物浦隊在總跑動距離上排名墊底，但在衝刺次數上卻高居聯盟榜首。",
         "那麼這些數字背後的原因是什麼呢？利物浦為什麼要採取這種方法？"
       ],
@@ -3517,14 +4063,14 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "Unlicensed betting sponsors to be banned from Premier League",
+      "title": "無牌投注贊助商將被禁止參加英超聯賽",
       "summary": "作為政府打擊行動的一部分，未在英國獲得許可的賭博公司將被禁止贊助包括英超俱樂部在內的運動隊伍。",
       "highlights": [
         "這項針對所有行業的禁令將於 2027 年 8 月（2027-28 賽季開始前）生效，現有合約也不例外。",
         "上賽季有11傢俱樂部獲得了此類贊助，其中3傢俱樂部降級至英冠，因此本賽季有8傢俱樂部不得不尋找新的贊助商。",
         "作為政府打擊行動的一部分，未在英國獲得許可的賭博公司將被禁止贊助包括英超俱樂部在內的運動隊伍。",
         "今年二月，部長們制定了堵塞漏洞的計劃，該漏洞目前允許沒有賭博委員會頒發的英國許可證的公司利用運動隊和運動員來宣傳其網站。",
-        "政府表示，磋商結果顯示該提案獲得壓倒性支持後，禁令得以推進。"
+        "政府表示，諮詢結果顯示該提案獲得壓倒性支持後，禁令得以推進。"
       ],
       "sources": [
         {
