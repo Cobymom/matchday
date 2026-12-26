@@ -3437,87 +3437,186 @@
       `).join('');
     }
 
-    async function refreshRealLiveMatch() {
-      showToast('正在刷新最新真實戰況...');
-      await syncFromJsonUrl(false);
-    }
-
-    function selectLiveMatch(id) { AppState.liveMatchId = id; renderLiveTab(); }
-    function toggleLiveSim() { AppState.liveRunning = !AppState.liveRunning; renderLiveTab(); }
-
-    function stepLiveEvent(manual = false) {
-      const lm = LIVE_MATCHES.find(x => x.id === AppState.liveMatchId) || LIVE_MATCHES[0];
-      if (!lm) return;
-      if (lm.minute < 90) lm.minute += 1;
-      const isHome = Math.random() < 0.55;
-      const team = isHome ? lm.home : lm.away;
-      const roll = Math.random();
-      lm.side = isHome ? 'home' : 'away';
-
-      if (roll < 0.35) {
-        lm.phase = 'danger';
-        lm.ballX = isHome ? 80 + Math.random() * 12 : 8 + Math.random() * 12;
-        lm.ballY = 25 + Math.random() * 50;
-        lm.actionText = `${team} 危險進攻！殺入禁區起腳威脅龍門！`;
-        if (isHome) { lm.stats.dangerH++; lm.stats.shotsH++; } else { lm.stats.dangerA++; lm.stats.shotsA++; }
-        lm.events.unshift({ min: `${lm.minute}'`, tag: '危攻', tagClass: 'tag-tomato', text: lm.actionText });
-      } else if (roll < 0.65) {
-        lm.phase = 'attack';
-        lm.ballX = isHome ? 62 + Math.random() * 15 : 23 + Math.random() * 15;
-        lm.ballY = 20 + Math.random() * 60;
-        lm.actionText = `${team} 獲得角球機會，高大中堅壓上搶點！`;
-        if (isHome) lm.stats.cornersH++; else lm.stats.cornersA++;
-        lm.events.unshift({ min: `${lm.minute}'`, tag: '角球', tagClass: 'tag-yellow', text: lm.actionText });
-      } else {
-        lm.phase = 'attack';
-        lm.ballX = 40 + Math.random() * 20;
-        lm.ballY = 25 + Math.random() * 50;
-        lm.actionText = `${team} 中場截波反擊，嘗試直塞搵前鋒！`;
-        lm.events.unshift({ min: `${lm.minute}'`, tag: '進攻', tagClass: 'tag-green', text: lm.actionText });
-      }
+    function selectLiveMatch(id) {
+      AppState.liveMatchId = id;
       renderLiveTab();
     }
 
-    /* ========================================================================
-       AUTO DATA SYNC (SILENT LOAD FROM ./data.json)
-       ======================================================================== */
-    async function syncFromJsonUrl(silent = false) {
-      const url = './data.json';
-      if (!silent) showToast('正在刷新最新賽程與戰況...');
+    function toggleLiveSim() {
+      AppState.liveRunning = !AppState.liveRunning;
+      renderLiveTab();
+    }
 
+    function stepLiveEvent(manual = false) {
+      const lm = LIVE_MATCHES.find(x => x.id === AppState.liveMatchId) || LIVE_MATCHES[0];
+      if (!lm || lm.isReal) return;
+      lm.minute = Math.min(90, (parseInt(lm.minute, 10) || 68) + (manual ? 2 : 1));
+      const homeAtk = Math.random() > 0.45;
+      lm.side = homeAtk ? 'home' : 'away';
+      const isDanger = Math.random() > 0.55;
+      lm.phase = isDanger ? 'danger' : 'attack';
+      lm.ballX = homeAtk ? (isDanger ? 82 : 64) : (isDanger ? 18 : 36);
+      lm.ballY = 25 + Math.floor(Math.random() * 50);
+      const team = homeAtk ? lm.home : lm.away;
+      lm.actionText = isDanger
+        ? `${team} 禁區邊緣危險進攻，準備起腳！`
+        : `${team} 中場組織推進，尋找空位傳球。`;
+      lm.events.unshift({
+        min: `${lm.minute}'`,
+        tag: isDanger ? '危攻' : '進攻',
+        tagClass: isDanger ? 'tag-tomato' : 'tag-green',
+        text: lm.actionText
+      });
+      if (lm.events.length > 20) lm.events.pop();
+      if (AppState.activeTab === 'live') renderLiveTab();
+    }
+
+    async function refreshRealLiveMatch() {
+      showToast('正在直連 ESPN 刷新最新戰況...');
+      await syncLiveFromEspnDirect(false);
+    }
+
+    async function syncLiveFromEspnDirect(silent = true) {
+      const slugs = [
+        ['eng.1', '英超'], ['eng.2', '英冠'], ['esp.1', '西甲'], ['ita.1', '意甲'],
+        ['ger.1', '德甲'], ['fra.1', '法甲'], ['uefa.champions', '歐聯'],
+        ['aus.1', '澳職'], ['ned.1', '荷甲'], ['por.1', '葡超'], ['sco.1', '蘇超']
+      ];
       try {
-        const resp = await fetch(`${url}?_t=${Date.now()}`);
-        if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
-        const data = await resp.json();
+        const fetchedLive = [];
+        await Promise.all(slugs.map(async ([slug, leagueZh]) => {
+          try {
+            const r = await fetch(`https://site.api.espn.com/apis/site/v2/sports/soccer/${slug}/scoreboard?_t=${Date.now()}`);
+            if (!r.ok) return;
+            const d = await r.json();
+            for (const ev of (d.events || [])) {
+              const comp = (ev.competitions || [])[0];
+              if (!comp) continue;
+              const stObj = (comp.status || {}).type || {};
+              const state = String(stObj.state || 'pre').toLowerCase();
+              if (state !== 'in' && state !== 'post') continue;
+              if (state === 'post' && fetchedLive.length >= 2) continue;
 
-        if (Array.isArray(data.matches) && data.matches.length > 0) {
-          MATCHES.splice(0, MATCHES.length, ...data.matches);
-        }
-        if (data.ftResults && typeof data.ftResults === 'object') {
-          Object.assign(MATCH_FT_RESULTS, data.ftResults);
-        }
-        if (Array.isArray(data.liveMatches)) {
-          if (data.liveMatches.length > 0 || data.liveIsReal) {
-            LIVE_MATCHES.splice(0, LIVE_MATCHES.length, ...data.liveMatches);
-            AppState.liveMatchId = LIVE_MATCHES[0] ? LIVE_MATCHES[0].id : null;
+              const comps = comp.competitors || [];
+              const hC = comps.find(c => c.homeAway === 'home');
+              const aC = comps.find(c => c.homeAway === 'away');
+              if (!hC || !aC) continue;
+
+              const eid = String(ev.id || '');
+              const hScore = parseInt(hC.score || '0', 10) || 0;
+              const aScore = parseInt(aC.score || '0', 10) || 0;
+              const clock = ((comp.status || {}).displayClock) || (state === 'post' ? 'FT' : "0'");
+              const isFt = state === 'post';
+
+              const existing = LIVE_MATCHES.find(x => x.id === `espn_live_${eid}`);
+              const homeName = (existing && existing.home) || (hC.team && (hC.team.shortDisplayName || hC.team.displayName)) || '主隊';
+              const awayName = (existing && existing.away) || (aC.team && (aC.team.shortDisplayName || aC.team.displayName)) || '客隊';
+
+              const liveItem = {
+                id: `espn_live_${eid}`,
+                espnId: eid,
+                espnSlug: slug,
+                league: leagueZh,
+                home: homeName,
+                away: awayName,
+                homeScore: hScore,
+                awayScore: aScore,
+                minute: isFt ? 90 : clock,
+                isReal: true,
+                isFinished: isFt,
+                ballX: 50,
+                ballY: 50,
+                side: 'home',
+                phase: 'attack',
+                actionText: `真實${isFt ? '完場' : '直播'}比數：${homeName} ${hScore} - ${aScore} ${awayName} (${clock})`,
+                stats: (existing && existing.stats) || { possH: 50, shotsH: 0, shotsA: 0, onTargetH: 0, onTargetA: 0, dangerH: 0, dangerA: 0, cornersH: 0, cornersA: 0 },
+                events: (existing && existing.events && existing.events.length > 0) ? existing.events : [{
+                  min: isFt ? 'FT' : String(clock),
+                  tag: isFt ? '完場' : '直播',
+                  tagClass: isFt ? 'tag-steel' : 'tag-green',
+                  text: `目前真實比數：${homeName} ${hScore} - ${aScore} ${awayName}`
+                }]
+              };
+              if (state === 'in') fetchedLive.unshift(liveItem);
+              else fetchedLive.push(liveItem);
+            }
+          } catch (_) {}
+        }));
+
+        if (fetchedLive.length > 0) {
+          // 只保留直播中賽事優先；若無直播中先保留最多 2 場完場
+          const inPlay = fetchedLive.filter(x => !x.isFinished);
+          const listToUse = inPlay.length > 0 ? inPlay : fetchedLive.slice(0, 2);
+          LIVE_MATCHES.splice(0, LIVE_MATCHES.length, ...listToUse);
+          if (!LIVE_MATCHES.some(x => x.id === AppState.liveMatchId)) {
+            AppState.liveMatchId = LIVE_MATCHES[0].id;
           }
-        }
-        if (Array.isArray(data.news) && data.news.length > 0) {
-          NEWS_ITEMS.splice(0, NEWS_ITEMS.length, ...data.news);
-          renderNewsTab();
-        }
 
-        autoSettleFinishedMatches(!silent);
-        renderLeagueChips();
-        renderMatches();
-        renderCalcTab();
-        if (AppState.activeTab === 'live') renderLiveTab();
+          // 同時抓取當前選中場次嘅 ESPN summary 真實控球/射門/角球數據
+          const cur = LIVE_MATCHES.find(x => x.id === AppState.liveMatchId) || LIVE_MATCHES[0];
+          if (cur && cur.espnSlug && cur.espnId) {
+            try {
+              const sr = await fetch(`https://site.api.espn.com/apis/site/v2/sports/soccer/${cur.espnSlug}/summary?event=${cur.espnId}&_t=${Date.now()}`);
+              if (sr.ok) {
+                const sd = await sr.json();
+                const teams = ((sd.boxscore || {}).teams) || [];
+                const parseMap = (t) => {
+                  const m = {};
+                  (t.statistics || []).forEach(s => {
+                    m[String(s.name || s.label || '').toLowerCase()] = s.displayValue || s.value || '0';
+                  });
+                  return m;
+                };
+                const toInt = (m, keys) => {
+                  for (const k of keys) {
+                    if (m[k] !== undefined) {
+                      const n = parseInt(String(m[k]).replace('%', '').trim(), 10);
+                      if (!isNaN(n)) return n;
+                    }
+                  }
+                  return 0;
+                };
+                if (teams.length >= 2) {
+                  const hm = parseMap(teams[0]);
+                  const am = parseMap(teams[1]);
+                  cur.stats = {
+                    possH: toInt(hm, ['possessionpct', 'possession']) || 50,
+                    shotsH: toInt(hm, ['totalshots', 'shots']),
+                    shotsA: toInt(am, ['totalshots', 'shots']),
+                    onTargetH: toInt(hm, ['shotsontarget', 'ontarget']),
+                    onTargetA: toInt(am, ['shotsontarget', 'ontarget']),
+                    dangerH: toInt(hm, ['totalshots', 'shots']),
+                    dangerA: toInt(am, ['totalshots', 'shots']),
+                    cornersH: toInt(hm, ['woncorners', 'corners']),
+                    cornersA: toInt(am, ['woncorners', 'corners'])
+                  };
+                }
+                const keyEvents = sd.keyEvents || [];
+                if (keyEvents.length > 0) {
+                  cur.events = keyEvents.slice(-12).reverse().map(ev => {
+                    const txt = String(ev.text || ev.shortText || '').trim();
+                    const typeTxt = String(((ev.type || {}).text) || '').toLowerCase();
+                    const minTxt = ((ev.clock || {}).displayValue) || String(cur.minute);
+                    let tag = '戰況', tagClass = 'tag-green';
+                    if (typeTxt.includes('goal') || typeTxt.includes('score')) { tag = '入球'; tagClass = 'tag-cobalt'; }
+                    else if (typeTxt.includes('red')) { tag = '紅牌'; tagClass = 'tag-tomato'; }
+                    else if (typeTxt.includes('yellow') || typeTxt.includes('card')) { tag = '黃牌'; tagClass = 'tag-yellow'; }
+                    else if (typeTxt.includes('sub')) { tag = '換人'; tagClass = 'tag-steel'; }
+                    return { min: minTxt, tag, tagClass, text: txt || `目前比數 ${cur.homeScore}-${cur.awayScore}` };
+                  });
+                  cur.actionText = `[${cur.events[0].min}] ${cur.events[0].text}`;
+                }
+              }
+            } catch (_) {}
+          }
 
-        if (!silent) {
-          showToast(`已更新最新數據（共 ${MATCHES.length} 場賽事）`);
+          if (AppState.activeTab === 'live') renderLiveTab();
+          if (!silent) showToast(`已即時同步最新比數（${cur ? cur.homeScore + '-' + cur.awayScore : ''}）`);
+        } else if (!silent) {
+          showToast('暫無進行中比賽，可稍後再刷新');
         }
-      } catch (err) {
-        if (!silent) showToast('暫未能刷新最新數據，請稍後再試');
+      } catch (e) {
+        if (!silent) showToast('連線 ESPN 失敗，請稍後再試');
       }
     }
 
@@ -3544,6 +3643,12 @@
       // 放上 GitHub Pages 後，自動靜默嘗試同步同目錄嘅 ./data.json
       if (location.protocol.startsWith('http')) {
         syncFromJsonUrl(true);
+        // 瀏覽器直連 ESPN 每 30 秒自動刷新滾球比數與統計，唔使等 GitHub Actions
+        setInterval(() => {
+          if (AppState.activeTab === 'live') {
+            syncLiveFromEspnDirect(true);
+          }
+        }, 30000);
       }
     };
   </script>
