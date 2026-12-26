@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26 14:05 HKT",
+  "updatedAt": "2026-12-26 14:58 HKT",
   "liveIsReal": true,
   "matches": [],
   "ftResults": {},
@@ -7,6 +7,31 @@
   "news": [
     {
       "id": "rss_1",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "BBC SPORT · REAL RSS",
+      "title": "利物浦令人好奇的跑步數據背後的原因",
+      "summary": "利物浦的跑步次數比英超對手少，但衝刺次數更多——他們是工作得更聰明還是安多尼·伊拉奧拉必須妥協？",
+      "highlights": [
+        "維爾茨的自由為球隊提供了各種不可預測的解決方案，儘管只需要一名球員離開球隊的常規結構。",
+        "薩頓的預測 v Everything Everything 鼓手邁克爾·斯皮爾曼",
+        "當安多尼·伊勞拉 (Andoni Iraola) 接任利物浦主帥時，他的聲譽與尤爾根·克洛普 (Jurgen Klopp) 所喜愛的安菲爾德球迷的聲譽相似：強度、跑動和高強度足球。",
+        "英超賽季已打了十六場比賽，利物浦隊在總跑動距離上排名墊底，但在衝刺次數上卻高居聯盟榜首。",
+        "那麼這些數字背後的原因是什麼呢？利物浦為什麼要採取這種方法？"
+      ],
+      "sources": [
+        {
+          "name": "BBC SPORT 英文原文 ↗",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "verifyQuery": "The reasons behind Liverpool's curious running stats"
+    },
+    {
+      "id": "rss_2",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -31,7 +56,57 @@
       "verifyQuery": "66 goals in 10 games - the most remarkable day in English football history?"
     },
     {
-      "id": "rss_2",
+      "id": "rss_3",
+      "cat": "傷停速報",
+      "impact": "高影響",
+      "impactClass": "tag-tomato",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "BBC SPORT · REAL RSS",
+      "title": "無牌投注贊助商將被禁止參加英超聯賽",
+      "summary": "作為政府打擊行動的一部分，未在英國獲得許可的賭博公司將被禁止贊助包括英超俱樂部在內的運動隊伍。",
+      "highlights": [
+        "這項針對所有行業的禁令將於 2027 年 8 月（2027-28 賽季開始前）生效，現有合約也不例外。",
+        "上賽季有11傢俱樂部獲得了此類贊助，其中3傢俱樂部降級至英冠，因此本賽季有8傢俱樂部不得不尋找新的贊助商。",
+        "作為政府打擊行動的一部分，未在英國獲得許可的賭博公司將被禁止贊助包括英超俱樂部在內的運動隊伍。",
+        "今年二月，部長們制定了堵塞漏洞的計劃，該漏洞目前允許沒有賭博委員會頒發的英國許可證的公司利用運動隊和運動員來宣傳其網站。",
+        "政府表示，諮詢結果顯示該提案獲得壓倒性支持後，禁令得以推進。"
+      ],
+      "sources": [
+        {
+          "name": "BBC SPORT 英文原文 ↗",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "verifyQuery": "Unlicensed betting sponsors to be banned from Premier League"
+    },
+    {
+      "id": "rss_4",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "BBC SPORT · REAL RSS",
+      "title": "我是誰？加上今天的其他測驗",
+      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "highlights": [
+        "不要錯過每日比賽預測截止日期",
+        "每次猜错后，您都会解锁一条新线索。获得正确答案所需的线索越少，得分就越高。",
+        "我們從這個測驗中收集什麼資訊？喜歡那個測驗嗎？接受五分之五 在五分钟内给我们五个正确答案。",
+        "我們從這個測驗中收集什麼資訊？你能打敗我們的腦筋急轉彎嗎？猜猜這個極度困難的問題。在答案揭曉之前，你有五次生命。",
+        "联系我们 将您的测验想法发送给我们"
+      ],
+      "sources": [
+        {
+          "name": "BBC SPORT 英文原文 ↗",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm7448219y40o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "verifyQuery": "Who am I? Plus today's other quizzes"
+    },
+    {
+      "id": "rss_5",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -54,81 +129,6 @@
         }
       ],
       "verifyQuery": "Who will be football's winners and losers in 2027? BBC Sport predictions"
-    },
-    {
-      "id": "rss_3",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "BBC SPORT · REAL RSS",
-      "title": "葉士域治離開後巴里將留在英格蘭",
-      "summary": "安東尼·巴里（Anthony Barry）成為葉士域治鎮新任主教練的談判結束後，他將繼續擔任英格蘭隊助理教練。",
-      "highlights": [
-        "安東尼·巴里（Anthony Barry）成為葉士域治鎮新任主教練的談判結束後，他將繼續擔任英格蘭隊助理教練。",
-        "巴里曾在接替加里·奧尼爾的候選名單上，加里·奧尼爾在波特曼路工作六個月後於週日被解僱。",
-        "40 歲的巴里將繼續留在英格蘭隊，並於 2024 年 10 月與托馬斯·圖切爾一起離開英格蘭隊。",
-        "前狼隊和諾定鹹森林主教練維托·佩雷拉以及去年9月離開華倫西亞的前西布羅姆維奇主教練卡洛斯·科貝蘭也在葉士域治的候選名單中。",
-        "一線隊教練 Sone Aluko 將負責 12 月 26 日葉士域治主場對陣賓福特的比賽，技術人員包括 Stuart Lewis、Rene Gilmartin 和 James Brayne。"
-      ],
-      "sources": [
-        {
-          "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "verifyQuery": "Barry to remain with England as Ipswich move off"
-    },
-    {
-      "id": "rss_4",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "BBC SPORT · REAL RSS",
-      "title": "薩頓的預測 v Everything Everything 鼓手邁克爾·斯皮爾曼",
-      "summary": "BBC 體育足球專家 Chris Sutton 與 Everything Everything 鼓手 Michael Spearman 以及 BBC 讀者和 AI 進行了較量，預測了本週末的英超比賽。",
-      "highlights": [
-        "你同意他們的預測嗎？您可以在下面選擇您自己的。",
-        "AI 預測是使用 Microsoft Copilot Chat 產生的 - 我們只是要求該工具「預測本週末的英超聯賽比分」。",
-        "英超聯賽預測",
-        "我們從這個測驗中收集什麼資訊？維拉公園，格林尼治標準時間 12:30",
-        "這個週末的預測將是薩頓家族的努力……所以如果我錯了，我可以責怪他們。"
-      ],
-      "sources": [
-        {
-          "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "verifyQuery": "Sutton's predictions v Everything Everything drummer Michael Spearman"
-    },
-    {
-      "id": "rss_5",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "BBC SPORT · REAL RSS",
-      "title": "「四年的起起落落」—理查利森以 1000 萬英鎊的價格離開熱刺",
-      "summary": "巴西前鋒理查利森將於 1 月 1 日加盟熱刺的特拉布宗，這筆交易價值高達 1000 萬英鎊。",
-      "highlights": [
-        "「我永遠不會忘記那些比賽之夜，以及在畢爾巴鄂的冠軍頭銜，這在這麼久之後給我帶來了一些快樂，」他補充道。",
-        "「世界上最好的感覺之一就是（不顧保安的建議）在看台上和你一起慶祝冠軍……在把我所有的東西都留在球場上之後，就像我穿著這件球衣的每一秒一樣。”",
-        "土耳其超級聯賽球隊將為這名巴西前鋒支付1000萬歐元（840萬英鎊），另外還有200萬歐元（160萬英鎊）的附加費。",
-        "該交易還包括 20% 的銷售費。",
-        "這位29歲的球員在X外部寫道，他在熱刺的四年“充滿了挑戰、成就、高潮和低谷。就像現實生活一樣。”"
-      ],
-      "sources": [
-        {
-          "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "verifyQuery": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal"
     }
   ]
 }
