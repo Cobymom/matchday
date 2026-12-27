@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28 02:08 HKT",
+  "updatedAt": "2026-12-28 02:47 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -153,7 +153,7 @@
       ],
       "consensus": "AI 睇好 吉爾‧維森特 主勝（或讓球主勝）",
       "injuryShort": "近況對比：吉爾‧維森特 近 5 場 WLLWW（3勝0和2負，9分）vs 阿魯卡 DDLDL（0勝3和2負，3分）。",
-      "injuryFull": "近況對比：吉爾‧維森特 近 5 場 WLLWW（3勝0和2負，9分）vs 阿魯卡 DDLDL（0勝3和2負，3分）。\n強弱懸殊：吉爾‧維森特 近期贏波率達 60%，而 阿魯卡 近 5 場輸足 2 場，主隊搶攻勢頭明顯。\n盤口備註：外圍暫僅回傳和局 3.3，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：吉爾‧維森特 近 5 場 WLLWW（3勝0和2負，9分）vs 阿魯卡 DDLDL（0勝3和2負，3分）。\n強弱懸殊：吉爾‧維森特 近期贏波率達 60%，而 阿魯卡 近 5 場輸足 2 場，主隊搶攻勢頭明顯。\n盤口備註：外圍暫僅回傳和局 3.35，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "60%",
         "drawPct": "22%",
@@ -168,7 +168,7 @@
         "notes": [
           "近況對比：吉爾‧維森特 近 5 場 WLLWW（3勝0和2負，9分）vs 阿魯卡 DDLDL（0勝3和2負，3分）。",
           "強弱懸殊：吉爾‧維森特 近期贏波率達 60%，而 阿魯卡 近 5 場輸足 2 場，主隊搶攻勢頭明顯。",
-          "盤口備註：外圍暫僅回傳和局 3.3，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 3.35，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "得分走勢：吉爾‧維森特 近 5 場取得 9 分（3勝0和2負），主場作戰有利先聲奪人。",
@@ -1416,6 +1416,31 @@
   "news": [
     {
       "id": "rss_1",
+      "cat": "傷停速報",
+      "impact": "高影響",
+      "impactClass": "tag-tomato",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "BBC SPORT · REAL RSS",
+      "title": "「致命」若昂·佩德羅強勢回歸——羅傑斯在 FPL 揭曉時預測到了嗎？",
+      "summary": "若昂·佩德羅在缺席兩個月後以進球標誌著他的車路士回歸。",
+      "highlights": [
+        "不到一個小時後，他在周日車路士3-1戰勝考文垂的英超聯賽中完成帽子戲法，對著電視鏡頭大喊“我回來了”。",
+        "幾位有影響力的夢幻英超內容創作者聲稱，週六看到證據表明，隊友摩根·羅傑斯 (Morgan Rogers) 在節禮日格林尼治標準時間 (GMT) 選拔截止日期前幾分鐘將若昂·佩德羅 (Joao Pedro) 放入了他的 FPL 球隊，並任命他為隊長，儘管車路士警告工作人員在選拔消息時要小心。",
+        "哈維阿隆索賽後國際米蘭觀景台 - 考文垂 1-3 車路士",
+        "藍軍已經連續 10 場比賽失去了他們的首選前鋒，這讓他們遠離了前四，並退出了卡拉寶杯。",
+        "若昂·佩德羅（Joao Pedro）去年從白禮頓花費了 6000 萬英鎊，他在對陣苦苦掙扎的天藍隊時的強力表現立即提醒人們，他對哈比·阿隆索（Xabi Alonso）的球隊有多麼重要。"
+      ],
+      "sources": [
+        {
+          "name": "BBC SPORT 英文原文 ↗",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "verifyQuery": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?"
+    },
+    {
+      "id": "rss_2",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -1439,7 +1464,7 @@
       "verifyQuery": "Hearts find a way amid derby bedlam as Hibs' troubles laid bare"
     },
     {
-      "id": "rss_2",
+      "id": "rss_3",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -1464,7 +1489,7 @@
       "verifyQuery": "Another 'huge mistake' - even Maresca says Donnarumma may need rest"
     },
     {
-      "id": "rss_3",
+      "id": "rss_4",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -1489,7 +1514,7 @@
       "verifyQuery": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal"
     },
     {
-      "id": "rss_4",
+      "id": "rss_5",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -1512,146 +1537,6 @@
         }
       ],
       "verifyQuery": "Will Rangers motor on after contrasting Boxing Day in title race?"
-    },
-    {
-      "id": "rss_5",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "BBC SPORT · REAL RSS",
-      "title": "我是誰？加上今天的其他測驗",
-      "summary": "透過今天的《我是誰？ 》、《五中五》和《腦筋急轉彎》來測試您的球知識。",
-      "highlights": [
-        "不要錯過每日比賽預測截止日期",
-        "每次猜錯後，您都會解鎖一條新線索。獲得正確答案所需的線索越少，分數就越高。",
-        "我們從這個測驗中收集什麼資訊？喜歡那個測驗嗎？接受五分之五 在五分鐘內給我們五個正確答案。",
-        "我們從這個測驗中收集什麼資訊？你能打敗我們的腦筋急轉彎嗎？猜猜這個極度困難的問題。在答案揭曉之前，你有五次生命。",
-        "聯絡我們 將您的測驗想法發送給我們"
-      ],
-      "sources": [
-        {
-          "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c6kggnredy42o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "verifyQuery": "Who am I? Plus today's other quizzes"
-    },
-    {
-      "id": "rss_6",
-      "cat": "傷停速報",
-      "impact": "高影響",
-      "impactClass": "tag-tomato",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "英超即時更新：佩德羅為車路士上演帽子戲法，受傷離場",
-      "summary": "尤里·蒂勒曼斯為曼聯首開紀錄，憑藉對諾定鹹森林的勝利，曼聯脫離了降級區。加入 ESPN 了解最新動態。",
-      "highlights": [
-        "頭條重點：英超即時更新：佩德羅為車路士上演帽子戲法，受傷離場",
-        "摘要解讀：尤里·蒂勒曼斯為曼聯首開紀錄，憑藉對諾定鹹森林的勝利，曼聯脫離了降級區。加入 ESPN 了解最新動態。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50851408/premier-league-live-updates-man-united-chelsea-arsenal"
-        }
-      ],
-      "verifyQuery": "Premier League live updates: Pedro hits hat trick for Chelsea, leaves injured"
-    },
-    {
-      "id": "rss_7",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "曼聯球迷在最新的抗議活動中將老特拉福德球場變成了綠色和金色",
-      "summary": "週日，數千名曼聯球迷將老特拉福德球場的內部變成了綠色和金色，這是他們對俱樂部所有權的最新抗議。",
-      "highlights": [
-        "頭條重點：曼聯球迷在最新的抗議活動中將老特拉福德球場變成了綠色和金色",
-        "摘要解讀：週日，數千名曼聯球迷將老特拉福德球場的內部變成了綠色和金色，這是他們對俱樂部所有權的最新抗議。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50892088/man-united-protests-glazers-ownership-green-gold"
-        }
-      ],
-      "verifyQuery": "Man United fans turn Old Trafford green and gold in latest protest"
-    },
-    {
-      "id": "rss_8",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "阿爾特塔暗示一月轉會：依賴球員保持健康是“有風險的”",
-      "summary": "阿爾特塔暗示阿森納將在一月份的轉會市場上積極尋求補強，此前他表示依靠球員在賽季後半程保持健康是「有風險的」。",
-      "highlights": [
-        "頭條重點：阿爾特塔暗示一月轉會：依賴球員保持健康是“有風險的”",
-        "摘要解讀：阿爾特塔暗示阿森納將在一月份的轉會市場上積極尋求補強，此前他表示依靠球員在賽季後半程保持健康是「有風險的」。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50872589/arsenal-mikel-arteta-transfers"
-        }
-      ],
-      "verifyQuery": "Arteta hints at January transfers: 'Risky' to rely on players staying fit"
-    },
-    {
-      "id": "rss_9",
-      "cat": "傷停速報",
-      "impact": "高影響",
-      "impactClass": "tag-tomato",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "若昂佩德羅在回歸擊沉考文垂後上演帽子戲法",
-      "summary": "若昂佩德羅重返車路士首發陣容，上演帽子戲法，幫助藍軍以 3-1 擊敗考文垂。",
-      "highlights": [
-        "頭條重點：若昂佩德羅在回歸擊沉考文垂後上演帽子戲法",
-        "摘要解讀：若昂佩德羅重返車路士首發陣容，上演帽子戲法，幫助藍軍以 3-1 擊敗考文垂。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/report/_/gameId/401878736"
-        }
-      ],
-      "verifyQuery": "João Pedro nets sublime hat-trick on return to sink Coventry"
-    },
-    {
-      "id": "rss_10",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "儘管多納魯馬最近犯了錯誤，曼城還是戰勝了紐卡素",
-      "summary": "儘管門將吉安路易吉·多納魯馬出現失誤，傑里米·多庫打入致勝一球，幫助曼城在紐卡素以 2-1 的比分戰勝英超聯賽。",
-      "highlights": [
-        "頭條重點：儘管多納魯馬最近犯了錯誤，曼城還是戰勝了紐卡素",
-        "摘要解讀：儘管門將吉安路易吉·多納魯馬出現失誤，傑里米·多庫打入致勝一球，幫助曼城在紐卡素以 2-1 的比分戰勝英超聯賽。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/report/_/gameId/401878732"
-        }
-      ],
-      "verifyQuery": "Man City overcome Newcastle despite latest Donnarumma error"
     }
   ]
 }
