@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27 10:15 HKT",
+  "updatedAt": "2026-12-27 11:10 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -25,7 +25,7 @@
       ],
       "consensus": "墨爾本城 主場略佔上風，建議留意半場走勢與入球大細",
       "injuryShort": "近況對比：墨爾本城 近 5 場 DWLWW（3勝1和1負，10分）vs 奧克蘭足球俱樂部 WLWDD（2勝2和1負，8分）。",
-      "injuryFull": "近況對比：墨爾本城 近 5 場 DWLWW（3勝1和1負，10分）vs 奧克蘭足球俱樂部 WLWDD（2勝2和1負，8分）。\n勢均力敵：雙方近 5 場得分差距僅 2 分，預計中場爭奪激烈，勝負或在一球之間。\n盤口備註：外圍暫僅回傳和局 3.6，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：墨爾本城 近 5 場 DWLWW（3勝1和1負，10分）vs 奧克蘭足球俱樂部 WLWDD（2勝2和1負，8分）。\n勢均力敵：雙方近 5 場得分差距僅 2 分，預計中場爭奪激烈，勝負或在一球之間。\n盤口備註：外圍暫僅回傳和局 3.55，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "48%",
         "drawPct": "26%",
@@ -40,7 +40,7 @@
         "notes": [
           "近況對比：墨爾本城 近 5 場 DWLWW（3勝1和1負，10分）vs 奧克蘭足球俱樂部 WLWDD（2勝2和1負，8分）。",
           "勢均力敵：雙方近 5 場得分差距僅 2 分，預計中場爭奪激烈，勝負或在一球之間。",
-          "盤口備註：外圍暫僅回傳和局 3.6，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 3.55，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "得分走勢：墨爾本城 近 5 場取得 10 分（3勝1和1負），主場作戰有利先聲奪人。",
@@ -718,7 +718,7 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "曼城擊敗紐卡素，多庫沒有讓多納魯馬臉紅",
+      "title": "曼城擊敗紐卡素，多庫讓多納魯馬臉紅",
       "summary": "傑里米·多庫（Jeremy Doku）出色的冰壺射門抵消了吉安路易吉·多納魯馬（Gianluigi Donnarumma）的另一場咆哮，曼城以 2-1 擊敗紐卡素聯隊，自 10 月以來首次在英超聯賽中取得背靠背勝利。",
       "highlights": [
         "傑里米·多庫（Jeremy Doku）出色的冰壺射門抵消了吉安路易吉·多納魯馬（Gianluigi Donnarumma）的另一場咆哮，曼城以 2-1 擊敗紐卡素聯隊，自 10 月以來首次在英超聯賽中取得背靠背勝利。",
@@ -743,9 +743,9 @@
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
       "title": "有爭議的赫爾城扳平比分，與利物浦戰平",
-      "summary": "赫爾城隊後來居上，1-1戰平利物浦，扳平比分，但由於喬·戈麥斯犯規，客隊暫時被迫以十人防守。",
+      "summary": "赫爾城後來居上，1-1戰平利物浦，扳平比分，但由於喬·戈麥斯犯規，客隊暫時被迫以十人防守。",
       "highlights": [
-        "赫爾城隊後來居上，1-1戰平利物浦，扳平比分，但由於喬·戈麥斯犯規，客隊暫時被迫以十人防守。",
+        "赫爾城後來居上，1-1戰平利物浦，扳平比分，但由於喬·戈麥斯犯規，客隊暫時被迫以十人防守。",
         "比賽報告：英超 - 赫爾城 1-1 利物浦",
         "出現錯誤",
         "僅適用於英國用戶。"
@@ -829,121 +829,6 @@
         }
       ],
       "verifyQuery": "Early Maddison strike gives Spurs narrow win over Bournemouth"
-    },
-    {
-      "id": "rss_6",
-      "cat": "傷停速報",
-      "impact": "高影響",
-      "impactClass": "tag-tomato",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "USMNT 的麥克格林如何在“我一生中最糟糕的一天”世界杯冷落後恢復元氣",
-      "summary": "中場球員傑克麥克格林錯過了美國國家隊 2026 年世界盃的陣容，但他告訴 ESPN，轉會斯托克城如何重振了他的職業生涯。",
-      "highlights": [
-        "頭條重點：USMNT 的麥克格林如何在“我一生中最糟糕的一天”世界杯冷落後恢復元氣",
-        "摘要解讀：中場球員傑克麥克格林錯過了美國國家隊 2026 年世界盃的陣容，但他告訴 ESPN，轉會斯托克城如何重振了他的職業生涯。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50818287/usmnt-jack-mcglynn-stoke-world-cup-championship"
-        }
-      ],
-      "verifyQuery": "How USMNT's McGlynn bounced back after 'worst day of my life' World Cup snub"
-    },
-    {
-      "id": "rss_7",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "由於這三個原因，聘請馬丁內斯擔任美國國家隊教練是一個很大的風險",
-      "summary": "如果馬丁內斯想要成為一名成功的美國國家隊教練，他需要做三件我們從未見過他做過的事情。",
-      "highlights": [
-        "頭條重點：由於這三個原因，聘請馬丁內斯擔任美國國家隊教練是一個很大的風險",
-        "摘要解讀：如果馬丁內斯想要成為一名成功的美國國家隊教練，他需要做三件我們從未見過他做過的事情。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50869812/usmnt-coach-roberto-martnez-risky-analysis-portugal"
-        }
-      ],
-      "verifyQuery": "Hiring Martínez as USMNT coach is a big risk for these three reasons"
-    },
-    {
-      "id": "rss_8",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "儘管多納魯馬最近犯了錯誤，曼城還是戰勝了紐卡素",
-      "summary": "儘管門將吉安路易吉·多納魯馬出現失誤，傑里米·多庫打入致勝一球，幫助曼城在紐卡素以 2-1 的比分戰勝英超聯賽。",
-      "highlights": [
-        "頭條重點：儘管多納魯馬最近犯了錯誤，曼城還是戰勝了紐卡素",
-        "摘要解讀：儘管門將吉安路易吉·多納魯馬出現失誤，傑里米·多庫打入致勝一球，幫助曼城在紐卡素以 2-1 的比分戰勝英超聯賽。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/report/_/gameId/401878732"
-        }
-      ],
-      "verifyQuery": "Man City overcome Newcastle despite latest Donnarumma error"
-    },
-    {
-      "id": "rss_9",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "波切蒂諾：任何一月加盟曼聯的球員都必須做好立即產生影響的準備",
-      "summary": "毛里西奧·波切蒂諾表示，曼聯一月份的任何簽約都需要做好立即產生影響的準備。",
-      "highlights": [
-        "頭條重點：波切蒂諾：任何一月加盟曼聯的球員都必須做好立即產生影響的準備",
-        "摘要解讀：毛里西奧·波切蒂諾表示，曼聯一月份的任何簽約都需要做好立即產生影響的準備。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50884162/man-united-january-transfer-window-pochettino-signings"
-        }
-      ],
-      "verifyQuery": "Pochettino: Any January Man United arrivals must be ready to make immediate impact"
-    },
-    {
-      "id": "rss_10",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "利物浦主帥伊勞拉怒斥裁判「失誤」導致赫爾扳平比分",
-      "summary": "利物浦主帥安多尼·伊勞拉認為，在節禮日1-1戰平赫爾城的比賽中，裁判圍繞喬·戈麥斯的決定是一個「錯誤」。",
-      "highlights": [
-        "頭條重點：利物浦主帥伊勞拉怒斥裁判「失誤」導致赫爾扳平比分",
-        "摘要解讀：利物浦主帥安多尼·伊勞拉認為，在節禮日1-1戰平赫爾城的比賽中，裁判圍繞喬·戈麥斯的決定是一個「錯誤」。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50886374/liverpool-andoni-iraola-hull-city"
-        }
-      ],
-      "verifyQuery": "Liverpool boss Iraola blasts referee 'mistake' leading to Hull equaliser"
     }
   ]
 }
