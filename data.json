@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28 06:56 HKT",
+  "updatedAt": "2026-12-28 07:20 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -1422,29 +1422,6 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "觀看：每日比賽",
-      "summary": "歡樂的英超聯賽繼續進行，三場比賽的精彩片段。",
-      "highlights": [
-        "頭條重點：觀看：每日比賽",
-        "摘要解讀：歡樂的英超聯賽繼續進行，三場比賽的精彩片段。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/iplayer/episode/m0035zc4?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "verifyQuery": "Watch: Match of the Day"
-    },
-    {
-      "id": "rss_2",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "BBC SPORT · REAL RSS",
       "title": "迪薩西頭球破門，皇宮戰平阿森納",
       "summary": "阿森納在塞爾赫斯特公園球場被水晶宮逼平，這意味著他們在英超積分榜上的優勢已經縮小到四分。",
       "highlights": [
@@ -1462,18 +1439,18 @@
       "verifyQuery": "Disasi header earns Palace deserved draw against Arsenal"
     },
     {
-      "id": "rss_3",
+      "id": "rss_2",
       "cat": "傷停速報",
       "impact": "高影響",
       "impactClass": "tag-tomato",
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "曼聯擊敗森林 拉許福特進球",
-      "summary": "曼聯在老特拉福德擊敗諾定鹹森林，取得本季第三場勝利，擺脫降級區。",
+      "title": "拉許福特進球，曼聯擊敗森林隊",
+      "summary": "Manchester United climb out of the relegation zone after picking up just their third win of the season at the expense of Nottingham Forest at Old Trafford.",
       "highlights": [
         "曼聯在老特拉福德擊敗諾定鹹森林，取得本季第三場勝利，擺脫降級區。",
-        "比賽報告：曼聯 2-0 諾定鹹森林",
+        "比赛报告：曼联 2-0 诺定咸森林",
         "出現錯誤",
         "僅適用於英國用戶。"
       ],
@@ -1486,7 +1463,7 @@
       "verifyQuery": "Rashford scores stunner as Man Utd beat Forest"
     },
     {
-      "id": "rss_4",
+      "id": "rss_3",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -1510,6 +1487,30 @@
       "verifyQuery": "Joao Pedro scores hat-trick as Chelsea win at Coventry"
     },
     {
+      "id": "rss_4",
+      "cat": "傷停速報",
+      "impact": "高影響",
+      "impactClass": "tag-tomato",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "BBC SPORT · REAL RSS",
+      "title": "阿森納的進球是否應該因手球而被判無效？",
+      "summary": "每日比賽評論員 Dion Dublin 和 Martin Keown 剖析了凱爾·哈弗茨 (Kyle Havertz) 在水晶宮為阿森納進球過程中的爭議。",
+      "highlights": [
+        "比賽報導：英超聯賽 - 水晶宮 1-1 阿森納",
+        "出現錯誤",
+        "每日比賽評論員 Dion Dublin 和 Martin Keown 剖析了凱爾·哈弗茨 (Kyle Havertz) 在水晶宮為阿森納進球過程中的爭議。",
+        "僅適用於英國用戶。"
+      ],
+      "sources": [
+        {
+          "name": "BBC SPORT 英文原文 ↗",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cq233n1l1j0zo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "verifyQuery": "Should Arsenal's goal have been ruled out for handball?"
+    },
+    {
       "id": "rss_5",
       "cat": "傷停速報",
       "impact": "高影響",
@@ -1517,7 +1518,7 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "曼城擊敗紐卡素，多庫讓多納魯馬臉紅",
+      "title": "曼城擊敗紐卡素，多庫沒有讓多納魯馬臉紅",
       "summary": "傑里米·多庫（Jeremy Doku）出色的冰壺射門抵消了吉安路易吉·多納魯馬（Gianluigi Donnarumma）的另一場咆哮，曼城以 2-1 擊敗紐卡素聯隊，自 10 月以來首次在英超聯賽中取得背靠背勝利。",
       "highlights": [
         "傑里米·多庫（Jeremy Doku）出色的冰壺射門抵消了吉安路易吉·多納魯馬（Gianluigi Donnarumma）的另一場咆哮，曼城以 2-1 擊敗紐卡素聯隊，自 10 月以來首次在英超聯賽中取得背靠背勝利。",
