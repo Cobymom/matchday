@@ -1,71 +1,7 @@
 {
-  "updatedAt": "2026-12-27 16:24 HKT",
+  "updatedAt": "2026-12-27 17:05 HKT",
   "liveIsReal": true,
   "matches": [
-    {
-      "id": "espn_401892115",
-      "league": "澳職",
-      "leagueEn": "A-LEAGUE",
-      "code": "ESPN-401892115",
-      "home": "墨爾本城",
-      "away": "奧克蘭足球俱樂部",
-      "homeEn": "Melbourne City FC",
-      "awayEn": "Auckland FC",
-      "kickoff": "12-27 15:00",
-      "countdown": "直播中 66'",
-      "timestamp": 1798354800,
-      "oddsDrop": false,
-      "aiPick": false,
-      "formHome": [
-        "D",
-        "W",
-        "L",
-        "W",
-        "W"
-      ],
-      "consensus": "滾球進行中：現時 墨爾本城 2-0 奧克蘭足球俱樂部，留意臨場控球與射門",
-      "injuryShort": "近況對比：墨爾本城 近 5 場 DWLWW（3勝1和1負，10分）vs 奧克蘭足球俱樂部 WLWDD（2勝2和1負，8分）。",
-      "injuryFull": "近況對比：墨爾本城 近 5 場 DWLWW（3勝1和1負，10分）vs 奧克蘭足球俱樂部 WLWDD（2勝2和1負，8分）。\n勢均力敵：雙方近 5 場得分差距僅 2 分，預計中場爭奪激烈，勝負或在一球之間。\n盤口備註：外圍暫僅回傳和局 3.85，主客勝未齊，落注前請先看馬會官方賠率。",
-      "predDetail": {
-        "homePct": "48%",
-        "drawPct": "26%",
-        "awayPct": "26%",
-        "advice": "滾球進行中：現時 墨爾本城 2-0 奧克蘭足球俱樂部，留意臨場控球與射門",
-        "attH": "76",
-        "attA": "59",
-        "defH": "68",
-        "defA": "64",
-        "formH": "LWW",
-        "formA": "WDD",
-        "notes": [
-          "近況對比：墨爾本城 近 5 場 DWLWW（3勝1和1負，10分）vs 奧克蘭足球俱樂部 WLWDD（2勝2和1負，8分）。",
-          "勢均力敵：雙方近 5 場得分差距僅 2 分，預計中場爭奪激烈，勝負或在一球之間。",
-          "盤口備註：外圍暫僅回傳和局 3.85，主客勝未齊，落注前請先看馬會官方賠率。"
-        ],
-        "pros": [
-          "得分走勢：墨爾本城 近 5 場取得 10 分（3勝1和1負），主場作戰有利先聲奪人。",
-          "進攻效率：模型評估 墨爾本城 進攻值為 76，比 奧克蘭足球俱樂部（59）高出 17 點，創造機會能力較強。",
-          "防守表現：墨爾本城 防守評分 68，對比 奧克蘭足球俱樂部 的 64，防線相對完整，失球風險較低。",
-          "戰意因素：奧克蘭足球俱樂部 近期只輸 1 場，墨爾本城 今仗必須搶攻先可以撕開缺口。",
-          "數據傾向：綜合模型勝率為主 48% / 和 26% / 客 26%，墨爾本城 佔有明顯數據優勢。"
-        ],
-        "cons": [
-          "客隊近況：奧克蘭足球俱樂部 近 5 場 WLWDD（8 分），具備一定反擊威脅。",
-          "破密集難度：墨爾本城 面對 澳職 同級對手，若早段未能入球易陷入苦戰。",
-          "和局風險：模型估算和局機會達 26%，偏高，需提防兩隊互交白卷或小比分打和。",
-          "賽程與體能：澳職 密戰連場，下半場後段雙方體能下滑，容易因失誤失球。",
-          "資訊限制：目前未有齊全主客和賠率，實際市場資金流向有待馬會官方核對。"
-        ]
-      },
-      "markets": {
-        "had": [],
-        "hdc": [],
-        "hilo": [],
-        "corners": [],
-        "fha": [],
-        "crs": []
-      }
-    },
     {
       "id": "espn_401892114",
       "league": "澳職",
@@ -76,7 +12,7 @@
       "homeEn": "Adelaide United FC",
       "awayEn": "Central Coast Mariners FC",
       "kickoff": "12-27 17:00",
-      "countdown": "未開波",
+      "countdown": "直播中 4'",
       "timestamp": 1798362000,
       "oddsDrop": false,
       "aiPick": false,
@@ -87,14 +23,14 @@
         "L",
         "L"
       ],
-      "consensus": "阿德萊德聯隊 主場略佔上風，建議留意半場走勢與入球大細",
+      "consensus": "滾球進行中：現時 阿德萊德聯隊 0-0 中央海岸水手隊，留意臨場控球與射門",
       "injuryShort": "近況對比：阿德萊德聯隊 近 5 場 DLLLL（0勝1和4負，1分）vs 中央海岸水手隊 WLLDL（1勝1和3負，4分）。",
-      "injuryFull": "近況對比：阿德萊德聯隊 近 5 場 DLLLL（0勝1和4負，1分）vs 中央海岸水手隊 WLLDL（1勝1和3負，4分）。\n低迷對決：兩隊近 5 場合計輸咗 7 場，狀態均欠佳，留意哪隊能率先打破悶局。\n盤口備註：外圍暫僅回傳和局 4.3，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：阿德萊德聯隊 近 5 場 DLLLL（0勝1和4負，1分）vs 中央海岸水手隊 WLLDL（1勝1和3負，4分）。\n低迷對決：兩隊近 5 場合計輸咗 7 場，狀態均欠佳，留意哪隊能率先打破悶局。\n盤口備註：外圍暫僅回傳和局 4.1，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "33%",
         "drawPct": "26%",
         "awayPct": "41%",
-        "advice": "阿德萊德聯隊 主場略佔上風，建議留意半場走勢與入球大細",
+        "advice": "滾球進行中：現時 阿德萊德聯隊 0-0 中央海岸水手隊，留意臨場控球與射門",
         "attH": "50",
         "attA": "59",
         "defH": "53",
@@ -104,7 +40,7 @@
         "notes": [
           "近況對比：阿德萊德聯隊 近 5 場 DLLLL（0勝1和4負，1分）vs 中央海岸水手隊 WLLDL（1勝1和3負，4分）。",
           "低迷對決：兩隊近 5 場合計輸咗 7 場，狀態均欠佳，留意哪隊能率先打破悶局。",
-          "盤口備註：外圍暫僅回傳和局 4.3，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 4.1，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "主場加成：雖然 阿德萊德聯隊 近 5 場僅得 1 分，但主場球迷氣氛有助穩住早段節奏。",
@@ -153,7 +89,7 @@
       ],
       "consensus": "AI 睇好 中洛錫安之心 主勝（或讓球主勝）",
       "injuryShort": "近況對比：中洛錫安之心 近 5 場 DWWWW（4勝1和0負，13分）vs 希伯尼安 DLLWL（1勝1和3負，4分）。",
-      "injuryFull": "近況對比：中洛錫安之心 近 5 場 DWWWW（4勝1和0負，13分）vs 希伯尼安 DLLWL（1勝1和3負，4分）。\n強弱懸殊：中洛錫安之心 近期贏波率達 80%，而 希伯尼安 近 5 場輸足 3 場，主隊搶攻勢頭明顯。\n盤口備註：外圍暫僅回傳和局 4.5，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：中洛錫安之心 近 5 場 DWWWW（4勝1和0負，13分）vs 希伯尼安 DLLWL（1勝1和3負，4分）。\n強弱懸殊：中洛錫安之心 近期贏波率達 80%，而 希伯尼安 近 5 場輸足 3 場，主隊搶攻勢頭明顯。\n盤口備註：外圍暫僅回傳和局 4.4，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "68%",
         "drawPct": "22%",
@@ -168,7 +104,7 @@
         "notes": [
           "近況對比：中洛錫安之心 近 5 場 DWWWW（4勝1和0負，13分）vs 希伯尼安 DLLWL（1勝1和3負，4分）。",
           "強弱懸殊：中洛錫安之心 近期贏波率達 80%，而 希伯尼安 近 5 場輸足 3 場，主隊搶攻勢頭明顯。",
-          "盤口備註：外圍暫僅回傳和局 4.5，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 4.4，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "得分走勢：中洛錫安之心 近 5 場取得 13 分（4勝1和0負），主場作戰有利先聲奪人。",
@@ -345,7 +281,7 @@
       ],
       "consensus": "曼聯 主場略佔上風，建議留意半場走勢與入球大細",
       "injuryShort": "近況對比：曼聯 近 5 場 LLDWL（1勝1和3負，4分）vs 諾定咸森林 DDDDW（1勝4和0負，7分）。",
-      "injuryFull": "近況對比：曼聯 近 5 場 LLDWL（1勝1和3負，4分）vs 諾定咸森林 DDDDW（1勝4和0負，7分）。\n和味極濃：兩隊近 5 場夾埋打出 5 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 3.7，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：曼聯 近 5 場 LLDWL（1勝1和3負，4分）vs 諾定咸森林 DDDDW（1勝4和0負，7分）。\n和味極濃：兩隊近 5 場夾埋打出 5 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 3.65，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "33%",
         "drawPct": "26%",
@@ -360,7 +296,7 @@
         "notes": [
           "近況對比：曼聯 近 5 場 LLDWL（1勝1和3負，4分）vs 諾定咸森林 DDDDW（1勝4和0負，7分）。",
           "和味極濃：兩隊近 5 場夾埋打出 5 場和局，踢法偏保守，入球數可能偏低。",
-          "盤口備註：外圍暫僅回傳和局 3.7，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 3.65，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "主場加成：雖然 曼聯 近 5 場僅得 4 分，但主場球迷氣氛有助穩住早段節奏。",
@@ -705,42 +641,216 @@
         "fha": [],
         "crs": []
       }
+    },
+    {
+      "id": "espn_401892115",
+      "league": "澳職",
+      "leagueEn": "A-LEAGUE",
+      "code": "ESPN-401892115",
+      "home": "墨爾本城",
+      "away": "奧克蘭足球俱樂部",
+      "homeEn": "Melbourne City FC",
+      "awayEn": "Auckland FC",
+      "kickoff": "12-27 15:00",
+      "countdown": "已完場",
+      "timestamp": 1798354800,
+      "oddsDrop": false,
+      "aiPick": false,
+      "formHome": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "consensus": "完場賽果：墨爾本城 3-0 奧克蘭足球俱樂部",
+      "injuryShort": "近況對比：墨爾本城 近 5 場 WDWLW（3勝1和1負，10分）vs 奧克蘭足球俱樂部 LWLWD（2勝1和2負，7分）。",
+      "injuryFull": "近況對比：墨爾本城 近 5 場 WDWLW（3勝1和1負，10分）vs 奧克蘭足球俱樂部 LWLWD（2勝1和2負，7分）。\n強弱懸殊：墨爾本城 近期贏波率達 60%，而 奧克蘭足球俱樂部 近 5 場輸足 2 場，主隊搶攻勢頭明顯。\n陣容提示：澳職 臨場變數較大，建議開波前 1 小時確認兩隊正選名單。",
+      "predDetail": {
+        "homePct": "51%",
+        "drawPct": "26%",
+        "awayPct": "23%",
+        "advice": "完場賽果：墨爾本城 3-0 奧克蘭足球俱樂部",
+        "attH": "77",
+        "attA": "56",
+        "defH": "68",
+        "defA": "61",
+        "formH": "WLW",
+        "formA": "LWD",
+        "notes": [
+          "近況對比：墨爾本城 近 5 場 WDWLW（3勝1和1負，10分）vs 奧克蘭足球俱樂部 LWLWD（2勝1和2負，7分）。",
+          "強弱懸殊：墨爾本城 近期贏波率達 60%，而 奧克蘭足球俱樂部 近 5 場輸足 2 場，主隊搶攻勢頭明顯。",
+          "陣容提示：澳職 臨場變數較大，建議開波前 1 小時確認兩隊正選名單。"
+        ],
+        "pros": [
+          "得分走勢：墨爾本城 近 5 場取得 10 分（3勝1和1負），主場作戰有利先聲奪人。",
+          "進攻效率：模型評估 墨爾本城 進攻值為 77，比 奧克蘭足球俱樂部（56）高出 21 點，創造機會能力較強。",
+          "防守表現：墨爾本城 防守評分 68，對比 奧克蘭足球俱樂部 的 61，防線相對完整，失球風險較低。",
+          "對手弱點：奧克蘭足球俱樂部 近 5 場錄得 2 場敗仗，作客防守專注力或受考驗。",
+          "數據傾向：綜合模型勝率為主 51% / 和 26% / 客 23%，墨爾本城 佔有明顯數據優勢。"
+        ],
+        "cons": [
+          "客隊近況：奧克蘭足球俱樂部 近 5 場 LWLWD（7 分），具備一定反擊威脅。",
+          "破密集難度：墨爾本城 面對 澳職 同級對手，若早段未能入球易陷入苦戰。",
+          "和局風險：模型估算和局機會達 26%，偏高，需提防兩隊互交白卷或小比分打和。",
+          "賽程與體能：澳職 密戰連場，下半場後段雙方體能下滑，容易因失誤失球。",
+          "資訊限制：目前未有齊全主客和賠率，實際市場資金流向有待馬會官方核對。"
+        ]
+      },
+      "markets": {
+        "had": [],
+        "hdc": [],
+        "hilo": [],
+        "corners": [],
+        "fha": [],
+        "crs": []
+      }
     }
   ],
-  "ftResults": {},
+  "ftResults": {
+    "espn_401892115": {
+      "finished": true,
+      "homeScore": 3,
+      "awayScore": 0,
+      "htHome": 0,
+      "htAway": 0,
+      "corners": 0
+    }
+  },
   "liveMatches": [
+    {
+      "id": "espn_live_401892114",
+      "league": "澳職",
+      "home": "阿德萊德聯隊",
+      "away": "中央海岸水手隊",
+      "homeScore": 0,
+      "awayScore": 0,
+      "minute": "4'",
+      "isReal": true,
+      "isFinished": false,
+      "ballX": 36,
+      "ballY": 50,
+      "side": "away",
+      "phase": "attack",
+      "actionText": "[4'] First Half begins.",
+      "stats": {
+        "possH": 43,
+        "shotsH": 1,
+        "shotsA": 0,
+        "onTargetH": 0,
+        "onTargetA": 0,
+        "dangerH": 1,
+        "dangerA": 0,
+        "cornersH": 1,
+        "cornersA": 1
+      },
+      "events": [
+        {
+          "min": "4'",
+          "tag": "戰況",
+          "tagClass": "tag-green",
+          "text": "First Half begins.",
+          "side": "away",
+          "evType": "info"
+        }
+      ]
+    },
     {
       "id": "espn_live_401892115",
       "league": "澳職",
       "home": "墨爾本城",
       "away": "奧克蘭足球俱樂部",
-      "homeScore": 2,
+      "homeScore": 3,
       "awayScore": 0,
-      "minute": "66'",
+      "minute": 90,
       "isReal": true,
-      "isFinished": false,
-      "ballX": 62,
-      "ballY": 36,
-      "side": "home",
-      "phase": "danger",
-      "actionText": "[64'] 馬修萊基 (墨爾本城 FC) 第 64 分鐘黃牌",
+      "isFinished": true,
+      "ballX": 36,
+      "ballY": 50,
+      "side": "away",
+      "phase": "attack",
+      "actionText": "[89'] 奧克蘭，換人。亞倫·卡特賴特取代拉克蘭·布魯克。",
       "stats": {
-        "possH": 61,
-        "shotsH": 10,
-        "shotsA": 7,
-        "onTargetH": 3,
+        "possH": 55,
+        "shotsH": 17,
+        "shotsA": 8,
+        "onTargetH": 5,
         "onTargetA": 3,
-        "dangerH": 10,
-        "dangerA": 7,
-        "cornersH": 4,
-        "cornersA": 1
+        "dangerH": 17,
+        "dangerA": 8,
+        "cornersH": 5,
+        "cornersA": 2
       },
       "events": [
+        {
+          "min": "89'",
+          "tag": "換人",
+          "tagClass": "tag-steel",
+          "text": "奧克蘭，換人。亞倫·卡特賴特取代拉克蘭·布魯克。",
+          "side": "away",
+          "evType": "subst"
+        },
+        {
+          "min": "88'",
+          "tag": "黃牌",
+          "tagClass": "tag-yellow",
+          "text": "墨爾本城球員卡維安·拉赫馬尼 (Kavian Rahmani) 因嚴重犯規而被出示黃牌。",
+          "side": "home",
+          "evType": "card"
+        },
+        {
+          "min": "80'",
+          "tag": "換人",
+          "tagClass": "tag-steel",
+          "text": "奧克蘭，換人。伊薩普林斯 (Isa Prins) 接替馬利勒魯艾 (Marley Leuluai)。",
+          "side": "away",
+          "evType": "subst"
+        },
+        {
+          "min": "79'",
+          "tag": "入球",
+          "tagClass": "tag-cobalt",
+          "text": "目標！ 墨爾本城球員馬克斯·卡普託大禁區中央右腳射門，球從左下角飛進球門，球進了！ 墨爾本城 3-0 奧克蘭。阿齊茲·貝希奇協助。",
+          "side": "home",
+          "evType": "goal"
+        },
+        {
+          "min": "79'",
+          "tag": "換人",
+          "tagClass": "tag-steel",
+          "text": "墨爾本城換人。劳伦斯·黄 (Lawrence Wong) 接替埃米利亚诺·马孔德斯 (Emiliano Marcondes)。",
+          "side": "home",
+          "evType": "subst"
+        },
+        {
+          "min": "79'",
+          "tag": "換人",
+          "tagClass": "tag-steel",
+          "text": "墨爾本城換人。亞歷山德羅·洛帕內 (Alessandro Lopane) 接替馬修·萊基 (Mathew Leckie)。",
+          "side": "home",
+          "evType": "subst"
+        },
+        {
+          "min": "79'",
+          "tag": "換人",
+          "tagClass": "tag-steel",
+          "text": "墨爾本城換人。馬克斯·卡普托取代阿維爾·馬比爾。",
+          "side": "home",
+          "evType": "subst"
+        },
+        {
+          "min": "73'",
+          "tag": "換人",
+          "tagClass": "tag-steel",
+          "text": "墨爾本城換人。貝西安·庫特萊希 (Besian Kutleshi) 取代馬修斯·羅塞托 (Matheus Rossetto)。",
+          "side": "home",
+          "evType": "subst"
+        },
         {
           "min": "64'",
           "tag": "黃牌",
           "tagClass": "tag-yellow",
-          "text": "馬修萊基 (墨爾本城 FC) 第 64 分鐘黃牌",
+          "text": "馬修·萊基（墨爾本城）因嚴重犯規而被出示黃牌。",
           "side": "home",
           "evType": "card"
         },
@@ -748,7 +858,7 @@
           "min": "62'",
           "tag": "換人",
           "tagClass": "tag-steel",
-          "text": "Substitution, Auckland. Oliver Middleton replaces Jonty Bidois.",
+          "text": "奧克蘭，換人。奧利佛·米德爾頓取代喬蒂·比多伊斯。",
           "side": "away",
           "evType": "subst"
         },
@@ -759,38 +869,6 @@
           "text": "奧克蘭球員喬蒂·比多伊斯吃到一張黃牌。",
           "side": "away",
           "evType": "card"
-        },
-        {
-          "min": "59'",
-          "tag": "黃牌",
-          "tagClass": "tag-yellow",
-          "text": "卡梅倫·豪伊森（奧克蘭）因嚴重犯規而被出示黃牌。",
-          "side": "away",
-          "evType": "card"
-        },
-        {
-          "min": "54'",
-          "tag": "戰況",
-          "tagClass": "tag-green",
-          "text": "比賽延誤（墨爾本城）。 VAR檢查。",
-          "side": "home",
-          "evType": "info"
-        },
-        {
-          "min": "51'",
-          "tag": "入球",
-          "tagClass": "tag-cobalt",
-          "text": "奧克蘭的拉克蘭貝利斯 (Lachlan Bayliss) 烏龍球。 墨爾本城 2, 奧克蘭 0.",
-          "side": "home",
-          "evType": "goal"
-        },
-        {
-          "min": "44'",
-          "tag": "換人",
-          "tagClass": "tag-steel",
-          "text": "墨爾本城換人。羅蘭·巴拉赫 (Roland Ballah) 接替受傷的梅丁·梅梅蒂 (Medin Memeti)。",
-          "side": "home",
-          "evType": "subst"
         }
       ]
     }
@@ -915,121 +993,6 @@
         }
       ],
       "verifyQuery": "Early Maddison strike gives Spurs narrow win over Bournemouth"
-    },
-    {
-      "id": "rss_6",
-      "cat": "傷停速報",
-      "impact": "高影響",
-      "impactClass": "tag-tomato",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "ESPN ScoutCenter：利物浦可以簽下誰來長期替代薩拉赫？普利西奇是答案嗎？",
-      "summary": "利物浦擁有許多天生的左翼球員，但俱樂部會在右翼取代穆罕默德·薩拉赫嗎？如果他們願意的話，我們會查看數據來找到合適的選擇。",
-      "highlights": [
-        "頭條重點：ESPN ScoutCenter：利物浦可以簽下誰來長期替代薩拉赫？普利西奇是答案嗎？",
-        "摘要解讀：利物浦擁有許多天生的左翼球員，但俱樂部會在右翼取代穆罕默德·薩拉赫嗎？如果他們願意的話，我們會查看數據來找到合適的選擇。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50856406/scoutcenter-liverpool-winger-transfer-options-mo-salah"
-        }
-      ],
-      "verifyQuery": "ESPN ScoutCenter: Who could Liverpool sign to replace Salah long term? Is Pulisic the answer?"
-    },
-    {
-      "id": "rss_7",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "轉會傳聞、新聞：利物浦引進巴塞隆拿的巴爾德",
-      "summary": "利物浦正在尋找巴塞隆拿，以加強他們的後防線。 Transfer Talk 有最新的。",
-      "highlights": [
-        "頭條重點：轉會傳聞、新聞：利物浦引進巴塞隆拿的巴爾德",
-        "摘要解讀：利物浦正在尋找巴塞隆拿，以加強他們的後防線。 Transfer Talk 有最新的。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde"
-        }
-      ],
-      "verifyQuery": "Transfer rumors, news: Liverpool make move for Barcelona's Balde"
-    },
-    {
-      "id": "rss_8",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "儘管多納魯馬最近犯了錯誤，曼城還是戰勝了紐卡素",
-      "summary": "儘管門將吉安路易吉·多納魯馬出現失誤，傑里米·多庫打入致勝一球，幫助曼城在紐卡素以 2-1 的比分戰勝英超聯賽。",
-      "highlights": [
-        "頭條重點：儘管多納魯馬最近犯了錯誤，曼城還是戰勝了紐卡素",
-        "摘要解讀：儘管門將吉安路易吉·多納魯馬出現失誤，傑里米·多庫打入致勝一球，幫助曼城在紐卡素以 2-1 的比分戰勝英超聯賽。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/report/_/gameId/401878732"
-        }
-      ],
-      "verifyQuery": "Man City overcome Newcastle despite latest Donnarumma error"
-    },
-    {
-      "id": "rss_9",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "波切蒂諾：任何一月加盟曼聯的球員都必須做好立即產生影響的準備",
-      "summary": "毛里西奧·波切蒂諾表示，曼聯一月份的任何簽約都需要做好立即產生影響的準備。",
-      "highlights": [
-        "頭條重點：波切蒂諾：任何一月加盟曼聯的球員都必須做好立即產生影響的準備",
-        "摘要解讀：毛里西奧·波切蒂諾表示，曼聯一月份的任何簽約都需要做好立即產生影響的準備。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50884162/man-united-january-transfer-window-pochettino-signings"
-        }
-      ],
-      "verifyQuery": "Pochettino: Any January Man United arrivals must be ready to make immediate impact"
-    },
-    {
-      "id": "rss_10",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "利物浦主帥伊勞拉怒斥裁判「失誤」導致赫爾扳平比分",
-      "summary": "利物浦主帥安多尼·伊勞拉認為，在節禮日1-1戰平赫爾城的比賽中，裁判圍繞喬·戈麥斯的決定是一個「錯誤」。",
-      "highlights": [
-        "頭條重點：利物浦主帥伊勞拉怒斥裁判「失誤」導致赫爾扳平比分",
-        "摘要解讀：利物浦主帥安多尼·伊勞拉認為，在節禮日1-1戰平赫爾城的比賽中，裁判圍繞喬·戈麥斯的決定是一個「錯誤」。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50886374/liverpool-andoni-iraola-hull-city"
-        }
-      ],
-      "verifyQuery": "Liverpool boss Iraola blasts referee 'mistake' leading to Hull equaliser"
     }
   ]
 }
