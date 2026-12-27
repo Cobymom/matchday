@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27 19:26 HKT",
+  "updatedAt": "2026-12-27 19:57 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -456,7 +456,7 @@
       "leagueEn": "PRIMEIRA",
       "code": "ESPN-401885355",
       "home": "吉爾‧維森特",
-      "away": "阿魯卡",
+      "away": "Arouca",
       "homeEn": "Gil Vicente",
       "awayEn": "Arouca",
       "kickoff": "12-29 02:45",
@@ -472,8 +472,8 @@
         "W"
       ],
       "consensus": "AI 睇好 吉爾‧維森特 主勝（或讓球主勝）",
-      "injuryShort": "近況對比：吉爾‧維森特 近 5 場 WLLWW（3勝0和2負，9分）vs 阿魯卡 DDLDL（0勝3和2負，3分）。",
-      "injuryFull": "近況對比：吉爾‧維森特 近 5 場 WLLWW（3勝0和2負，9分）vs 阿魯卡 DDLDL（0勝3和2負，3分）。\n強弱懸殊：吉爾‧維森特 近期贏波率達 60%，而 阿魯卡 近 5 場輸足 2 場，主隊搶攻勢頭明顯。\n盤口備註：外圍暫僅回傳和局 3.3，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryShort": "近況對比：吉爾‧維森特 近 5 場 WLLWW（3勝0和2負，9分）vs Arouca DDLDL（0勝3和2負，3分）。",
+      "injuryFull": "近況對比：吉爾‧維森特 近 5 場 WLLWW（3勝0和2負，9分）vs Arouca DDLDL（0勝3和2負，3分）。\n強弱懸殊：吉爾‧維森特 近期贏波率達 60%，而 Arouca 近 5 場輸足 2 場，主隊搶攻勢頭明顯。\n盤口備註：外圍暫僅回傳和局 3.3，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "60%",
         "drawPct": "22%",
@@ -486,19 +486,19 @@
         "formH": "LWW",
         "formA": "LDL",
         "notes": [
-          "近況對比：吉爾‧維森特 近 5 場 WLLWW（3勝0和2負，9分）vs 阿魯卡 DDLDL（0勝3和2負，3分）。",
-          "強弱懸殊：吉爾‧維森特 近期贏波率達 60%，而 阿魯卡 近 5 場輸足 2 場，主隊搶攻勢頭明顯。",
+          "近況對比：吉爾‧維森特 近 5 場 WLLWW（3勝0和2負，9分）vs Arouca DDLDL（0勝3和2負，3分）。",
+          "強弱懸殊：吉爾‧維森特 近期贏波率達 60%，而 Arouca 近 5 場輸足 2 場，主隊搶攻勢頭明顯。",
           "盤口備註：外圍暫僅回傳和局 3.3，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "得分走勢：吉爾‧維森特 近 5 場取得 9 分（3勝0和2負），主場作戰有利先聲奪人。",
-          "進攻效率：模型評估 吉爾‧維森特 進攻值為 80，比 阿魯卡（45）高出 35 點，創造機會能力較強。",
-          "防守表現：吉爾‧維森特 防守評分 65，對比 阿魯卡 的 57，防線相對完整，失球風險較低。",
-          "對手弱點：阿魯卡 近 5 場錄得 2 場敗仗，作客防守專注力或受考驗。",
+          "進攻效率：模型評估 吉爾‧維森特 進攻值為 80，比 Arouca（45）高出 35 點，創造機會能力較強。",
+          "防守表現：吉爾‧維森特 防守評分 65，對比 Arouca 的 57，防線相對完整，失球風險較低。",
+          "對手弱點：Arouca 近 5 場錄得 2 場敗仗，作客防守專注力或受考驗。",
           "數據傾向：綜合模型勝率為主 60% / 和 22% / 客 18%，吉爾‧維森特 佔有明顯數據優勢。"
         ],
         "cons": [
-          "客隊近況：阿魯卡 近 5 場 DDLDL（3 分），雖然狀態一般，但穩守反擊仍可能偷襲得手。",
+          "客隊近況：Arouca 近 5 場 DDLDL（3 分），雖然狀態一般，但穩守反擊仍可能偷襲得手。",
           "自身隱憂：吉爾‧維森特 近 5 場輸足 2 場，後防線穩定性令人擔心。",
           "和局風險：模型估算和局機會達 22%，一旦比賽拉鋸，補時階段仍有失分可能。",
           "賽程與體能：葡超 密戰連場，下半場後段雙方體能下滑，容易因失誤失球。",
@@ -781,7 +781,7 @@
           "min": "79'",
           "tag": "入球",
           "tagClass": "tag-cobalt",
-          "text": "目標！ 墨爾本城球員馬克斯·卡普託大禁區中央右腳射門，球從左下角飛進球門，球進了！ 墨爾本城 3-0 奧克蘭。阿齊茲·貝希奇協助。",
+          "text": "目標！ 墨爾本城球員馬克斯·卡普託大禁區中央右腳射門，球從左下角飛進球門，球進了！ 墨爾本城 3-0 奧克蘭！阿齊茲·貝希奇協助。",
           "side": "home",
           "evType": "goal"
         },
@@ -853,11 +853,11 @@
       "minute": 90,
       "isReal": true,
       "isFinished": true,
-      "ballX": 64,
+      "ballX": 36,
       "ballY": 50,
-      "side": "home",
+      "side": "away",
       "phase": "attack",
-      "actionText": "[90'+5'] 下半場結束，阿德萊德聯隊3-0中央海岸水手。",
+      "actionText": "[90'+5'] 下半場結束，阿德萊德聯3-0中央海岸水手。",
       "stats": {
         "possH": 51,
         "shotsH": 21,
@@ -874,8 +874,8 @@
           "min": "90'+5'",
           "tag": "戰況",
           "tagClass": "tag-green",
-          "text": "下半場結束，阿德萊德聯隊3-0中央海岸水手。",
-          "side": "home",
+          "text": "下半場結束，阿德萊德聯3-0中央海岸水手。",
+          "side": "away",
           "evType": "info"
         },
         {
@@ -1073,121 +1073,6 @@
         }
       ],
       "verifyQuery": "Early Maddison strike gives Spurs narrow win over Bournemouth"
-    },
-    {
-      "id": "rss_6",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "轉會傳聞、新聞：如果小維尼修斯離開，皇家馬德里想要哈蘭德和奧利塞",
-      "summary": "如果維尼修斯·儒尼奧爾離開伯納烏，皇家馬德里可能會轉向曼城前鋒埃爾林·哈蘭德或拜仁慕尼黑邊鋒邁克爾·奧利斯。 Transfer Talk 有最新的。",
-      "highlights": [
-        "頭條重點：轉會傳聞、新聞：如果小維尼修斯離開，皇家馬德里想要哈蘭德和奧利塞",
-        "摘要解讀：如果維尼修斯·儒尼奧爾離開伯納烏，皇家馬德里可能會轉向曼城前鋒埃爾林·哈蘭德或拜仁慕尼黑邊鋒邁克爾·奧利斯。 Transfer Talk 有最新的。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50890201/transfer-rumors-news-real-madrid-haaland-olise-vinicius"
-        }
-      ],
-      "verifyQuery": "Transfer rumors, news: Real Madrid want Haaland, Olise if Vinícius Júnior leaves"
-    },
-    {
-      "id": "rss_7",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "阿爾特塔暗示一月轉會：依賴球員保持健康是“有風險的”",
-      "summary": "阿爾特塔暗示阿森納將在一月份的轉會市場上積極尋求補強，此前他表示依靠球員在賽季後半程保持健康是「有風險的」。",
-      "highlights": [
-        "頭條重點：阿爾特塔暗示一月轉會：依賴球員保持健康是“有風險的”",
-        "摘要解讀：阿爾特塔暗示阿森納將在一月份的轉會市場上積極尋求補強，此前他表示依靠球員在賽季後半程保持健康是「有風險的」。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50872589/arsenal-mikel-arteta-transfers"
-        }
-      ],
-      "verifyQuery": "Arteta hints at January transfers: 'Risky' to rely on players staying fit"
-    },
-    {
-      "id": "rss_8",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "波切蒂諾：任何一月加盟曼聯的球員都必須做好立即產生影響的準備",
-      "summary": "毛里西奧·波切蒂諾表示，曼聯一月份的任何簽約都需要做好立即產生影響的準備。",
-      "highlights": [
-        "頭條重點：波切蒂諾：任何一月加盟曼聯的球員都必須做好立即產生影響的準備",
-        "摘要解讀：毛里西奧·波切蒂諾表示，曼聯一月份的任何簽約都需要做好立即產生影響的準備。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50884162/man-united-january-transfer-window-pochettino-signings"
-        }
-      ],
-      "verifyQuery": "Pochettino: Any January Man United arrivals must be ready to make immediate impact"
-    },
-    {
-      "id": "rss_9",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "儘管多納魯馬最近犯了錯誤，曼城還是戰勝了紐卡素",
-      "summary": "儘管門將吉安路易吉·多納魯馬出現失誤，傑里米·多庫打入致勝一球，幫助曼城在紐卡素以 2-1 的比分戰勝英超聯賽。",
-      "highlights": [
-        "頭條重點：儘管多納魯馬最近犯了錯誤，曼城還是戰勝了紐卡素",
-        "摘要解讀：儘管門將吉安路易吉·多納魯馬出現失誤，傑里米·多庫打入致勝一球，幫助曼城在紐卡素以 2-1 的比分戰勝英超聯賽。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/report/_/gameId/401878732"
-        }
-      ],
-      "verifyQuery": "Man City overcome Newcastle despite latest Donnarumma error"
-    },
-    {
-      "id": "rss_10",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "利物浦主帥伊勞拉怒斥裁判「失誤」導致赫爾扳平比分",
-      "summary": "利物浦主帥安多尼·伊勞拉認為，在節禮日1-1戰平赫爾城的比賽中，裁判圍繞喬·戈麥斯的決定是一個「錯誤」。",
-      "highlights": [
-        "頭條重點：利物浦主帥伊勞拉怒斥裁判「失誤」導致赫爾扳平比分",
-        "摘要解讀：利物浦主帥安多尼·伊勞拉認為，在節禮日1-1戰平赫爾城的比賽中，裁判圍繞喬·戈麥斯的決定是一個「錯誤」。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50886374/liverpool-andoni-iraola-hull-city"
-        }
-      ],
-      "verifyQuery": "Liverpool boss Iraola blasts referee 'mistake' leading to Hull equaliser"
     }
   ]
 }
