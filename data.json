@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27 19:57 HKT",
+  "updatedAt": "2026-12-27 20:19 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -7,12 +7,12 @@
       "league": "蘇超",
       "leagueEn": "SPL",
       "code": "ESPN-401878299",
-      "home": "中洛錫安之心",
-      "away": "希伯尼安",
+      "home": "Heart of Midlothian",
+      "away": "Hibernian",
       "homeEn": "Heart of Midlothian",
       "awayEn": "Hibernian",
       "kickoff": "12-27 20:00",
-      "countdown": "未開波",
+      "countdown": "直播中 19'",
       "timestamp": 1798372800,
       "oddsDrop": false,
       "aiPick": false,
@@ -23,14 +23,14 @@
         "W",
         "W"
       ],
-      "consensus": "AI 睇好 中洛錫安之心 主勝（或讓球主勝）",
-      "injuryShort": "近況對比：中洛錫安之心 近 5 場 DWWWW（4勝1和0負，13分）vs 希伯尼安 DLLWL（1勝1和3負，4分）。",
-      "injuryFull": "近況對比：中洛錫安之心 近 5 場 DWWWW（4勝1和0負，13分）vs 希伯尼安 DLLWL（1勝1和3負，4分）。\n強弱懸殊：中洛錫安之心 近期贏波率達 80%，而 希伯尼安 近 5 場輸足 3 場，主隊搶攻勢頭明顯。\n盤口備註：外圍暫僅回傳和局 4.4，主客勝未齊，落注前請先看馬會官方賠率。",
+      "consensus": "滾球進行中：現時 Heart of Midlothian 0-0 Hibernian，留意臨場控球與射門",
+      "injuryShort": "近況對比：Heart of Midlothian 近 5 場 DWWWW（4勝1和0負，13分）vs Hibernian DLLWL（1勝1和3負，4分）。",
+      "injuryFull": "近況對比：Heart of Midlothian 近 5 場 DWWWW（4勝1和0負，13分）vs Hibernian DLLWL（1勝1和3負，4分）。\n強弱懸殊：Heart of Midlothian 近期贏波率達 80%，而 Hibernian 近 5 場輸足 3 場，主隊搶攻勢頭明顯。\n盤口備註：外圍暫僅回傳和局 4.4，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "68%",
         "drawPct": "22%",
         "awayPct": "10%",
-        "advice": "AI 睇好 中洛錫安之心 主勝（或讓球主勝）",
+        "advice": "滾球進行中：現時 Heart of Midlothian 0-0 Hibernian，留意臨場控球與射門",
         "attH": "88",
         "attA": "43",
         "defH": "73",
@@ -38,20 +38,20 @@
         "formH": "WWW",
         "formA": "LWL",
         "notes": [
-          "近況對比：中洛錫安之心 近 5 場 DWWWW（4勝1和0負，13分）vs 希伯尼安 DLLWL（1勝1和3負，4分）。",
-          "強弱懸殊：中洛錫安之心 近期贏波率達 80%，而 希伯尼安 近 5 場輸足 3 場，主隊搶攻勢頭明顯。",
+          "近況對比：Heart of Midlothian 近 5 場 DWWWW（4勝1和0負，13分）vs Hibernian DLLWL（1勝1和3負，4分）。",
+          "強弱懸殊：Heart of Midlothian 近期贏波率達 80%，而 Hibernian 近 5 場輸足 3 場，主隊搶攻勢頭明顯。",
           "盤口備註：外圍暫僅回傳和局 4.4，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
-          "得分走勢：中洛錫安之心 近 5 場取得 13 分（4勝1和0負），主場作戰有利先聲奪人。",
-          "進攻效率：模型評估 中洛錫安之心 進攻值為 88，比 希伯尼安（43）高出 45 點，創造機會能力較強。",
-          "防守表現：中洛錫安之心 防守評分 73，對比 希伯尼安 的 56，防線相對完整，失球風險較低。",
-          "對手弱點：希伯尼安 近 5 場錄得 3 場敗仗，作客防守專注力或受考驗。",
-          "數據傾向：綜合模型勝率為主 68% / 和 22% / 客 10%，中洛錫安之心 佔有明顯數據優勢。"
+          "得分走勢：Heart of Midlothian 近 5 場取得 13 分（4勝1和0負），主場作戰有利先聲奪人。",
+          "進攻效率：模型評估 Heart of Midlothian 進攻值為 88，比 Hibernian（43）高出 45 點，創造機會能力較強。",
+          "防守表現：Heart of Midlothian 防守評分 73，對比 Hibernian 的 56，防線相對完整，失球風險較低。",
+          "對手弱點：Hibernian 近 5 場錄得 3 場敗仗，作客防守專注力或受考驗。",
+          "數據傾向：綜合模型勝率為主 68% / 和 22% / 客 10%，Heart of Midlothian 佔有明顯數據優勢。"
         ],
         "cons": [
-          "客隊近況：希伯尼安 近 5 場 DLLWL（4 分），雖然狀態一般，但穩守反擊仍可能偷襲得手。",
-          "破密集難度：中洛錫安之心 面對 蘇超 同級對手，若早段未能入球易陷入苦戰。",
+          "客隊近況：Hibernian 近 5 場 DLLWL（4 分），雖然狀態一般，但穩守反擊仍可能偷襲得手。",
+          "破密集難度：Heart of Midlothian 面對 蘇超 同級對手，若早段未能入球易陷入苦戰。",
           "和局風險：模型估算和局機會達 22%，一旦比賽拉鋸，補時階段仍有失分可能。",
           "賽程與體能：蘇超 密戰連場，下半場後段雙方體能下滑，容易因失誤失球。",
           "資訊限制：目前未有齊全主客和賠率，實際市場資金流向有待馬會官方核對。"
@@ -71,7 +71,7 @@
       "league": "英超",
       "leagueEn": "EPL",
       "code": "ESPN-401878736",
-      "home": "考文垂市",
+      "home": "Coventry City",
       "away": "車路士",
       "homeEn": "Coventry City",
       "awayEn": "Chelsea",
@@ -87,14 +87,14 @@
         "W",
         "L"
       ],
-      "consensus": "考文垂市 主場略佔上風，建議留意半場走勢與入球大細",
-      "injuryShort": "近況對比：考文垂市 近 5 場 DLLWL（1勝1和3負，4分）vs 車路士 LDWWL（2勝1和2負，7分）。",
-      "injuryFull": "近況對比：考文垂市 近 5 場 DLLWL（1勝1和3負，4分）vs 車路士 LDWWL（2勝1和2負，7分）。\n勢均力敵：雙方近 5 場得分差距僅 3 分，預計中場爭奪激烈，勝負或在一球之間。\n盤口備註：外圍暫僅回傳和局 4.2，主客勝未齊，落注前請先看馬會官方賠率。",
+      "consensus": "Coventry City 主場略佔上風，建議留意半場走勢與入球大細",
+      "injuryShort": "近況對比：Coventry City 近 5 場 DLLWL（1勝1和3負，4分）vs 車路士 LDWWL（2勝1和2負，7分）。",
+      "injuryFull": "近況對比：Coventry City 近 5 場 DLLWL（1勝1和3負，4分）vs 車路士 LDWWL（2勝1和2負，7分）。\n勢均力敵：雙方近 5 場得分差距僅 3 分，預計中場爭奪激烈，勝負或在一球之間。\n盤口備註：外圍暫僅回傳和局 4.1，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "33%",
         "drawPct": "26%",
         "awayPct": "41%",
-        "advice": "考文垂市 主場略佔上風，建議留意半場走勢與入球大細",
+        "advice": "Coventry City 主場略佔上風，建議留意半場走勢與入球大細",
         "attH": "56",
         "attA": "65",
         "defH": "58",
@@ -102,20 +102,20 @@
         "formH": "LWL",
         "formA": "WWL",
         "notes": [
-          "近況對比：考文垂市 近 5 場 DLLWL（1勝1和3負，4分）vs 車路士 LDWWL（2勝1和2負，7分）。",
+          "近況對比：Coventry City 近 5 場 DLLWL（1勝1和3負，4分）vs 車路士 LDWWL（2勝1和2負，7分）。",
           "勢均力敵：雙方近 5 場得分差距僅 3 分，預計中場爭奪激烈，勝負或在一球之間。",
-          "盤口備註：外圍暫僅回傳和局 4.2，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 4.1，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
-          "主場加成：雖然 考文垂市 近 5 場僅得 4 分，但主場球迷氣氛有助穩住早段節奏。",
-          "進攻效率：模型評估 考文垂市 進攻值為 56，比 車路士（65）相若，需要靠把握力分勝負。",
-          "防守表現：考文垂市 防守評分 58，對比 車路士 的 61，主場若加強協防仍有得守。",
+          "主場加成：雖然 Coventry City 近 5 場僅得 4 分，但主場球迷氣氛有助穩住早段節奏。",
+          "進攻效率：模型評估 Coventry City 進攻值為 56，比 車路士（65）相若，需要靠把握力分勝負。",
+          "防守表現：Coventry City 防守評分 58，對比 車路士 的 61，主場若加強協防仍有得守。",
           "對手弱點：車路士 近 5 場錄得 2 場敗仗，作客防守專注力或受考驗。",
-          "數據傾向：綜合模型勝率為主 33% / 和 26% / 客 41%，考文垂市 具備搶分條件。"
+          "數據傾向：綜合模型勝率為主 33% / 和 26% / 客 41%，Coventry City 具備搶分條件。"
         ],
         "cons": [
           "客隊近況：車路士 近 5 場 LDWWL（7 分），具備一定反擊威脅。",
-          "自身隱憂：考文垂市 近 5 場輸足 3 場，後防線穩定性令人擔心。",
+          "自身隱憂：Coventry City 近 5 場輸足 3 場，後防線穩定性令人擔心。",
           "和局風險：模型估算和局機會達 26%，偏高，需提防兩隊互交白卷或小比分打和。",
           "賽程與體能：英超 密戰連場，下半場後段雙方體能下滑，容易因失誤失球。",
           "資訊限制：目前未有齊全主客和賠率，實際市場資金流向有待馬會官方核對。"
@@ -135,8 +135,8 @@
       "league": "葡超",
       "leagueEn": "PRIMEIRA",
       "code": "ESPN-401885351",
-      "home": "聖克拉拉",
-      "away": "埃斯特雷拉",
+      "home": "Santa Clara",
+      "away": "Estrela",
       "homeEn": "Santa Clara",
       "awayEn": "Estrela",
       "kickoff": "12-27 23:30",
@@ -151,14 +151,14 @@
         "W",
         "L"
       ],
-      "consensus": "聖克拉拉 主場略佔上風，建議留意半場走勢與入球大細",
-      "injuryShort": "近況對比：聖克拉拉 近 5 場 DLDWL（1勝2和2負，5分）vs 埃斯特雷拉 DLWDW（2勝2和1負，8分）。",
-      "injuryFull": "近況對比：聖克拉拉 近 5 場 DLDWL（1勝2和2負，5分）vs 埃斯特雷拉 DLWDW（2勝2和1負，8分）。\n和味極濃：兩隊近 5 場夾埋打出 4 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 3.4，主客勝未齊，落注前請先看馬會官方賠率。",
+      "consensus": "Santa Clara 主場略佔上風，建議留意半場走勢與入球大細",
+      "injuryShort": "近況對比：Santa Clara 近 5 場 DLDWL（1勝2和2負，5分）vs Estrela DLWDW（2勝2和1負，8分）。",
+      "injuryFull": "近況對比：Santa Clara 近 5 場 DLDWL（1勝2和2負，5分）vs Estrela DLWDW（2勝2和1負，8分）。\n和味極濃：兩隊近 5 場夾埋打出 4 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 3.4，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "33%",
         "drawPct": "26%",
         "awayPct": "41%",
-        "advice": "聖克拉拉 主場略佔上風，建議留意半場走勢與入球大細",
+        "advice": "Santa Clara 主場略佔上風，建議留意半場走勢與入球大細",
         "attH": "58",
         "attA": "67",
         "defH": "61",
@@ -166,20 +166,20 @@
         "formH": "DWL",
         "formA": "WDW",
         "notes": [
-          "近況對比：聖克拉拉 近 5 場 DLDWL（1勝2和2負，5分）vs 埃斯特雷拉 DLWDW（2勝2和1負，8分）。",
+          "近況對比：Santa Clara 近 5 場 DLDWL（1勝2和2負，5分）vs Estrela DLWDW（2勝2和1負，8分）。",
           "和味極濃：兩隊近 5 場夾埋打出 4 場和局，踢法偏保守，入球數可能偏低。",
           "盤口備註：外圍暫僅回傳和局 3.4，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
-          "主場加成：雖然 聖克拉拉 近 5 場僅得 5 分，但主場球迷氣氛有助穩住早段節奏。",
-          "進攻效率：模型評估 聖克拉拉 進攻值為 58，比 埃斯特雷拉（67）相若，需要靠把握力分勝負。",
-          "防守表現：聖克拉拉 防守評分 61，對比 埃斯特雷拉 的 64，主場若加強協防仍有得守。",
-          "戰意因素：埃斯特雷拉 近期只輸 1 場，聖克拉拉 今仗必須搶攻先可以撕開缺口。",
-          "數據傾向：綜合模型勝率為主 33% / 和 26% / 客 41%，聖克拉拉 具備搶分條件。"
+          "主場加成：雖然 Santa Clara 近 5 場僅得 5 分，但主場球迷氣氛有助穩住早段節奏。",
+          "進攻效率：模型評估 Santa Clara 進攻值為 58，比 Estrela（67）相若，需要靠把握力分勝負。",
+          "防守表現：Santa Clara 防守評分 61，對比 Estrela 的 64，主場若加強協防仍有得守。",
+          "戰意因素：Estrela 近期只輸 1 場，Santa Clara 今仗必須搶攻先可以撕開缺口。",
+          "數據傾向：綜合模型勝率為主 33% / 和 26% / 客 41%，Santa Clara 具備搶分條件。"
         ],
         "cons": [
-          "客隊近況：埃斯特雷拉 近 5 場 DLWDW（8 分），具備一定反擊威脅。",
-          "自身隱憂：聖克拉拉 近 5 場輸足 2 場，後防線穩定性令人擔心。",
+          "客隊近況：Estrela 近 5 場 DLWDW（8 分），具備一定反擊威脅。",
+          "自身隱憂：Santa Clara 近 5 場輸足 2 場，後防線穩定性令人擔心。",
           "和局風險：模型估算和局機會達 26%，偏高，需提防兩隊互交白卷或小比分打和。",
           "賽程與體能：葡超 密戰連場，下半場後段雙方體能下滑，容易因失誤失球。",
           "資訊限制：目前未有齊全主客和賠率，實際市場資金流向有待馬會官方核對。"
@@ -328,7 +328,7 @@
       "leagueEn": "A-LEAGUE",
       "code": "ESPN-401892113",
       "home": "悉尼FC",
-      "away": "麥克阿瑟足球俱樂部",
+      "away": "Macarthur FC",
       "homeEn": "Sydney FC",
       "awayEn": "Macarthur FC",
       "kickoff": "12-28 16:00",
@@ -344,8 +344,8 @@
         "W"
       ],
       "consensus": "悉尼FC 主場略佔上風，建議留意半場走勢與入球大細",
-      "injuryShort": "近況對比：悉尼FC 近 5 場 WWDDW（3勝2和0負，11分）vs 麥克阿瑟足球俱樂部 LWWWL（3勝0和2負，9分）。",
-      "injuryFull": "近況對比：悉尼FC 近 5 場 WWDDW（3勝2和0負，11分）vs 麥克阿瑟足球俱樂部 LWWWL（3勝0和2負，9分）。\n強弱懸殊：悉尼FC 近期贏波率達 60%，而 麥克阿瑟足球俱樂部 近 5 場輸足 2 場，主隊搶攻勢頭明顯。\n盤口備註：外圍暫僅回傳和局 3.75，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryShort": "近況對比：悉尼FC 近 5 場 WWDDW（3勝2和0負，11分）vs Macarthur FC LWWWL（3勝0和2負，9分）。",
+      "injuryFull": "近況對比：悉尼FC 近 5 場 WWDDW（3勝2和0負，11分）vs Macarthur FC LWWWL（3勝0和2負，9分）。\n強弱懸殊：悉尼FC 近期贏波率達 60%，而 Macarthur FC 近 5 場輸足 2 場，主隊搶攻勢頭明顯。\n盤口備註：外圍暫僅回傳和局 3.75，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "48%",
         "drawPct": "26%",
@@ -358,19 +358,19 @@
         "formH": "DDW",
         "formA": "WWL",
         "notes": [
-          "近況對比：悉尼FC 近 5 場 WWDDW（3勝2和0負，11分）vs 麥克阿瑟足球俱樂部 LWWWL（3勝0和2負，9分）。",
-          "強弱懸殊：悉尼FC 近期贏波率達 60%，而 麥克阿瑟足球俱樂部 近 5 場輸足 2 場，主隊搶攻勢頭明顯。",
+          "近況對比：悉尼FC 近 5 場 WWDDW（3勝2和0負，11分）vs Macarthur FC LWWWL（3勝0和2負，9分）。",
+          "強弱懸殊：悉尼FC 近期贏波率達 60%，而 Macarthur FC 近 5 場輸足 2 場，主隊搶攻勢頭明顯。",
           "盤口備註：外圍暫僅回傳和局 3.75，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "得分走勢：悉尼FC 近 5 場取得 11 分（3勝2和0負），主場作戰有利先聲奪人。",
-          "進攻效率：模型評估 悉尼FC 進攻值為 78，比 麥克阿瑟足球俱樂部（61）高出 17 點，創造機會能力較強。",
-          "防守表現：悉尼FC 防守評分 71，對比 麥克阿瑟足球俱樂部 的 63，防線相對完整，失球風險較低。",
-          "對手弱點：麥克阿瑟足球俱樂部 近 5 場錄得 2 場敗仗，作客防守專注力或受考驗。",
+          "進攻效率：模型評估 悉尼FC 進攻值為 78，比 Macarthur FC（61）高出 17 點，創造機會能力較強。",
+          "防守表現：悉尼FC 防守評分 71，對比 Macarthur FC 的 63，防線相對完整，失球風險較低。",
+          "對手弱點：Macarthur FC 近 5 場錄得 2 場敗仗，作客防守專注力或受考驗。",
           "數據傾向：綜合模型勝率為主 48% / 和 26% / 客 26%，悉尼FC 佔有明顯數據優勢。"
         ],
         "cons": [
-          "客隊近況：麥克阿瑟足球俱樂部 近 5 場 LWWWL（9 分），具備一定反擊威脅。",
+          "客隊近況：Macarthur FC 近 5 場 LWWWL（9 分），具備一定反擊威脅。",
           "破密集難度：悉尼FC 面對 澳職 同級對手，若早段未能入球易陷入苦戰。",
           "和局風險：模型估算和局機會達 26%，偏高，需提防兩隊互交白卷或小比分打和。",
           "賽程與體能：澳職 密戰連場，下半場後段雙方體能下滑，容易因失誤失球。",
@@ -391,8 +391,8 @@
       "league": "葡超",
       "leagueEn": "PRIMEIRA",
       "code": "ESPN-401885354",
-      "home": "馬里蒂莫",
-      "away": "布拉加",
+      "home": "Maritimo",
+      "away": "Braga",
       "homeEn": "Maritimo",
       "awayEn": "Braga",
       "kickoff": "12-29 02:00",
@@ -407,14 +407,14 @@
         "L",
         "L"
       ],
-      "consensus": "AI 睇好 布拉加 客隊不敗／搶分",
-      "injuryShort": "近況對比：馬里蒂莫 近 5 場 DWLLL（1勝1和3負，4分）vs 布拉加 WWLLW（3勝0和2負，9分）。",
-      "injuryFull": "近況對比：馬里蒂莫 近 5 場 DWLLL（1勝1和3負，4分）vs 布拉加 WWLLW（3勝0和2負，9分）。\n反客為主：布拉加 近 5 場豪取 3 勝，反觀 馬里蒂莫 主場防線不穩（輸 3 場），需防冷門。\n盤口備註：外圍暫僅回傳和局 3.85，主客勝未齊，落注前請先看馬會官方賠率。",
+      "consensus": "AI 睇好 Braga 客隊不敗／搶分",
+      "injuryShort": "近況對比：Maritimo 近 5 場 DWLLL（1勝1和3負，4分）vs Braga WWLLW（3勝0和2負，9分）。",
+      "injuryFull": "近況對比：Maritimo 近 5 場 DWLLL（1勝1和3負，4分）vs Braga WWLLW（3勝0和2負，9分）。\n反客為主：Braga 近 5 場豪取 3 勝，反觀 Maritimo 主場防線不穩（輸 3 場），需防冷門。\n盤口備註：外圍暫僅回傳和局 3.85，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "27%",
         "drawPct": "22%",
         "awayPct": "51%",
-        "advice": "AI 睇好 布拉加 客隊不敗／搶分",
+        "advice": "AI 睇好 Braga 客隊不敗／搶分",
         "attH": "53",
         "attA": "74",
         "defH": "58",
@@ -422,20 +422,20 @@
         "formH": "LLL",
         "formA": "LLW",
         "notes": [
-          "近況對比：馬里蒂莫 近 5 場 DWLLL（1勝1和3負，4分）vs 布拉加 WWLLW（3勝0和2負，9分）。",
-          "反客為主：布拉加 近 5 場豪取 3 勝，反觀 馬里蒂莫 主場防線不穩（輸 3 場），需防冷門。",
+          "近況對比：Maritimo 近 5 場 DWLLL（1勝1和3負，4分）vs Braga WWLLW（3勝0和2負，9分）。",
+          "反客為主：Braga 近 5 場豪取 3 勝，反觀 Maritimo 主場防線不穩（輸 3 場），需防冷門。",
           "盤口備註：外圍暫僅回傳和局 3.85，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
-          "主場加成：雖然 馬里蒂莫 近 5 場僅得 4 分，但主場球迷氣氛有助穩住早段節奏。",
-          "進攻效率：模型評估 馬里蒂莫 進攻值為 53，比 布拉加（74）相若，需要靠把握力分勝負。",
-          "防守表現：馬里蒂莫 防守評分 58，對比 布拉加 的 63，主場若加強協防仍有得守。",
-          "對手弱點：布拉加 近 5 場錄得 2 場敗仗，作客防守專注力或受考驗。",
-          "數據傾向：綜合模型勝率為主 27% / 和 22% / 客 51%，馬里蒂莫 具備搶分條件。"
+          "主場加成：雖然 Maritimo 近 5 場僅得 4 分，但主場球迷氣氛有助穩住早段節奏。",
+          "進攻效率：模型評估 Maritimo 進攻值為 53，比 Braga（74）相若，需要靠把握力分勝負。",
+          "防守表現：Maritimo 防守評分 58，對比 Braga 的 63，主場若加強協防仍有得守。",
+          "對手弱點：Braga 近 5 場錄得 2 場敗仗，作客防守專注力或受考驗。",
+          "數據傾向：綜合模型勝率為主 27% / 和 22% / 客 51%，Maritimo 具備搶分條件。"
         ],
         "cons": [
-          "客隊近況：布拉加 近 5 場 WWLLW（9 分），具備一定反擊威脅。",
-          "自身隱憂：馬里蒂莫 近 5 場輸足 3 場，後防線穩定性令人擔心。",
+          "客隊近況：Braga 近 5 場 WWLLW（9 分），具備一定反擊威脅。",
+          "自身隱憂：Maritimo 近 5 場輸足 3 場，後防線穩定性令人擔心。",
           "和局風險：模型估算和局機會達 22%，一旦比賽拉鋸，補時階段仍有失分可能。",
           "賽程與體能：葡超 密戰連場，下半場後段雙方體能下滑，容易因失誤失球。",
           "資訊限制：目前未有齊全主客和賠率，實際市場資金流向有待馬會官方核對。"
@@ -455,7 +455,7 @@
       "league": "葡超",
       "leagueEn": "PRIMEIRA",
       "code": "ESPN-401885355",
-      "home": "吉爾‧維森特",
+      "home": "Gil Vicente",
       "away": "Arouca",
       "homeEn": "Gil Vicente",
       "awayEn": "Arouca",
@@ -471,14 +471,14 @@
         "W",
         "W"
       ],
-      "consensus": "AI 睇好 吉爾‧維森特 主勝（或讓球主勝）",
-      "injuryShort": "近況對比：吉爾‧維森特 近 5 場 WLLWW（3勝0和2負，9分）vs Arouca DDLDL（0勝3和2負，3分）。",
-      "injuryFull": "近況對比：吉爾‧維森特 近 5 場 WLLWW（3勝0和2負，9分）vs Arouca DDLDL（0勝3和2負，3分）。\n強弱懸殊：吉爾‧維森特 近期贏波率達 60%，而 Arouca 近 5 場輸足 2 場，主隊搶攻勢頭明顯。\n盤口備註：外圍暫僅回傳和局 3.3，主客勝未齊，落注前請先看馬會官方賠率。",
+      "consensus": "AI 睇好 Gil Vicente 主勝（或讓球主勝）",
+      "injuryShort": "近況對比：Gil Vicente 近 5 場 WLLWW（3勝0和2負，9分）vs Arouca DDLDL（0勝3和2負，3分）。",
+      "injuryFull": "近況對比：Gil Vicente 近 5 場 WLLWW（3勝0和2負，9分）vs Arouca DDLDL（0勝3和2負，3分）。\n強弱懸殊：Gil Vicente 近期贏波率達 60%，而 Arouca 近 5 場輸足 2 場，主隊搶攻勢頭明顯。\n盤口備註：外圍暫僅回傳和局 3.3，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "60%",
         "drawPct": "22%",
         "awayPct": "18%",
-        "advice": "AI 睇好 吉爾‧維森特 主勝（或讓球主勝）",
+        "advice": "AI 睇好 Gil Vicente 主勝（或讓球主勝）",
         "attH": "80",
         "attA": "45",
         "defH": "65",
@@ -486,20 +486,20 @@
         "formH": "LWW",
         "formA": "LDL",
         "notes": [
-          "近況對比：吉爾‧維森特 近 5 場 WLLWW（3勝0和2負，9分）vs Arouca DDLDL（0勝3和2負，3分）。",
-          "強弱懸殊：吉爾‧維森特 近期贏波率達 60%，而 Arouca 近 5 場輸足 2 場，主隊搶攻勢頭明顯。",
+          "近況對比：Gil Vicente 近 5 場 WLLWW（3勝0和2負，9分）vs Arouca DDLDL（0勝3和2負，3分）。",
+          "強弱懸殊：Gil Vicente 近期贏波率達 60%，而 Arouca 近 5 場輸足 2 場，主隊搶攻勢頭明顯。",
           "盤口備註：外圍暫僅回傳和局 3.3，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
-          "得分走勢：吉爾‧維森特 近 5 場取得 9 分（3勝0和2負），主場作戰有利先聲奪人。",
-          "進攻效率：模型評估 吉爾‧維森特 進攻值為 80，比 Arouca（45）高出 35 點，創造機會能力較強。",
-          "防守表現：吉爾‧維森特 防守評分 65，對比 Arouca 的 57，防線相對完整，失球風險較低。",
+          "得分走勢：Gil Vicente 近 5 場取得 9 分（3勝0和2負），主場作戰有利先聲奪人。",
+          "進攻效率：模型評估 Gil Vicente 進攻值為 80，比 Arouca（45）高出 35 點，創造機會能力較強。",
+          "防守表現：Gil Vicente 防守評分 65，對比 Arouca 的 57，防線相對完整，失球風險較低。",
           "對手弱點：Arouca 近 5 場錄得 2 場敗仗，作客防守專注力或受考驗。",
-          "數據傾向：綜合模型勝率為主 60% / 和 22% / 客 18%，吉爾‧維森特 佔有明顯數據優勢。"
+          "數據傾向：綜合模型勝率為主 60% / 和 22% / 客 18%，Gil Vicente 佔有明顯數據優勢。"
         ],
         "cons": [
           "客隊近況：Arouca 近 5 場 DDLDL（3 分），雖然狀態一般，但穩守反擊仍可能偷襲得手。",
-          "自身隱憂：吉爾‧維森特 近 5 場輸足 2 場，後防線穩定性令人擔心。",
+          "自身隱憂：Gil Vicente 近 5 場輸足 2 場，後防線穩定性令人擔心。",
           "和局風險：模型估算和局機會達 22%，一旦比賽拉鋸，補時階段仍有失分可能。",
           "賽程與體能：葡超 密戰連場，下半場後段雙方體能下滑，容易因失誤失球。",
           "資訊限制：目前未有齊全主客和賠率，實際市場資金流向有待馬會官方核對。"
@@ -520,7 +520,7 @@
       "leagueEn": "PRIMEIRA",
       "code": "ESPN-401885352",
       "home": "波圖",
-      "away": "光碟.國民黨",
+      "away": "C.D. Nacional",
       "homeEn": "FC Porto",
       "awayEn": "C.D. Nacional",
       "kickoff": "12-29 04:45",
@@ -536,8 +536,8 @@
         "D"
       ],
       "consensus": "波圖 主場略佔上風，建議留意半場走勢與入球大細",
-      "injuryShort": "近況對比：波圖 近 5 場 WWWWD（4勝1和0負，13分）vs 光碟.國民黨 DWLWW（3勝1和1負，10分）。",
-      "injuryFull": "近況對比：波圖 近 5 場 WWWWD（4勝1和0負，13分）vs 光碟.國民黨 DWLWW（3勝1和1負，10分）。\n勢均力敵：雙方近 5 場得分差距僅 3 分，預計中場爭奪激烈，勝負或在一球之間。\n盤口備註：外圍暫僅回傳和局 9.5，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryShort": "近況對比：波圖 近 5 場 WWWWD（4勝1和0負，13分）vs C.D. Nacional DWLWW（3勝1和1負，10分）。",
+      "injuryFull": "近況對比：波圖 近 5 場 WWWWD（4勝1和0負，13分）vs C.D. Nacional DWLWW（3勝1和1負，10分）。\n勢均力敵：雙方近 5 場得分差距僅 3 分，預計中場爭奪激烈，勝負或在一球之間。\n盤口備註：外圍暫僅回傳和局 9.5，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "51%",
         "drawPct": "26%",
@@ -550,19 +550,19 @@
         "formH": "WWD",
         "formA": "LWW",
         "notes": [
-          "近況對比：波圖 近 5 場 WWWWD（4勝1和0負，13分）vs 光碟.國民黨 DWLWW（3勝1和1負，10分）。",
+          "近況對比：波圖 近 5 場 WWWWD（4勝1和0負，13分）vs C.D. Nacional DWLWW（3勝1和1負，10分）。",
           "勢均力敵：雙方近 5 場得分差距僅 3 分，預計中場爭奪激烈，勝負或在一球之間。",
           "盤口備註：外圍暫僅回傳和局 9.5，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "得分走勢：波圖 近 5 場取得 13 分（4勝1和0負），主場作戰有利先聲奪人。",
-          "進攻效率：模型評估 波圖 進攻值為 83，比 光碟.國民黨（62）高出 21 點，創造機會能力較強。",
-          "防守表現：波圖 防守評分 73，對比 光碟.國民黨 的 66，防線相對完整，失球風險較低。",
-          "戰意因素：光碟.國民黨 近期只輸 1 場，波圖 今仗必須搶攻先可以撕開缺口。",
+          "進攻效率：模型評估 波圖 進攻值為 83，比 C.D. Nacional（62）高出 21 點，創造機會能力較強。",
+          "防守表現：波圖 防守評分 73，對比 C.D. Nacional 的 66，防線相對完整，失球風險較低。",
+          "戰意因素：C.D. Nacional 近期只輸 1 場，波圖 今仗必須搶攻先可以撕開缺口。",
           "數據傾向：綜合模型勝率為主 51% / 和 26% / 客 23%，波圖 佔有明顯數據優勢。"
         ],
         "cons": [
-          "客隊近況：光碟.國民黨 近 5 場 DWLWW（10 分），具備一定反擊威脅。",
+          "客隊近況：C.D. Nacional 近 5 場 DWLWW（10 分），具備一定反擊威脅。",
           "破密集難度：波圖 面對 葡超 同級對手，若早段未能入球易陷入苦戰。",
           "和局風險：模型估算和局機會達 26%，偏高，需提防兩隊互交白卷或小比分打和。",
           "賽程與體能：葡超 密戰連場，下半場後段雙方體能下滑，容易因失誤失球。",
@@ -584,7 +584,7 @@
       "leagueEn": "A-LEAGUE",
       "code": "ESPN-401892115",
       "home": "墨爾本城",
-      "away": "奧克蘭足球俱樂部",
+      "away": "Auckland FC",
       "homeEn": "Melbourne City FC",
       "awayEn": "Auckland FC",
       "kickoff": "12-27 15:00",
@@ -599,14 +599,14 @@
         "L",
         "W"
       ],
-      "consensus": "完場賽果：墨爾本城 3-0 奧克蘭足球俱樂部",
-      "injuryShort": "近況對比：墨爾本城 近 5 場 WDWLW（3勝1和1負，10分）vs 奧克蘭足球俱樂部 LWLWD（2勝1和2負，7分）。",
-      "injuryFull": "近況對比：墨爾本城 近 5 場 WDWLW（3勝1和1負，10分）vs 奧克蘭足球俱樂部 LWLWD（2勝1和2負，7分）。\n強弱懸殊：墨爾本城 近期贏波率達 60%，而 奧克蘭足球俱樂部 近 5 場輸足 2 場，主隊搶攻勢頭明顯。\n陣容提示：澳職 臨場變數較大，建議開波前 1 小時確認兩隊正選名單。",
+      "consensus": "完場賽果：墨爾本城 3-0 Auckland FC",
+      "injuryShort": "近況對比：墨爾本城 近 5 場 WDWLW（3勝1和1負，10分）vs Auckland FC LWLWD（2勝1和2負，7分）。",
+      "injuryFull": "近況對比：墨爾本城 近 5 場 WDWLW（3勝1和1負，10分）vs Auckland FC LWLWD（2勝1和2負，7分）。\n強弱懸殊：墨爾本城 近期贏波率達 60%，而 Auckland FC 近 5 場輸足 2 場，主隊搶攻勢頭明顯。\n陣容提示：澳職 臨場變數較大，建議開波前 1 小時確認兩隊正選名單。",
       "predDetail": {
         "homePct": "51%",
         "drawPct": "26%",
         "awayPct": "23%",
-        "advice": "完場賽果：墨爾本城 3-0 奧克蘭足球俱樂部",
+        "advice": "完場賽果：墨爾本城 3-0 Auckland FC",
         "attH": "77",
         "attA": "56",
         "defH": "68",
@@ -614,19 +614,19 @@
         "formH": "WLW",
         "formA": "LWD",
         "notes": [
-          "近況對比：墨爾本城 近 5 場 WDWLW（3勝1和1負，10分）vs 奧克蘭足球俱樂部 LWLWD（2勝1和2負，7分）。",
-          "強弱懸殊：墨爾本城 近期贏波率達 60%，而 奧克蘭足球俱樂部 近 5 場輸足 2 場，主隊搶攻勢頭明顯。",
+          "近況對比：墨爾本城 近 5 場 WDWLW（3勝1和1負，10分）vs Auckland FC LWLWD（2勝1和2負，7分）。",
+          "強弱懸殊：墨爾本城 近期贏波率達 60%，而 Auckland FC 近 5 場輸足 2 場，主隊搶攻勢頭明顯。",
           "陣容提示：澳職 臨場變數較大，建議開波前 1 小時確認兩隊正選名單。"
         ],
         "pros": [
           "得分走勢：墨爾本城 近 5 場取得 10 分（3勝1和1負），主場作戰有利先聲奪人。",
-          "進攻效率：模型評估 墨爾本城 進攻值為 77，比 奧克蘭足球俱樂部（56）高出 21 點，創造機會能力較強。",
-          "防守表現：墨爾本城 防守評分 68，對比 奧克蘭足球俱樂部 的 61，防線相對完整，失球風險較低。",
-          "對手弱點：奧克蘭足球俱樂部 近 5 場錄得 2 場敗仗，作客防守專注力或受考驗。",
+          "進攻效率：模型評估 墨爾本城 進攻值為 77，比 Auckland FC（56）高出 21 點，創造機會能力較強。",
+          "防守表現：墨爾本城 防守評分 68，對比 Auckland FC 的 61，防線相對完整，失球風險較低。",
+          "對手弱點：Auckland FC 近 5 場錄得 2 場敗仗，作客防守專注力或受考驗。",
           "數據傾向：綜合模型勝率為主 51% / 和 26% / 客 23%，墨爾本城 佔有明顯數據優勢。"
         ],
         "cons": [
-          "客隊近況：奧克蘭足球俱樂部 近 5 場 LWLWD（7 分），具備一定反擊威脅。",
+          "客隊近況：Auckland FC 近 5 場 LWLWD（7 分），具備一定反擊威脅。",
           "破密集難度：墨爾本城 面對 澳職 同級對手，若早段未能入球易陷入苦戰。",
           "和局風險：模型估算和局機會達 26%，偏高，需提防兩隊互交白卷或小比分打和。",
           "賽程與體能：澳職 密戰連場，下半場後段雙方體能下滑，容易因失誤失球。",
@@ -647,8 +647,8 @@
       "league": "澳職",
       "leagueEn": "A-LEAGUE",
       "code": "ESPN-401892114",
-      "home": "阿德萊德聯隊",
-      "away": "中央海岸水手隊",
+      "home": "Adelaide United FC",
+      "away": "Central Coast Mariners FC",
       "homeEn": "Adelaide United FC",
       "awayEn": "Central Coast Mariners FC",
       "kickoff": "12-27 17:00",
@@ -663,14 +663,14 @@
         "L",
         "L"
       ],
-      "consensus": "完場賽果：阿德萊德聯隊 3-0 中央海岸水手隊",
-      "injuryShort": "近況對比：阿德萊德聯隊 近 5 場 WDLLL（1勝1和3負，4分）vs 中央海岸水手隊 LWLLD（1勝1和3負，4分）。",
-      "injuryFull": "近況對比：阿德萊德聯隊 近 5 場 WDLLL（1勝1和3負，4分）vs 中央海岸水手隊 LWLLD（1勝1和3負，4分）。\n低迷對決：兩隊近 5 場合計輸咗 6 場，狀態均欠佳，留意哪隊能率先打破悶局。\n陣容提示：澳職 臨場變數較大，建議開波前 1 小時確認兩隊正選名單。",
+      "consensus": "完場賽果：Adelaide United FC 3-0 Central Coast Mariners FC",
+      "injuryShort": "近況對比：Adelaide United FC 近 5 場 WDLLL（1勝1和3負，4分）vs Central Coast Mariners FC LWLLD（1勝1和3負，4分）。",
+      "injuryFull": "近況對比：Adelaide United FC 近 5 場 WDLLL（1勝1和3負，4分）vs Central Coast Mariners FC LWLLD（1勝1和3負，4分）。\n低迷對決：兩隊近 5 場合計輸咗 6 場，狀態均欠佳，留意哪隊能率先打破悶局。\n陣容提示：澳職 臨場變數較大，建議開波前 1 小時確認兩隊正選名單。",
       "predDetail": {
         "homePct": "42%",
         "drawPct": "26%",
         "awayPct": "32%",
-        "advice": "完場賽果：阿德萊德聯隊 3-0 中央海岸水手隊",
+        "advice": "完場賽果：Adelaide United FC 3-0 Central Coast Mariners FC",
         "attH": "61",
         "attA": "54",
         "defH": "58",
@@ -678,20 +678,20 @@
         "formH": "LLL",
         "formA": "LLD",
         "notes": [
-          "近況對比：阿德萊德聯隊 近 5 場 WDLLL（1勝1和3負，4分）vs 中央海岸水手隊 LWLLD（1勝1和3負，4分）。",
+          "近況對比：Adelaide United FC 近 5 場 WDLLL（1勝1和3負，4分）vs Central Coast Mariners FC LWLLD（1勝1和3負，4分）。",
           "低迷對決：兩隊近 5 場合計輸咗 6 場，狀態均欠佳，留意哪隊能率先打破悶局。",
           "陣容提示：澳職 臨場變數較大，建議開波前 1 小時確認兩隊正選名單。"
         ],
         "pros": [
-          "得分走勢：阿德萊德聯隊 近 5 場取得 4 分（1勝1和3負），主場作戰有利先聲奪人。",
-          "進攻效率：模型評估 阿德萊德聯隊 進攻值為 61，比 中央海岸水手隊（54）高出 7 點，創造機會能力較強。",
-          "防守表現：阿德萊德聯隊 防守評分 58，對比 中央海岸水手隊 的 56，防線相對完整，失球風險較低。",
-          "對手弱點：中央海岸水手隊 近 5 場錄得 3 場敗仗，作客防守專注力或受考驗。",
-          "數據傾向：綜合模型勝率為主 42% / 和 26% / 客 32%，阿德萊德聯隊 佔有明顯數據優勢。"
+          "得分走勢：Adelaide United FC 近 5 場取得 4 分（1勝1和3負），主場作戰有利先聲奪人。",
+          "進攻效率：模型評估 Adelaide United FC 進攻值為 61，比 Central Coast Mariners FC（54）高出 7 點，創造機會能力較強。",
+          "防守表現：Adelaide United FC 防守評分 58，對比 Central Coast Mariners FC 的 56，防線相對完整，失球風險較低。",
+          "對手弱點：Central Coast Mariners FC 近 5 場錄得 3 場敗仗，作客防守專注力或受考驗。",
+          "數據傾向：綜合模型勝率為主 42% / 和 26% / 客 32%，Adelaide United FC 佔有明顯數據優勢。"
         ],
         "cons": [
-          "客隊近況：中央海岸水手隊 近 5 場 LWLLD（4 分），雖然狀態一般，但穩守反擊仍可能偷襲得手。",
-          "自身隱憂：阿德萊德聯隊 近 5 場輸足 3 場，後防線穩定性令人擔心。",
+          "客隊近況：Central Coast Mariners FC 近 5 場 LWLLD（4 分），雖然狀態一般，但穩守反擊仍可能偷襲得手。",
+          "自身隱憂：Adelaide United FC 近 5 場輸足 3 場，後防線穩定性令人擔心。",
           "和局風險：模型估算和局機會達 26%，偏高，需提防兩隊互交白卷或小比分打和。",
           "賽程與體能：澳職 密戰連場，下半場後段雙方體能下滑，容易因失誤失球。",
           "資訊限制：目前未有齊全主客和賠率，實際市場資金流向有待馬會官方核對。"
@@ -727,10 +727,63 @@
   },
   "liveMatches": [
     {
+      "id": "espn_live_401878299",
+      "league": "蘇超",
+      "home": "Heart of Midlothian",
+      "away": "Hibernian",
+      "homeScore": 0,
+      "awayScore": 0,
+      "minute": "19'",
+      "isReal": true,
+      "isFinished": false,
+      "ballX": 62,
+      "ballY": 36,
+      "side": "home",
+      "phase": "danger",
+      "actionText": "[18'] Jordi Altena (Heart of Midlothian) Yellow Card at 18'",
+      "stats": {
+        "possH": 47,
+        "shotsH": 2,
+        "shotsA": 1,
+        "onTargetH": 1,
+        "onTargetA": 0,
+        "dangerH": 2,
+        "dangerA": 1,
+        "cornersH": 0,
+        "cornersA": 1
+      },
+      "events": [
+        {
+          "min": "18'",
+          "tag": "黃牌",
+          "tagClass": "tag-yellow",
+          "text": "Jordi Altena (Heart of Midlothian) Yellow Card at 18'",
+          "side": "home",
+          "evType": "card"
+        },
+        {
+          "min": "18'",
+          "tag": "黃牌",
+          "tagClass": "tag-yellow",
+          "text": "Martin Boyle (Hibernian) Yellow Card at 18'",
+          "side": "away",
+          "evType": "card"
+        },
+        {
+          "min": "11'",
+          "tag": "黃牌",
+          "tagClass": "tag-yellow",
+          "text": "Adam Major (Hibernian) Yellow Card at 11'",
+          "side": "away",
+          "evType": "card"
+        }
+      ]
+    },
+    {
       "id": "espn_live_401892115",
       "league": "澳職",
       "home": "墨爾本城",
-      "away": "奧克蘭足球俱樂部",
+      "away": "Auckland FC",
       "homeScore": 3,
       "awayScore": 0,
       "minute": 90,
@@ -740,7 +793,7 @@
       "ballY": 50,
       "side": "away",
       "phase": "attack",
-      "actionText": "[89'] 奧克蘭，換人。亞倫·卡特賴特取代拉克蘭·布魯克。",
+      "actionText": "[89'] Substitution, Auckland. Aaron Cartwright replaces Lachlan Brook.",
       "stats": {
         "possH": 55,
         "shotsH": 17,
@@ -757,7 +810,7 @@
           "min": "89'",
           "tag": "換人",
           "tagClass": "tag-steel",
-          "text": "奧克蘭，換人。亞倫·卡特賴特取代拉克蘭·布魯克。",
+          "text": "Substitution, Auckland. Aaron Cartwright replaces Lachlan Brook.",
           "side": "away",
           "evType": "subst"
         },
@@ -765,15 +818,15 @@
           "min": "88'",
           "tag": "黃牌",
           "tagClass": "tag-yellow",
-          "text": "墨爾本城球員卡維安·拉赫馬尼 (Kavian Rahmani) 因嚴重犯規而被出示黃牌。",
-          "side": "home",
+          "text": "Kavian Rahmani (Melbourne City) is shown the yellow card for a bad foul.",
+          "side": "away",
           "evType": "card"
         },
         {
           "min": "80'",
           "tag": "換人",
           "tagClass": "tag-steel",
-          "text": "奧克蘭，換人。伊薩普林斯 (Isa Prins) 接替馬利勒魯艾 (Marley Leuluai)。",
+          "text": "Substitution, Auckland. Isa Prins replaces Marley Leuluai.",
           "side": "away",
           "evType": "subst"
         },
@@ -781,55 +834,55 @@
           "min": "79'",
           "tag": "入球",
           "tagClass": "tag-cobalt",
-          "text": "目標！ 墨爾本城球員馬克斯·卡普託大禁區中央右腳射門，球從左下角飛進球門，球進了！ 墨爾本城 3-0 奧克蘭！阿齊茲·貝希奇協助。",
-          "side": "home",
+          "text": "Goal! Melbourne City 3, Auckland 0. Max Caputo (Melbourne City) right footed shot from the centre of the box to the bottom left corner. Assisted by Aziz Behich.",
+          "side": "away",
           "evType": "goal"
         },
         {
           "min": "79'",
           "tag": "換人",
           "tagClass": "tag-steel",
-          "text": "墨爾本城換人。勞倫斯·黃 (Lawrence Wong) 接替埃米利亞諾·馬孔德斯 (Emiliano Marcondes)。",
-          "side": "home",
+          "text": "Substitution, Melbourne City. Lawrence Wong replaces Emiliano Marcondes.",
+          "side": "away",
           "evType": "subst"
         },
         {
           "min": "79'",
           "tag": "換人",
           "tagClass": "tag-steel",
-          "text": "墨爾本城換人。亞歷山德羅·洛帕內 (Alessandro Lopane) 接替馬修·萊基 (Mathew Leckie)。",
-          "side": "home",
+          "text": "Substitution, Melbourne City. Alessandro Lopane replaces Mathew Leckie.",
+          "side": "away",
           "evType": "subst"
         },
         {
           "min": "79'",
           "tag": "換人",
           "tagClass": "tag-steel",
-          "text": "墨爾本城換人。馬克斯·卡普托取代阿維爾·馬比爾。",
-          "side": "home",
+          "text": "Substitution, Melbourne City. Max Caputo replaces Awer Mabil.",
+          "side": "away",
           "evType": "subst"
         },
         {
           "min": "73'",
           "tag": "換人",
           "tagClass": "tag-steel",
-          "text": "墨爾本城換人。貝西安·庫特萊希 (Besian Kutleshi) 取代馬修斯·羅塞托 (Matheus Rossetto)。",
-          "side": "home",
+          "text": "Substitution, Melbourne City. Besian Kutleshi replaces Matheus Rossetto.",
+          "side": "away",
           "evType": "subst"
         },
         {
           "min": "64'",
           "tag": "黃牌",
           "tagClass": "tag-yellow",
-          "text": "馬修·萊基（墨爾本城）因嚴重犯規而被出示黃牌。",
-          "side": "home",
+          "text": "Mathew Leckie (Melbourne City) is shown the yellow card for a bad foul.",
+          "side": "away",
           "evType": "card"
         },
         {
           "min": "62'",
           "tag": "換人",
           "tagClass": "tag-steel",
-          "text": "奧克蘭，換人。奧利佛·米德爾頓取代喬蒂·比多伊斯。",
+          "text": "Substitution, Auckland. Oliver Middleton replaces Jonty Bidois.",
           "side": "away",
           "evType": "subst"
         },
@@ -837,118 +890,9 @@
           "min": "59'",
           "tag": "黃牌",
           "tagClass": "tag-yellow",
-          "text": "奧克蘭球員喬蒂·比多伊斯吃到一張黃牌。",
+          "text": "Jonty Bidois (Auckland) is shown the yellow card.",
           "side": "away",
           "evType": "card"
-        }
-      ]
-    },
-    {
-      "id": "espn_live_401892114",
-      "league": "澳職",
-      "home": "阿德萊德聯隊",
-      "away": "中央海岸水手隊",
-      "homeScore": 3,
-      "awayScore": 0,
-      "minute": 90,
-      "isReal": true,
-      "isFinished": true,
-      "ballX": 36,
-      "ballY": 50,
-      "side": "away",
-      "phase": "attack",
-      "actionText": "[90'+5'] 下半場結束，阿德萊德聯3-0中央海岸水手。",
-      "stats": {
-        "possH": 51,
-        "shotsH": 21,
-        "shotsA": 10,
-        "onTargetH": 11,
-        "onTargetA": 0,
-        "dangerH": 21,
-        "dangerA": 10,
-        "cornersH": 10,
-        "cornersA": 6
-      },
-      "events": [
-        {
-          "min": "90'+5'",
-          "tag": "戰況",
-          "tagClass": "tag-green",
-          "text": "下半場結束，阿德萊德聯3-0中央海岸水手。",
-          "side": "away",
-          "evType": "info"
-        },
-        {
-          "min": "86'",
-          "tag": "黃牌",
-          "tagClass": "tag-yellow",
-          "text": "中央海岸水手隊球員盧卡斯·莫拉吉斯因嚴重犯規而被出示黃牌。",
-          "side": "away",
-          "evType": "card"
-        },
-        {
-          "min": "84'",
-          "tag": "換人",
-          "tagClass": "tag-steel",
-          "text": "阿德萊德聯隊換人。盧克·杜澤爾替換胡安·穆尼茲。",
-          "side": "home",
-          "evType": "subst"
-        },
-        {
-          "min": "83'",
-          "tag": "換人",
-          "tagClass": "tag-steel",
-          "text": "阿德萊德聯隊換人。阿姆拉尼·塔圖替換安塞爾莫。",
-          "side": "home",
-          "evType": "subst"
-        },
-        {
-          "min": "76'",
-          "tag": "入球",
-          "tagClass": "tag-cobalt",
-          "text": "目標！阿德萊德聯隊球員喬尼·尤爾大禁區中央右腳射門，球從左下角飛進球門，球進了，球進了！阿德萊德聯隊 3-0 中央海岸水手隊。阿賈克·裡亞克 (Ajak Riak) 快攻後送出直塞球。",
-          "side": "home",
-          "evType": "goal"
-        },
-        {
-          "min": "71'",
-          "tag": "換人",
-          "tagClass": "tag-steel",
-          "text": "阿德萊德聯隊換人。阿賈克·裡亞克 (Ajak Riak) 取代哈里·克勞福德 (Harry Crawford)。",
-          "side": "home",
-          "evType": "subst"
-        },
-        {
-          "min": "71'",
-          "tag": "換人",
-          "tagClass": "tag-steel",
-          "text": "中央海岸水手隊換人。哈里森·斯蒂爾替換海恩·伊姆斯。",
-          "side": "away",
-          "evType": "subst"
-        },
-        {
-          "min": "70'",
-          "tag": "換人",
-          "tagClass": "tag-steel",
-          "text": "中央海岸水手隊換人。傑西·曼特爾接替奧利佛·奧卡羅爾。",
-          "side": "away",
-          "evType": "subst"
-        },
-        {
-          "min": "66'",
-          "tag": "黃牌",
-          "tagClass": "tag-yellow",
-          "text": "阿德萊德聯球員帕納吉奧蒂斯·基基亞尼斯吃到一張黃牌。",
-          "side": "away",
-          "evType": "card"
-        },
-        {
-          "min": "63'",
-          "tag": "換人",
-          "tagClass": "tag-steel",
-          "text": "阿德萊德聯隊換人。迪倫·皮耶里亞斯取代米切爾·史密斯。",
-          "side": "home",
-          "evType": "subst"
         }
       ]
     }
@@ -962,13 +906,13 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "曼城擊敗紐卡素，多庫沒有讓多納魯馬臉紅",
-      "summary": "傑里米·多庫（Jeremy Doku）出色的冰壺射門抵消了吉安路易吉·多納魯馬（Gianluigi Donnarumma）的另一場咆哮，曼城以 2-1 擊敗紐卡素聯隊，自 10 月以來首次在英超聯賽中取得背靠背勝利。",
+      "title": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
+      "summary": "Jeremy Doku's brilliant curling effort cancels out another Gianluigi Donnarumma howler, as Manchester City defeat Newcastle United 2-1 to win back-to-back games in the Premier League for the first time since October.",
       "highlights": [
-        "傑里米·多庫（Jeremy Doku）出色的冰壺射門抵消了吉安路易吉·多納魯馬（Gianluigi Donnarumma）的另一場咆哮，曼城以 2-1 擊敗紐卡素聯隊，自 10 月以來首次在英超聯賽中取得背靠背勝利。",
-        "比賽報告：英超 - 紐卡素聯 1-2 曼城",
-        "出現錯誤",
-        "僅適用於英國用戶。"
+        "Jeremy Doku's brilliant curling effort cancels out another Gianluigi Donnarumma howler, as Manchester City defeat Newcastle United 2-1 to win back-to-back games in the Premier League for the first time since October.",
+        "MATCH REPORT: Premier League - Newcastle United 1-2 Manchester City",
+        "There was an error",
+        "Available to UK users only."
       ],
       "sources": [
         {
@@ -986,13 +930,13 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "有爭議的赫爾城扳平比分，與利物浦戰平",
-      "summary": "赫爾城隊後來居上，1-1戰平利物浦，扳平比分，但由於喬·戈麥斯犯規，客隊暫時被迫以十人防守。",
+      "title": "Contentious Hull equaliser earns draw with Liverpool",
+      "summary": "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for a foul on Joe Gomez.",
       "highlights": [
-        "赫爾城隊後來居上，1-1戰平利物浦，扳平比分，但由於喬·戈麥斯犯規，客隊暫時被迫以十人防守。",
-        "比賽報告：英超 - 赫爾城 1-1 利物浦",
-        "出現錯誤",
-        "僅適用於英國用戶。"
+        "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for a foul on Joe Gomez.",
+        "MATCH REPORT: Premier League - Hull City 1-1 Liverpool",
+        "There was an error",
+        "Available to UK users only."
       ],
       "sources": [
         {
@@ -1010,13 +954,13 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "欣謝爾伍德主演白禮頓主宰苦苦掙扎的富鹹",
-      "summary": "傑克·欣謝爾伍德梅開二度，白禮頓客場以4-0擊敗富咸，升至英超第二。",
+      "title": "Hinshelwood stars as Brighton dominate struggling Fulham",
+      "summary": "Jack Hinshelwood scores twice as Brighton dispatch Fulham 4-0 at Craven Cottage to move up to second in the Premier League.",
       "highlights": [
-        "傑克·欣謝爾伍德 (Jack Hinshelwood) 梅開二度，白禮頓在克雷文小屋 (Craven Cottage) 4-0 擊敗富鹹。",
-        "比賽報告：英超 - 富鹹 0-4 白禮頓 & 霍夫阿爾比恩",
-        "出現錯誤",
-        "僅適用於英國用戶。"
+        "Jack Hinshelwood scores twice as Brighton dispatch Fulham 4-0 at Craven Cottage.",
+        "MATCH REPORT: Premier League - Fulham 0-4 Brighton & Hove Albion",
+        "There was an error",
+        "Available to UK users only."
       ],
       "sources": [
         {
@@ -1034,13 +978,13 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "格魯耶夫怒吼譴責列斯聯輸給維拉",
-      "summary": "伊利亞·格魯耶夫災難性的烏龍球幫助阿士東維拉在維拉公園以2-0擊敗列斯聯聯，烏奈·埃梅里的球隊超越對手躍居英超積分榜第五位。",
+      "title": "Gruev howler condemns Leeds to defeat at Villa",
+      "summary": "Ilia Gruev's calamitous own goal helps Aston Villa to a 2-0 win over Leeds United at Villa Park, as Unai Emery's side leapfrog their opponents into fifth place in the Premier League table.",
       "highlights": [
-        "伊利亞·格魯耶夫災難性的烏龍球幫助阿士東維拉在維拉公園以2-0擊敗列斯聯聯，烏奈·埃梅里的球隊超越對手躍居英超積分榜第五位。",
-        "比賽報告：英超 - 阿士東維拉 2-0 列斯聯聯",
-        "出現錯誤",
-        "僅適用於英國用戶。"
+        "Ilia Gruev's calamitous own goal helps Aston Villa to a 2-0 win over Leeds United at Villa Park, as Unai Emery's side leapfrog their opponents into fifth place in the Premier League table.",
+        "MATCH REPORT: Premier League - Aston Villa 2-0 Leeds United",
+        "There was an error",
+        "Available to UK users only."
       ],
       "sources": [
         {
@@ -1058,13 +1002,13 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "麥迪遜早期進球讓熱刺險勝般尼茅夫",
-      "summary": "詹姆斯麥迪森在連續兩場比賽中進球，熱刺將般尼茅夫躍升至英超第 11 位，而馬可羅斯的球隊將所有比賽的不勝紀錄擴大到七場。",
+      "title": "Early Maddison strike gives Spurs narrow win over Bournemouth",
+      "summary": "James Maddison scores in back-to-back games as Tottenham leapfrog Bournemouth into 11th in the Premier League, as Marco Rose's side extend their winless run to seven games across all competitions.",
       "highlights": [
-        "比賽報告：英超 - 熱刺 1-0 般尼茅夫",
-        "出現錯誤",
-        "詹姆斯麥迪森在連續兩場比賽中進球，熱刺將般尼茅夫躍升至英超第 11 位，而馬可羅斯的球隊將所有比賽的不勝紀錄擴大到七場。",
-        "僅適用於英國用戶。"
+        "MATCH REPORT: Premier League - Tottenham 1-0 Bournemouth",
+        "There was an error",
+        "James Maddison scores in back-to-back games as Tottenham leapfrog Bournemouth into 11th in the Premier League, as Marco Rose's side extend their winless run to seven games across all competitions.",
+        "Available to UK users only."
       ],
       "sources": [
         {
@@ -1073,6 +1017,121 @@
         }
       ],
       "verifyQuery": "Early Maddison strike gives Spurs narrow win over Bournemouth"
+    },
+    {
+      "id": "rss_6",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "Transfer rumors, news: Real Madrid want Haaland, Olise if Vinícius Júnior leaves",
+      "summary": "Real Madrid could turn to Manchester City striker Erling Haaland or Bayern Munich winger Michael Olise if Vinícius Júnior leaves the Bernabeu. Transfer Talk has the latest.",
+      "highlights": [
+        "頭條重點：Transfer rumors, news: Real Madrid want Haaland, Olise if Vinícius Júnior leaves",
+        "摘要解讀：Real Madrid could turn to Manchester City striker Erling Haaland or Bayern Munich winger Michael Olise if Vinícius Júnior leaves the Bernabeu. Transfer Talk has the latest.",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50890201/transfer-rumors-news-real-madrid-haaland-olise-vinicius"
+        }
+      ],
+      "verifyQuery": "Transfer rumors, news: Real Madrid want Haaland, Olise if Vinícius Júnior leaves"
+    },
+    {
+      "id": "rss_7",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "Arteta hints at January transfers: 'Risky' to rely on players staying fit",
+      "summary": "Mikel Arteta has hinted that Arsenal will actively look to strengthen in the January transfer market after suggesting it would be \"risky\" to rely on players staying fit in the second half of the season.",
+      "highlights": [
+        "頭條重點：Arteta hints at January transfers: 'Risky' to rely on players staying fit",
+        "摘要解讀：Mikel Arteta has hinted that Arsenal will actively look to strengthen in the January transfer market after suggesting it would be \"risky\" to rely on players staying fit in the second half of the season.",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50872589/arsenal-mikel-arteta-transfers"
+        }
+      ],
+      "verifyQuery": "Arteta hints at January transfers: 'Risky' to rely on players staying fit"
+    },
+    {
+      "id": "rss_8",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "Pochettino: Any January Man United arrivals must be ready to make immediate impact",
+      "summary": "Mauricio Pochettino has said any Manchester United signings in January need to be ready to make an immediate impact.",
+      "highlights": [
+        "頭條重點：Pochettino: Any January Man United arrivals must be ready to make immediate impact",
+        "摘要解讀：Mauricio Pochettino has said any Manchester United signings in January need to be ready to make an immediate impact.",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50884162/man-united-january-transfer-window-pochettino-signings"
+        }
+      ],
+      "verifyQuery": "Pochettino: Any January Man United arrivals must be ready to make immediate impact"
+    },
+    {
+      "id": "rss_9",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "Man City overcome Newcastle despite latest Donnarumma error",
+      "summary": "Jérémy Doku scored the winning goal as Manchester City claimed a 2-1 Premier League victory at Newcastle despite an error from goalkeeper Gianluigi Donnarumma.",
+      "highlights": [
+        "頭條重點：Man City overcome Newcastle despite latest Donnarumma error",
+        "摘要解讀：Jérémy Doku scored the winning goal as Manchester City claimed a 2-1 Premier League victory at Newcastle despite an error from goalkeeper Gianluigi Donnarumma.",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/report/_/gameId/401878732"
+        }
+      ],
+      "verifyQuery": "Man City overcome Newcastle despite latest Donnarumma error"
+    },
+    {
+      "id": "rss_10",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "Liverpool boss Iraola blasts referee 'mistake' leading to Hull equaliser",
+      "summary": "Liverpool manager Andoni Iraola felt the refereeing decision surrounding Joe Gomez that led to Hull's equaliser in a 1-1 Boxing Day draw was a \"mistake.\"",
+      "highlights": [
+        "頭條重點：Liverpool boss Iraola blasts referee 'mistake' leading to Hull equaliser",
+        "摘要解讀：Liverpool manager Andoni Iraola felt the refereeing decision surrounding Joe Gomez that led to Hull's equaliser in a 1-1 Boxing Day draw was a \"mistake.\"",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50886374/liverpool-andoni-iraola-hull-city"
+        }
+      ],
+      "verifyQuery": "Liverpool boss Iraola blasts referee 'mistake' leading to Hull equaliser"
     }
   ]
 }
