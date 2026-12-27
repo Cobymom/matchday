@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28 00:43 HKT",
+  "updatedAt": "2026-12-28 01:13 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -1422,6 +1422,30 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
+      "title": "當希布斯的麻煩暴露無遺時，紅心在德比混亂中找到了出路",
+      "summary": "湯姆·英格利希 (Tom English) 寫道，喬迪·阿爾特納 (Jordi Altena) 的一個 X 因素時刻凸顯了愛丁堡德比中哈茲 (Hearts) 和希伯尼安 (Hibernian) 之間的鴻溝。",
+      "highlights": [
+        "近來，希佈人經歷了太多這樣的日子。泰恩卡斯爾上一場德比：1-0 哈茨。上一場：1-0 紅心。詹博斯在自己的堡壘中領先時不會丟分，在聯賽中主場領先時五戰五勝，主客場十戰九勝。",
+        "他們在 2026 年還剩一場比賽的情況下仍排名第 11 位。他們已經以一球之差輸掉了 7 場聯賽。他們在對陣聖約翰斯通的比賽中2-0領先，但最終只打平。在對陣聖米倫的比賽中，他們在比賽還剩7分鐘時1-0領先，但丟了一個烏龍球並丟掉了兩分。",
+        "在一場瘋狂激烈且極其陰暗的比賽中，直到阿爾特納在比賽結束一小時後踢出一記精彩的自由球之前，周圍並沒有太多的詭計。",
+        "以他們的標準，人心是貧乏的。他們上半場罰丟了一個點球，下半場在幾碼處錯失了一個點球，儘管他們始終沒有邁出步伐，但仍然取得了勝利。"
+      ],
+      "sources": [
+        {
+          "name": "BBC SPORT 英文原文 ↗",
+          "url": "https://www.bbc.co.uk/sport/football/articles/crpddx49058zo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "verifyQuery": "Hearts find a way amid derby bedlam as Hibs' troubles laid bare"
+    },
+    {
+      "id": "rss_2",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "BBC SPORT · REAL RSS",
       "title": "另一個「巨大錯誤」——連馬雷斯卡都說多納魯馬可能需要休息",
       "summary": "曼城主帥恩佐·馬雷斯卡承認門將吉安路易吉·多納魯馬在對陣紐卡素的比賽中再次犯錯後可能需要休息。",
       "highlights": [
@@ -1440,7 +1464,7 @@
       "verifyQuery": "Another 'huge mistake' - even Maresca says Donnarumma may need rest"
     },
     {
-      "id": "rss_2",
+      "id": "rss_3",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -1465,7 +1489,7 @@
       "verifyQuery": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal"
     },
     {
-      "id": "rss_3",
+      "id": "rss_4",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -1490,7 +1514,7 @@
       "verifyQuery": "Will Rangers motor on after contrasting Boxing Day in title race?"
     },
     {
-      "id": "rss_4",
+      "id": "rss_5",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -1502,8 +1526,8 @@
       "highlights": [
         "不要錯過每日比賽預測截止日期",
         "每次猜錯後，您都會解鎖一條新線索。獲得正確答案所需的線索越少，分數就越高。",
-        "我们从这个测验中收集什么信息？喜歡那個測驗嗎？接受五分之五 在五分鐘內給我們五個正確答案。",
-        "我们从这个测验中收集什么信息？你能打敗我們的腦筋急轉彎嗎？猜猜這個極度困難的問題。在答案揭曉之前，你有五次生命。",
+        "我們從這個測驗中收集什麼資訊？喜歡那個測驗嗎？接受五分之五 在五分鐘內給我們五個正確答案。",
+        "我們從這個測驗中收集什麼資訊？你能打敗我們的腦筋急轉彎嗎？猜猜這個極度困難的問題。在答案揭曉之前，你有五次生命。",
         "聯絡我們 將您的測驗想法發送給我們"
       ],
       "sources": [
@@ -1513,31 +1537,6 @@
         }
       ],
       "verifyQuery": "Who am I? Plus today's other quizzes"
-    },
-    {
-      "id": "rss_5",
-      "cat": "傷停速報",
-      "impact": "高影響",
-      "impactClass": "tag-tomato",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "BBC SPORT · REAL RSS",
-      "title": "2027 年我們應該了解的五位 WSL 球員",
-      "summary": "BBC 體育頻道報導了女子超級聯賽中五位不為人知的球員。",
-      "highlights": [
-        "這位荷蘭後衛只首發了七場比賽，但正是在11月對陣冠軍對手曼城的比賽中，她在僅僅12分鐘後就上場，鞏固了她在球隊中的地位。",
-        "布爾曼在對陣巴黎聖日耳門的比賽中取得了最後的勝利，車路士進入了八強",
-        "她在 WSL 中的出色表現讓她進入了西班牙隊，並在 10 月份對陣美國隊的比賽中首次亮相，在 2-0 戰勝美國隊的比賽中取代亞歷克西婭·普特拉斯 (Alexia Putellas)。",
-        "阿萊西亞·魯索.卡迪嘉·肖.露西·青銅。",
-        "每個人都知道女超聯賽頂級巨星的名字。"
-      ],
-      "sources": [
-        {
-          "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "verifyQuery": "Five WSL players we should all know about for 2027"
     }
   ]
 }
