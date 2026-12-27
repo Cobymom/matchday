@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27 14:57 HKT",
+  "updatedAt": "2026-12-27 15:42 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -12,7 +12,7 @@
       "homeEn": "Melbourne City FC",
       "awayEn": "Auckland FC",
       "kickoff": "12-27 15:00",
-      "countdown": "未開波",
+      "countdown": "直播中 42'",
       "timestamp": 1798354800,
       "oddsDrop": false,
       "aiPick": false,
@@ -23,14 +23,14 @@
         "W",
         "W"
       ],
-      "consensus": "墨爾本城 主場略佔上風，建議留意半場走勢與入球大細",
+      "consensus": "滾球進行中：現時 墨爾本城 1-0 奧克蘭足球俱樂部，留意臨場控球與射門",
       "injuryShort": "近況對比：墨爾本城 近 5 場 DWLWW（3勝1和1負，10分）vs 奧克蘭足球俱樂部 WLWDD（2勝2和1負，8分）。",
       "injuryFull": "近況對比：墨爾本城 近 5 場 DWLWW（3勝1和1負，10分）vs 奧克蘭足球俱樂部 WLWDD（2勝2和1負，8分）。\n勢均力敵：雙方近 5 場得分差距僅 2 分，預計中場爭奪激烈，勝負或在一球之間。\n盤口備註：外圍暫僅回傳和局 3.85，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "48%",
         "drawPct": "26%",
         "awayPct": "26%",
-        "advice": "墨爾本城 主場略佔上風，建議留意半場走勢與入球大細",
+        "advice": "滾球進行中：現時 墨爾本城 1-0 奧克蘭足球俱樂部，留意臨場控球與射門",
         "attH": "76",
         "attA": "59",
         "defH": "68",
@@ -89,7 +89,7 @@
       ],
       "consensus": "阿德萊德聯隊 主場略佔上風，建議留意半場走勢與入球大細",
       "injuryShort": "近況對比：阿德萊德聯隊 近 5 場 DLLLL（0勝1和4負，1分）vs 中央海岸水手隊 WLLDL（1勝1和3負，4分）。",
-      "injuryFull": "近況對比：阿德萊德聯隊 近 5 場 DLLLL（0勝1和4負，1分）vs 中央海岸水手隊 WLLDL（1勝1和3負，4分）。\n低迷對決：兩隊近 5 場合計輸咗 7 場，狀態均欠佳，留意哪隊能率先打破悶局。\n盤口備註：外圍暫僅回傳和局 4.4，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：阿德萊德聯隊 近 5 場 DLLLL（0勝1和4負，1分）vs 中央海岸水手隊 WLLDL（1勝1和3負，4分）。\n低迷對決：兩隊近 5 場合計輸咗 7 場，狀態均欠佳，留意哪隊能率先打破悶局。\n盤口備註：外圍暫僅回傳和局 4.3，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "33%",
         "drawPct": "26%",
@@ -104,7 +104,7 @@
         "notes": [
           "近況對比：阿德萊德聯隊 近 5 場 DLLLL（0勝1和4負，1分）vs 中央海岸水手隊 WLLDL（1勝1和3負，4分）。",
           "低迷對決：兩隊近 5 場合計輸咗 7 場，狀態均欠佳，留意哪隊能率先打破悶局。",
-          "盤口備註：外圍暫僅回傳和局 4.4，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 4.3，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "主場加成：雖然 阿德萊德聯隊 近 5 場僅得 1 分，但主場球迷氣氛有助穩住早段節奏。",
@@ -708,7 +708,69 @@
     }
   ],
   "ftResults": {},
-  "liveMatches": [],
+  "liveMatches": [
+    {
+      "id": "espn_live_401892115",
+      "league": "澳職",
+      "home": "墨爾本城",
+      "away": "奧克蘭足球俱樂部",
+      "homeScore": 1,
+      "awayScore": 0,
+      "minute": "42'",
+      "isReal": true,
+      "isFinished": false,
+      "ballX": 64,
+      "ballY": 50,
+      "side": "home",
+      "phase": "attack",
+      "actionText": "[39'] 因受傷導致比賽延遲 Medin Memeti (墨爾本城)。",
+      "stats": {
+        "possH": 62,
+        "shotsH": 9,
+        "shotsA": 5,
+        "onTargetH": 2,
+        "onTargetA": 1,
+        "dangerH": 9,
+        "dangerA": 5,
+        "cornersH": 4,
+        "cornersA": 1
+      },
+      "events": [
+        {
+          "min": "39'",
+          "tag": "戰況",
+          "tagClass": "tag-green",
+          "text": "因受傷導致比賽延遲 Medin Memeti (墨爾本城)。",
+          "side": "home",
+          "evType": "info"
+        },
+        {
+          "min": "16'",
+          "tag": "黃牌",
+          "tagClass": "tag-yellow",
+          "text": "Aziz Behich (Melbourne City) is shown the yellow card for a bad foul.",
+          "side": "away",
+          "evType": "card"
+        },
+        {
+          "min": "7'",
+          "tag": "入球",
+          "tagClass": "tag-cobalt",
+          "text": "目標！ 墨尔本城 1, 奥克兰 0. 墨尔本城球员哈里森·德尔布里奇 (Harrison Delbridge) 近距离头球攻入球门左下角。角球后，阿维尔·马比尔 (Awer Mabil) 传中助攻。",
+          "side": "away",
+          "evType": "goal"
+        },
+        {
+          "min": "42'",
+          "tag": "戰況",
+          "tagClass": "tag-green",
+          "text": "上半場開始。",
+          "side": "away",
+          "evType": "info"
+        }
+      ]
+    }
+  ],
   "news": [
     {
       "id": "rss_1",
