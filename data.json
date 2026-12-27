@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28 01:39 HKT",
+  "updatedAt": "2026-12-28 02:08 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -89,7 +89,7 @@
       ],
       "consensus": "AI 睇好 布拉加 客隊不敗／搶分",
       "injuryShort": "近況對比：馬里蒂莫 近 5 場 DWLLL（1勝1和3負，4分）vs 布拉加 WWLLW（3勝0和2負，9分）。",
-      "injuryFull": "近況對比：馬里蒂莫 近 5 場 DWLLL（1勝1和3負，4分）vs 布拉加 WWLLW（3勝0和2負，9分）。\n反客為主：布拉加 近 5 場豪取 3 勝，反觀 馬里蒂莫 主場防線不穩（輸 3 場），需防冷門。\n盤口備註：外圍暫僅回傳和局 3.7，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：馬里蒂莫 近 5 場 DWLLL（1勝1和3負，4分）vs 布拉加 WWLLW（3勝0和2負，9分）。\n反客為主：布拉加 近 5 場豪取 3 勝，反觀 馬里蒂莫 主場防線不穩（輸 3 場），需防冷門。\n盤口備註：外圍暫僅回傳和局 3.75，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "27%",
         "drawPct": "22%",
@@ -104,7 +104,7 @@
         "notes": [
           "近況對比：馬里蒂莫 近 5 場 DWLLL（1勝1和3負，4分）vs 布拉加 WWLLW（3勝0和2負，9分）。",
           "反客為主：布拉加 近 5 場豪取 3 勝，反觀 馬里蒂莫 主場防線不穩（輸 3 場），需防冷門。",
-          "盤口備註：外圍暫僅回傳和局 3.7，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 3.75，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "主場加成：雖然 馬里蒂莫 近 5 場僅得 4 分，但主場球迷氣氛有助穩住早段節奏。",
@@ -1422,7 +1422,7 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "Hearts find a way amid derby bedlam as Hibs' troubles laid bare",
+      "title": "當希布斯的麻煩暴露無遺時，紅心在德比混亂中找到了出路",
       "summary": "湯姆·英格利希 (Tom English) 寫道，喬迪·阿爾特納 (Jordi Altena) 的一個 X 因素時刻凸顯了愛丁堡德比中哈茲 (Hearts) 和希伯尼安 (Hibernian) 之間的鴻溝。",
       "highlights": [
         "近來，希佈人經歷了太多這樣的日子。泰恩卡斯爾上一場德比：1-0 哈茨。上一場：1-0 紅心。詹博斯在自己的堡壘中領先時不會丟分，在聯賽中主場領先時五戰五勝，主客場十戰九勝。",
@@ -1472,7 +1472,7 @@
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
       "title": "裁判「連續犯了很多錯誤」 - 利物浦對赫爾城的進球感到憤怒",
-      "summary": "安多尼·伊勞拉表示，裁判達倫·英格蘭“連續犯了很多錯誤”，導致赫爾城對陣利物浦扳平比分。",
+      "summary": "安多尼·伊勞拉表示，裁判達倫·英格蘭“連續犯了很多錯誤”，導致赫爾城對陣利物浦的比賽扳平比分。",
       "highlights": [
         "約翰·伊根在1-1戰平的比賽中扳平比分，當時喬·戈麥斯不在場，紅軍隊長在馬特·克魯克斯的挑戰下倒地後被指示離開球場。",
         "「如果我們必須審視自己，在那一刻之前我們應該已經以2-0或3-0獲勝了。我們有明顯的機會。我認為在那一刻之前我們打得真的很好，」伊勞拉說。",
@@ -1499,7 +1499,7 @@
       "title": "在對比節禮日冠軍爭奪戰後，格拉斯哥會繼續前進嗎？",
       "summary": "格拉斯哥流浪隊以十連勝的成績在蘇格蘭超級聯賽中領先四分，但有些路迪卻出現了失誤。",
       "highlights": [
-        "很少有幾天比節禮日更能引起人們對賽程日曆的期待了——很少有這樣的節日讓冠軍雙方都產生如此鮮明的情緒對比。",
+        "很少有幾天比節禮日更能引起人們對賽程日曆的期待了——很少有這樣的節日讓冠軍雙方都產生如此截然不同的情緒。",
         "格拉斯哥流浪隊在橄欖球公園爆發了騷亂，他們以四個進球擊敗了基爾馬諾克隊，並證明自己是許多人現在認為的奪冠熱門。",
         "亮點: 基爾馬諾克 v 格拉斯哥流浪",
         "賽事亮點： 一些路迪 v 馬瑟韋爾",
@@ -1537,6 +1537,121 @@
         }
       ],
       "verifyQuery": "Who am I? Plus today's other quizzes"
+    },
+    {
+      "id": "rss_6",
+      "cat": "傷停速報",
+      "impact": "高影響",
+      "impactClass": "tag-tomato",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "英超即時更新：佩德羅為車路士上演帽子戲法，受傷離場",
+      "summary": "尤里·蒂勒曼斯為曼聯首開紀錄，憑藉對諾定鹹森林的勝利，曼聯脫離了降級區。加入 ESPN 了解最新動態。",
+      "highlights": [
+        "頭條重點：英超即時更新：佩德羅為車路士上演帽子戲法，受傷離場",
+        "摘要解讀：尤里·蒂勒曼斯為曼聯首開紀錄，憑藉對諾定鹹森林的勝利，曼聯脫離了降級區。加入 ESPN 了解最新動態。",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50851408/premier-league-live-updates-man-united-chelsea-arsenal"
+        }
+      ],
+      "verifyQuery": "Premier League live updates: Pedro hits hat trick for Chelsea, leaves injured"
+    },
+    {
+      "id": "rss_7",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "曼聯球迷在最新的抗議活動中將老特拉福德球場變成了綠色和金色",
+      "summary": "週日，數千名曼聯球迷將老特拉福德球場的內部變成了綠色和金色，這是他們對俱樂部所有權的最新抗議。",
+      "highlights": [
+        "頭條重點：曼聯球迷在最新的抗議活動中將老特拉福德球場變成了綠色和金色",
+        "摘要解讀：週日，數千名曼聯球迷將老特拉福德球場的內部變成了綠色和金色，這是他們對俱樂部所有權的最新抗議。",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50892088/man-united-protests-glazers-ownership-green-gold"
+        }
+      ],
+      "verifyQuery": "Man United fans turn Old Trafford green and gold in latest protest"
+    },
+    {
+      "id": "rss_8",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "阿爾特塔暗示一月轉會：依賴球員保持健康是“有風險的”",
+      "summary": "阿爾特塔暗示阿森納將在一月份的轉會市場上積極尋求補強，此前他表示依靠球員在賽季後半程保持健康是「有風險的」。",
+      "highlights": [
+        "頭條重點：阿爾特塔暗示一月轉會：依賴球員保持健康是“有風險的”",
+        "摘要解讀：阿爾特塔暗示阿森納將在一月份的轉會市場上積極尋求補強，此前他表示依靠球員在賽季後半程保持健康是「有風險的」。",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50872589/arsenal-mikel-arteta-transfers"
+        }
+      ],
+      "verifyQuery": "Arteta hints at January transfers: 'Risky' to rely on players staying fit"
+    },
+    {
+      "id": "rss_9",
+      "cat": "傷停速報",
+      "impact": "高影響",
+      "impactClass": "tag-tomato",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "若昂佩德羅在回歸擊沉考文垂後上演帽子戲法",
+      "summary": "若昂佩德羅重返車路士首發陣容，上演帽子戲法，幫助藍軍以 3-1 擊敗考文垂。",
+      "highlights": [
+        "頭條重點：若昂佩德羅在回歸擊沉考文垂後上演帽子戲法",
+        "摘要解讀：若昂佩德羅重返車路士首發陣容，上演帽子戲法，幫助藍軍以 3-1 擊敗考文垂。",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/report/_/gameId/401878736"
+        }
+      ],
+      "verifyQuery": "João Pedro nets sublime hat-trick on return to sink Coventry"
+    },
+    {
+      "id": "rss_10",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "儘管多納魯馬最近犯了錯誤，曼城還是戰勝了紐卡素",
+      "summary": "儘管門將吉安路易吉·多納魯馬出現失誤，傑里米·多庫打入致勝一球，幫助曼城在紐卡素以 2-1 的比分戰勝英超聯賽。",
+      "highlights": [
+        "頭條重點：儘管多納魯馬最近犯了錯誤，曼城還是戰勝了紐卡素",
+        "摘要解讀：儘管門將吉安路易吉·多納魯馬出現失誤，傑里米·多庫打入致勝一球，幫助曼城在紐卡素以 2-1 的比分戰勝英超聯賽。",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/report/_/gameId/401878732"
+        }
+      ],
+      "verifyQuery": "Man City overcome Newcastle despite latest Donnarumma error"
     }
   ]
 }
