@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28 03:57 HKT",
+  "updatedAt": "2026-12-28 04:20 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -1423,7 +1423,7 @@
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
       "title": "「致命」若昂·佩德羅強勢回歸——羅傑斯在 FPL 揭曉時預測到了嗎？",
-      "summary": "若昂·佩德羅在缺席兩個月後以進球標誌著他的車路士回歸。",
+      "summary": "Joao Pedro marked his Chelsea return after two months out with a goal.",
       "highlights": [
         "不到一個小時後，他在周日車路士3-1戰勝考文垂的英超聯賽中完成帽子戲法，對著電視鏡頭大喊“我回來了”。",
         "幾位有影響力的夢幻英超內容創作者聲稱，週六看到證據表明，隊友摩根·羅傑斯 (Morgan Rogers) 在節禮日格林尼治標準時間 (GMT) 選拔截止日期前幾分鐘將若昂·佩德羅 (Joao Pedro) 放入了他的 FPL 球隊，並任命他為隊長，儘管車路士警告工作人員在選拔消息時要小心。",
@@ -1447,8 +1447,33 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
+      "title": "“我討厭今天的自己”——格拉斯納對曼聯的進球感到“沮喪”",
+      "summary": "諾定鹹森林主帥奧利佛·格拉斯納表示，週日曼聯0-2輸給老特拉福德的比賽中，他的進球要歸咎於他。",
+      "highlights": [
+        "諾定鹹森林主帥奧利佛·格拉斯納表示，週日曼聯0-2輸給老特拉福德的英超比賽中，他的進球要歸咎於他。",
+        "這場比賽的結果讓曼聯脫離了降級區，而森林隊仍比倒數三名高出五分。",
+        "「我們以非常相似的方式在定位球中丟了兩球，」格拉斯納告訴 BBC 廣播 5 直播。",
+        "「我對此負全部責任，這就是為什麼我真的責怪自己。",
+        "「說實話，我討厭今天的自己，因為我無法解決問題。從第一個彎角我就可以看到威脅在哪裡，梅森芒特就在邊緣，我可以看到那是他們想要去的地方。"
+      ],
+      "sources": [
+        {
+          "name": "BBC SPORT 英文原文 ↗",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "verifyQuery": "'I hate myself today' - Glasner 'upset' at Man Utd goals"
+    },
+    {
+      "id": "rss_3",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "BBC SPORT · REAL RSS",
       "title": "一場罕見的勝利 - 但誰對曼聯對陣諾丁森林隊的評價最高呢？",
-      "summary": "尤里·蒂勒曼斯和馬庫斯·拉什福德在曼聯戰勝諾定鹹森林的比賽中進球——以下是球員們在老特拉福德的評價。",
+      "summary": "尤里·蒂萊曼斯和馬庫斯·拉什福德在曼聯戰勝諾定鹹森林的比賽中進球——以下是球員們在老特拉福德的評價。",
       "highlights": [
         "以下是老特拉福德球員的評價。",
         "Noussair Mazraoui：向前推進，甚至在25碼處射門，但偏出目標。當森林隊發出威脅時，關鍵的球門線解圍阻止了吉布斯懷特的進攻。 7",
@@ -1465,7 +1490,7 @@
       "verifyQuery": "A rare win - but who rated highest for Man Utd against Nottm Forest?"
     },
     {
-      "id": "rss_3",
+      "id": "rss_4",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -1477,8 +1502,9 @@
       "highlights": [
         "近來，希佈人經歷了太多這樣的日子。泰恩卡斯爾上一場德比：1-0 哈茨。上一場：1-0 紅心。詹博斯在自己的堡壘中領先時不會丟分，在聯賽中主場領先時五戰五勝，主客場十戰九勝。",
         "他們在 2026 年還剩一場比賽的情況下仍排名第 11 位。他們已經以一球之差輸掉了 7 場聯賽。他們在對陣聖約翰斯通的比賽中2-0領先，但最終只打平。在對陣聖米倫的比賽中，他們在比賽還剩 7 分鐘時以 1-0 領先，但丟了一個烏龍球並丟掉了兩分。",
+        "12 月 27 日，星期日",
         "在一場瘋狂激烈且極其陰暗的比賽中，直到阿爾特納在比賽結束一小時後踢出一記精彩的自由球之前，周圍並沒有太多的詭計。",
-        "以他們的標準，人心是貧乏的。他們上半場罰丟了一個點球，下半場在幾碼處錯失了一個點球，儘管他們始終沒有邁出步伐，但仍然取得了勝利。"
+        "以他們的標準，人心是貧乏的。他們上半場罰丟了一個點球，下半場在幾碼處罰丟了，從來沒有擊中過球。"
       ],
       "sources": [
         {
@@ -1489,7 +1515,7 @@
       "verifyQuery": "Hearts find a way amid derby bedlam as Hibs' troubles laid bare"
     },
     {
-      "id": "rss_4",
+      "id": "rss_5",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -1512,146 +1538,6 @@
         }
       ],
       "verifyQuery": "Another 'huge mistake' - even Maresca says Donnarumma may need rest"
-    },
-    {
-      "id": "rss_5",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "BBC SPORT · REAL RSS",
-      "title": "裁判「連續犯了很多錯誤」 - 利物浦對赫爾城的進球感到憤怒",
-      "summary": "安多尼·伊勞拉表示，裁判達倫·英格蘭“連續犯了很多錯誤”，導致赫爾城對陣利物浦的比賽扳平比分。",
-      "highlights": [
-        "約翰·伊根在1-1戰平的比賽中扳平比分，當時喬·戈麥斯不在場，紅軍隊長在馬特·克魯克斯的挑戰下倒地後被指示離開球場。",
-        "「如果我們必須審視自己，在那一刻之前我們應該已經以2-0或3-0獲勝了。我們有明顯的機會。我認為在那一刻之前我們打得真的很好，」伊勞拉說。",
-        "恩古莫哈表現出色，但伊薩克表現不佳——赫爾 v 利物浦的球員評分",
-        "圖標題，赫爾城與憤怒的利物浦戰平",
-        "衝突發生後，戈麥斯在球場上待了五秒鐘，當時赫爾城的傳中被送入禁區，隨後裁判選擇停止比賽。"
-      ],
-      "sources": [
-        {
-          "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "verifyQuery": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal"
-    },
-    {
-      "id": "rss_6",
-      "cat": "傷停速報",
-      "impact": "高影響",
-      "impactClass": "tag-tomato",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "英超即時更新：佩德羅為車路士上演帽子戲法，受傷離場",
-      "summary": "阿森納希望擴大積分榜榜首的領先優勢，而曼聯則以2-0擊敗森林隊，擺脫降級區。加入 ESPN 了解最新動態。",
-      "highlights": [
-        "頭條重點：英超即時更新：佩德羅為車路士上演帽子戲法，受傷離場",
-        "摘要解讀：阿森納希望擴大積分榜榜首的領先優勢，而曼聯則以2-0擊敗森林隊，擺脫降級區。加入 ESPN 了解最新動態。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50851408/premier-league-live-updates-man-united-chelsea-arsenal"
-        }
-      ],
-      "verifyQuery": "Premier League live updates: Pedro hits hat trick for Chelsea, leaves injured"
-    },
-    {
-      "id": "rss_7",
-      "cat": "傷停速報",
-      "impact": "高影響",
-      "impactClass": "tag-tomato",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "拉什福德為曼聯攻入兩年多來首球，幫助球隊擺脫降級區",
-      "summary": "馬庫斯·拉什福德為曼聯兩年多來首次進球，幫助球隊將積分提升到14分，擺脫了降級區。",
-      "highlights": [
-        "頭條重點：拉什福德為曼聯攻入兩年多來首球，幫助球隊擺脫降級區",
-        "摘要解讀：馬庫斯·拉什福德為曼聯兩年多來首次進球，幫助球隊將積分提升到14分，擺脫了降級區。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50892415/man-united-marcus-rashford-goal-nottingham-forest"
-        }
-      ],
-      "verifyQuery": "Rashford nets first United goal in over two years, helps team out of drop zone"
-    },
-    {
-      "id": "rss_8",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "曼聯球迷在最新的抗議活動中將老特拉福德球場變成了綠色和金色",
-      "summary": "週日，數千名曼聯球迷將老特拉福德球場的內部變成了綠色和金色，這是他們對俱樂部所有權的最新抗議。",
-      "highlights": [
-        "頭條重點：曼聯球迷在最新的抗議活動中將老特拉福德球場變成了綠色和金色",
-        "摘要解讀：週日，數千名曼聯球迷將老特拉福德球場的內部變成了綠色和金色，這是他們對俱樂部所有權的最新抗議。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50892088/man-united-protests-glazers-ownership-green-gold"
-        }
-      ],
-      "verifyQuery": "Man United fans turn Old Trafford green and gold in latest protest"
-    },
-    {
-      "id": "rss_9",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "哈維·阿隆索：韋斯利·福法納“需要為考文垂的錯誤道歉”",
-      "summary": "哈比·阿隆索表示，韋斯利·福法納需要“解釋自己並道歉”，因為後衛犯了一個錯誤，導致車路士在周日以3-1戰勝考文垂城的比賽中失球。",
-      "highlights": [
-        "頭條重點：哈維·阿隆索：韋斯利·福法納“需要為考文垂的錯誤道歉”",
-        "摘要解讀：哈比·阿隆索表示，韋斯利·福法納需要“解釋自己並道歉”，因為後衛犯了一個錯誤，導致車路士在周日以3-1戰勝考文垂城的比賽中失球。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50892199/xabi-alonso-wesley-fofana-needs-apologise"
-        }
-      ],
-      "verifyQuery": "Xabi Alonso: Wesley Fofana 'needs to apologise' for Coventry error"
-    },
-    {
-      "id": "rss_10",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "阿爾特塔暗示一月轉會：依賴球員保持健康是“有風險的”",
-      "summary": "阿爾特塔暗示阿森納將在一月份的轉會市場上積極尋求補強，此前他表示依靠球員在賽季後半程保持健康是「有風險的」。",
-      "highlights": [
-        "頭條重點：阿爾特塔暗示一月轉會：依賴球員保持健康是“有風險的”",
-        "摘要解讀：阿爾特塔暗示阿森納將在一月份的轉會市場上積極尋求補強，此前他表示依靠球員在賽季後半程保持健康是「有風險的」。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50872589/arsenal-mikel-arteta-transfers"
-        }
-      ],
-      "verifyQuery": "Arteta hints at January transfers: 'Risky' to rely on players staying fit"
     }
   ]
 }
