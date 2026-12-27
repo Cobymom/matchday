@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27 20:28 HKT",
+  "updatedAt": "2026-12-27 21:21 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -12,7 +12,7 @@
       "homeEn": "Heart of Midlothian",
       "awayEn": "Hibernian",
       "kickoff": "12-27 20:00",
-      "countdown": "直播中 28'",
+      "countdown": "直播中 60'",
       "timestamp": 1798372800,
       "oddsDrop": false,
       "aiPick": false,
@@ -733,26 +733,58 @@
       "away": "希伯尼安",
       "homeScore": 0,
       "awayScore": 0,
-      "minute": "28'",
+      "minute": "60'",
       "isReal": true,
       "isFinished": false,
-      "ballX": 62,
-      "ballY": 36,
+      "ballX": 64,
+      "ballY": 50,
       "side": "home",
-      "phase": "danger",
-      "actionText": "[21'] 馬拉奇沃爾科特 (中洛錫安之心) 第21分鐘黃牌",
+      "phase": "attack",
+      "actionText": "[59'] 羅傑斯馬托 (中洛錫安之心) 第 59' 換人",
       "stats": {
-        "possH": 53,
-        "shotsH": 3,
-        "shotsA": 1,
-        "onTargetH": 1,
-        "onTargetA": 0,
-        "dangerH": 3,
-        "dangerA": 1,
-        "cornersH": 1,
-        "cornersA": 1
+        "possH": 56,
+        "shotsH": 12,
+        "shotsA": 6,
+        "onTargetH": 4,
+        "onTargetA": 1,
+        "dangerH": 12,
+        "dangerA": 6,
+        "cornersH": 4,
+        "cornersA": 4
       },
       "events": [
+        {
+          "min": "59'",
+          "tag": "換人",
+          "tagClass": "tag-steel",
+          "text": "羅傑斯馬托 (中洛錫安之心) 第 59' 換人",
+          "side": "home",
+          "evType": "subst"
+        },
+        {
+          "min": "58'",
+          "tag": "換人",
+          "tagClass": "tag-steel",
+          "text": "奧辛·麥肯蒂 (中洛錫安之心) 第 58' 換人",
+          "side": "home",
+          "evType": "subst"
+        },
+        {
+          "min": "47'",
+          "tag": "黃牌",
+          "tagClass": "tag-yellow",
+          "text": "約書亞‧麥克帕克 (中洛錫安之心) 第47分鐘黃牌",
+          "side": "home",
+          "evType": "card"
+        },
+        {
+          "min": "45'",
+          "tag": "戰況",
+          "tagClass": "tag-green",
+          "text": "克勞迪奧·布拉加 (中洛錫安之心) 點球 - 45' 射失",
+          "side": "home",
+          "evType": "info"
+        },
         {
           "min": "21'",
           "tag": "黃牌",
@@ -801,7 +833,7 @@
       "ballY": 50,
       "side": "away",
       "phase": "attack",
-      "actionText": "[89'] 奧克蘭，換人。亚伦·卡特赖特替换拉克兰·布鲁克。",
+      "actionText": "[89'] 奧克蘭，換人。亞倫·卡特賴特取代拉克蘭·布魯克。",
       "stats": {
         "possH": 55,
         "shotsH": 17,
@@ -818,7 +850,7 @@
           "min": "89'",
           "tag": "換人",
           "tagClass": "tag-steel",
-          "text": "奧克蘭，換人。亚伦·卡特赖特替换拉克兰·布鲁克。",
+          "text": "奧克蘭，換人。亞倫·卡特賴特取代拉克蘭·布魯克。",
           "side": "away",
           "evType": "subst"
         },
@@ -826,8 +858,8 @@
           "min": "88'",
           "tag": "黃牌",
           "tagClass": "tag-yellow",
-          "text": "墨爾本城球員卡維安·拉赫馬尼 (Kavian Rahmani) 因嚴重犯規而被出示黃牌。",
-          "side": "home",
+          "text": "Kavian Rahmani (Melbourne City) is shown the yellow card for a bad foul.",
+          "side": "away",
           "evType": "card"
         },
         {
@@ -858,7 +890,7 @@
           "min": "79'",
           "tag": "換人",
           "tagClass": "tag-steel",
-          "text": "墨爾本城換人。亞歷山德羅·洛帕內 (Alessandro Lopane) 取代馬修·萊基 (Mathew Leckie)。",
+          "text": "墨爾本城換人。亞歷山德羅·洛帕內 (Alessandro Lopane) 接替馬修·萊基 (Mathew Leckie)。",
           "side": "home",
           "evType": "subst"
         },
@@ -908,27 +940,28 @@
   "news": [
     {
       "id": "rss_1",
-      "cat": "傷停速報",
-      "impact": "高影響",
-      "impactClass": "tag-tomato",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "曼城擊敗紐卡素，多庫讓多納魯馬臉紅",
-      "summary": "傑里米·多庫（Jeremy Doku）出色的冰壺射門抵消了吉安路易吉·多納魯馬（Gianluigi Donnarumma）的另一場咆哮，曼城以 2-1 擊敗紐卡素聯隊，自 10 月以來首次在英超聯賽中取得背靠背勝利。",
+      "title": "另一個「巨大錯誤」——連馬雷斯卡都說多納魯馬可能需要休息",
+      "summary": "曼城主帥恩佐·馬雷斯卡承認門將吉安路易吉·多納魯馬在對陣紐卡素的比賽中再次犯錯後可能需要休息。",
       "highlights": [
-        "傑里米·多庫（Jeremy Doku）出色的冰壺射門抵消了吉安路易吉·多納魯馬（Gianluigi Donnarumma）的另一場咆哮，曼城以 2-1 擊敗紐卡素聯隊，自 10 月以來首次在英超聯賽中取得背靠背勝利。",
-        "比賽報告：英超 - 紐卡素聯 1-2 曼城",
-        "出現錯誤",
-        "僅適用於英國用戶。"
+        "就在上週末對赫爾城的比賽中球隊拿下三分逃脫時，這位27歲的球員在苦戰2-1戰勝紐卡素的比賽中再次被隊友救出。",
+        "酷哈蘭德，倒楣的多納魯馬 - 紐卡素 v 曼城球員評分",
+        "圖說明，恩佐馬雷斯卡賽後國際米蘭視圖 - 紐卡素聯 1-2 曼城",
+        "圖標題，曼城擊敗紐卡素時，多庫的才華讓多納魯馬臉紅",
+        "多納魯馬的失誤現在越來越多，週六他再次因為各種錯誤的原因成為關注的焦點。"
       ],
       "sources": [
         {
           "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss"
         }
       ],
-      "verifyQuery": "Doku spares Donnarumma's blushes as Man City beat Newcastle"
+      "verifyQuery": "Another 'huge mistake' - even Maresca says Donnarumma may need rest"
     },
     {
       "id": "rss_2",
@@ -938,21 +971,22 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "有爭議的赫爾城扳平比分，與利物浦戰平",
-      "summary": "赫爾城後來居上，1-1戰平利物浦，扳平比分，但由於喬·戈麥斯犯規，客隊暫時被迫以十人防守。",
+      "title": "裁判「連續犯了很多錯誤」 - 利物浦對赫爾城的進球感到憤怒",
+      "summary": "安多尼·伊勞拉表示，裁判達倫·英格蘭“連續犯了很多錯誤”，導致赫爾城對陣利物浦的比賽扳平比分。",
       "highlights": [
-        "赫爾城後來居上，1-1戰平利物浦，扳平比分，但由於喬·戈麥斯犯規，客隊暫時被迫以十人防守。",
-        "比賽報告：英超 - 赫爾城 1-1 利物浦",
-        "出現錯誤",
-        "僅適用於英國用戶。"
+        "約翰·伊根在1-1戰平的比賽中扳平比分，當時喬·戈麥斯不在場，紅軍隊長在馬特·克魯克斯的挑戰下倒地後被指示離開球場。",
+        "「如果我們必須審視自己，在那一刻之前我們應該已經以2-0或3-0獲勝了。我們有明顯的機會。我認為在那一刻之前我們打得真的很好，」伊勞拉說。",
+        "恩古莫哈表現出色，但伊薩克表現不佳——赫爾 v 利物浦的球員評分",
+        "圖標題，赫爾城與憤怒的利物浦戰平",
+        "衝突發生後，戈麥斯在球場上待了五秒鐘，當時赫爾城的傳中被送入禁區，隨後裁判選擇停止比賽。"
       ],
       "sources": [
         {
           "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&at_campaign=rss"
         }
       ],
-      "verifyQuery": "Contentious Hull equaliser earns draw with Liverpool"
+      "verifyQuery": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal"
     },
     {
       "id": "rss_3",
@@ -962,21 +996,22 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "欣謝爾伍德主演白禮頓主宰苦苦掙扎的富鹹",
-      "summary": "傑克·欣謝爾伍德梅開二度，白禮頓客場以4-0擊敗富咸，升至英超第二。",
+      "title": "在對比節禮日冠軍爭奪戰後，格拉斯哥會繼續前進嗎？",
+      "summary": "格拉斯哥流浪隊以十連勝的成績在蘇格蘭超級聯賽中領先四分，但有些路迪卻出現了失誤。",
       "highlights": [
-        "傑克·欣謝爾伍德 (Jack Hinshelwood) 梅開二度，白禮頓在克雷文小屋 (Craven Cottage) 4-0 擊敗富鹹。",
-        "比賽報告：英超 - 富鹹 0-4 白禮頓 & 霍夫阿爾比恩",
-        "出現錯誤",
-        "僅適用於英國用戶。"
+        "很少有幾天比節禮日更能引起人們對賽程日曆的期待了——很少有這樣的節日讓冠軍雙方都產生如此截然不同的情緒。",
+        "格拉斯哥流浪隊在橄欖球公園爆發了騷亂，他們以四個進球擊敗了基爾馬諾克隊，並證明自己是許多人現在認為的奪冠熱門。",
+        "亮點: 基爾馬諾克 v 格拉斯哥流浪",
+        "賽事亮點： 一些路迪 v 馬瑟韋爾",
+        "安迪：有些路迪離不開尼格倫。如果穆卡在主場對馬瑟韋爾的比賽中無法打出0-0的成績，那麼他什麼時候可以上場呢？歐尼爾不應該再浪費年輕球員的時間了。"
       ],
       "sources": [
         {
           "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6700elxl58wo?at_medium=RSS&at_campaign=rss"
         }
       ],
-      "verifyQuery": "Hinshelwood stars as Brighton dominate struggling Fulham"
+      "verifyQuery": "Will Rangers motor on after contrasting Boxing Day in title race?"
     },
     {
       "id": "rss_4",
@@ -986,21 +1021,22 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "格魯耶夫怒吼譴責列斯聯輸給維拉",
-      "summary": "伊利亞·格魯耶夫災難性的烏龍球幫助阿士東維拉在維拉公園以2-0擊敗列斯聯聯，烏奈·埃梅里的球隊超越對手躍居英超積分榜第五位。",
+      "title": "我是誰？加上今天的其他測驗",
+      "summary": "透過今天的《我是誰？ 》、《五中五》和《腦筋急轉彎》來測試您的球知識。",
       "highlights": [
-        "伊利亞·格魯耶夫災難性的烏龍球幫助阿士東維拉在維拉公園以2-0擊敗列斯聯聯，烏奈·埃梅里的球隊超越對手躍居英超積分榜第五位。",
-        "比賽報告：英超 - 阿士東維拉 2-0 列斯聯聯",
-        "出現錯誤",
-        "僅適用於英國用戶。"
+        "不要錯過每日比賽預測截止日期",
+        "每次猜錯後，您都會解鎖一條新線索。獲得正確答案所需的線索越少，分數就越高。",
+        "我們從這個測驗中收集什麼資訊？喜歡那個測驗嗎？接受五分之五 在五分鐘內給我們五個正確答案。",
+        "我們從這個測驗中收集什麼資訊？你能打敗我們的腦筋急轉彎嗎？猜猜這個極度困難的問題。在答案揭曉之前，你有五次生命。",
+        "聯絡我們 將您的測驗想法發送給我們"
       ],
       "sources": [
         {
           "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6kggnredy42o?at_medium=RSS&at_campaign=rss"
         }
       ],
-      "verifyQuery": "Gruev howler condemns Leeds to defeat at Villa"
+      "verifyQuery": "Who am I? Plus today's other quizzes"
     },
     {
       "id": "rss_5",
@@ -1010,21 +1046,22 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "麥迪遜早期進球讓熱刺險勝般尼茅夫",
-      "summary": "詹姆斯麥迪森在連續兩場比賽中進球，熱刺將般尼茅夫躍升至英超第 11 位，而馬可羅斯的球隊將所有比賽的不勝紀錄擴大到七場。",
+      "title": "2027 年我們應該了解的五位 WSL 球員",
+      "summary": "BBC 體育頻道報導了女子超級聯賽中五位不為人知的球員。",
       "highlights": [
-        "比賽報告：英超 - 熱刺 1-0 般尼茅夫",
-        "出現錯誤",
-        "詹姆斯麥迪森在連續兩場比賽中進球，熱刺將般尼茅夫躍升至英超第 11 位，而馬可羅斯的球隊將所有比賽的不勝紀錄擴大到七場。",
-        "僅適用於英國用戶。"
+        "這位荷蘭後衛只首發了七場比賽，但正是在11月對陣冠軍對手曼城的比賽中，她在僅僅12分鐘後就上場，鞏固了她在球隊中的地位。",
+        "布爾曼在對陣巴黎聖日耳門的比賽中取得最後勝利，車路士進入八強",
+        "她在 WSL 中的表現讓她進入了西班牙隊，並在 10 月對陣美國隊的比賽中首次亮相，在 2-0 戰勝美國隊的比賽中取代亞歷克西婭·普特拉斯 (Alexia Putellas)。",
+        "阿萊西亞·魯索.卡迪嘉·肖.露西·青銅。",
+        "每個人都知道女超聯賽頂級巨星的名字。"
       ],
       "sources": [
         {
           "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/videos/c8p3vlllnx72o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o?at_medium=RSS&at_campaign=rss"
         }
       ],
-      "verifyQuery": "Early Maddison strike gives Spurs narrow win over Bournemouth"
+      "verifyQuery": "Five WSL players we should all know about for 2027"
     }
   ]
 }
