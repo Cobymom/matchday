@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27 08:20 HKT",
+  "updatedAt": "2026-12-27 09:30 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -153,7 +153,7 @@
       ],
       "consensus": "AI 睇好 中洛錫安之心 主勝（或讓球主勝）",
       "injuryShort": "近況對比：中洛錫安之心 近 5 場 DWWWW（4勝1和0負，13分）vs 希伯尼安 DLLWL（1勝1和3負，4分）。",
-      "injuryFull": "近況對比：中洛錫安之心 近 5 場 DWWWW（4勝1和0負，13分）vs 希伯尼安 DLLWL（1勝1和3負，4分）。\n強弱懸殊：中洛錫安之心 近期贏波率達 80%，而 希伯尼安 近 5 場輸足 3 場，主隊搶攻勢頭明顯。\n盤口備註：外圍暫僅回傳和局 4.3，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：中洛錫安之心 近 5 場 DWWWW（4勝1和0負，13分）vs 希伯尼安 DLLWL（1勝1和3負，4分）。\n強弱懸殊：中洛錫安之心 近期贏波率達 80%，而 希伯尼安 近 5 場輸足 3 場，主隊搶攻勢頭明顯。\n盤口備註：外圍暫僅回傳和局 4.4，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "68%",
         "drawPct": "22%",
@@ -168,7 +168,7 @@
         "notes": [
           "近況對比：中洛錫安之心 近 5 場 DWWWW（4勝1和0負，13分）vs 希伯尼安 DLLWL（1勝1和3負，4分）。",
           "強弱懸殊：中洛錫安之心 近期贏波率達 80%，而 希伯尼安 近 5 場輸足 3 場，主隊搶攻勢頭明顯。",
-          "盤口備註：外圍暫僅回傳和局 4.3，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 4.4，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "得分走勢：中洛錫安之心 近 5 場取得 13 分（4勝1和0負），主場作戰有利先聲奪人。",
@@ -718,8 +718,8 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "曼城擊敗紐卡素，多庫讓多納魯馬臉紅",
-      "summary": "傑里米·多庫（Jeremy Doku）出色的冰壺射門抵消了吉安路易吉·多納魯馬（Gianluigi Donnarumma）的另一場咆哮，曼城以 2-1 擊敗紐卡素聯隊，自 10 月以來首次在英超聯賽中取得背靠背勝利。",
+      "title": "曼城擊敗紐卡素，多庫沒有讓多納魯馬臉紅",
+      "summary": "Jeremy Doku's brilliant curling effort cancels out another Gianluigi Donnarumma howler, as Manchester City defeat Newcastle United 2-1 to win back-to-back games in the Premier League for the first time since October.",
       "highlights": [
         "傑里米·多庫（Jeremy Doku）出色的冰壺射門抵消了吉安路易吉·多納魯馬（Gianluigi Donnarumma）的另一場咆哮，曼城以 2-1 擊敗紐卡素聯隊，自 10 月以來首次在英超聯賽中取得背靠背勝利。",
         "比賽報告：英超 - 紐卡素聯 1-2 曼城",
@@ -743,9 +743,9 @@
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
       "title": "有爭議的赫爾城扳平比分，與利物浦戰平",
-      "summary": "赫爾城後來居上，1-1戰平利物浦，扳平比分，但由於喬·戈麥斯犯規，客隊暫時被迫以十人防守。",
+      "summary": "赫爾城隊後來居上，1-1戰平利物浦，扳平比分，但由於喬·戈麥斯犯規，客隊暫時被迫以十人防守。",
       "highlights": [
-        "赫爾城後來居上，1-1戰平利物浦，扳平比分，但由於喬·戈麥斯犯規，客隊暫時被迫以十人防守。",
+        "赫爾城隊後來居上，1-1戰平利物浦，扳平比分，但由於喬·戈麥斯犯規，客隊暫時被迫以十人防守。",
         "比賽報告：英超 - 赫爾城 1-1 利物浦",
         "出現錯誤",
         "僅適用於英國用戶。"
@@ -829,6 +829,121 @@
         }
       ],
       "verifyQuery": "Early Maddison strike gives Spurs narrow win over Bournemouth"
+    },
+    {
+      "id": "rss_6",
+      "cat": "傷停速報",
+      "impact": "高影響",
+      "impactClass": "tag-tomato",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "How USMNT's McGlynn bounced back after 'worst day of my life' World Cup snub",
+      "summary": "中場球員傑克麥克格林錯過了美國國家隊 2026 年世界盃的陣容，但他告訴 ESPN，轉會斯托克城如何重振了他的職業生涯。",
+      "highlights": [
+        "頭條重點：How USMNT's McGlynn bounced back after 'worst day of my life' World Cup snub",
+        "摘要解讀：中場球員傑克麥克格林錯過了美國國家隊 2026 年世界盃的陣容，但他告訴 ESPN，轉會斯托克城如何重振了他的職業生涯。",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50818287/usmnt-jack-mcglynn-stoke-world-cup-championship"
+        }
+      ],
+      "verifyQuery": "How USMNT's McGlynn bounced back after 'worst day of my life' World Cup snub"
+    },
+    {
+      "id": "rss_7",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "由於這三個原因，聘請馬丁內斯擔任美國國家隊教練是一個很大的風險",
+      "summary": "如果馬丁內斯想要成為一名成功的美國國家隊教練，他需要做三件我們從未見過他做過的事情。",
+      "highlights": [
+        "頭條重點：由於這三個原因，聘請馬丁內斯擔任美國國家隊教練是一個很大的風險",
+        "摘要解讀：如果馬丁內斯想要成為一名成功的美國國家隊教練，他需要做三件我們從未見過他做過的事情。",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50869812/usmnt-coach-roberto-martnez-risky-analysis-portugal"
+        }
+      ],
+      "verifyQuery": "Hiring Martínez as USMNT coach is a big risk for these three reasons"
+    },
+    {
+      "id": "rss_8",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "儘管多納魯馬最近犯了錯誤，曼城還是戰勝了紐卡素",
+      "summary": "儘管門將吉安路易吉·多納魯馬出現失誤，傑里米·多庫打入致勝一球，幫助曼城在紐卡素以 2-1 的比分戰勝英超聯賽。",
+      "highlights": [
+        "頭條重點：儘管多納魯馬最近犯了錯誤，曼城還是戰勝了紐卡素",
+        "摘要解讀：儘管門將吉安路易吉·多納魯馬出現失誤，傑里米·多庫打入致勝一球，幫助曼城在紐卡素以 2-1 的比分戰勝英超聯賽。",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/report/_/gameId/401878732"
+        }
+      ],
+      "verifyQuery": "Man City overcome Newcastle despite latest Donnarumma error"
+    },
+    {
+      "id": "rss_9",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "Pochettino: Any January Man United arrivals must be ready to make immediate impact",
+      "summary": "毛里西奧·波切蒂諾表示，曼聯一月份的任何簽約都需要做好立即產生影響的準備。",
+      "highlights": [
+        "頭條重點：Pochettino: Any January Man United arrivals must be ready to make immediate impact",
+        "摘要解讀：毛里西奧·波切蒂諾表示，曼聯一月份的任何簽約都需要做好立即產生影響的準備。",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50884162/man-united-january-transfer-window-pochettino-signings"
+        }
+      ],
+      "verifyQuery": "Pochettino: Any January Man United arrivals must be ready to make immediate impact"
+    },
+    {
+      "id": "rss_10",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "利物浦主帥伊勞拉怒斥裁判「失誤」導致赫爾扳平比分",
+      "summary": "利物浦主帥安多尼·伊勞拉認為，在節禮日1-1戰平赫爾城的比賽中，裁判圍繞喬·戈麥斯的決定是一個「錯誤」。",
+      "highlights": [
+        "頭條重點：利物浦主帥伊勞拉怒斥裁判「失誤」導致赫爾扳平比分",
+        "摘要解讀：利物浦主帥安多尼·伊勞拉認為，在節禮日1-1戰平赫爾城的比賽中，裁判圍繞喬·戈麥斯的決定是一個「錯誤」。",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50886374/liverpool-andoni-iraola-hull-city"
+        }
+      ],
+      "verifyQuery": "Liverpool boss Iraola blasts referee 'mistake' leading to Hull equaliser"
     }
   ]
 }
