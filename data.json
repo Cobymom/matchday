@@ -1,71 +1,7 @@
 {
-  "updatedAt": "2026-12-27 18:16 HKT",
+  "updatedAt": "2026-12-27 18:55 HKT",
   "liveIsReal": true,
   "matches": [
-    {
-      "id": "espn_401892114",
-      "league": "澳職",
-      "leagueEn": "A-LEAGUE",
-      "code": "ESPN-401892114",
-      "home": "阿德萊德聯隊",
-      "away": "中央海岸水手隊",
-      "homeEn": "Adelaide United FC",
-      "awayEn": "Central Coast Mariners FC",
-      "kickoff": "12-27 17:00",
-      "countdown": "直播中 58'",
-      "timestamp": 1798362000,
-      "oddsDrop": false,
-      "aiPick": false,
-      "formHome": [
-        "D",
-        "L",
-        "L",
-        "L",
-        "L"
-      ],
-      "consensus": "滾球進行中：現時 阿德萊德聯隊 2-0 中央海岸水手隊，留意臨場控球與射門",
-      "injuryShort": "近況對比：阿德萊德聯隊 近 5 場 DLLLL（0勝1和4負，1分）vs 中央海岸水手隊 WLLDL（1勝1和3負，4分）。",
-      "injuryFull": "近況對比：阿德萊德聯隊 近 5 場 DLLLL（0勝1和4負，1分）vs 中央海岸水手隊 WLLDL（1勝1和3負，4分）。\n低迷對決：兩隊近 5 場合計輸咗 7 場，狀態均欠佳，留意哪隊能率先打破悶局。\n盤口備註：外圍暫僅回傳和局 4.1，主客勝未齊，落注前請先看馬會官方賠率。",
-      "predDetail": {
-        "homePct": "33%",
-        "drawPct": "26%",
-        "awayPct": "41%",
-        "advice": "滾球進行中：現時 阿德萊德聯隊 2-0 中央海岸水手隊，留意臨場控球與射門",
-        "attH": "50",
-        "attA": "59",
-        "defH": "53",
-        "defA": "56",
-        "formH": "LLL",
-        "formA": "LDL",
-        "notes": [
-          "近況對比：阿德萊德聯隊 近 5 場 DLLLL（0勝1和4負，1分）vs 中央海岸水手隊 WLLDL（1勝1和3負，4分）。",
-          "低迷對決：兩隊近 5 場合計輸咗 7 場，狀態均欠佳，留意哪隊能率先打破悶局。",
-          "盤口備註：外圍暫僅回傳和局 4.1，主客勝未齊，落注前請先看馬會官方賠率。"
-        ],
-        "pros": [
-          "主場加成：雖然 阿德萊德聯隊 近 5 場僅得 1 分，但主場球迷氣氛有助穩住早段節奏。",
-          "進攻效率：模型評估 阿德萊德聯隊 進攻值為 50，比 中央海岸水手隊（59）相若，需要靠把握力分勝負。",
-          "防守表現：阿德萊德聯隊 防守評分 53，對比 中央海岸水手隊 的 56，主場若加強協防仍有得守。",
-          "對手弱點：中央海岸水手隊 近 5 場錄得 3 場敗仗，作客防守專注力或受考驗。",
-          "數據傾向：綜合模型勝率為主 33% / 和 26% / 客 41%，阿德萊德聯隊 具備搶分條件。"
-        ],
-        "cons": [
-          "客隊近況：中央海岸水手隊 近 5 場 WLLDL（4 分），雖然狀態一般，但穩守反擊仍可能偷襲得手。",
-          "自身隱憂：阿德萊德聯隊 近 5 場輸足 4 場，後防線穩定性令人擔心。",
-          "和局風險：模型估算和局機會達 26%，偏高，需提防兩隊互交白卷或小比分打和。",
-          "賽程與體能：澳職 密戰連場，下半場後段雙方體能下滑，容易因失誤失球。",
-          "資訊限制：目前未有齊全主客和賠率，實際市場資金流向有待馬會官方核對。"
-        ]
-      },
-      "markets": {
-        "had": [],
-        "hdc": [],
-        "hilo": [],
-        "corners": [],
-        "fha": [],
-        "crs": []
-      }
-    },
     {
       "id": "espn_401878299",
       "league": "蘇超",
@@ -705,6 +641,70 @@
         "fha": [],
         "crs": []
       }
+    },
+    {
+      "id": "espn_401892114",
+      "league": "澳職",
+      "leagueEn": "A-LEAGUE",
+      "code": "ESPN-401892114",
+      "home": "阿德萊德聯隊",
+      "away": "中央海岸水手隊",
+      "homeEn": "Adelaide United FC",
+      "awayEn": "Central Coast Mariners FC",
+      "kickoff": "12-27 17:00",
+      "countdown": "已完場",
+      "timestamp": 1798362000,
+      "oddsDrop": false,
+      "aiPick": false,
+      "formHome": [
+        "W",
+        "D",
+        "L",
+        "L",
+        "L"
+      ],
+      "consensus": "完場賽果：阿德萊德聯隊 3-0 中央海岸水手隊",
+      "injuryShort": "近況對比：阿德萊德聯隊 近 5 場 WDLLL（1勝1和3負，4分）vs 中央海岸水手隊 LWLLD（1勝1和3負，4分）。",
+      "injuryFull": "近況對比：阿德萊德聯隊 近 5 場 WDLLL（1勝1和3負，4分）vs 中央海岸水手隊 LWLLD（1勝1和3負，4分）。\n低迷對決：兩隊近 5 場合計輸咗 6 場，狀態均欠佳，留意哪隊能率先打破悶局。\n陣容提示：澳職 臨場變數較大，建議開波前 1 小時確認兩隊正選名單。",
+      "predDetail": {
+        "homePct": "42%",
+        "drawPct": "26%",
+        "awayPct": "32%",
+        "advice": "完場賽果：阿德萊德聯隊 3-0 中央海岸水手隊",
+        "attH": "61",
+        "attA": "54",
+        "defH": "58",
+        "defA": "56",
+        "formH": "LLL",
+        "formA": "LLD",
+        "notes": [
+          "近況對比：阿德萊德聯隊 近 5 場 WDLLL（1勝1和3負，4分）vs 中央海岸水手隊 LWLLD（1勝1和3負，4分）。",
+          "低迷對決：兩隊近 5 場合計輸咗 6 場，狀態均欠佳，留意哪隊能率先打破悶局。",
+          "陣容提示：澳職 臨場變數較大，建議開波前 1 小時確認兩隊正選名單。"
+        ],
+        "pros": [
+          "得分走勢：阿德萊德聯隊 近 5 場取得 4 分（1勝1和3負），主場作戰有利先聲奪人。",
+          "進攻效率：模型評估 阿德萊德聯隊 進攻值為 61，比 中央海岸水手隊（54）高出 7 點，創造機會能力較強。",
+          "防守表現：阿德萊德聯隊 防守評分 58，對比 中央海岸水手隊 的 56，防線相對完整，失球風險較低。",
+          "對手弱點：中央海岸水手隊 近 5 場錄得 3 場敗仗，作客防守專注力或受考驗。",
+          "數據傾向：綜合模型勝率為主 42% / 和 26% / 客 32%，阿德萊德聯隊 佔有明顯數據優勢。"
+        ],
+        "cons": [
+          "客隊近況：中央海岸水手隊 近 5 場 LWLLD（4 分），雖然狀態一般，但穩守反擊仍可能偷襲得手。",
+          "自身隱憂：阿德萊德聯隊 近 5 場輸足 3 場，後防線穩定性令人擔心。",
+          "和局風險：模型估算和局機會達 26%，偏高，需提防兩隊互交白卷或小比分打和。",
+          "賽程與體能：澳職 密戰連場，下半場後段雙方體能下滑，容易因失誤失球。",
+          "資訊限制：目前未有齊全主客和賠率，實際市場資金流向有待馬會官方核對。"
+        ]
+      },
+      "markets": {
+        "had": [],
+        "hdc": [],
+        "hilo": [],
+        "corners": [],
+        "fha": [],
+        "crs": []
+      }
     }
   ],
   "ftResults": {
@@ -715,70 +715,17 @@
       "htHome": 0,
       "htAway": 0,
       "corners": 0
+    },
+    "espn_401892114": {
+      "finished": true,
+      "homeScore": 3,
+      "awayScore": 0,
+      "htHome": 0,
+      "htAway": 0,
+      "corners": 0
     }
   },
   "liveMatches": [
-    {
-      "id": "espn_live_401892114",
-      "league": "澳職",
-      "home": "阿德萊德聯隊",
-      "away": "中央海岸水手隊",
-      "homeScore": 2,
-      "awayScore": 0,
-      "minute": "58'",
-      "isReal": true,
-      "isFinished": false,
-      "ballX": 88,
-      "ballY": 50,
-      "side": "home",
-      "phase": "goal",
-      "actionText": "[54'] 目標！阿德萊德聯隊球員哈里·克勞福德大禁區中央右腳射門，球從球門中央飛進球門，球進了球門，球進了！ 阿德萊德聯隊2-0中央海岸水手隊。",
-      "stats": {
-        "possH": 47,
-        "shotsH": 14,
-        "shotsA": 6,
-        "onTargetH": 9,
-        "onTargetA": 0,
-        "dangerH": 14,
-        "dangerA": 6,
-        "cornersH": 9,
-        "cornersA": 6
-      },
-      "events": [
-        {
-          "min": "54'",
-          "tag": "入球",
-          "tagClass": "tag-cobalt",
-          "text": "目標！阿德萊德聯隊球員哈里·克勞福德大禁區中央右腳射門，球從球門中央飛進球門，球進了球門，球進了！ 阿德萊德聯隊2-0中央海岸水手隊。",
-          "side": "home",
-          "evType": "goal"
-        },
-        {
-          "min": "45'",
-          "tag": "戰況",
-          "tagClass": "tag-green",
-          "text": "Second Half begins Adelaide United 1, Central Coast Mariners 0.",
-          "side": "away",
-          "evType": "info"
-        },
-        {
-          "min": "22'",
-          "tag": "入球",
-          "tagClass": "tag-cobalt",
-          "text": "目標！阿德萊德聯隊球員阿拉吉奇大禁區左側左腳射門，球從右上角飛進球門，球進了，球進了，阿德萊德聯隊1-0中央海岸水手隊。胡安·穆尼茲開出角球後助攻。",
-          "side": "home",
-          "evType": "goal"
-        },
-        {
-          "min": "58'",
-          "tag": "戰況",
-          "tagClass": "tag-green",
-          "text": "上半場開始。",
-          "side": "away",
-          "evType": "info"
-        }
-      ]
-    },
     {
       "id": "espn_live_401892115",
       "league": "澳職",
@@ -893,6 +840,115 @@
           "text": "奧克蘭球員喬蒂·比多伊斯吃到一張黃牌。",
           "side": "away",
           "evType": "card"
+        }
+      ]
+    },
+    {
+      "id": "espn_live_401892114",
+      "league": "澳職",
+      "home": "阿德萊德聯隊",
+      "away": "中央海岸水手隊",
+      "homeScore": 3,
+      "awayScore": 0,
+      "minute": 90,
+      "isReal": true,
+      "isFinished": true,
+      "ballX": 36,
+      "ballY": 50,
+      "side": "away",
+      "phase": "attack",
+      "actionText": "[90'+5'] Second Half ends, Adelaide United 3, Central Coast Mariners 0.",
+      "stats": {
+        "possH": 51,
+        "shotsH": 21,
+        "shotsA": 10,
+        "onTargetH": 11,
+        "onTargetA": 0,
+        "dangerH": 21,
+        "dangerA": 10,
+        "cornersH": 10,
+        "cornersA": 6
+      },
+      "events": [
+        {
+          "min": "90'+5'",
+          "tag": "戰況",
+          "tagClass": "tag-green",
+          "text": "Second Half ends, Adelaide United 3, Central Coast Mariners 0.",
+          "side": "away",
+          "evType": "info"
+        },
+        {
+          "min": "86'",
+          "tag": "黃牌",
+          "tagClass": "tag-yellow",
+          "text": "中央海岸水手隊球員盧卡斯·莫拉吉斯因嚴重犯規而被出示黃牌。",
+          "side": "away",
+          "evType": "card"
+        },
+        {
+          "min": "84'",
+          "tag": "換人",
+          "tagClass": "tag-steel",
+          "text": "Substitution, Adelaide United. Luke Duzel replaces Juan Muñiz.",
+          "side": "away",
+          "evType": "subst"
+        },
+        {
+          "min": "83'",
+          "tag": "換人",
+          "tagClass": "tag-steel",
+          "text": "阿德萊德聯隊換人。阿姆拉尼·塔圖替換安塞爾莫。",
+          "side": "home",
+          "evType": "subst"
+        },
+        {
+          "min": "76'",
+          "tag": "入球",
+          "tagClass": "tag-cobalt",
+          "text": "目標！阿德萊德聯隊球員喬尼·尤爾大禁區中央右腳射門，球從左下角飛進球門，球進了，球進了！阿德萊德聯隊 3-0 中央海岸水手隊。阿賈克·裡亞克 (Ajak Riak) 快攻後送出直塞球。",
+          "side": "home",
+          "evType": "goal"
+        },
+        {
+          "min": "71'",
+          "tag": "換人",
+          "tagClass": "tag-steel",
+          "text": "阿德萊德聯隊換人。阿賈克·裡亞克 (Ajak Riak) 取代哈里·克勞福德 (Harry Crawford)。",
+          "side": "home",
+          "evType": "subst"
+        },
+        {
+          "min": "71'",
+          "tag": "換人",
+          "tagClass": "tag-steel",
+          "text": "中央海岸水手隊換人。哈里森·斯蒂爾替換海恩·伊姆斯。",
+          "side": "away",
+          "evType": "subst"
+        },
+        {
+          "min": "70'",
+          "tag": "換人",
+          "tagClass": "tag-steel",
+          "text": "中央海岸水手隊換人。傑西·曼特爾接替奧利佛·奧卡羅爾。",
+          "side": "away",
+          "evType": "subst"
+        },
+        {
+          "min": "66'",
+          "tag": "黃牌",
+          "tagClass": "tag-yellow",
+          "text": "阿德萊德聯球員帕納吉奧蒂斯·基基亞尼斯吃到一張黃牌。",
+          "side": "away",
+          "evType": "card"
+        },
+        {
+          "min": "63'",
+          "tag": "換人",
+          "tagClass": "tag-steel",
+          "text": "阿德萊德聯隊換人。迪倫·皮耶里亞斯取代米切爾·史密斯。",
+          "side": "home",
+          "evType": "subst"
         }
       ]
     }
@@ -1017,6 +1073,121 @@
         }
       ],
       "verifyQuery": "Early Maddison strike gives Spurs narrow win over Bournemouth"
+    },
+    {
+      "id": "rss_6",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "Transfer rumors, news: Real Madrid want Haaland, Olise if Vinícius Júnior leaves",
+      "summary": "如果維尼修斯·儒尼奧爾離開伯納烏，皇家馬德里可能會轉向曼城前鋒埃爾林·哈蘭德或拜仁慕尼黑邊鋒邁克爾·奧利斯。 Transfer Talk 有最新的。",
+      "highlights": [
+        "頭條重點：Transfer rumors, news: Real Madrid want Haaland, Olise if Vinícius Júnior leaves",
+        "摘要解讀：如果維尼修斯·儒尼奧爾離開伯納烏，皇家馬德里可能會轉向曼城前鋒埃爾林·哈蘭德或拜仁慕尼黑邊鋒邁克爾·奧利斯。 Transfer Talk 有最新的。",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50890201/transfer-rumors-news-real-madrid-haaland-olise-vinicius"
+        }
+      ],
+      "verifyQuery": "Transfer rumors, news: Real Madrid want Haaland, Olise if Vinícius Júnior leaves"
+    },
+    {
+      "id": "rss_7",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "阿爾特塔暗示一月轉會：依賴球員保持健康是“有風險的”",
+      "summary": "阿爾特塔暗示阿森納將在一月份的轉會市場上積極尋求補強，此前他表示依靠球員在賽季後半程保持健康是「有風險的」。",
+      "highlights": [
+        "頭條重點：阿爾特塔暗示一月轉會：依賴球員保持健康是“有風險的”",
+        "摘要解讀：阿爾特塔暗示阿森納將在一月份的轉會市場上積極尋求補強，此前他表示依靠球員在賽季後半程保持健康是「有風險的」。",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50872589/arsenal-mikel-arteta-transfers"
+        }
+      ],
+      "verifyQuery": "Arteta hints at January transfers: 'Risky' to rely on players staying fit"
+    },
+    {
+      "id": "rss_8",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "波切蒂諾：任何一月加盟曼聯的球員都必須做好立即產生影響的準備",
+      "summary": "毛里西奧·波切蒂諾表示，曼聯一月份的任何簽約都需要做好立即產生影響的準備。",
+      "highlights": [
+        "頭條重點：波切蒂諾：任何一月加盟曼聯的球員都必須做好立即產生影響的準備",
+        "摘要解讀：毛里西奧·波切蒂諾表示，曼聯一月份的任何簽約都需要做好立即產生影響的準備。",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50884162/man-united-january-transfer-window-pochettino-signings"
+        }
+      ],
+      "verifyQuery": "Pochettino: Any January Man United arrivals must be ready to make immediate impact"
+    },
+    {
+      "id": "rss_9",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "儘管多納魯馬最近犯了錯誤，曼城還是戰勝了紐卡素",
+      "summary": "儘管門將吉安路易吉·多納魯馬出現失誤，傑里米·多庫打入致勝一球，幫助曼城在紐卡素以 2-1 的比分戰勝英超聯賽。",
+      "highlights": [
+        "頭條重點：儘管多納魯馬最近犯了錯誤，曼城還是戰勝了紐卡素",
+        "摘要解讀：儘管門將吉安路易吉·多納魯馬出現失誤，傑里米·多庫打入致勝一球，幫助曼城在紐卡素以 2-1 的比分戰勝英超聯賽。",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/report/_/gameId/401878732"
+        }
+      ],
+      "verifyQuery": "Man City overcome Newcastle despite latest Donnarumma error"
+    },
+    {
+      "id": "rss_10",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "利物浦主帥伊勞拉怒斥裁判「失誤」導致赫爾扳平比分",
+      "summary": "利物浦主帥安多尼·伊勞拉認為，在節禮日1-1戰平赫爾城的比賽中，裁判圍繞喬·戈麥斯的決定是一個「錯誤」。",
+      "highlights": [
+        "頭條重點：利物浦主帥伊勞拉怒斥裁判「失誤」導致赫爾扳平比分",
+        "摘要解讀：利物浦主帥安多尼·伊勞拉認為，在節禮日1-1戰平赫爾城的比賽中，裁判圍繞喬·戈麥斯的決定是一個「錯誤」。",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50886374/liverpool-andoni-iraola-hull-city"
+        }
+      ],
+      "verifyQuery": "Liverpool boss Iraola blasts referee 'mistake' leading to Hull equaliser"
     }
   ]
 }
