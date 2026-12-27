@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27 18:55 HKT",
+  "updatedAt": "2026-12-27 19:26 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -25,7 +25,7 @@
       ],
       "consensus": "AI 睇好 中洛錫安之心 主勝（或讓球主勝）",
       "injuryShort": "近況對比：中洛錫安之心 近 5 場 DWWWW（4勝1和0負，13分）vs 希伯尼安 DLLWL（1勝1和3負，4分）。",
-      "injuryFull": "近況對比：中洛錫安之心 近 5 場 DWWWW（4勝1和0負，13分）vs 希伯尼安 DLLWL（1勝1和3負，4分）。\n強弱懸殊：中洛錫安之心 近期贏波率達 80%，而 希伯尼安 近 5 場輸足 3 場，主隊搶攻勢頭明顯。\n盤口備註：外圍暫僅回傳和局 4.3，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：中洛錫安之心 近 5 場 DWWWW（4勝1和0負，13分）vs 希伯尼安 DLLWL（1勝1和3負，4分）。\n強弱懸殊：中洛錫安之心 近期贏波率達 80%，而 希伯尼安 近 5 場輸足 3 場，主隊搶攻勢頭明顯。\n盤口備註：外圍暫僅回傳和局 4.4，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "68%",
         "drawPct": "22%",
@@ -40,7 +40,7 @@
         "notes": [
           "近況對比：中洛錫安之心 近 5 場 DWWWW（4勝1和0負，13分）vs 希伯尼安 DLLWL（1勝1和3負，4分）。",
           "強弱懸殊：中洛錫安之心 近期贏波率達 80%，而 希伯尼安 近 5 場輸足 3 場，主隊搶攻勢頭明顯。",
-          "盤口備註：外圍暫僅回傳和局 4.3，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 4.4，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "得分走勢：中洛錫安之心 近 5 場取得 13 分（4勝1和0負），主場作戰有利先聲奪人。",
@@ -853,11 +853,11 @@
       "minute": 90,
       "isReal": true,
       "isFinished": true,
-      "ballX": 36,
+      "ballX": 64,
       "ballY": 50,
-      "side": "away",
+      "side": "home",
       "phase": "attack",
-      "actionText": "[90'+5'] Second Half ends, Adelaide United 3, Central Coast Mariners 0.",
+      "actionText": "[90'+5'] 下半場結束，阿德萊德聯隊3-0中央海岸水手。",
       "stats": {
         "possH": 51,
         "shotsH": 21,
@@ -874,8 +874,8 @@
           "min": "90'+5'",
           "tag": "戰況",
           "tagClass": "tag-green",
-          "text": "Second Half ends, Adelaide United 3, Central Coast Mariners 0.",
-          "side": "away",
+          "text": "下半場結束，阿德萊德聯隊3-0中央海岸水手。",
+          "side": "home",
           "evType": "info"
         },
         {
@@ -890,8 +890,8 @@
           "min": "84'",
           "tag": "換人",
           "tagClass": "tag-steel",
-          "text": "Substitution, Adelaide United. Luke Duzel replaces Juan Muñiz.",
-          "side": "away",
+          "text": "阿德萊德聯隊換人。盧克·杜澤爾替換胡安·穆尼茲。",
+          "side": "home",
           "evType": "subst"
         },
         {
@@ -1082,10 +1082,10 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "ESPN SOCCER · REAL RSS",
-      "title": "Transfer rumors, news: Real Madrid want Haaland, Olise if Vinícius Júnior leaves",
+      "title": "轉會傳聞、新聞：如果小維尼修斯離開，皇家馬德里想要哈蘭德和奧利塞",
       "summary": "如果維尼修斯·儒尼奧爾離開伯納烏，皇家馬德里可能會轉向曼城前鋒埃爾林·哈蘭德或拜仁慕尼黑邊鋒邁克爾·奧利斯。 Transfer Talk 有最新的。",
       "highlights": [
-        "頭條重點：Transfer rumors, news: Real Madrid want Haaland, Olise if Vinícius Júnior leaves",
+        "頭條重點：轉會傳聞、新聞：如果小維尼修斯離開，皇家馬德里想要哈蘭德和奧利塞",
         "摘要解讀：如果維尼修斯·儒尼奧爾離開伯納烏，皇家馬德里可能會轉向曼城前鋒埃爾林·哈蘭德或拜仁慕尼黑邊鋒邁克爾·奧利斯。 Transfer Talk 有最新的。",
         "建議：留意開波前 1 小時官方正選與傷停公佈。"
       ],
