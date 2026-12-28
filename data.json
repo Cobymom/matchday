@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28 14:33 HKT",
+  "updatedAt": "2026-12-28 16:02 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -12,7 +12,7 @@
       "homeEn": "Sydney FC",
       "awayEn": "Macarthur FC",
       "kickoff": "12-28 16:00",
-      "countdown": "未開波",
+      "countdown": "直播中 2'",
       "timestamp": 1798444800,
       "oddsDrop": false,
       "aiPick": false,
@@ -23,14 +23,14 @@
         "D",
         "W"
       ],
-      "consensus": "悉尼FC 主場略佔上風，建議留意半場走勢與入球大細",
+      "consensus": "滾球進行中：現時 悉尼FC 0-0 麥克阿瑟足球俱樂部，留意臨場控球與射門",
       "injuryShort": "近況對比：悉尼FC 近 5 場 WWDDW（3勝2和0負，11分）vs 麥克阿瑟足球俱樂部 LWWWL（3勝0和2負，9分）。",
       "injuryFull": "近況對比：悉尼FC 近 5 場 WWDDW（3勝2和0負，11分）vs 麥克阿瑟足球俱樂部 LWWWL（3勝0和2負，9分）。\n強弱懸殊：悉尼FC 近期贏波率達 60%，而 麥克阿瑟足球俱樂部 近 5 場輸足 2 場，主隊搶攻勢頭明顯。\n盤口備註：外圍暫僅回傳和局 3.8，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "48%",
         "drawPct": "26%",
         "awayPct": "26%",
-        "advice": "悉尼FC 主場略佔上風，建議留意半場走勢與入球大細",
+        "advice": "滾球進行中：現時 悉尼FC 0-0 麥克阿瑟足球俱樂部，留意臨場控球與射門",
         "attH": "78",
         "attA": "61",
         "defH": "71",
@@ -89,7 +89,7 @@
       ],
       "consensus": "AI 睇好 布拉加 客隊不敗／搶分",
       "injuryShort": "近況對比：馬里蒂莫 近 5 場 DWLLL（1勝1和3負，4分）vs 布拉加 WWLLW（3勝0和2負，9分）。",
-      "injuryFull": "近況對比：馬里蒂莫 近 5 場 DWLLL（1勝1和3負，4分）vs 布拉加 WWLLW（3勝0和2負，9分）。\n反客為主：布拉加 近 5 場豪取 3 勝，反觀 馬里蒂莫 主場防線不穩（輸 3 場），需防冷門。\n盤口備註：外圍暫僅回傳和局 3.85，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：馬里蒂莫 近 5 場 DWLLL（1勝1和3負，4分）vs 布拉加 WWLLW（3勝0和2負，9分）。\n反客為主：布拉加 近 5 場豪取 3 勝，反觀 馬里蒂莫 主場防線不穩（輸 3 場），需防冷門。\n盤口備註：外圍暫僅回傳和局 3.95，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "27%",
         "drawPct": "22%",
@@ -104,7 +104,7 @@
         "notes": [
           "近況對比：馬里蒂莫 近 5 場 DWLLL（1勝1和3負，4分）vs 布拉加 WWLLW（3勝0和2負，9分）。",
           "反客為主：布拉加 近 5 場豪取 3 勝，反觀 馬里蒂莫 主場防線不穩（輸 3 場），需防冷門。",
-          "盤口備註：外圍暫僅回傳和局 3.85，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 3.95，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "主場加成：雖然 馬里蒂莫 近 5 場僅得 4 分，但主場球迷氣氛有助穩住早段節奏。",
@@ -473,7 +473,7 @@
       ],
       "consensus": "赫爾城 主場略佔上風，建議留意半場走勢與入球大細",
       "injuryShort": "近況對比：赫爾城 近 5 場 DLWWD（2勝2和1負，8分）vs 列斯聯 LWDWL（2勝1和2負，7分）。",
-      "injuryFull": "近況對比：赫爾城 近 5 場 DLWWD（2勝2和1負，8分）vs 列斯聯 LWDWL（2勝1和2負，7分）。\n勢均力敵：雙方近 5 場得分差距僅 1 分，預計中場爭奪激烈，勝負或在一球之間。\n盤口備註：外圍暫僅回傳和局 3.6，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：赫爾城 近 5 場 DLWWD（2勝2和1負，8分）vs 列斯聯 LWDWL（2勝1和2負，7分）。\n勢均力敵：雙方近 5 場得分差距僅 1 分，預計中場爭奪激烈，勝負或在一球之間。\n盤口備註：外圍暫僅回傳和局 3.55，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "45%",
         "drawPct": "26%",
@@ -488,7 +488,7 @@
         "notes": [
           "近況對比：赫爾城 近 5 場 DLWWD（2勝2和1負，8分）vs 列斯聯 LWDWL（2勝1和2負，7分）。",
           "勢均力敵：雙方近 5 場得分差距僅 1 分，預計中場爭奪激烈，勝負或在一球之間。",
-          "盤口備註：外圍暫僅回傳和局 3.6，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 3.55，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "得分走勢：赫爾城 近 5 場取得 8 分（2勝2和1負），主場作戰有利先聲奪人。",
@@ -1369,7 +1369,7 @@
       ],
       "consensus": "賓菲加 主場略佔上風，建議留意半場走勢與入球大細",
       "injuryShort": "近況對比：賓菲加 近 5 場 DWWWW（4勝1和0負，13分）vs 士砵亭 WWWDW（4勝1和0負，13分）。",
-      "injuryFull": "近況對比：賓菲加 近 5 場 DWWWW（4勝1和0負，13分）vs 士砵亭 WWWDW（4勝1和0負，13分）。\n勢均力敵：雙方近 5 場得分差距僅 0 分，預計中場爭奪激烈，勝負或在一球之間。\n盤口備註：外圍暫僅回傳和局 4.3，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：賓菲加 近 5 場 DWWWW（4勝1和0負，13分）vs 士砵亭 WWWDW（4勝1和0負，13分）。\n勢均力敵：雙方近 5 場得分差距僅 0 分，預計中場爭奪激烈，勝負或在一球之間。\n盤口備註：外圍暫僅回傳和局 4.1，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "42%",
         "drawPct": "26%",
@@ -1384,7 +1384,7 @@
         "notes": [
           "近況對比：賓菲加 近 5 場 DWWWW（4勝1和0負，13分）vs 士砵亭 WWWDW（4勝1和0負，13分）。",
           "勢均力敵：雙方近 5 場得分差距僅 0 分，預計中場爭奪激烈，勝負或在一球之間。",
-          "盤口備註：外圍暫僅回傳和局 4.3，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 4.1，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "得分走勢：賓菲加 近 5 場取得 13 分（4勝1和0負），主場作戰有利先聲奪人。",
@@ -1412,7 +1412,43 @@
     }
   ],
   "ftResults": {},
-  "liveMatches": [],
+  "liveMatches": [
+    {
+      "id": "espn_live_401892113",
+      "league": "澳職",
+      "home": "悉尼FC",
+      "away": "麥克阿瑟足球俱樂部",
+      "homeScore": 0,
+      "awayScore": 0,
+      "minute": "2'",
+      "isReal": true,
+      "isFinished": false,
+      "ballX": 50,
+      "ballY": 50,
+      "side": "home",
+      "phase": "attack",
+      "actionText": "真實直播進行中 (2')",
+      "stats": {
+        "possH": 100,
+        "shotsH": 0,
+        "shotsA": 0,
+        "onTargetH": 0,
+        "onTargetA": 0,
+        "dangerH": 0,
+        "dangerA": 0,
+        "cornersH": 0,
+        "cornersA": 0
+      },
+      "events": [
+        {
+          "min": "2'",
+          "tag": "直播",
+          "tagClass": "tag-green",
+          "text": "目前真實比數：悉尼FC 0 - 0 麥克阿瑟足球俱樂部"
+        }
+      ]
+    }
+  ],
   "news": [
     {
       "id": "rss_1",
@@ -1533,121 +1569,6 @@
         }
       ],
       "verifyQuery": "How Rashford gave Man Utd something different in number nine role"
-    },
-    {
-      "id": "rss_6",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "降級擔憂依然存在，但曼聯的大勝預示著生存的好兆頭",
-      "summary": "曼聯在過去的幾周里一直在證明他們為什麼會降級。在對陣諾定鹹森林的比賽中，他們展現了他們仍然擁有的天賦和個性。",
-      "highlights": [
-        "頭條重點：降級擔憂依然存在，但曼聯的大勝預示著生存的好兆頭",
-        "摘要解讀：曼聯在過去的幾周里一直在證明他們為什麼會降級。在對陣諾定鹹森林的比賽中，他們展現了他們仍然擁有的天賦和個性。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50891838/man-united-premier-league-survival-relegation"
-        }
-      ],
-      "verifyQuery": "Relegation fears remain, but Man United's big win bodes well for survival"
-    },
-    {
-      "id": "rss_7",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "曾經的世界第一，阿森納的防守開始動搖",
-      "summary": "種種跡象表明，冠軍是可以爭奪的。",
-      "highlights": [
-        "頭條重點：曾經的世界第一，阿森納的防守開始動搖",
-        "摘要解讀：種種跡象表明，冠軍是可以爭奪的。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50895000/arsenal-crystal-palace-premier-league-defence-fallible"
-        }
-      ],
-      "verifyQuery": "Once the best in the world, Arsenal's stingy defense is starting to falter"
-    },
-    {
-      "id": "rss_8",
-      "cat": "傷停速報",
-      "impact": "高影響",
-      "impactClass": "tag-tomato",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "拉什福德兩年多來的首個曼聯進球幫助球隊擺脫了降級區",
-      "summary": "馬庫斯·拉什福德為曼聯兩年多來首次進球，幫助球隊將積分提升到14分，擺脫了降級區。",
-      "highlights": [
-        "頭條重點：拉什福德兩年多來的首個曼聯進球幫助球隊擺脫了降級區",
-        "摘要解讀：馬庫斯·拉什福德為曼聯兩年多來首次進球，幫助球隊將積分提升到14分，擺脫了降級區。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50892415/man-united-marcus-rashford-goal-nottingham-forest"
-        }
-      ],
-      "verifyQuery": "Rashford's first Man United goal in over two years helps team out of drop zone"
-    },
-    {
-      "id": "rss_9",
-      "cat": "傷停速報",
-      "impact": "高影響",
-      "impactClass": "tag-tomato",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "VAR允許阿森納進球後弗蘭克很生氣：「毫無疑問」哈弗茨獲得了優勢",
-      "summary": "宮水晶老闆托馬斯·弗蘭克表示，在周日塞爾赫斯特公園1-1戰平阿森納前鋒凱·哈弗茨的爭議進球被允許保留後，英超聯賽需要有更多攝像機供VAR使用。",
-      "highlights": [
-        "頭條重點：VAR允許阿森納進球後弗蘭克很生氣：「毫無疑問」哈弗茨獲得了優勢",
-        "摘要解讀：宮水晶老闆托馬斯·弗蘭克表示，在周日塞爾赫斯特公園1-1戰平阿森納前鋒凱·哈弗茨的爭議進球被允許保留後，英超聯賽需要有更多攝像機供VAR使用。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50895035/frank-miffed-var-arsenal-goal-havertz-advantage"
-        }
-      ],
-      "verifyQuery": "Frank miffed after VAR allows Arsenal goal: 'No doubt' Havertz got advantage"
-    },
-    {
-      "id": "rss_10",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "波赫：拉什福德在拜仁國際米蘭主場“不在考慮範圍內”",
-      "summary": "毛里西奧·波切蒂諾表示，儘管國際米蘭隊來自拜仁慕尼黑，但他希望馬庫斯·拉什福德在一月份留在曼聯，並補充說離開俱樂部「不在考慮範圍內」。",
-      "highlights": [
-        "頭條重點：波赫：拉什福德在拜仁國際米蘭主場“不在考慮範圍內”",
-        "摘要解讀：毛里西奧·波切蒂諾表示，儘管國際米蘭隊來自拜仁慕尼黑，但他希望馬庫斯·拉什福德在一月份留在曼聯，並補充說離開俱樂部「不在考慮範圍內」。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50893431/pochettino-rashford-man-united-bayern-munich"
-        }
-      ],
-      "verifyQuery": "Poch: 'Not on the table' for Rashford to leave amid Bayern interest"
     }
   ]
 }
