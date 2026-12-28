@@ -1,71 +1,7 @@
 {
-  "updatedAt": "2026-12-28 17:06 HKT",
+  "updatedAt": "2026-12-28 18:04 HKT",
   "liveIsReal": true,
   "matches": [
-    {
-      "id": "espn_401892113",
-      "league": "澳職",
-      "leagueEn": "A-LEAGUE",
-      "code": "ESPN-401892113",
-      "home": "悉尼FC",
-      "away": "麥克阿瑟足球俱樂部",
-      "homeEn": "Sydney FC",
-      "awayEn": "Macarthur FC",
-      "kickoff": "12-28 16:00",
-      "countdown": "直播中 49'",
-      "timestamp": 1798444800,
-      "oddsDrop": false,
-      "aiPick": false,
-      "formHome": [
-        "W",
-        "W",
-        "D",
-        "D",
-        "W"
-      ],
-      "consensus": "滾球進行中：現時 悉尼FC 0-1 麥克阿瑟足球俱樂部，留意臨場控球與射門",
-      "injuryShort": "近況對比：悉尼FC 近 5 場 WWDDW（3勝2和0負，11分）vs 麥克阿瑟足球俱樂部 LWWWL（3勝0和2負，9分）。",
-      "injuryFull": "近況對比：悉尼FC 近 5 場 WWDDW（3勝2和0負，11分）vs 麥克阿瑟足球俱樂部 LWWWL（3勝0和2負，9分）。\n強弱懸殊：悉尼FC 近期贏波率達 60%，而 麥克阿瑟足球俱樂部 近 5 場輸足 2 場，主隊搶攻勢頭明顯。\n盤口備註：外圍暫僅回傳和局 3.8，主客勝未齊，落注前請先看馬會官方賠率。",
-      "predDetail": {
-        "homePct": "48%",
-        "drawPct": "26%",
-        "awayPct": "26%",
-        "advice": "滾球進行中：現時 悉尼FC 0-1 麥克阿瑟足球俱樂部，留意臨場控球與射門",
-        "attH": "78",
-        "attA": "61",
-        "defH": "71",
-        "defA": "63",
-        "formH": "DDW",
-        "formA": "WWL",
-        "notes": [
-          "近況對比：悉尼FC 近 5 場 WWDDW（3勝2和0負，11分）vs 麥克阿瑟足球俱樂部 LWWWL（3勝0和2負，9分）。",
-          "強弱懸殊：悉尼FC 近期贏波率達 60%，而 麥克阿瑟足球俱樂部 近 5 場輸足 2 場，主隊搶攻勢頭明顯。",
-          "盤口備註：外圍暫僅回傳和局 3.8，主客勝未齊，落注前請先看馬會官方賠率。"
-        ],
-        "pros": [
-          "得分走勢：悉尼FC 近 5 場取得 11 分（3勝2和0負），主場作戰有利先聲奪人。",
-          "進攻效率：模型評估 悉尼FC 進攻值為 78，比 麥克阿瑟足球俱樂部（61）高出 17 點，創造機會能力較強。",
-          "防守表現：悉尼FC 防守評分 71，對比 麥克阿瑟足球俱樂部 的 63，防線相對完整，失球風險較低。",
-          "對手弱點：麥克阿瑟足球俱樂部 近 5 場錄得 2 場敗仗，作客防守專注力或受考驗。",
-          "數據傾向：綜合模型勝率為主 48% / 和 26% / 客 26%，悉尼FC 佔有明顯數據優勢。"
-        ],
-        "cons": [
-          "客隊近況：麥克阿瑟足球俱樂部 近 5 場 LWWWL（9 分），具備一定反擊威脅。",
-          "破密集難度：悉尼FC 面對 澳職 同級對手，若早段未能入球易陷入苦戰。",
-          "和局風險：模型估算和局機會達 26%，偏高，需提防兩隊互交白卷或小比分打和。",
-          "賽程與體能：澳職 密戰連場，下半場後段雙方體能下滑，容易因失誤失球。",
-          "資訊限制：目前未有齊全主客和賠率，實際市場資金流向有待馬會官方核對。"
-        ]
-      },
-      "markets": {
-        "had": [],
-        "hdc": [],
-        "hilo": [],
-        "corners": [],
-        "fha": [],
-        "crs": []
-      }
-    },
     {
       "id": "espn_401885354",
       "league": "葡超",
@@ -1409,60 +1345,197 @@
         "fha": [],
         "crs": []
       }
+    },
+    {
+      "id": "espn_401892113",
+      "league": "澳職",
+      "leagueEn": "A-LEAGUE",
+      "code": "ESPN-401892113",
+      "home": "悉尼FC",
+      "away": "麥克阿瑟足球俱樂部",
+      "homeEn": "Sydney FC",
+      "awayEn": "Macarthur FC",
+      "kickoff": "12-28 16:00",
+      "countdown": "已完場",
+      "timestamp": 1798444800,
+      "oddsDrop": false,
+      "aiPick": false,
+      "formHome": [
+        "D",
+        "W",
+        "W",
+        "D",
+        "D"
+      ],
+      "consensus": "完場賽果：悉尼FC 1-1 麥克阿瑟足球俱樂部",
+      "injuryShort": "近況對比：悉尼FC 近 5 場 DWWDD（2勝3和0負，9分）vs 麥克阿瑟足球俱樂部 DLWWW（3勝1和1負，10分）。",
+      "injuryFull": "近況對比：悉尼FC 近 5 場 DWWDD（2勝3和0負，9分）vs 麥克阿瑟足球俱樂部 DLWWW（3勝1和1負，10分）。\n和味極濃：兩隊近 5 場夾埋打出 4 場和局，踢法偏保守，入球數可能偏低。\n陣容提示：澳職 臨場變數較大，建議開波前 1 小時確認兩隊正選名單。",
+      "predDetail": {
+        "homePct": "39%",
+        "drawPct": "26%",
+        "awayPct": "35%",
+        "advice": "完場賽果：悉尼FC 1-1 麥克阿瑟足球俱樂部",
+        "attH": "69",
+        "attA": "68",
+        "defH": "69",
+        "defA": "66",
+        "formH": "WDD",
+        "formA": "WWW",
+        "notes": [
+          "近況對比：悉尼FC 近 5 場 DWWDD（2勝3和0負，9分）vs 麥克阿瑟足球俱樂部 DLWWW（3勝1和1負，10分）。",
+          "和味極濃：兩隊近 5 場夾埋打出 4 場和局，踢法偏保守，入球數可能偏低。",
+          "陣容提示：澳職 臨場變數較大，建議開波前 1 小時確認兩隊正選名單。"
+        ],
+        "pros": [
+          "主場加成：雖然 悉尼FC 近 5 場僅得 9 分，但主場球迷氣氛有助穩住早段節奏。",
+          "進攻效率：模型評估 悉尼FC 進攻值為 69，比 麥克阿瑟足球俱樂部（68）高出 1 點，創造機會能力較強。",
+          "防守表現：悉尼FC 防守評分 69，對比 麥克阿瑟足球俱樂部 的 66，防線相對完整，失球風險較低。",
+          "戰意因素：麥克阿瑟足球俱樂部 近期只輸 1 場，悉尼FC 今仗必須搶攻先可以撕開缺口。",
+          "數據傾向：綜合模型勝率為主 39% / 和 26% / 客 35%，悉尼FC 具備搶分條件。"
+        ],
+        "cons": [
+          "客隊近況：麥克阿瑟足球俱樂部 近 5 場 DLWWW（10 分），具備一定反擊威脅。",
+          "破密集難度：悉尼FC 面對 澳職 同級對手，若早段未能入球易陷入苦戰。",
+          "和局風險：模型估算和局機會達 26%，偏高，需提防兩隊互交白卷或小比分打和。",
+          "賽程與體能：澳職 密戰連場，下半場後段雙方體能下滑，容易因失誤失球。",
+          "資訊限制：目前未有齊全主客和賠率，實際市場資金流向有待馬會官方核對。"
+        ]
+      },
+      "markets": {
+        "had": [],
+        "hdc": [],
+        "hilo": [],
+        "corners": [],
+        "fha": [],
+        "crs": []
+      }
     }
   ],
-  "ftResults": {},
+  "ftResults": {
+    "espn_401892113": {
+      "finished": true,
+      "homeScore": 1,
+      "awayScore": 1,
+      "htHome": 0,
+      "htAway": 0,
+      "corners": 0
+    }
+  },
   "liveMatches": [
     {
       "id": "espn_live_401892113",
       "league": "澳職",
       "home": "悉尼FC",
       "away": "麥克阿瑟足球俱樂部",
-      "homeScore": 0,
+      "homeScore": 1,
       "awayScore": 1,
-      "minute": "49'",
+      "minute": 90,
       "isReal": true,
-      "isFinished": false,
-      "ballX": 12,
+      "isFinished": true,
+      "ballX": 36,
       "ballY": 50,
       "side": "away",
-      "phase": "goal",
-      "actionText": "[44'] 雪梨足球俱樂部亞歷山大·波波維奇烏龍球。 雪梨FC 0，麥克阿瑟 1。",
+      "phase": "attack",
+      "actionText": "[84'] 麥克阿瑟，換人。本·吉布森 (Ben Gibson) 替換阿波斯托洛斯·斯塔馬特洛普洛斯 (Apostolos Stamatelopoulos)。",
       "stats": {
-        "possH": 52,
-        "shotsH": 12,
-        "shotsA": 4,
-        "onTargetH": 3,
+        "possH": 56,
+        "shotsH": 19,
+        "shotsA": 10,
+        "onTargetH": 4,
         "onTargetA": 0,
-        "dangerH": 12,
-        "dangerA": 4,
-        "cornersH": 6,
+        "dangerH": 19,
+        "dangerA": 10,
+        "cornersH": 7,
         "cornersA": 2
       },
       "events": [
         {
-          "min": "44'",
-          "tag": "入球",
-          "tagClass": "tag-cobalt",
-          "text": "雪梨足球俱樂部亞歷山大·波波維奇烏龍球。 雪梨FC 0，麥克阿瑟 1。",
+          "min": "84'",
+          "tag": "換人",
+          "tagClass": "tag-steel",
+          "text": "麥克阿瑟，換人。本·吉布森 (Ben Gibson) 替換阿波斯托洛斯·斯塔馬特洛普洛斯 (Apostolos Stamatelopoulos)。",
           "side": "away",
-          "evType": "goal"
+          "evType": "subst"
         },
         {
-          "min": "19'",
-          "tag": "戰況",
-          "tagClass": "tag-green",
-          "text": "延遲結束。他們準備繼續。",
+          "min": "83'",
+          "tag": "黃牌",
+          "tagClass": "tag-yellow",
+          "text": "麥克阿瑟球員奈良達希因嚴重犯規吃到一張黃牌。",
           "side": "away",
-          "evType": "info"
+          "evType": "card"
         },
         {
-          "min": "19'",
-          "tag": "戰況",
-          "tagClass": "tag-green",
-          "text": "由於凱·肯尼迪（麥克阿瑟）受傷，比賽延遲。",
+          "min": "80'",
+          "tag": "換人",
+          "tagClass": "tag-steel",
+          "text": "悉尼FC 換人。喬·萊西替換阿爾·哈桑·圖雷。",
+          "side": "home",
+          "evType": "subst"
+        },
+        {
+          "min": "79'",
+          "tag": "黃牌",
+          "tagClass": "tag-yellow",
+          "text": "雪梨FC球員加布里埃爾·波波維奇因嚴重犯規而被出示黃牌。",
           "side": "away",
-          "evType": "info"
+          "evType": "card"
+        },
+        {
+          "min": "72'",
+          "tag": "換人",
+          "tagClass": "tag-steel",
+          "text": "麥克阿瑟，換人。康納·佩恩取代盧克·維克里。",
+          "side": "away",
+          "evType": "subst"
+        },
+        {
+          "min": "72'",
+          "tag": "換人",
+          "tagClass": "tag-steel",
+          "text": "悉尼FC 換人。雅各法雷爾取代班加魯西奧。",
+          "side": "home",
+          "evType": "subst"
+        },
+        {
+          "min": "72'",
+          "tag": "換人",
+          "tagClass": "tag-steel",
+          "text": "麥克阿瑟，換人。科斯塔·格羅佐斯替換景·雷克。",
+          "side": "away",
+          "evType": "subst"
+        },
+        {
+          "min": "71'",
+          "tag": "換人",
+          "tagClass": "tag-steel",
+          "text": "悉尼FC 換人。加布里埃爾·波波維奇週日接替奧裡奧拉。",
+          "side": "home",
+          "evType": "subst"
+        },
+        {
+          "min": "67'",
+          "tag": "黃牌",
+          "tagClass": "tag-yellow",
+          "text": "迪倫·羅斯（麥克阿瑟）因嚴重犯規被出示黃牌。",
+          "side": "away",
+          "evType": "card"
+        },
+        {
+          "min": "61'",
+          "tag": "換人",
+          "tagClass": "tag-steel",
+          "text": "悉尼FC 換人。關根貴宏替換蒂亞戈·昆塔爾。",
+          "side": "home",
+          "evType": "subst"
+        },
+        {
+          "min": "61'",
+          "tag": "換人",
+          "tagClass": "tag-steel",
+          "text": "悉尼FC 換人。傑克·霍爾曼接替上條涉。",
+          "side": "home",
+          "evType": "subst"
         }
       ]
     }
@@ -1587,121 +1660,6 @@
         }
       ],
       "verifyQuery": "How Rashford gave Man Utd something different in number nine role"
-    },
-    {
-      "id": "rss_6",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "降級擔憂依然存在，但曼聯的大勝預示著生存的好兆頭",
-      "summary": "曼聯在過去的幾周里一直在證明他們為什麼會降級。在對陣諾定鹹森林的比賽中，他們展現了他們仍然擁有的天賦和個性。",
-      "highlights": [
-        "頭條重點：降級擔憂依然存在，但曼聯的大勝預示著生存的好兆頭",
-        "摘要解讀：曼聯在過去的幾周里一直在證明他們為什麼會降級。在對陣諾定鹹森林的比賽中，他們展現了他們仍然擁有的天賦和個性。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50891838/man-united-premier-league-survival-relegation"
-        }
-      ],
-      "verifyQuery": "Relegation fears remain, but Man United's big win bodes well for survival"
-    },
-    {
-      "id": "rss_7",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "曾經的世界第一，阿森納的防守開始動搖",
-      "summary": "種種跡象表明，冠軍是可以爭奪的。",
-      "highlights": [
-        "頭條重點：曾經的世界第一，阿森納的防守開始動搖",
-        "摘要解讀：種種跡象表明，冠軍是可以爭奪的。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50895000/arsenal-crystal-palace-premier-league-defence-fallible"
-        }
-      ],
-      "verifyQuery": "Once the best in the world, Arsenal's stingy defense is starting to falter"
-    },
-    {
-      "id": "rss_8",
-      "cat": "傷停速報",
-      "impact": "高影響",
-      "impactClass": "tag-tomato",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "拉什福德兩年多來的首個曼聯進球幫助球隊擺脫了降級區",
-      "summary": "馬庫斯·拉什福德為曼聯兩年多來首次進球，幫助球隊將積分提升到14分，擺脫了降級區。",
-      "highlights": [
-        "頭條重點：拉什福德兩年多來的首個曼聯進球幫助球隊擺脫了降級區",
-        "摘要解讀：馬庫斯·拉什福德為曼聯兩年多來首次進球，幫助球隊將積分提升到14分，擺脫了降級區。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50892415/man-united-marcus-rashford-goal-nottingham-forest"
-        }
-      ],
-      "verifyQuery": "Rashford's first Man United goal in over two years helps team out of drop zone"
-    },
-    {
-      "id": "rss_9",
-      "cat": "傷停速報",
-      "impact": "高影響",
-      "impactClass": "tag-tomato",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "VAR允許阿森納進球後弗蘭克很生氣：「毫無疑問」哈弗茨獲得了優勢",
-      "summary": "宮水晶老闆托馬斯·弗蘭克表示，在周日塞爾赫斯特公園1-1戰平阿森納前鋒凱·哈弗茨的爭議進球被允許保留後，英超聯賽需要有更多攝像機供VAR使用。",
-      "highlights": [
-        "頭條重點：VAR允許阿森納進球後弗蘭克很生氣：「毫無疑問」哈弗茨獲得了優勢",
-        "摘要解讀：宮水晶老闆托馬斯·弗蘭克表示，在周日塞爾赫斯特公園1-1戰平阿森納前鋒凱·哈弗茨的爭議進球被允許保留後，英超聯賽需要有更多攝像機供VAR使用。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50895035/frank-miffed-var-arsenal-goal-havertz-advantage"
-        }
-      ],
-      "verifyQuery": "Frank miffed after VAR allows Arsenal goal: 'No doubt' Havertz got advantage"
-    },
-    {
-      "id": "rss_10",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "波赫：拉什福德在拜仁國際米蘭主場“不在考慮範圍內”",
-      "summary": "毛里西奧·波切蒂諾表示，儘管國際米蘭隊來自拜仁慕尼黑，但他希望馬庫斯·拉什福德在一月份留在曼聯，並補充說離開俱樂部「不在考慮範圍內」。",
-      "highlights": [
-        "頭條重點：波赫：拉什福德在拜仁國際米蘭主場“不在考慮範圍內”",
-        "摘要解讀：毛里西奧·波切蒂諾表示，儘管國際米蘭隊來自拜仁慕尼黑，但他希望馬庫斯·拉什福德在一月份留在曼聯，並補充說離開俱樂部「不在考慮範圍內」。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50893431/pochettino-rashford-man-united-bayern-munich"
-        }
-      ],
-      "verifyQuery": "Poch: 'Not on the table' for Rashford to leave amid Bayern interest"
     }
   ]
 }
