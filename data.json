@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28 21:37 HKT",
+  "updatedAt": "2026-12-28 22:30 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -1549,45 +1549,47 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "迪薩西頭球破門，皇宮戰平阿森納",
-      "summary": "阿森納在塞爾赫斯特公園球場被水晶宮逼平，這意味著他們在英超積分榜上的優勢已經縮小到四分。",
+      "title": "麥克納爾蒂的英超半期報告：到目前為止球隊表現如何？",
+      "summary": "BBC體育頻道首席足球作家菲爾麥克納爾蒂對本賽季迄今為止的每支英超球隊做出了評價。",
       "highlights": [
-        "比賽報告：水晶宮 1-1 阿森納",
-        "出現錯誤",
-        "阿森納在塞爾赫斯特公園球場被水晶宮逼平，這意味著他們在英超積分榜上的優勢已經縮小到四分。",
-        "僅適用於英國用戶。"
+        "可預測性已經到來，衛冕冠軍阿森納領跑，曼城緊隨其後——曼城的聯賽賽季可能會變得無關緊要，因為他們正在等待針對違反財務監管指控的有罪判決的上訴結果。",
+        "隨著曼聯陷入降級危險，不可預測的事情出現了，白禮頓成為了歐冠席位的真正競爭者，而升班馬赫爾城則當之無愧地進入了前十名。",
+        "那麼，隨著英超聯賽新年主場的臨近，您的球隊在季前預測的表現如何？",
+        "麥克納爾蒂的季前預測：第一",
+        "然而，即使在水晶宮丟了兩分，阿森納也不會與任何人交換位置，仍然是冠軍熱門。"
       ],
       "sources": [
         {
           "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo?at_medium=RSS&at_campaign=rss"
         }
       ],
-      "verifyQuery": "Disasi header earns Palace deserved draw against Arsenal"
+      "verifyQuery": "McNulty's Premier League half-term report: How have teams fared so far?"
     },
     {
       "id": "rss_2",
-      "cat": "傷停速報",
-      "impact": "高影響",
-      "impactClass": "tag-tomato",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "曼聯擊敗森林 拉許福特進球",
-      "summary": "曼聯在老特拉福德擊敗諾定鹹森林，取得本季第三場勝利，擺脫降級區。",
+      "title": "「球員耕作」與忠誠獎金－足球貸款市場內部",
+      "summary": "貸款已成為英超俱樂部的大生意。",
       "highlights": [
-        "曼聯在老特拉福德擊敗諾定鹹森林，取得本季第三場勝利，擺脫降級區。",
-        "比賽報告：曼聯 2-0 諾定鹹森林",
-        "出現錯誤",
-        "僅適用於英國用戶。"
+        "羅傑斯在林肯隊度過了一段成功的時光，但隨後在般尼茅夫隊的比賽時間卻很掙扎，在 2021-22 賽季上半段只在聯賽中首發了一次。",
+        "英格蘭最新陣容中的 17 名球員被租借出去，包括哈利凱恩、安東尼戈登、艾利奧特安德森和摩根羅傑斯。",
+        "這四人的轉會費合計超過 4 億英鎊。",
+        "但成功故事的背後隱藏著日益複雜的貸款市場，英超俱樂部必須在培養年輕球員和最大化其財務價值之間取得平衡。",
+        "阿士東維拉與哈維·埃利奧特和亞歷杭德羅·加納喬一起發現貸款可能會出錯。但由於購買選擇權和義務使貸款在經濟上具有吸引力，它們已成為一項大生意。"
       ],
       "sources": [
         {
           "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo?at_medium=RSS&at_campaign=rss"
         }
       ],
-      "verifyQuery": "Rashford scores stunner as Man Utd beat Forest"
+      "verifyQuery": "'Player farming' and loyalty bonuses - inside football's loan market"
     },
     {
       "id": "rss_3",
@@ -1597,21 +1599,22 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "若昂佩德羅上演帽子戲法，車路士客場擊敗考文垂",
-      "summary": "若昂·佩德羅的帽子戲法幫助車路士在考文垂取得當之無愧的勝利，縮小了與英超前四名的差距。",
+      "title": "從崇高到荒謬——2026 年蘇格蘭足球的 A 到 Z",
+      "summary": "BBC 蘇格蘭首席體育撰稿人湯姆·英格利希 (Tom English) 帶領我們度過了蘇格蘭足球充滿戲劇性且充滿事件的 12 個月。",
       "highlights": [
-        "比賽報告：英超 - 考文垂 1-3 車路士",
-        "出現錯誤",
-        "若昂·佩德羅的帽子戲法幫助車路士在考文垂取得當之無愧的勝利，縮小了與英超前四名的差距。",
-        "僅適用於英國用戶。"
+        "A 也代表上座率 - 2025-26 賽季英超觀眾人數創下歷史新高。",
+        "還有阿斯庫（Askou），就像延斯·伯特爾（Jens Berthel）中的那樣。他讓馬瑟韋爾前所未有地興奮不已，在 20 場比賽中輸掉了一場，讓人們短暫地想知道他們是否能進入冠軍爭奪戰。非常懷念冷杉公園。",
+        "圖片標題，亮點：一些路迪 3-1 紅心",
+        "40 年來首次非老字號獲勝者？馬丁·奧尼爾說不——時隔多年，路迪再次成為英雄。",
+        "蘇格蘭在邁阿密以 3-0 輸給巴西世界盃後，尼爾麥肯在直播中與一名傻瓜 BBC 記者發生口角。"
       ],
       "sources": [
         {
           "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwd00z9jnz8lo?at_medium=RSS&at_campaign=rss"
         }
       ],
-      "verifyQuery": "Joao Pedro scores hat-trick as Chelsea win at Coventry"
+      "verifyQuery": "From the sublime to the ridiculous - the A to Z of Scottish football in 2026"
     },
     {
       "id": "rss_4",
@@ -1621,45 +1624,47 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "阿森納的進球是否應該因手球而被判無效？",
-      "summary": "每日比賽評論員 Dion Dublin 和 Martin Keown 剖析了 Kai Havertz 在水晶宮為阿森納進球過程中的爭議。",
+      "title": "九場比賽取得兩場勝利且零失球——阿森納繼續為其他俱樂部帶來希望",
+      "summary": "阿森納在英超聯賽中排名第一，但九場比賽沒有不失球給了他們的爭奪對手希望。",
       "highlights": [
-        "比賽報導：英超聯賽 - 水晶宮 1-1 阿森納",
-        "出現錯誤",
-        "每日比賽評論員 Dion Dublin 和 Martin Keown 剖析了 Kai Havertz 在水晶宮為阿森納進球過程中的爭議。",
-        "僅適用於英國用戶。"
+        "英超冠軍很可能位居積分榜榜首，但米克爾·阿爾特塔的球隊在過去九場比賽中每場都丟球——而他們漏洞百出的防守似乎是目前阻礙他們奪得冠軍的唯一因素。",
+        "週日1-1戰平水晶宮後，阿森納再次浪費領先優勢，目前領先曼城4分。在本週末的比賽之前，差距是六分。",
+        "但他們後防線的問題越來越多，勝利變成了平局，過去九場比賽中有六場全部以平局告終。其中四場比賽以1-1告終。其中三場比賽，他們都以1-0領先。",
+        "迪薩西挑釁，佐利斯掙扎 - Palace v 阿森納收視率",
+        "圖說明，米克爾·阿爾特塔賽後國際米蘭視角 - 水晶宮 1-1 阿森納"
       ],
       "sources": [
         {
           "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cq233n1l1j0zo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o?at_medium=RSS&at_campaign=rss"
         }
       ],
-      "verifyQuery": "Should Arsenal's goal have been ruled out for handball?"
+      "verifyQuery": "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope"
     },
     {
       "id": "rss_5",
-      "cat": "傷停速報",
-      "impact": "高影響",
-      "impactClass": "tag-tomato",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "拉什福德如何在九號位上為曼聯帶來不同的東西",
-      "summary": "迪翁·都柏林談到馬庫斯·拉什福德在每日比賽中打進他在曼聯的第一個進球時的表現是多麼令人印象深刻。",
+      "title": "拉什福德結束了曼聯進球兩年的等待——但尚未扭轉局面",
+      "summary": "西蒙·斯通寫道，馬庫斯·拉什福德結束了他對曼聯進球 756 天的等待，但目前還沒有任何轉變。",
       "highlights": [
-        "比賽報告：英超 - 曼聯 2-0 諾定鹹森林",
-        "出現錯誤",
-        "迪翁·都柏林談到馬庫斯·拉什福德在每日比賽中打進他在曼聯的第一個進球時的表現是多麼令人印象深刻。",
-        "僅適用於英國用戶。"
+        "比賽結束兩分鐘後，謝伊·萊西被謝伊·萊西換下，這似乎是毛里西奧·波切蒂諾做出的決定，以確保他在2-0戰勝諾定咸森林的關鍵比賽中表現出色後獲得應有的掌聲。",
+        "圖標題，毛里西奧·波切蒂諾賽後國際米蘭視圖 - 曼聯 v 諾定咸森林",
+        "最近一次是 12 月 13 日在水晶宮以 2-1 輸球後，他在倫敦度過的夜晚。",
+        "「他有這樣的品質。他仍然不夠努力。他仍然需要為他所簽的合約做更多的事情，但如果你處於保級大戰中，你會讓他在你的小組中。”",
+        "圖片標題，拉許福特進球令人驚嘆，曼聯擊敗森林隊"
       ],
       "sources": [
         {
           "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro?at_medium=RSS&at_campaign=rss"
         }
       ],
-      "verifyQuery": "How Rashford gave Man Utd something different in number nine role"
+      "verifyQuery": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet"
     }
   ]
 }
