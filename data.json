@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29 03:18 HKT",
+  "updatedAt": "2026-12-29 04:03 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -857,7 +857,7 @@
       ],
       "consensus": "AI 睇好 西布羅姆維奇 主勝（或讓球主勝）",
       "injuryShort": "近況對比：西布羅姆維奇 近 5 場 DWLDW（2勝2和1負，8分）vs 普雷斯頓北端 DDLLD（0勝3和2負，3分）。",
-      "injuryFull": "近況對比：西布羅姆維奇 近 5 場 DWLDW（2勝2和1負，8分）vs 普雷斯頓北端 DDLLD（0勝3和2負，3分）。\n和味極濃：兩隊近 5 場夾埋打出 5 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 4.9，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：西布羅姆維奇 近 5 場 DWLDW（2勝2和1負，8分）vs 普雷斯頓北端 DDLLD（0勝3和2負，3分）。\n和味極濃：兩隊近 5 場夾埋打出 5 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 4.7，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "57%",
         "drawPct": "22%",
@@ -872,7 +872,7 @@
         "notes": [
           "近況對比：西布羅姆維奇 近 5 場 DWLDW（2勝2和1負，8分）vs 普雷斯頓北端 DDLLD（0勝3和2負，3分）。",
           "和味極濃：兩隊近 5 場夾埋打出 5 場和局，踢法偏保守，入球數可能偏低。",
-          "盤口備註：外圍暫僅回傳和局 4.9，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 4.7，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "得分走勢：西布羅姆維奇 近 5 場取得 8 分（2勝2和1負），主場作戰有利先聲奪人。",
@@ -2126,6 +2126,31 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
+      "title": "愛華頓老闆陷入危機 - 但莫耶斯也必須承擔責任",
+      "summary": "愛華頓隊的缺席老闆是俱樂部最近危機的核心——但首席足球作家菲爾·麥克納爾蒂表示，主教練大衛·莫耶斯無法逃避責任。",
+      "highlights": [
+        "據信莫耶斯得到了俱樂部高層領導的持續支持，但除非降級可能性很大，否則TFG為什麼要進行管理層變動，並對其投資產生潛在影響？",
+        "上賽季最後七場聯賽他們未能取得任何一場勝利，這讓他們失去了一個歐洲席位，而在3月21日主場3-0戰勝車路士後，他們似乎已經失去了一個歐洲席位。",
+        "最近幾週，莫耶斯規避風險的做法招致了越來越多的批評，愛荷華頓球迷在主場2-2戰平富鹹的比賽中失球後，也給球隊和主教練帶來了敵意的接待。",
+        "“我確實認為他們會沒事的，但如果他們不改善球隊的話，他們將陷入保級之戰。這將是一個重要的一月。”",
+        "愛華頓球迷「Blainzy」在宏偉的希爾迪金森體育場周圍用手機從左到右拍攝，拍攝了數千張照片"
+      ],
+      "sources": [
+        {
+          "name": "BBC SPORT 英文原文 ↗",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "verifyQuery": "Everton owners at heart of crisis - but Moyes must also take blame"
+    },
+    {
+      "id": "rss_2",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "BBC SPORT · REAL RSS",
       "title": "麥克納爾蒂的英超半期報告：到目前為止球隊表現如何？",
       "summary": "BBC體育頻道首席足球作家菲爾麥克納爾蒂對本賽季迄今為止的每支英超球隊做出了評價。",
       "highlights": [
@@ -2144,7 +2169,7 @@
       "verifyQuery": "McNulty's Premier League half-term report: How have teams fared so far?"
     },
     {
-      "id": "rss_2",
+      "id": "rss_3",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -2169,7 +2194,7 @@
       "verifyQuery": "Sunderland great Kerr dies aged 79"
     },
     {
-      "id": "rss_3",
+      "id": "rss_4",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -2194,7 +2219,7 @@
       "verifyQuery": "Sutton's predictions v superstar DJ Paul Oakenfold"
     },
     {
-      "id": "rss_4",
+      "id": "rss_5",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -2217,31 +2242,6 @@
         }
       ],
       "verifyQuery": "Monday Night Club"
-    },
-    {
-      "id": "rss_5",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "BBC SPORT · REAL RSS",
-      "title": "打進 1000 球將超越金球獎——C羅",
-      "summary": "克里斯蒂亞諾·羅納爾多 (Cristiano Ronaldo) 表示，打進 1000 個競技進球將是比贏得歐冠聯賽或金球獎更偉大的成就。",
-      "highlights": [
-        "這位41歲的球員有著輝煌的職業生涯，為俱樂部和國家隊贏得了38座重要獎杯，其中包括5次歐冠冠軍。",
-        "12月23日，C羅在沙烏地阿拉伯超級盃決賽中攻入個人第992球，幫助艾納斯3-1擊敗阿爾阿赫利。",
-        "克里斯蒂亞諾·羅納爾多 (Cristiano Ronaldo) 表示，打進 1000 個競技進球將是比贏得歐冠聯賽或金球獎更偉大的成就。",
-        "這位艾納斯前鋒的競技目標為 992 個，他的目標是成為第一個達到 1000 個的球員。",
-        "自 2002 年 8 月在里斯本競技完成職業首秀以來，羅納多已在俱樂部級別出場 846 次，並為葡萄牙隊攻入 146 個進球。"
-      ],
-      "sources": [
-        {
-          "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "verifyQuery": "Scoring 1,000 goals would top winning Ballon d'Or - Ronaldo"
     }
   ]
 }
