@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29 00:13 HKT",
+  "updatedAt": "2026-12-29 00:58 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -2176,6 +2176,56 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
+      "title": "新特蘭偉大的克爾去世，享年 79 歲",
+      "summary": "前新特蘭隊長鮑比·科爾去世，享年 79 歲。",
+      "highlights": [
+        "1973年，科爾作為隊長帶領球隊奪得足總杯冠軍，當時的乙級球隊新特蘭憑藉伊恩·波特菲爾德的進球以1-0擊敗衛冕冠軍列斯聯聯，這是這項賽事有史以來最震撼的進球之一。",
+        "前新特蘭隊長鮑比·科爾去世，享年 79 歲。",
+        "從1963年到1979年的16年間，柯爾總共為新特蘭隊出賽433次，打進69個中場進球。",
+        "1976 年，他還作為隊長帶領球隊升上甲級聯賽，進一步鞏固了他在俱樂部傳奇中的地位。",
+        "新特蘭執行主席凱裡爾·路易斯-德雷福斯（Kyril Louis-Dreyfus）對俱樂部網站《外部》表示：“得知鮑比去世的消息，我們感到非常悲傷。我向他的家人和朋友致以最深切的哀悼。”"
+      ],
+      "sources": [
+        {
+          "name": "BBC SPORT 英文原文 ↗",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c3j448758708o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "verifyQuery": "Sunderland great Kerr dies aged 79"
+    },
+    {
+      "id": "rss_4",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "BBC SPORT · REAL RSS",
+      "title": "薩頓對超級巨星 DJ Paul Oakenfold 的預測",
+      "summary": "BBC 體育足球專家 Chris Sutton 與超級巨星 DJ 保羅·奧肯福德 (Paul Oakenfold)、BBC 讀者和 AI 進行較量，預測了周中英超聯賽的賽程。",
+      "highlights": [
+        "你同意他們的預測嗎？您可以在下面選擇您自己的。",
+        "“這意味著做出任何預測都是一件困難的事情 - 即使我們接下來要玩葉士域治！”",
+        "AI 預測是使用 Microsoft Copilot Chat 產生的 - 我們只是要求該工具「預測本週的英超聯賽比分」。",
+        "英超聯賽預測",
+        "我們從這個測驗中收集什麼資訊？ MKM 體育場，格林尼治標準時間 19:30"
+      ],
+      "sources": [
+        {
+          "name": "BBC SPORT 英文原文 ↗",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6700jl72718o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "verifyQuery": "Sutton's predictions v superstar DJ Paul Oakenfold"
+    },
+    {
+      "id": "rss_5",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "BBC SPORT · REAL RSS",
       "title": "從崇高到荒謬——2026 年蘇格蘭足球的 A 到 Z",
       "summary": "BBC 蘇格蘭首席體育撰稿人湯姆·英格利希 (Tom English) 帶領我們度過了蘇格蘭足球充滿戲劇性且充滿事件的 12 個月。",
       "highlights": [
@@ -2192,56 +2242,6 @@
         }
       ],
       "verifyQuery": "From the sublime to the ridiculous - the A to Z of Scottish football in 2026"
-    },
-    {
-      "id": "rss_4",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "BBC SPORT · REAL RSS",
-      "title": "新特蘭偉大的克爾去世，享年 79 歲",
-      "summary": "Former Sunderland captain Bobby Kerr dies at the age of 79.",
-      "highlights": [
-        "1973年，科尔作为队长带领球队夺得足总杯冠军，当时的乙级球队新特兰凭借伊恩·波特菲尔德的进球以1-0击败卫冕冠军列斯联联，这是这项赛事有史以来最震撼的进球之一。",
-        "前新特蘭隊長鮑比·科爾去世，享年 79 歲。",
-        "從1963年到1979年的16年間，柯爾總共為新特蘭隊出賽433次，打進69個中場進球。",
-        "1976 年，他還作為隊長帶領球隊升上甲級聯賽，進一步鞏固了他在俱樂部傳奇中的地位。",
-        "新特兰队执行主席凯里尔·路易斯-德雷福斯（Kyril Louis-Dreyfus）对俱乐部网站《外部》表示：“得知鲍比去世的消息，我们感到非常悲伤。我向他的家人和朋友致以最深切的哀悼。”"
-      ],
-      "sources": [
-        {
-          "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c3j448758708o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "verifyQuery": "Sunderland great Kerr dies aged 79"
-    },
-    {
-      "id": "rss_5",
-      "cat": "傷停速報",
-      "impact": "高影響",
-      "impactClass": "tag-tomato",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "BBC SPORT · REAL RSS",
-      "title": "九場比賽取得兩場勝利且零失球——阿森納繼續為其他俱樂部帶來希望",
-      "summary": "阿森納在英超聯賽中排名第一，但九場比賽沒有不失球給了他們的爭奪對手希望。",
-      "highlights": [
-        "英超冠軍很可能位居積分榜榜首，但米克爾·阿爾特塔的球隊在過去九場比賽中每場都丟球——而他們漏洞百出的防守似乎是目前阻礙他們奪得冠軍的唯一因素。",
-        "週日1-1戰平水晶宮後，阿森納再次浪費領先優勢，目前領先曼城4分。在本週末的比賽之前，差距是六分。",
-        "但他們後防線的問題越來越多，勝利變成了平局，過去九場比賽中有六場全部以平局告終。其中四場比賽以1-1告終。其中三場比賽，他們都以1-0領先。",
-        "迪薩西挑釁，佐利斯掙扎 - Palace v 阿森納收視率",
-        "圖說明，米克爾·阿爾特塔賽後國際米蘭視角 - 水晶宮 1-1 阿森納"
-      ],
-      "sources": [
-        {
-          "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "verifyQuery": "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope"
     }
   ]
 }
