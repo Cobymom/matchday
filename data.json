@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28 08:24 HKT",
+  "updatedAt": "2026-12-28 09:41 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -1113,7 +1113,7 @@
       ],
       "consensus": "AI 睇好 West Bromwich Albion 主勝（或讓球主勝）",
       "injuryShort": "近況對比：West Bromwich Albion 近 5 場 DWLDW（2勝2和1負，8分）vs Preston North End DDLLD（0勝3和2負，3分）。",
-      "injuryFull": "近況對比：West Bromwich Albion 近 5 場 DWLDW（2勝2和1負，8分）vs Preston North End DDLLD（0勝3和2負，3分）。\n和味極濃：兩隊近 5 場夾埋打出 5 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 5.0，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：West Bromwich Albion 近 5 場 DWLDW（2勝2和1負，8分）vs Preston North End DDLLD（0勝3和2負，3分）。\n和味極濃：兩隊近 5 場夾埋打出 5 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 4.9，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "57%",
         "drawPct": "22%",
@@ -1128,7 +1128,7 @@
         "notes": [
           "近況對比：West Bromwich Albion 近 5 場 DWLDW（2勝2和1負，8分）vs Preston North End DDLLD（0勝3和2負，3分）。",
           "和味極濃：兩隊近 5 場夾埋打出 5 場和局，踢法偏保守，入球數可能偏低。",
-          "盤口備註：外圍暫僅回傳和局 5.0，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 4.9，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "得分走勢：West Bromwich Albion 近 5 場取得 8 分（2勝2和1負），主場作戰有利先聲奪人。",
@@ -1533,6 +1533,121 @@
         }
       ],
       "verifyQuery": "How Rashford gave Man Utd something different in number nine role"
+    },
+    {
+      "id": "rss_6",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "Relegation fears remain, but Man United's big win bodes well for survival",
+      "summary": "Manchester United have spent the last few weeks demonstrating why they could get relegated. Against Nottingham Forest, they showed the talent and character they still possess.",
+      "highlights": [
+        "頭條重點：Relegation fears remain, but Man United's big win bodes well for survival",
+        "摘要解讀：Manchester United have spent the last few weeks demonstrating why they could get relegated. Against Nottingham Forest, they showed the talent and character they still possess.",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50891838/man-united-premier-league-survival-relegation"
+        }
+      ],
+      "verifyQuery": "Relegation fears remain, but Man United's big win bodes well for survival"
+    },
+    {
+      "id": "rss_7",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "Once the best in the world, Arsenal's stingy defense is starting to falter",
+      "summary": "There are signs that the champions can be got at.",
+      "highlights": [
+        "頭條重點：Once the best in the world, Arsenal's stingy defense is starting to falter",
+        "摘要解讀：There are signs that the champions can be got at.",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50895000/arsenal-crystal-palace-premier-league-defence-fallible"
+        }
+      ],
+      "verifyQuery": "Once the best in the world, Arsenal's stingy defense is starting to falter"
+    },
+    {
+      "id": "rss_8",
+      "cat": "傷停速報",
+      "impact": "高影響",
+      "impactClass": "tag-tomato",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "Rashford's first Man United goal in over two years helps team out of drop zone",
+      "summary": "Marcus Rashford scored a goal for Manchester United for the first time in more than two years and helped the team move up to 14 points and out of the drop zone.",
+      "highlights": [
+        "頭條重點：Rashford's first Man United goal in over two years helps team out of drop zone",
+        "摘要解讀：Marcus Rashford scored a goal for Manchester United for the first time in more than two years and helped the team move up to 14 points and out of the drop zone.",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50892415/man-united-marcus-rashford-goal-nottingham-forest"
+        }
+      ],
+      "verifyQuery": "Rashford's first Man United goal in over two years helps team out of drop zone"
+    },
+    {
+      "id": "rss_9",
+      "cat": "傷停速報",
+      "impact": "高影響",
+      "impactClass": "tag-tomato",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "Frank miffed after VAR allows Arsenal goal: 'No doubt' Havertz got advantage",
+      "summary": "Crystal Palace boss Thomas Frank said the Premier League needs to have more cameras for VAR use after Arsenal striker Kai Havertz's controversial goal was allowed to stand in Sunday's 1-1 draw at Selhurst Park.",
+      "highlights": [
+        "頭條重點：Frank miffed after VAR allows Arsenal goal: 'No doubt' Havertz got advantage",
+        "摘要解讀：Crystal Palace boss Thomas Frank said the Premier League needs to have more cameras for VAR use after Arsenal striker Kai Havertz's controversial goal was allowed to stand in Sunday's 1-1 draw at Selhurst Park.",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50895035/frank-miffed-var-arsenal-goal-havertz-advantage"
+        }
+      ],
+      "verifyQuery": "Frank miffed after VAR allows Arsenal goal: 'No doubt' Havertz got advantage"
+    },
+    {
+      "id": "rss_10",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "Poch: 'Not on the table' for Rashford to leave amid Bayern interest",
+      "summary": "Mauricio Pochettino said he wants Marcus Rashford to stay at Manchester United in January despite interest from Bayern Munich, adding a departure for the club is \"not on the table.\"",
+      "highlights": [
+        "頭條重點：Poch: 'Not on the table' for Rashford to leave amid Bayern interest",
+        "摘要解讀：Mauricio Pochettino said he wants Marcus Rashford to stay at Manchester United in January despite interest from Bayern Munich, adding a departure for the club is \"not on the table.\"",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50893431/pochettino-rashford-man-united-bayern-munich"
+        }
+      ],
+      "verifyQuery": "Poch: 'Not on the table' for Rashford to leave amid Bayern interest"
     }
   ]
 }
