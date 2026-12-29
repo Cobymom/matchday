@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29 17:31 HKT",
+  "updatedAt": "2026-12-29 18:29 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -12,7 +12,7 @@
       "homeEn": "Melbourne Victory",
       "awayEn": "Wellington Phoenix",
       "kickoff": "12-29 16:45",
-      "countdown": "直播中 45'+1'",
+      "countdown": "直播中 83'",
       "timestamp": 1798533900,
       "oddsDrop": false,
       "aiPick": false,
@@ -23,14 +23,14 @@
         "D",
         "D"
       ],
-      "consensus": "滾球進行中：現時 墨爾本勝利 0-2 威靈頓鳳凰城，留意臨場控球與射門",
+      "consensus": "滾球進行中：現時 墨爾本勝利 1-2 威靈頓鳳凰城，留意臨場控球與射門",
       "injuryShort": "近況對比：墨爾本勝利 近 5 場 DWDDD（1勝4和0負，7分）vs 威靈頓鳳凰城 LWWLD（2勝1和2負，7分）。",
       "injuryFull": "近況對比：墨爾本勝利 近 5 場 DWDDD（1勝4和0負，7分）vs 威靈頓鳳凰城 LWWLD（2勝1和2負，7分）。\n和味極濃：兩隊近 5 場夾埋打出 5 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 3.45，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "42%",
         "drawPct": "26%",
         "awayPct": "32%",
-        "advice": "滾球進行中：現時 墨爾本勝利 0-2 威靈頓鳳凰城，留意臨場控球與射門",
+        "advice": "滾球進行中：現時 墨爾本勝利 1-2 威靈頓鳳凰城，留意臨場控球與射門",
         "attH": "67",
         "attA": "60",
         "defH": "67",
@@ -1113,7 +1113,7 @@
       ],
       "consensus": "賓菲加 主場略佔上風，建議留意半場走勢與入球大細",
       "injuryShort": "近況對比：賓菲加 近 5 場 DWWWW（4勝1和0負，13分）vs 士砵亭 WWWDW（4勝1和0負，13分）。",
-      "injuryFull": "近況對比：賓菲加 近 5 場 DWWWW（4勝1和0負，13分）vs 士砵亭 WWWDW（4勝1和0負，13分）。\n勢均力敵：雙方近 5 場得分差距僅 0 分，預計中場爭奪激烈，勝負或在一球之間。\n盤口備註：外圍暫僅回傳和局 3.9，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：賓菲加 近 5 場 DWWWW（4勝1和0負，13分）vs 士砵亭 WWWDW（4勝1和0負，13分）。\n勢均力敵：雙方近 5 場得分差距僅 0 分，預計中場爭奪激烈，勝負或在一球之間。\n盤口備註：外圍暫僅回傳和局 3.95，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "42%",
         "drawPct": "26%",
@@ -1128,7 +1128,7 @@
         "notes": [
           "近況對比：賓菲加 近 5 場 DWWWW（4勝1和0負，13分）vs 士砵亭 WWWDW（4勝1和0負，13分）。",
           "勢均力敵：雙方近 5 場得分差距僅 0 分，預計中場爭奪激烈，勝負或在一球之間。",
-          "盤口備註：外圍暫僅回傳和局 3.9，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 3.95，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "得分走勢：賓菲加 近 5 場取得 13 分（4勝1和0負），主場作戰有利先聲奪人。",
@@ -2122,28 +2122,76 @@
       "league": "澳職",
       "home": "墨爾本勝利",
       "away": "威靈頓鳳凰城",
-      "homeScore": 0,
+      "homeScore": 1,
       "awayScore": 2,
-      "minute": "45'+1'",
+      "minute": "83'",
       "isReal": true,
       "isFinished": false,
-      "ballX": 38,
-      "ballY": 64,
-      "side": "away",
-      "phase": "danger",
-      "actionText": "[37'] 惠靈頓鳳凰隊的布萊斯杜克因嚴重犯規而被出示黃牌。",
+      "ballX": 64,
+      "ballY": 50,
+      "side": "home",
+      "phase": "attack",
+      "actionText": "[74'] 墨爾本勝利換人。杰克·米海利迪斯替换基冈·杰拉西奇。",
       "stats": {
-        "possH": 77,
-        "shotsH": 11,
-        "shotsA": 3,
-        "onTargetH": 3,
-        "onTargetA": 2,
-        "dangerH": 11,
-        "dangerA": 3,
-        "cornersH": 3,
-        "cornersA": 0
+        "possH": 75,
+        "shotsH": 26,
+        "shotsA": 7,
+        "onTargetH": 7,
+        "onTargetA": 3,
+        "dangerH": 26,
+        "dangerA": 7,
+        "cornersH": 11,
+        "cornersA": 1
       },
       "events": [
+        {
+          "min": "74'",
+          "tag": "換人",
+          "tagClass": "tag-steel",
+          "text": "墨爾本勝利換人。杰克·米海利迪斯替换基冈·杰拉西奇。",
+          "side": "home",
+          "evType": "subst"
+        },
+        {
+          "min": "67'",
+          "tag": "換人",
+          "tagClass": "tag-steel",
+          "text": "惠靈頓鳳凰隊換人。萊利·比杜瓦 (Riley Bidois) 接替科班·派珀 (Corban Piper)。",
+          "side": "away",
+          "evType": "subst"
+        },
+        {
+          "min": "61'",
+          "tag": "換人",
+          "tagClass": "tag-steel",
+          "text": "墨爾本勝利換人。查尔斯·恩杜卡 (Charles Nduka) 替换泽维尔·斯特拉 (Xavier Stella)。",
+          "side": "home",
+          "evType": "subst"
+        },
+        {
+          "min": "55'",
+          "tag": "入球",
+          "tagClass": "tag-cobalt",
+          "text": "目標！ 墨爾本勝利 1, Wellington Phoenix 2. Denis Genreau (墨爾本勝利) 近距離左腳射門，球門中線。",
+          "side": "home",
+          "evType": "goal"
+        },
+        {
+          "min": "45'",
+          "tag": "換人",
+          "tagClass": "tag-steel",
+          "text": "惠靈頓鳳凰隊換人。沃爾特·斯科特取代拉斐爾·杜蘭。",
+          "side": "away",
+          "evType": "subst"
+        },
+        {
+          "min": "45'+6'",
+          "tag": "戰況",
+          "tagClass": "tag-green",
+          "text": "First Half ends, Melbourne Victory 0, Wellington Phoenix 2.",
+          "side": "away",
+          "evType": "info"
+        },
         {
           "min": "37'",
           "tag": "黃牌",
@@ -2164,17 +2212,9 @@
           "min": "18'",
           "tag": "紅牌",
           "tagClass": "tag-tomato",
-          "text": "Kazuki Nagasawa (Wellington Phoenix) is shown the red card.",
+          "text": "威靈頓鳳凰球員長澤一樹被紅牌罰下。",
           "side": "away",
           "evType": "card"
-        },
-        {
-          "min": "16'",
-          "tag": "戰況",
-          "tagClass": "tag-green",
-          "text": "Delay over. They are ready to continue.",
-          "side": "away",
-          "evType": "info"
         },
         {
           "min": "16'",
@@ -2183,30 +2223,6 @@
           "text": "延遲結束。他們準備繼續。",
           "side": "away",
           "evType": "info"
-        },
-        {
-          "min": "15'",
-          "tag": "戰況",
-          "tagClass": "tag-green",
-          "text": "因受傷導致比賽延遲。",
-          "side": "away",
-          "evType": "info"
-        },
-        {
-          "min": "15'",
-          "tag": "戰況",
-          "tagClass": "tag-green",
-          "text": "比賽延誤（惠靈頓鳳凰隊）。",
-          "side": "away",
-          "evType": "info"
-        },
-        {
-          "min": "13'",
-          "tag": "入球",
-          "tagClass": "tag-cobalt",
-          "text": "目標！ 墨爾本勝利 0, 惠靈頓鳳凰 2. 布萊斯杜克 (惠靈頓鳳凰) 右腳射門，球門中線高出球門。",
-          "side": "home",
-          "evType": "goal"
         }
       ]
     }
@@ -2214,6 +2230,31 @@
   "news": [
     {
       "id": "rss_1",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "BBC SPORT · REAL RSS",
+      "title": "科納特退出利物浦並希望成為世界最佳",
+      "summary": "易卜拉希馬·科納特表示，他離開利物浦“並不像球迷想像的那樣”，因為他的目標是成為皇家馬德里世界上最好的中後衛。",
+      "highlights": [
+        "這位27歲的法國人在合約到期後於六月離開紅軍，自由轉會加盟皇馬，與西班牙豪門簽訂了一份為期四年的合約。",
+        "儘管科納特在四月份告訴記者，他與利物浦“接近就續約達成協議”，並且他“很有可能”留在安菲爾德，但他還是這麼做了。",
+        "現在，科納特在穆里尼奧麾下經常在馬德里踢球，他有志成為世界上最好的球員。",
+        "“歸根結底，我非常高興。以後有時間再談這件事。一切都是一步一步來的，一切都會有他的時刻。”",
+        "“但最重要的是我在馬德里非常開心。我希望我們能在賽季結束時贏得一些特別的東西。”"
+      ],
+      "sources": [
+        {
+          "name": "BBC SPORT 英文原文 ↗",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "verifyQuery": "Konate on Liverpool exit and wanting to become best in the world"
+    },
+    {
+      "id": "rss_2",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -2238,7 +2279,7 @@
       "verifyQuery": "The potential striker signings that could save a club's season"
     },
     {
-      "id": "rss_2",
+      "id": "rss_3",
       "cat": "傷停速報",
       "impact": "高影響",
       "impactClass": "tag-tomato",
@@ -2246,7 +2287,7 @@
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
       "title": "年輕、退出和左側問題——阿森納的轉會困境",
-      "summary": "BBC Sport analyses the circumstances that might dictate Arsenal's transfer business next month and in future windows.",
+      "summary": "BBC體育分析了可能決定阿森納下個月和未來轉會窗口轉會業務的情況。",
       "highlights": [
         "這也是英超衛冕冠軍向首次成為歐洲冠軍邁出最後一步的機會。",
         "他們有望連續贏得聯賽冠軍，並且仍然是舉起冠軍聯賽冠軍的熱門球隊之一，上賽季他們在點球大戰中獲得了冠軍。",
@@ -2263,7 +2304,7 @@
       "verifyQuery": "Youth, exits and a left-side issue - Arsenal's transfer dilemmas"
     },
     {
-      "id": "rss_3",
+      "id": "rss_4",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -2288,7 +2329,7 @@
       "verifyQuery": "Everton owners at heart of crisis - but Moyes must also take blame"
     },
     {
-      "id": "rss_4",
+      "id": "rss_5",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -2313,29 +2354,119 @@
       "verifyQuery": "Sutton's predictions v superstar DJ Paul Oakenfold"
     },
     {
-      "id": "rss_5",
+      "id": "rss_6",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "BBC SPORT · REAL RSS",
-      "title": "麥克納爾蒂的英超半期報告：到目前為止球隊表現如何？",
-      "summary": "BBC體育頻道首席足球作家菲爾麥克納爾蒂對本賽季迄今為止的每支英超球隊做出了評價。",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "頂級俱樂部應該在一月份簽下哪些夏季自由球員？",
+      "summary": "合約到期的球員可以從 1 月 1 日開始與新俱樂部簽約。哪些明星會進入自由球員池，哪些球隊最適合他們？",
       "highlights": [
-        "可預測性已經到來，衛冕冠軍阿森納領跑，曼城緊隨其後——曼城的聯賽賽季可能會變得無關緊要，因為他們正在等待針對違反財務監管指控的有罪判決的上訴結果。",
-        "隨著曼聯陷入降級危險，不可預測的事情出現了，白禮頓成為了歐冠席位的真正競爭者，而升班馬赫爾城則當之無愧地進入了前十名。",
-        "那麼，隨著英超聯賽新年主場的臨近，您的球隊在季前預測的表現如何？",
-        "麥克納爾蒂的季前預測：第一",
-        "然而，即使在水晶宮丟了兩分，阿森納也不會與任何人交換位置，仍然是冠軍熱門。"
+        "頭條重點：頂級俱樂部應該在一月份簽下哪些夏季自由球員？",
+        "摘要解讀：合約到期的球員可以從 1 月 1 日開始與新俱樂部簽約。哪些明星會進入自由球員池，哪些球隊最適合他們？",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
       ],
       "sources": [
         {
-          "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo?at_medium=RSS&at_campaign=rss"
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50894487/summer-free-agents-january-transfer-window"
         }
       ],
-      "verifyQuery": "McNulty's Premier League half-term report: How have teams fared so far?"
+      "verifyQuery": "Which summer free agents should top clubs look to sign in January?"
+    },
+    {
+      "id": "rss_7",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "皇家馬德里的 Vinícius Júnior 加盟巴塞隆拿？為什麼故事不像看起來的那樣",
+      "summary": "加泰隆尼亞媒體的一篇聳人聽聞的報告似乎聲稱維尼已被提供給巴薩。",
+      "highlights": [
+        "頭條重點：皇家馬德里的 Vinícius Júnior 加盟巴塞隆拿？為什麼故事不像看起來的那樣",
+        "摘要解讀：加泰隆尼亞媒體的一篇聳人聽聞的報告似乎聲稱維尼已被提供給巴薩。",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50900895/real-madrid-vinicius-junior-barcelona-prank"
+        }
+      ],
+      "verifyQuery": "Real Madrid's Vinícius Júnior to join Barcelona? Why story isn't all it seems"
+    },
+    {
+      "id": "rss_8",
+      "cat": "傷停速報",
+      "impact": "高影響",
+      "impactClass": "tag-tomato",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "Ronaldo: Scoring 1,000 goals will be bigger than first Ballon d'Or",
+      "summary": "克里斯蒂亞諾·羅納爾多 (Cristiano Ronaldo) 表示，他渴望實現 1000 個職業目標，並補充說，這一里程碑將比他的第一次金球獎「更大」。",
+      "highlights": [
+        "頭條重點：Ronaldo: Scoring 1,000 goals will be bigger than first Ballon d'Or",
+        "摘要解讀：克里斯蒂亞諾·羅納爾多 (Cristiano Ronaldo) 表示，他渴望實現 1000 個職業目標，並補充說，這一里程碑將比他的第一次金球獎「更大」。",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50901975/cristiano-ronaldo-1000-goals-bigger-ballon-dor-champions-league"
+        }
+      ],
+      "verifyQuery": "Ronaldo: Scoring 1,000 goals will be bigger than first Ballon d'Or"
+    },
+    {
+      "id": "rss_9",
+      "cat": "傷停速報",
+      "impact": "高影響",
+      "impactClass": "tag-tomato",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "拉什福德兩年多來的首個曼聯進球幫助球隊擺脫了降級區",
+      "summary": "馬庫斯·拉什福德為曼聯兩年多來首次進球，幫助球隊將積分提升到14分，擺脫了降級區。",
+      "highlights": [
+        "頭條重點：拉什福德兩年多來的首個曼聯進球幫助球隊擺脫了降級區",
+        "摘要解讀：馬庫斯·拉什福德為曼聯兩年多來首次進球，幫助球隊將積分提升到14分，擺脫了降級區。",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50892415/man-united-marcus-rashford-goal-nottingham-forest"
+        }
+      ],
+      "verifyQuery": "Rashford's first Man United goal in over two years helps team out of drop zone"
+    },
+    {
+      "id": "rss_10",
+      "cat": "傷停速報",
+      "impact": "高影響",
+      "impactClass": "tag-tomato",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "VAR允許阿森納進球後弗蘭克很生氣：「毫無疑問」哈弗茨獲得了優勢",
+      "summary": "宮水晶老闆托馬斯·弗蘭克表示，在周日塞爾赫斯特公園1-1戰平阿森納前鋒凱·哈弗茨的爭議進球被允許保留後，英超聯賽需要有更多攝像機供VAR使用。",
+      "highlights": [
+        "頭條重點：VAR允許阿森納進球後弗蘭克很生氣：「毫無疑問」哈弗茨獲得了優勢",
+        "摘要解讀：宮水晶老闆托馬斯·弗蘭克表示，在周日塞爾赫斯特公園1-1戰平阿森納前鋒凱·哈弗茨的爭議進球被允許保留後，英超聯賽需要有更多攝像機供VAR使用。",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50895035/frank-miffed-var-arsenal-goal-havertz-advantage"
+        }
+      ],
+      "verifyQuery": "Frank miffed after VAR allows Arsenal goal: 'No doubt' Havertz got advantage"
     }
   ]
 }
