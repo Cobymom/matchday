@@ -1,71 +1,7 @@
 {
-  "updatedAt": "2026-12-29 18:29 HKT",
+  "updatedAt": "2026-12-29 19:16 HKT",
   "liveIsReal": true,
   "matches": [
-    {
-      "id": "espn_401892112",
-      "league": "澳職",
-      "leagueEn": "A-LEAGUE",
-      "code": "ESPN-401892112",
-      "home": "墨爾本勝利",
-      "away": "威靈頓鳳凰城",
-      "homeEn": "Melbourne Victory",
-      "awayEn": "Wellington Phoenix",
-      "kickoff": "12-29 16:45",
-      "countdown": "直播中 83'",
-      "timestamp": 1798533900,
-      "oddsDrop": false,
-      "aiPick": false,
-      "formHome": [
-        "D",
-        "W",
-        "D",
-        "D",
-        "D"
-      ],
-      "consensus": "滾球進行中：現時 墨爾本勝利 1-2 威靈頓鳳凰城，留意臨場控球與射門",
-      "injuryShort": "近況對比：墨爾本勝利 近 5 場 DWDDD（1勝4和0負，7分）vs 威靈頓鳳凰城 LWWLD（2勝1和2負，7分）。",
-      "injuryFull": "近況對比：墨爾本勝利 近 5 場 DWDDD（1勝4和0負，7分）vs 威靈頓鳳凰城 LWWLD（2勝1和2負，7分）。\n和味極濃：兩隊近 5 場夾埋打出 5 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 3.45，主客勝未齊，落注前請先看馬會官方賠率。",
-      "predDetail": {
-        "homePct": "42%",
-        "drawPct": "26%",
-        "awayPct": "32%",
-        "advice": "滾球進行中：現時 墨爾本勝利 1-2 威靈頓鳳凰城，留意臨場控球與射門",
-        "attH": "67",
-        "attA": "60",
-        "defH": "67",
-        "defA": "61",
-        "formH": "DDD",
-        "formA": "WLD",
-        "notes": [
-          "近況對比：墨爾本勝利 近 5 場 DWDDD（1勝4和0負，7分）vs 威靈頓鳳凰城 LWWLD（2勝1和2負，7分）。",
-          "和味極濃：兩隊近 5 場夾埋打出 5 場和局，踢法偏保守，入球數可能偏低。",
-          "盤口備註：外圍暫僅回傳和局 3.45，主客勝未齊，落注前請先看馬會官方賠率。"
-        ],
-        "pros": [
-          "得分走勢：墨爾本勝利 近 5 場取得 7 分（1勝4和0負），主場作戰有利先聲奪人。",
-          "進攻效率：模型評估 墨爾本勝利 進攻值為 67，比 威靈頓鳳凰城（60）高出 7 點，創造機會能力較強。",
-          "防守表現：墨爾本勝利 防守評分 67，對比 威靈頓鳳凰城 的 61，防線相對完整，失球風險較低。",
-          "對手弱點：威靈頓鳳凰城 近 5 場錄得 2 場敗仗，作客防守專注力或受考驗。",
-          "數據傾向：綜合模型勝率為主 42% / 和 26% / 客 32%，墨爾本勝利 佔有明顯數據優勢。"
-        ],
-        "cons": [
-          "客隊近況：威靈頓鳳凰城 近 5 場 LWWLD（7 分），具備一定反擊威脅。",
-          "破密集難度：墨爾本勝利 面對 澳職 同級對手，若早段未能入球易陷入苦戰。",
-          "和局風險：模型估算和局機會達 26%，偏高，需提防兩隊互交白卷或小比分打和。",
-          "賽程與體能：澳職 密戰連場，下半場後段雙方體能下滑，容易因失誤失球。",
-          "資訊限制：目前未有齊全主客和賠率，實際市場資金流向有待馬會官方核對。"
-        ]
-      },
-      "markets": {
-        "had": [],
-        "hdc": [],
-        "hilo": [],
-        "corners": [],
-        "fha": [],
-        "crs": []
-      }
-    },
     {
       "id": "espn_401879666",
       "league": "英冠",
@@ -601,7 +537,7 @@
       ],
       "consensus": "AI 睇好 米爾沃爾 主勝（或讓球主勝）",
       "injuryShort": "近況對比：米爾沃爾 近 5 場 WDDDW（2勝3和0負，9分）vs 朴茨茅斯 DLLWL（1勝1和3負，4分）。",
-      "injuryFull": "近況對比：米爾沃爾 近 5 場 WDDDW（2勝3和0負，9分）vs 朴茨茅斯 DLLWL（1勝1和3負，4分）。\n和味極濃：兩隊近 5 場夾埋打出 4 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 3.5，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：米爾沃爾 近 5 場 WDDDW（2勝3和0負，9分）vs 朴茨茅斯 DLLWL（1勝1和3負，4分）。\n和味極濃：兩隊近 5 場夾埋打出 4 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 3.55，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "57%",
         "drawPct": "22%",
@@ -616,7 +552,7 @@
         "notes": [
           "近況對比：米爾沃爾 近 5 場 WDDDW（2勝3和0負，9分）vs 朴茨茅斯 DLLWL（1勝1和3負，4分）。",
           "和味極濃：兩隊近 5 場夾埋打出 4 場和局，踢法偏保守，入球數可能偏低。",
-          "盤口備註：外圍暫僅回傳和局 3.5，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 3.55，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "得分走勢：米爾沃爾 近 5 場取得 9 分（2勝3和0負），主場作戰有利先聲奪人。",
@@ -729,7 +665,7 @@
       ],
       "consensus": "斯旺西市 主場略佔上風，建議留意半場走勢與入球大細",
       "injuryShort": "近況對比：斯旺西市 近 5 場 DDDLW（1勝3和1負，6分）vs 格拉斯哥流浪 DLWLL（1勝1和3負，4分）。",
-      "injuryFull": "近況對比：斯旺西市 近 5 場 DDDLW（1勝3和1負，6分）vs 格拉斯哥流浪 DLWLL（1勝1和3負，4分）。\n和味極濃：兩隊近 5 場夾埋打出 4 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 3.75，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：斯旺西市 近 5 場 DDDLW（1勝3和1負，6分）vs 格拉斯哥流浪 DLWLL（1勝1和3負，4分）。\n和味極濃：兩隊近 5 場夾埋打出 4 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 3.8，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "48%",
         "drawPct": "26%",
@@ -744,7 +680,7 @@
         "notes": [
           "近況對比：斯旺西市 近 5 場 DDDLW（1勝3和1負，6分）vs 格拉斯哥流浪 DLWLL（1勝1和3負，4分）。",
           "和味極濃：兩隊近 5 場夾埋打出 4 場和局，踢法偏保守，入球數可能偏低。",
-          "盤口備註：外圍暫僅回傳和局 3.75，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 3.8，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "得分走勢：斯旺西市 近 5 場取得 6 分（1勝3和1負），主場作戰有利先聲奪人。",
@@ -857,7 +793,7 @@
       ],
       "consensus": "AI 睇好 西布羅姆維奇 主勝（或讓球主勝）",
       "injuryShort": "近況對比：西布羅姆維奇 近 5 場 DWLDW（2勝2和1負，8分）vs 普雷斯頓北端 DDLLD（0勝3和2負，3分）。",
-      "injuryFull": "近況對比：西布羅姆維奇 近 5 場 DWLDW（2勝2和1負，8分）vs 普雷斯頓北端 DDLLD（0勝3和2負，3分）。\n和味極濃：兩隊近 5 場夾埋打出 5 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 4.6，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：西布羅姆維奇 近 5 場 DWLDW（2勝2和1負，8分）vs 普雷斯頓北端 DDLLD（0勝3和2負，3分）。\n和味極濃：兩隊近 5 場夾埋打出 5 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 4.7，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "57%",
         "drawPct": "22%",
@@ -872,7 +808,7 @@
         "notes": [
           "近況對比：西布羅姆維奇 近 5 場 DWLDW（2勝2和1負，8分）vs 普雷斯頓北端 DDLLD（0勝3和2負，3分）。",
           "和味極濃：兩隊近 5 場夾埋打出 5 場和局，踢法偏保守，入球數可能偏低。",
-          "盤口備註：外圍暫僅回傳和局 4.6，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 4.7，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "得分走勢：西布羅姆維奇 近 5 場取得 8 分（2勝2和1負），主場作戰有利先聲奪人。",
@@ -1113,7 +1049,7 @@
       ],
       "consensus": "賓菲加 主場略佔上風，建議留意半場走勢與入球大細",
       "injuryShort": "近況對比：賓菲加 近 5 場 DWWWW（4勝1和0負，13分）vs 士砵亭 WWWDW（4勝1和0負，13分）。",
-      "injuryFull": "近況對比：賓菲加 近 5 場 DWWWW（4勝1和0負，13分）vs 士砵亭 WWWDW（4勝1和0負，13分）。\n勢均力敵：雙方近 5 場得分差距僅 0 分，預計中場爭奪激烈，勝負或在一球之間。\n盤口備註：外圍暫僅回傳和局 3.95，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：賓菲加 近 5 場 DWWWW（4勝1和0負，13分）vs 士砵亭 WWWDW（4勝1和0負，13分）。\n勢均力敵：雙方近 5 場得分差距僅 0 分，預計中場爭奪激烈，勝負或在一球之間。\n盤口備註：外圍暫僅回傳和局 4.0，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "42%",
         "drawPct": "26%",
@@ -1128,7 +1064,7 @@
         "notes": [
           "近況對比：賓菲加 近 5 場 DWWWW（4勝1和0負，13分）vs 士砵亭 WWWDW（4勝1和0負，13分）。",
           "勢均力敵：雙方近 5 場得分差距僅 0 分，預計中場爭奪激烈，勝負或在一球之間。",
-          "盤口備註：外圍暫僅回傳和局 3.95，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 4.0，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "得分走勢：賓菲加 近 5 場取得 13 分（4勝1和0負），主場作戰有利先聲奪人。",
@@ -2113,9 +2049,82 @@
         "fha": [],
         "crs": []
       }
+    },
+    {
+      "id": "espn_401892112",
+      "league": "澳職",
+      "leagueEn": "A-LEAGUE",
+      "code": "ESPN-401892112",
+      "home": "墨爾本勝利",
+      "away": "威靈頓鳳凰城",
+      "homeEn": "Melbourne Victory",
+      "awayEn": "Wellington Phoenix",
+      "kickoff": "12-29 16:45",
+      "countdown": "已完場",
+      "timestamp": 1798533900,
+      "oddsDrop": false,
+      "aiPick": false,
+      "formHome": [
+        "L",
+        "D",
+        "W",
+        "D",
+        "D"
+      ],
+      "consensus": "完場賽果：墨爾本勝利 1-2 威靈頓鳳凰城",
+      "injuryShort": "近況對比：墨爾本勝利 近 5 場 LDWDD（1勝3和1負，6分）vs 威靈頓鳳凰城 WLWWL（3勝0和2負，9分）。",
+      "injuryFull": "近況對比：墨爾本勝利 近 5 場 LDWDD（1勝3和1負，6分）vs 威靈頓鳳凰城 WLWWL（3勝0和2負，9分）。\n勢均力敵：雙方近 5 場得分差距僅 3 分，預計中場爭奪激烈，勝負或在一球之間。\n陣容提示：澳職 臨場變數較大，建議開波前 1 小時確認兩隊正選名單。",
+      "predDetail": {
+        "homePct": "33%",
+        "drawPct": "26%",
+        "awayPct": "41%",
+        "advice": "完場賽果：墨爾本勝利 1-2 威靈頓鳳凰城",
+        "attH": "60",
+        "attA": "69",
+        "defH": "64",
+        "defA": "63",
+        "formH": "WDD",
+        "formA": "WWL",
+        "notes": [
+          "近況對比：墨爾本勝利 近 5 場 LDWDD（1勝3和1負，6分）vs 威靈頓鳳凰城 WLWWL（3勝0和2負，9分）。",
+          "勢均力敵：雙方近 5 場得分差距僅 3 分，預計中場爭奪激烈，勝負或在一球之間。",
+          "陣容提示：澳職 臨場變數較大，建議開波前 1 小時確認兩隊正選名單。"
+        ],
+        "pros": [
+          "主場加成：雖然 墨爾本勝利 近 5 場僅得 6 分，但主場球迷氣氛有助穩住早段節奏。",
+          "進攻效率：模型評估 墨爾本勝利 進攻值為 60，比 威靈頓鳳凰城（69）相若，需要靠把握力分勝負。",
+          "防守表現：墨爾本勝利 防守評分 64，對比 威靈頓鳳凰城 的 63，防線相對完整，失球風險較低。",
+          "對手弱點：威靈頓鳳凰城 近 5 場錄得 2 場敗仗，作客防守專注力或受考驗。",
+          "數據傾向：綜合模型勝率為主 33% / 和 26% / 客 41%，墨爾本勝利 具備搶分條件。"
+        ],
+        "cons": [
+          "客隊近況：威靈頓鳳凰城 近 5 場 WLWWL（9 分），具備一定反擊威脅。",
+          "破密集難度：墨爾本勝利 面對 澳職 同級對手，若早段未能入球易陷入苦戰。",
+          "和局風險：模型估算和局機會達 26%，偏高，需提防兩隊互交白卷或小比分打和。",
+          "賽程與體能：澳職 密戰連場，下半場後段雙方體能下滑，容易因失誤失球。",
+          "資訊限制：目前未有齊全主客和賠率，實際市場資金流向有待馬會官方核對。"
+        ]
+      },
+      "markets": {
+        "had": [],
+        "hdc": [],
+        "hilo": [],
+        "corners": [],
+        "fha": [],
+        "crs": []
+      }
     }
   ],
-  "ftResults": {},
+  "ftResults": {
+    "espn_401892112": {
+      "finished": true,
+      "homeScore": 1,
+      "awayScore": 2,
+      "htHome": 0,
+      "htAway": 0,
+      "corners": 0
+    }
+  },
   "liveMatches": [
     {
       "id": "espn_live_401892112",
@@ -2124,31 +2133,55 @@
       "away": "威靈頓鳳凰城",
       "homeScore": 1,
       "awayScore": 2,
-      "minute": "83'",
+      "minute": 90,
       "isReal": true,
-      "isFinished": false,
-      "ballX": 64,
+      "isFinished": true,
+      "ballX": 36,
       "ballY": 50,
-      "side": "home",
+      "side": "away",
       "phase": "attack",
-      "actionText": "[74'] 墨爾本勝利換人。杰克·米海利迪斯替换基冈·杰拉西奇。",
+      "actionText": "[90'+6'] Second Half ends, Melbourne Victory 1, Wellington Phoenix 2.",
       "stats": {
-        "possH": 75,
-        "shotsH": 26,
-        "shotsA": 7,
+        "possH": 77,
+        "shotsH": 31,
+        "shotsA": 8,
         "onTargetH": 7,
         "onTargetA": 3,
-        "dangerH": 26,
-        "dangerA": 7,
-        "cornersH": 11,
+        "dangerH": 31,
+        "dangerA": 8,
+        "cornersH": 12,
         "cornersA": 1
       },
       "events": [
         {
+          "min": "90'+6'",
+          "tag": "戰況",
+          "tagClass": "tag-green",
+          "text": "Second Half ends, Melbourne Victory 1, Wellington Phoenix 2.",
+          "side": "away",
+          "evType": "info"
+        },
+        {
+          "min": "86'",
+          "tag": "換人",
+          "tagClass": "tag-steel",
+          "text": "墨爾本勝利換人。麥可·戈賽尼接替約書亞·因塞拉。",
+          "side": "home",
+          "evType": "subst"
+        },
+        {
+          "min": "86'",
+          "tag": "換人",
+          "tagClass": "tag-steel",
+          "text": "墨爾本勝利換人。湯姆洛克耶 (Tom Lockyer) 接替克拉里斯馬裡奧桑托斯 (Clarismario Santos)。",
+          "side": "home",
+          "evType": "subst"
+        },
+        {
           "min": "74'",
           "tag": "換人",
           "tagClass": "tag-steel",
-          "text": "墨爾本勝利換人。杰克·米海利迪斯替换基冈·杰拉西奇。",
+          "text": "墨爾本勝利換人。傑克·米海利迪斯替換基岡·杰拉西奇。",
           "side": "home",
           "evType": "subst"
         },
@@ -2188,8 +2221,8 @@
           "min": "45'+6'",
           "tag": "戰況",
           "tagClass": "tag-green",
-          "text": "First Half ends, Melbourne Victory 0, Wellington Phoenix 2.",
-          "side": "away",
+          "text": "上半場結束，墨爾本勝利0-2惠靈頓鳳凰。",
+          "side": "home",
           "evType": "info"
         },
         {
@@ -2207,22 +2240,6 @@
           "text": "亞歷克斯·魯弗（惠靈頓鳳凰隊）因嚴重犯規而被出示黃牌。",
           "side": "away",
           "evType": "card"
-        },
-        {
-          "min": "18'",
-          "tag": "紅牌",
-          "tagClass": "tag-tomato",
-          "text": "威靈頓鳳凰球員長澤一樹被紅牌罰下。",
-          "side": "away",
-          "evType": "card"
-        },
-        {
-          "min": "16'",
-          "tag": "戰況",
-          "tagClass": "tag-green",
-          "text": "延遲結束。他們準備繼續。",
-          "side": "away",
-          "evType": "info"
         }
       ]
     }
@@ -2237,7 +2254,7 @@
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
       "title": "科納特退出利物浦並希望成為世界最佳",
-      "summary": "易卜拉希馬·科納特表示，他離開利物浦“並不像球迷想像的那樣”，因為他的目標是成為皇家馬德里世界上最好的中後衛。",
+      "summary": "Ibrahima Konate says his Liverpool departure was \"not what the fans think\" as he aims to become the best centre-back in the world at Real Madrid.",
       "highlights": [
         "這位27歲的法國人在合約到期後於六月離開紅軍，自由轉會加盟皇馬，與西班牙豪門簽訂了一份為期四年的合約。",
         "儘管科納特在四月份告訴記者，他與利物浦“接近就續約達成協議”，並且他“很有可能”留在安菲爾德，但他還是這麼做了。",
@@ -2352,121 +2369,6 @@
         }
       ],
       "verifyQuery": "Sutton's predictions v superstar DJ Paul Oakenfold"
-    },
-    {
-      "id": "rss_6",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "頂級俱樂部應該在一月份簽下哪些夏季自由球員？",
-      "summary": "合約到期的球員可以從 1 月 1 日開始與新俱樂部簽約。哪些明星會進入自由球員池，哪些球隊最適合他們？",
-      "highlights": [
-        "頭條重點：頂級俱樂部應該在一月份簽下哪些夏季自由球員？",
-        "摘要解讀：合約到期的球員可以從 1 月 1 日開始與新俱樂部簽約。哪些明星會進入自由球員池，哪些球隊最適合他們？",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50894487/summer-free-agents-january-transfer-window"
-        }
-      ],
-      "verifyQuery": "Which summer free agents should top clubs look to sign in January?"
-    },
-    {
-      "id": "rss_7",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "皇家馬德里的 Vinícius Júnior 加盟巴塞隆拿？為什麼故事不像看起來的那樣",
-      "summary": "加泰隆尼亞媒體的一篇聳人聽聞的報告似乎聲稱維尼已被提供給巴薩。",
-      "highlights": [
-        "頭條重點：皇家馬德里的 Vinícius Júnior 加盟巴塞隆拿？為什麼故事不像看起來的那樣",
-        "摘要解讀：加泰隆尼亞媒體的一篇聳人聽聞的報告似乎聲稱維尼已被提供給巴薩。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50900895/real-madrid-vinicius-junior-barcelona-prank"
-        }
-      ],
-      "verifyQuery": "Real Madrid's Vinícius Júnior to join Barcelona? Why story isn't all it seems"
-    },
-    {
-      "id": "rss_8",
-      "cat": "傷停速報",
-      "impact": "高影響",
-      "impactClass": "tag-tomato",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "Ronaldo: Scoring 1,000 goals will be bigger than first Ballon d'Or",
-      "summary": "克里斯蒂亞諾·羅納爾多 (Cristiano Ronaldo) 表示，他渴望實現 1000 個職業目標，並補充說，這一里程碑將比他的第一次金球獎「更大」。",
-      "highlights": [
-        "頭條重點：Ronaldo: Scoring 1,000 goals will be bigger than first Ballon d'Or",
-        "摘要解讀：克里斯蒂亞諾·羅納爾多 (Cristiano Ronaldo) 表示，他渴望實現 1000 個職業目標，並補充說，這一里程碑將比他的第一次金球獎「更大」。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50901975/cristiano-ronaldo-1000-goals-bigger-ballon-dor-champions-league"
-        }
-      ],
-      "verifyQuery": "Ronaldo: Scoring 1,000 goals will be bigger than first Ballon d'Or"
-    },
-    {
-      "id": "rss_9",
-      "cat": "傷停速報",
-      "impact": "高影響",
-      "impactClass": "tag-tomato",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "拉什福德兩年多來的首個曼聯進球幫助球隊擺脫了降級區",
-      "summary": "馬庫斯·拉什福德為曼聯兩年多來首次進球，幫助球隊將積分提升到14分，擺脫了降級區。",
-      "highlights": [
-        "頭條重點：拉什福德兩年多來的首個曼聯進球幫助球隊擺脫了降級區",
-        "摘要解讀：馬庫斯·拉什福德為曼聯兩年多來首次進球，幫助球隊將積分提升到14分，擺脫了降級區。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50892415/man-united-marcus-rashford-goal-nottingham-forest"
-        }
-      ],
-      "verifyQuery": "Rashford's first Man United goal in over two years helps team out of drop zone"
-    },
-    {
-      "id": "rss_10",
-      "cat": "傷停速報",
-      "impact": "高影響",
-      "impactClass": "tag-tomato",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "VAR允許阿森納進球後弗蘭克很生氣：「毫無疑問」哈弗茨獲得了優勢",
-      "summary": "宮水晶老闆托馬斯·弗蘭克表示，在周日塞爾赫斯特公園1-1戰平阿森納前鋒凱·哈弗茨的爭議進球被允許保留後，英超聯賽需要有更多攝像機供VAR使用。",
-      "highlights": [
-        "頭條重點：VAR允許阿森納進球後弗蘭克很生氣：「毫無疑問」哈弗茨獲得了優勢",
-        "摘要解讀：宮水晶老闆托馬斯·弗蘭克表示，在周日塞爾赫斯特公園1-1戰平阿森納前鋒凱·哈弗茨的爭議進球被允許保留後，英超聯賽需要有更多攝像機供VAR使用。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50895035/frank-miffed-var-arsenal-goal-havertz-advantage"
-        }
-      ],
-      "verifyQuery": "Frank miffed after VAR allows Arsenal goal: 'No doubt' Havertz got advantage"
     }
   ]
 }
