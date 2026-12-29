@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 00:15 HKT",
+  "updatedAt": "2026-12-30 00:58 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -1322,9 +1322,9 @@
       "title": "「保持安靜是錯的」——福法納向車路士粉絲道歉",
       "summary": "車路士後衛韋斯利·福法納向球迷道歉，稱上個月與一位 YouTuber 發表有爭議的國際米蘭觀點後，「保持沉默是一個錯誤」。",
       "highlights": [
-        "周日，在车路士3-1战胜考文垂的比赛中，阿隆索替补上场，遭到了球迷的嘘声，阿隆索表示他必须“解释自己，并为自己的错误道歉”。",
+        "週日，在車路士3-1戰勝考文垂的比賽中，阿隆索替補上場，遭到了球迷的噓聲，阿隆索表示他必須「解釋自己，並為自己的錯誤道歉」。",
         "薩頓對超級巨星 DJ Paul Oakenfold 的預測",
-        "福法纳因在《国际米兰视野》中与扎克·纳尼发表的评论而受到批评，他在评论中似乎开玩笑说自己在联赛杯点球大战中输给利物浦时错失了点球。",
+        "福法納因在《國際米蘭視野》中與扎克·納尼發表的評論而受到批評，他在評論中似乎開玩笑說自己在聯賽杯點球大戰中輸給利物浦時錯失了點球。",
         "在週三車路士對陣葉士域治的英超比賽之前，福法納首次公開發表國際米蘭觀點。",
         "「我試著保持安靜，反思目前的情況，思考並理解我所說的話有什麼問題。我理解，」福法納說。"
       ],
@@ -1338,6 +1338,31 @@
     },
     {
       "id": "rss_3",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "BBC SPORT · REAL RSS",
+      "title": "Aluko 很可能在接下來的兩場比賽中領先葉士域治",
+      "summary": "Sone Aluko 很可能會繼續執掌葉士域治鎮接下來的兩場英超比賽，因為他們正在尋找加里·奧尼爾的替代者。",
+      "highlights": [
+        "前尼日利亞前鋒阿盧科在周六0-0戰平賓福特的比賽中成為首位執掌英超比賽的前非洲球員。",
+        "索恩·阿魯科（Sone Aluko）很可能繼續執掌葉士域治鎮接下來的兩場英超比賽，因為他們仍在尋找加里·奧尼爾（Gary O’Neil）的替代者。",
+        "前哈德斯菲爾德和西布朗主帥卡洛斯·科貝蘭於九月離開華倫西亞，他與這個空缺的職位有關。",
+        "然而，曾擔任奧尼爾一線隊助理教練的阿魯科很可能會留在教練席，參加週三葉士域治主場對陣車路士的比賽以及週六對陣阿森納的比賽。",
+        "「說實話，我很少聽到外界的噪音，」阿魯科週二說道。"
+      ],
+      "sources": [
+        {
+          "name": "BBC SPORT 英文原文 ↗",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c8lyyzkwv29do?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "verifyQuery": "Aluko likely to lead Ipswich in next two games"
+    },
+    {
+      "id": "rss_4",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -1362,7 +1387,7 @@
       "verifyQuery": "Pogba urges legends to stop 'killing' Man Utd in media"
     },
     {
-      "id": "rss_4",
+      "id": "rss_5",
       "cat": "傷停速報",
       "impact": "高影響",
       "impactClass": "tag-tomato",
@@ -1385,31 +1410,6 @@
         }
       ],
       "verifyQuery": "Balogun World Cup ban row backfired on USA - Pochettino"
-    },
-    {
-      "id": "rss_5",
-      "cat": "傷停速報",
-      "impact": "高影響",
-      "impactClass": "tag-tomato",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "BBC SPORT · REAL RSS",
-      "title": "年輕、退出和左側問題——阿森納的轉會困境",
-      "summary": "BBC體育分析了可能決定阿森納下個月和未來轉會窗口轉會業務的情況。",
-      "highlights": [
-        "這也是英超衛冕冠軍向首次成為歐洲冠軍邁出最後一步的機會。",
-        "他們有望連續贏得聯賽冠軍，並且仍然是舉起冠軍聯賽冠軍的熱門球隊之一，上賽季他們在點球大戰中獲得了冠軍。",
-        "但更仔細的檢查可能會讓你得出另一個結論。",
-        "再加上國際米蘭優先考慮讓球隊陣容更強大——考慮到改善前三個賽季接近奪冠的首發陣容的難度——這是貝爾塔的大部分工作集中在確保阿爾特塔在替補席上擁有精英選擇的另一個考慮因素。",
-        "主教練米克爾·阿爾特塔（Mikel Arteta）將在轉會市場於 1 月 1 日重新開放時“全力以赴”進行補充，但對於體育總監安德里亞·貝爾塔（Andrea Berta）來說，需要考慮無數因素。"
-      ],
-      "sources": [
-        {
-          "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "verifyQuery": "Youth, exits and a left-side issue - Arsenal's transfer dilemmas"
     }
   ]
 }
