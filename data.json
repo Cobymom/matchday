@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 07:13 HKT",
+  "updatedAt": "2026-12-30 07:44 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -1288,13 +1288,63 @@
   "news": [
     {
       "id": "rss_1",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "BBC SPORT · REAL RSS",
+      "title": "熱刺正在崛起，但德澤比必須解決前鋒明顯的缺陷",
+      "summary": "首席足球作家菲爾·麥克納爾蒂表示，熱刺在羅伯托·德澤爾比的帶領下取得的明顯進步可能會陷入停滯，除非他們在一月份簽下一名有能力的前鋒。",
+      "highlights": [
+        "圖說，亮點：馬穆什進球，但主場熱刺戰平白禮頓",
+        "熱刺在義大利人的帶領下正朝著正確的方向前進，目前主場七場不敗，這是他們七年來的最佳戰績，而即使是最近輸給利物浦也可能是一個更好的結果。",
+        "因此，樂觀的理由顯然是存在的，但德澤爾比帶領熱刺復興的斷層線是顯而易見的，在問題解決之前，前進的步伐將仍然緩慢，甚至面臨風險。",
+        "一旦轉會窗口打開，熱刺必須找到德澤爾比作為可靠的射手，以在夏季投資 3 億英鎊的基礎上再接再厲。這是顯而易見的。",
+        "18場英超聯賽打進19球的平庸戰績充分證明了德澤爾比最大的問題。"
+      ],
+      "sources": [
+        {
+          "name": "BBC SPORT 英文原文 ↗",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "verifyQuery": "Spurs on the up but De Zerbi must fix obvious striker flaw"
+    },
+    {
+      "id": "rss_2",
       "cat": "傷停速報",
       "impact": "高影響",
       "impactClass": "tag-tomato",
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "Everton left to rue missed chances in goalless draw against Man City",
+      "title": "「法爾克的護照出爐了」——列斯聯球迷為何夢想歐洲",
+      "summary": "列斯聯在英超聯賽中排名第四，這是自2002年以來他們在本賽季現階段的最佳排名。",
+      "highlights": [
+        "週二，列斯聯以 5-0 擊敗約克郡死敵赫爾城，超越利物浦，在賽季接近一半的情況下躋身前四名。",
+        "不過，雖然球迷們的得意忘形是可以原諒的，但他們的主教練仍在談論避免降級。",
+        "圖說，丹尼爾法克賽後觀看 國際米蘭 - 赫爾城 0-5 列斯聯聯",
+        "圖片標題，亮點：斯塔赫梅開二度，列斯聯五球擊敗赫爾城",
+        "當週二晚上對陣赫爾城的比賽進球時，列斯聯球迷中傳來了現在熟悉的口號。它敦促球迷為丹尼爾·法克拿出護照。"
+      ],
+      "sources": [
+        {
+          "name": "BBC SPORT 英文原文 ↗",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "verifyQuery": "'Passports out for Farke' - why Leeds fans are dreaming of Europe"
+    },
+    {
+      "id": "rss_3",
+      "cat": "傷停速報",
+      "impact": "高影響",
+      "impactClass": "tag-tomato",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "BBC SPORT · REAL RSS",
+      "title": "愛華頓在與曼城互交白卷的比賽中錯過了機會，後悔不已",
       "summary": "傑羅尼莫·魯利（Geronimo Rulli）在他的英超首秀中保持零失球，曼城門將在希爾迪肯森體育場（Hill Dickenson Stadium）挫敗了愛華頓，雙方的英超比賽最終互交白卷。",
       "highlights": [
         "比賽報告：英超 - 愛華頓 1-1 曼城",
@@ -1311,7 +1361,7 @@
       "verifyQuery": "Everton left to rue missed chances in goalless draw against Man City"
     },
     {
-      "id": "rss_2",
+      "id": "rss_4",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -1335,7 +1385,7 @@
       "verifyQuery": "Five star Leeds thrash Hull to move into top four"
     },
     {
-      "id": "rss_3",
+      "id": "rss_5",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -1358,56 +1408,6 @@
         }
       ],
       "verifyQuery": "'Class act' Garner, Cherki struggles - player ratings for Everton v Man City"
-    },
-    {
-      "id": "rss_4",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "BBC SPORT · REAL RSS",
-      "title": "阿森納必須使用「特殊天賦」道曼-阿爾特塔",
-      "summary": "阿森納主教練米克爾·阿爾特塔表示，少年馬克斯·道曼是一名“特殊天才”，槍手“需要利用”他來保住英超聯賽。",
-      "highlights": [
-        "阿森納主教練米克爾·阿爾特塔表示，少年馬克斯·道曼是一名“特殊天才”，槍手必須利用他來首次連續贏得英超聯賽冠軍。",
-        "這位英格蘭青年國際米蘭國腳在周日1-1戰平水晶宮的比賽中第二次在英超聯賽中首發，這也是他自上賽季最後一天創造歷史以來在英超聯賽中首發的最年輕球員以來的第一次。",
-        "道曼在 2026-27 賽季期間總共出場 11 次。",
-        "5月份，阿森納結束了長達22年的英超冠軍等待，預計在2026年結束時穩居積分榜榜首。",
-        "他們的目標是連續奪冠，這是他們在英超時代還沒有實現的。"
-      ],
-      "sources": [
-        {
-          "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cm3vvwn7z75wo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "verifyQuery": "Arsenal must use 'special talent' Dowman - Arteta"
-    },
-    {
-      "id": "rss_5",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "BBC SPORT · REAL RSS",
-      "title": "博格巴敦促傳奇人物停止在媒體上「殺死」曼聯",
-      "summary": "前曼聯中場球員保羅·博格巴敦促前球員停止在媒體上「殺死」現役球隊，因為俱樂部本賽季表現不佳。",
-      "highlights": [
-        "曼聯在英超聯賽中排名墊底，週日2-0擊敗諾定鹹森林後，他們的排名升至第17位，比降級區高出一分。",
-        "博格巴在2011-12賽季和2016-22賽季兩次為曼聯效力，他表示這種批評對球員產生了負面影響。",
-        "這位法國世界盃冠軍在杜拜舉行的世界體育峰會上發表講話時表示：「我們都知道這對俱樂部來說是一個困難的時刻。",
-        "這位33歲的球員目前是自由球員，他正在與同胞兼前隊友帕特里斯·埃弗拉交談，埃弗拉是2012-13賽季最後一支贏得英超冠軍的曼聯球隊的成員。",
-        "前曼聯中場球員保羅·博格巴敦促前球員停止在媒體上「殺死」現役球隊，以應對俱樂部本賽季的困境。"
-      ],
-      "sources": [
-        {
-          "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "verifyQuery": "Pogba urges legends to stop 'killing' Man Utd in media"
     }
   ]
 }
