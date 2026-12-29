@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 06:42 HKT",
+  "updatedAt": "2026-12-30 07:13 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -409,7 +409,7 @@
       ],
       "consensus": "香港仔 主場略佔上風，建議留意半場走勢與入球大細",
       "injuryShort": "近況對比：香港仔 近 5 場 DLDLL（0勝2和3負，2分）vs 馬瑟韋爾 DWLLD（1勝2和2負，5分）。",
-      "injuryFull": "近況對比：香港仔 近 5 場 DLDLL（0勝2和3負，2分）vs 馬瑟韋爾 DWLLD（1勝2和2負，5分）。\n和味極濃：兩隊近 5 場夾埋打出 4 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 3.6，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：香港仔 近 5 場 DLDLL（0勝2和3負，2分）vs 馬瑟韋爾 DWLLD（1勝2和2負，5分）。\n和味極濃：兩隊近 5 場夾埋打出 4 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 3.65，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "33%",
         "drawPct": "26%",
@@ -424,7 +424,7 @@
         "notes": [
           "近況對比：香港仔 近 5 場 DLDLL（0勝2和3負，2分）vs 馬瑟韋爾 DWLLD（1勝2和2負，5分）。",
           "和味極濃：兩隊近 5 場夾埋打出 4 場和局，踢法偏保守，入球數可能偏低。",
-          "盤口備註：外圍暫僅回傳和局 3.6，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 3.65，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "主場加成：雖然 香港仔 近 5 場僅得 2 分，但主場球迷氣氛有助穩住早段節奏。",
@@ -1288,6 +1288,30 @@
   "news": [
     {
       "id": "rss_1",
+      "cat": "傷停速報",
+      "impact": "高影響",
+      "impactClass": "tag-tomato",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "BBC SPORT · REAL RSS",
+      "title": "Everton left to rue missed chances in goalless draw against Man City",
+      "summary": "傑羅尼莫·魯利（Geronimo Rulli）在他的英超首秀中保持零失球，曼城門將在希爾迪肯森體育場（Hill Dickenson Stadium）挫敗了愛華頓，雙方的英超比賽最終互交白卷。",
+      "highlights": [
+        "比賽報告：英超 - 愛華頓 1-1 曼城",
+        "出現錯誤",
+        "傑羅尼莫·魯利（Geronimo Rulli）在他的英超首秀中保持零失球，曼城門將在希爾迪肯森體育場（Hill Dickenson Stadium）挫敗了愛華頓，雙方的英超比賽最終互交白卷。",
+        "僅適用於英國用戶。"
+      ],
+      "sources": [
+        {
+          "name": "BBC SPORT 英文原文 ↗",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cmx28rrryqqeo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "verifyQuery": "Everton left to rue missed chances in goalless draw against Man City"
+    },
+    {
+      "id": "rss_2",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -1309,30 +1333,6 @@
         }
       ],
       "verifyQuery": "Five star Leeds thrash Hull to move into top four"
-    },
-    {
-      "id": "rss_2",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "BBC SPORT · REAL RSS",
-      "title": "馬穆什進球，但主場被白禮頓熱刺",
-      "summary": "奧馬爾·馬爾穆什最近以熱刺進球回應主教練羅伯托·德澤爾比的批評，但這還不足以取得勝利，主隊在英超聯賽中與白禮頓1-1戰平。",
-      "highlights": [
-        "奧馬爾·馬爾穆什最近以熱刺進球回應主教練羅伯托·德澤爾比的批評，但這還不足以取得勝利，主隊在英超聯賽中與白禮頓1-1戰平。",
-        "比賽報告：英超 - 熱刺 1-1 白禮頓 & 霍夫阿爾比恩",
-        "出現錯誤",
-        "僅適用於英國用戶。"
-      ],
-      "sources": [
-        {
-          "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cr0jx666v1yjo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "verifyQuery": "Marmoush scores but Tottenham held at home by Brighton"
     },
     {
       "id": "rss_3",
