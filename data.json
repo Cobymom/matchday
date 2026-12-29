@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29 16:41 HKT",
+  "updatedAt": "2026-12-29 17:31 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -12,7 +12,7 @@
       "homeEn": "Melbourne Victory",
       "awayEn": "Wellington Phoenix",
       "kickoff": "12-29 16:45",
-      "countdown": "未開波",
+      "countdown": "直播中 45'+1'",
       "timestamp": 1798533900,
       "oddsDrop": false,
       "aiPick": false,
@@ -23,14 +23,14 @@
         "D",
         "D"
       ],
-      "consensus": "墨爾本勝利 主場略佔上風，建議留意半場走勢與入球大細",
+      "consensus": "滾球進行中：現時 墨爾本勝利 0-2 威靈頓鳳凰城，留意臨場控球與射門",
       "injuryShort": "近況對比：墨爾本勝利 近 5 場 DWDDD（1勝4和0負，7分）vs 威靈頓鳳凰城 LWWLD（2勝1和2負，7分）。",
       "injuryFull": "近況對比：墨爾本勝利 近 5 場 DWDDD（1勝4和0負，7分）vs 威靈頓鳳凰城 LWWLD（2勝1和2負，7分）。\n和味極濃：兩隊近 5 場夾埋打出 5 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 3.45，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "42%",
         "drawPct": "26%",
         "awayPct": "32%",
-        "advice": "墨爾本勝利 主場略佔上風，建議留意半場走勢與入球大細",
+        "advice": "滾球進行中：現時 墨爾本勝利 0-2 威靈頓鳳凰城，留意臨場控球與射門",
         "attH": "67",
         "attA": "60",
         "defH": "67",
@@ -409,7 +409,7 @@
       ],
       "consensus": "般尼 主場略佔上風，建議留意半場走勢與入球大細",
       "injuryShort": "近況對比：般尼 近 5 場 LDLDD（0勝3和2負，3分）vs 林肯城 DDDWL（1勝3和1負，6分）。",
-      "injuryFull": "近況對比：般尼 近 5 場 LDLDD（0勝3和2負，3分）vs 林肯城 DDDWL（1勝3和1負，6分）。\n和味極濃：兩隊近 5 場夾埋打出 6 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 3.35，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：般尼 近 5 場 LDLDD（0勝3和2負，3分）vs 林肯城 DDDWL（1勝3和1負，6分）。\n和味極濃：兩隊近 5 場夾埋打出 6 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 3.4，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "33%",
         "drawPct": "26%",
@@ -424,7 +424,7 @@
         "notes": [
           "近況對比：般尼 近 5 場 LDLDD（0勝3和2負，3分）vs 林肯城 DDDWL（1勝3和1負，6分）。",
           "和味極濃：兩隊近 5 場夾埋打出 6 場和局，踢法偏保守，入球數可能偏低。",
-          "盤口備註：外圍暫僅回傳和局 3.35，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 3.4，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "主場加成：雖然 般尼 近 5 場僅得 3 分，但主場球迷氣氛有助穩住早段節奏。",
@@ -729,7 +729,7 @@
       ],
       "consensus": "斯旺西市 主場略佔上風，建議留意半場走勢與入球大細",
       "injuryShort": "近況對比：斯旺西市 近 5 場 DDDLW（1勝3和1負，6分）vs 格拉斯哥流浪 DLWLL（1勝1和3負，4分）。",
-      "injuryFull": "近況對比：斯旺西市 近 5 場 DDDLW（1勝3和1負，6分）vs 格拉斯哥流浪 DLWLL（1勝1和3負，4分）。\n和味極濃：兩隊近 5 場夾埋打出 4 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 3.7，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：斯旺西市 近 5 場 DDDLW（1勝3和1負，6分）vs 格拉斯哥流浪 DLWLL（1勝1和3負，4分）。\n和味極濃：兩隊近 5 場夾埋打出 4 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 3.75，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "48%",
         "drawPct": "26%",
@@ -744,7 +744,7 @@
         "notes": [
           "近況對比：斯旺西市 近 5 場 DDDLW（1勝3和1負，6分）vs 格拉斯哥流浪 DLWLL（1勝1和3負，4分）。",
           "和味極濃：兩隊近 5 場夾埋打出 4 場和局，踢法偏保守，入球數可能偏低。",
-          "盤口備註：外圍暫僅回傳和局 3.7，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 3.75，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "得分走勢：斯旺西市 近 5 場取得 6 分（1勝3和1負），主場作戰有利先聲奪人。",
@@ -2116,7 +2116,101 @@
     }
   ],
   "ftResults": {},
-  "liveMatches": [],
+  "liveMatches": [
+    {
+      "id": "espn_live_401892112",
+      "league": "澳職",
+      "home": "墨爾本勝利",
+      "away": "威靈頓鳳凰城",
+      "homeScore": 0,
+      "awayScore": 2,
+      "minute": "45'+1'",
+      "isReal": true,
+      "isFinished": false,
+      "ballX": 38,
+      "ballY": 64,
+      "side": "away",
+      "phase": "danger",
+      "actionText": "[37'] 惠靈頓鳳凰隊的布萊斯杜克因嚴重犯規而被出示黃牌。",
+      "stats": {
+        "possH": 77,
+        "shotsH": 11,
+        "shotsA": 3,
+        "onTargetH": 3,
+        "onTargetA": 2,
+        "dangerH": 11,
+        "dangerA": 3,
+        "cornersH": 3,
+        "cornersA": 0
+      },
+      "events": [
+        {
+          "min": "37'",
+          "tag": "黃牌",
+          "tagClass": "tag-yellow",
+          "text": "惠靈頓鳳凰隊的布萊斯杜克因嚴重犯規而被出示黃牌。",
+          "side": "away",
+          "evType": "card"
+        },
+        {
+          "min": "27'",
+          "tag": "黃牌",
+          "tagClass": "tag-yellow",
+          "text": "亞歷克斯·魯弗（惠靈頓鳳凰隊）因嚴重犯規而被出示黃牌。",
+          "side": "away",
+          "evType": "card"
+        },
+        {
+          "min": "18'",
+          "tag": "紅牌",
+          "tagClass": "tag-tomato",
+          "text": "Kazuki Nagasawa (Wellington Phoenix) is shown the red card.",
+          "side": "away",
+          "evType": "card"
+        },
+        {
+          "min": "16'",
+          "tag": "戰況",
+          "tagClass": "tag-green",
+          "text": "Delay over. They are ready to continue.",
+          "side": "away",
+          "evType": "info"
+        },
+        {
+          "min": "16'",
+          "tag": "戰況",
+          "tagClass": "tag-green",
+          "text": "延遲結束。他們準備繼續。",
+          "side": "away",
+          "evType": "info"
+        },
+        {
+          "min": "15'",
+          "tag": "戰況",
+          "tagClass": "tag-green",
+          "text": "因受傷導致比賽延遲。",
+          "side": "away",
+          "evType": "info"
+        },
+        {
+          "min": "15'",
+          "tag": "戰況",
+          "tagClass": "tag-green",
+          "text": "比賽延誤（惠靈頓鳳凰隊）。",
+          "side": "away",
+          "evType": "info"
+        },
+        {
+          "min": "13'",
+          "tag": "入球",
+          "tagClass": "tag-cobalt",
+          "text": "目標！ 墨爾本勝利 0, 惠靈頓鳳凰 2. 布萊斯杜克 (惠靈頓鳳凰) 右腳射門，球門中線高出球門。",
+          "side": "home",
+          "evType": "goal"
+        }
+      ]
+    }
+  ],
   "news": [
     {
       "id": "rss_1",
@@ -2151,7 +2245,7 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "Youth, exits and a left-side issue - Arsenal's transfer dilemmas",
+      "title": "年輕、退出和左側問題——阿森納的轉會困境",
       "summary": "BBC Sport analyses the circumstances that might dictate Arsenal's transfer business next month and in future windows.",
       "highlights": [
         "這也是英超衛冕冠軍向首次成為歐洲冠軍邁出最後一步的機會。",
