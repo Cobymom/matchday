@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 00:55 HKT",
+  "updatedAt": "2026-12-31 01:29 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -217,7 +217,7 @@
       ],
       "consensus": "AI 睇好 阿爾塔文 客隊不敗／搶分",
       "injuryShort": "近況對比：阿爾伊蒂哈德 近 5 場 DWDLD（1勝3和1負，6分）vs 阿爾塔文 WDWWL（3勝1和1負，10分）。",
-      "injuryFull": "近況對比：阿爾伊蒂哈德 近 5 場 DWDLD（1勝3和1負，6分）vs 阿爾塔文 WDWWL（3勝1和1負，10分）。\n和味極濃：兩隊近 5 場夾埋打出 4 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 4.4，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：阿爾伊蒂哈德 近 5 場 DWDLD（1勝3和1負，6分）vs 阿爾塔文 WDWWL（3勝1和1負，10分）。\n和味極濃：兩隊近 5 場夾埋打出 4 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 4.5，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "30%",
         "drawPct": "22%",
@@ -232,7 +232,7 @@
         "notes": [
           "近況對比：阿爾伊蒂哈德 近 5 場 DWDLD（1勝3和1負，6分）vs 阿爾塔文 WDWWL（3勝1和1負，10分）。",
           "和味極濃：兩隊近 5 場夾埋打出 4 場和局，踢法偏保守，入球數可能偏低。",
-          "盤口備註：外圍暫僅回傳和局 4.4，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 4.5，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "主場加成：雖然 阿爾伊蒂哈德 近 5 場僅得 6 分，但主場球迷氣氛有助穩住早段節奏。",
@@ -647,7 +647,7 @@
       "league": "英冠",
       "leagueEn": "CHAMPIONSHIP",
       "code": "ESPN-401879664",
-      "home": "Bristol City",
+      "home": "布里斯托市",
       "away": "韋斯咸",
       "homeEn": "Bristol City",
       "awayEn": "West Ham United",
@@ -664,8 +664,8 @@
         "L"
       ],
       "consensus": "AI 睇好 韋斯咸 客隊不敗／搶分",
-      "injuryShort": "近況對比：Bristol City 近 5 場 DDLLL（0勝2和3負，2分）vs 韋斯咸 WDWWL（3勝1和1負，10分）。",
-      "injuryFull": "近況對比：Bristol City 近 5 場 DDLLL（0勝2和3負，2分）vs 韋斯咸 WDWWL（3勝1和1負，10分）。\n反客為主：韋斯咸 近 5 場豪取 3 勝，反觀 Bristol City 主場防線不穩（輸 3 場），需防冷門。\n盤口備註：外圍暫僅回傳和局 4.2，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryShort": "近況對比：布里斯托市 近 5 場 DDLLL（0勝2和3負，2分）vs 韋斯咸 WDWWL（3勝1和1負，10分）。",
+      "injuryFull": "近況對比：布里斯托市 近 5 場 DDLLL（0勝2和3負，2分）vs 韋斯咸 WDWWL（3勝1和1負，10分）。\n反客為主：韋斯咸 近 5 場豪取 3 勝，反觀 布里斯托市 主場防線不穩（輸 3 場），需防冷門。\n盤口備註：外圍暫僅回傳和局 4.2，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "20%",
         "drawPct": "22%",
@@ -678,20 +678,20 @@
         "formH": "LLL",
         "formA": "WWL",
         "notes": [
-          "近況對比：Bristol City 近 5 場 DDLLL（0勝2和3負，2分）vs 韋斯咸 WDWWL（3勝1和1負，10分）。",
-          "反客為主：韋斯咸 近 5 場豪取 3 勝，反觀 Bristol City 主場防線不穩（輸 3 場），需防冷門。",
+          "近況對比：布里斯托市 近 5 場 DDLLL（0勝2和3負，2分）vs 韋斯咸 WDWWL（3勝1和1負，10分）。",
+          "反客為主：韋斯咸 近 5 場豪取 3 勝，反觀 布里斯托市 主場防線不穩（輸 3 場），需防冷門。",
           "盤口備註：外圍暫僅回傳和局 4.2，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
-          "主場加成：雖然 Bristol City 近 5 場僅得 2 分，但主場球迷氣氛有助穩住早段節奏。",
-          "進攻效率：模型評估 Bristol City 進攻值為 46，比 韋斯咸（79）相若，需要靠把握力分勝負。",
-          "防守表現：Bristol City 防守評分 56，對比 韋斯咸 的 66，主場若加強協防仍有得守。",
-          "戰意因素：韋斯咸 近期只輸 1 場，Bristol City 今仗必須搶攻先可以撕開缺口。",
-          "數據傾向：綜合模型勝率為主 20% / 和 22% / 客 58%，Bristol City 具備搶分條件。"
+          "主場加成：雖然 布里斯托市 近 5 場僅得 2 分，但主場球迷氣氛有助穩住早段節奏。",
+          "進攻效率：模型評估 布里斯托市 進攻值為 46，比 韋斯咸（79）相若，需要靠把握力分勝負。",
+          "防守表現：布里斯托市 防守評分 56，對比 韋斯咸 的 66，主場若加強協防仍有得守。",
+          "戰意因素：韋斯咸 近期只輸 1 場，布里斯托市 今仗必須搶攻先可以撕開缺口。",
+          "數據傾向：綜合模型勝率為主 20% / 和 22% / 客 58%，布里斯托市 具備搶分條件。"
         ],
         "cons": [
           "客隊近況：韋斯咸 近 5 場 WDWWL（10 分），具備一定反擊威脅。",
-          "自身隱憂：Bristol City 近 5 場輸足 3 場，後防線穩定性令人擔心。",
+          "自身隱憂：布里斯托市 近 5 場輸足 3 場，後防線穩定性令人擔心。",
           "和局風險：模型估算和局機會達 22%，一旦比賽拉鋸，補時階段仍有失分可能。",
           "賽程與體能：英冠 密戰連場，下半場後段雙方體能下滑，容易因失誤失球。",
           "資訊限制：目前未有齊全主客和賠率，實際市場資金流向有待馬會官方核對。"
@@ -1486,22 +1486,22 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "桑托斯門將和小兒子在快艇事故中喪生",
-      "summary": "桑托斯隊門將第歐根尼·維尼修斯·達席爾瓦和他 11 個月大的兒子是在裡約熱內盧以東的一場快艇事故中喪生的四人之一。",
+      "title": "布里斯托爾城任命牛津大學的拉姆齊為主教練",
+      "summary": "布里斯托城任命牛津聯隊主帥亞倫·拉姆齊為新任主教練。",
       "highlights": [
-        "桑托斯隊門將第歐根尼·維尼修斯·達席爾瓦和他 11 個月大的兒子是在裡約熱內盧以東的一場快艇事故中喪生的四人之一。",
-        "該市消防部門接到了有關週二在沿海城鎮布基亞斯發生兩艘快艇事故的電話。",
-        "巴西當局證實，三人在事故中死亡，包括第歐根尼的母親、他的兒子和孩子的保姆。",
-        "桑托斯在一份聲明中表示：「桑托斯足球俱樂部懷著無比悲痛的心情宣佈門將第歐根尼·維尼修斯、他 11 個月大的兒子米格爾·維尼修斯、他的母親維爾瑪·瑪麗亞·席爾瓦和孩子的保姆亞·雷吉娜·努涅斯去世。」",
-        "「在這無比悲傷的時刻，桑托斯足球俱樂部宣布正式哀悼三天，並向他們的家人、朋友和隊友表示聲援，祝福每個人都有力量面對這些無法挽回的損失。"
+        "他們上一次主場勝利是在9月18日，當時他們1-0擊敗了沃特福德，輸給波特隊意味著他們在阿什頓門的過去八場比賽中輸掉了七場。",
+        "布里斯托城任命牛津聯隊主帥亞倫·拉姆齊為新任主教練。",
+        "這位前威爾斯和阿森納中場球員在牛津隊執教21場聯賽後加盟羅賓斯隊，球隊在聯賽積分榜上排名第三。",
+        "拉姆齊在節禮日透露，在布里斯托爾城就他的潛在任命進行接觸後，他將與牛津大學的高層進行交談。",
+        "隨後，曼城獲準與他正式交談，並於週三完成交易。"
       ],
       "sources": [
         {
           "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmx203le9gzqo?at_medium=RSS&at_campaign=rss"
         }
       ],
-      "verifyQuery": "Santos goalkeeper and baby son die in speedboat accident"
+      "verifyQuery": "Bristol City appoint Oxford's Ramsey as head coach"
     },
     {
       "id": "rss_2",
@@ -1511,22 +1511,22 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "莫耶斯警告球迷：“小心你的願望”",
-      "summary": "愛華頓主帥大衛·莫耶斯在球迷對俱樂部最近糟糕的表現表示失望後警告他們“小心你的願望”。",
+      "title": "巴薩和車路士受挫後，「下一個範迪克」蓬勃發展",
+      "summary": "澤維爾·姆布揚巴 (Xavier Mbuyamba) 在克服了巴塞隆拿和車路士的逆境後，正在 LASK 重建自己的職業生涯。",
       "highlights": [
-        "週六，當希爾迪金森體育場0-2輸給新特蘭隊的終場哨聲響起時，球場內有成千上萬的空位，而一直堅持到比賽結束的球迷卻發出一片噓聲。",
-        "2025年1月，他第二次回歸愛華頓，當時俱樂部僅比降級區高出一分。他們最終領先倒數三名 23 分。",
-        "莫耶斯離開兩年後，韋斯鹹降級至英冠。",
-        "圖說，大衛莫耶斯賽後國際米蘭觀賽 - 愛華頓 0-0 曼城",
-        "他們目前排名第13位，領先降級區6分。"
+        "姆布揚巴經歷了傷病和降級，並被診斷出患有心律不整（心跳不規則），這導致他缺席了幾個​​月。",
+        "在他回歸後不久，俱樂部就降級到乙級。",
+        "他於一月份加盟這支奧地利俱樂部，贏得了聯賽和杯賽的雙冠王，並幫助球隊進入了歐冠附加賽。在那裡，他們在兩回合比賽中以 5-4 的比分擊敗了一些路迪。",
+        "澤維爾·姆布揚巴聽到歐冠賽歌時情緒激動。",
+        "這位 24 歲的球員正在實現他和三個兄弟所珍惜的夢想，但他通往歐洲足球頂峰的旅程充滿了挑戰。"
       ],
       "sources": [
         {
           "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cx2441d42r52o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/sport/football/articles/c5m2l0xj87yno?at_medium=RSS&at_campaign=rss"
         }
       ],
-      "verifyQuery": "'Be careful what you wish for' - Moyes warns fans"
+      "verifyQuery": "The 'next Van Dijk' thriving after Barca and Chelsea setbacks"
     },
     {
       "id": "rss_3",
@@ -1561,47 +1561,47 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "魯利為多納魯馬的召喚辯護，但曼城未能向阿森納施加壓力",
-      "summary": "傑羅尼莫·魯利（Geronimo Rulli）證明了曼城主教練恩佐·馬雷斯卡（Enzo Maresca）在周二與愛華頓互交白卷的比賽中保持不失球而放棄一號門將吉安路易吉·多納魯馬（Gianluigi Donnarumma）的決定是正確的。",
+      "title": "桑托斯門將和小兒子在快艇事故中喪生",
+      "summary": "桑托斯隊門將第歐根尼·維尼修斯·達席爾瓦和他 11 個月大的兒子是在裡約熱內盧以東的一場快艇事故中喪生的四人之一。",
       "highlights": [
-        "然而，無牙客隊在默西塞德郡丟掉兩分，錯失了在英超冠軍爭奪戰中向冠軍阿森納施壓的機會。",
-        "三天前，曼城被頑強的愛華頓隊擊敗，他們在主場0-2輸給新特蘭隊，比賽結束時希爾迪金森體育場出現大量空位。",
-        "「一流的表演」加納、切爾基掙扎——愛華頓對曼城的球員評分",
-        "魯利抓住了機會，沒有造成任何傷害，但問題仍然是他是否會在周日對陣熱刺的比賽（格林尼治標準時間 16:30 開球）中保住自己的位置。",
-        "槍手的目標是在周三（格林尼治標準時間 19:30 開球）對陣富鹹的比賽中將這一優勢擴大到六分。"
+        "桑托斯隊門將第歐根尼·維尼修斯·達席爾瓦和他 11 個月大的兒子是在裡約熱內盧以東的一場快艇事故中喪生的四人之一。",
+        "該市消防部門接到了有關週二在沿海城鎮布基亞斯發生兩艘快艇事故的電話。",
+        "巴西當局證實，三人在事故中死亡，包括第歐根尼的母親、他的兒子和孩子的保姆。",
+        "桑托斯在一份聲明中表示：「桑托斯足球俱樂部懷著無比悲痛的心情宣佈門將第歐根尼·維尼修斯、他 11 個月大的兒子米格爾·維尼修斯、他的母親維爾瑪·瑪麗亞·席爾瓦和孩子的保姆亞·雷吉娜·努涅斯去世。」",
+        "「在這無比悲傷的時刻，桑托斯足球俱樂部宣布正式哀悼三天，並向他們的家人、朋友和隊友表示聲援，祝福每個人都有力量面對這些無法挽回的損失。"
       ],
       "sources": [
         {
           "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego?at_medium=RSS&at_campaign=rss"
         }
       ],
-      "verifyQuery": "Rulli justifies Donnarumma call but Man City fail to put pressure on Arsenal"
+      "verifyQuery": "Santos goalkeeper and baby son die in speedboat accident"
     },
     {
       "id": "rss_5",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
+      "cat": "傷停速報",
+      "impact": "高影響",
+      "impactClass": "tag-tomato",
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "擊敗赫爾城進入前四名後，列斯聯球迷夢想歐洲",
-      "summary": "列斯聯聯在英超聯賽中排名第四，這是自2002年以來他們在賽季現階段的最佳排名。",
+      "title": "弗里德曼在英超聯賽回歸期間離職",
+      "summary": "道吉·弗里德曼 (Dougie Freedman) 離開了沙烏地阿拉伯球隊迪里耶 (Diriyah)，有報導稱他將重返英超。",
       "highlights": [
-        "週二，列斯聯以 5-0 擊敗約克郡死敵赫爾城，超越利物浦，在賽季接近一半的情況下躋身前四名。",
-        "不過，雖然球迷們的得意忘形是可以原諒的，但他們的主教練仍在談論避免降級。",
-        "圖說，丹尼爾法克賽後觀看國際米蘭 - 赫爾城 0-5 列斯聯聯",
-        "圖片標題，亮點：斯塔赫梅開二度，列斯聯五球擊敗赫爾城",
-        "當週二晚上對陣赫爾城的比賽中進球時，列斯聯球迷中傳來了現在熟悉的口號。它敦促球迷為丹尼爾·法克拿出護照。"
+        "道吉·弗里德曼 (Dougie Freedman) 離開了沙烏地阿拉伯球隊迪里耶 (Diriyah) 的職務，有報導稱他將重返英超。",
+        "這位52歲的球員本月早些時候與諾定鹹森林就成為俱樂部新的體育總監進行了會談，並與曼聯的足球工作總監聯繫在一起。",
+        "弗里德曼於 2017 年至 2025 年期間擔任水晶宮體育總監，週三透過聯盟經理協會發表聲明，確認退出德拉耶。",
+        "「我在王國的經歷無論是在職業上還是個人方面都非常有益，」他說。",
+        "「我遇到了一些很棒的人，並被決心推動沙烏地阿拉伯足球前進的年輕一代的雄心、活力和熱情所鼓舞。"
       ],
       "sources": [
         {
           "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/sport/football/articles/cr1eenwx0y47o?at_medium=RSS&at_campaign=rss"
         }
       ],
-      "verifyQuery": "Leeds fans dreaming of Europe after hammering Hull to reach top four"
+      "verifyQuery": "Freedman leaves role amid Premier League return links"
     }
   ]
 }
