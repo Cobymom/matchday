@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 06:22 HKT",
+  "updatedAt": "2026-12-31 06:58 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -1369,7 +1369,7 @@
       ],
       "consensus": "AI 睇好 列斯聯 主勝（或讓球主勝）",
       "injuryShort": "近況對比：列斯聯 近 5 場 WLWDW（3勝1和1負，10分）vs 愛華頓 DLLWL（1勝1和3負，4分）。",
-      "injuryFull": "近況對比：列斯聯 近 5 場 WLWDW（3勝1和1負，10分）vs 愛華頓 DLLWL（1勝1和3負，4分）。\n強弱懸殊：列斯聯 近期贏波率達 60%，而 愛華頓 近 5 場輸足 3 場，主隊搶攻勢頭明顯。\n盤口備註：外圍暫僅回傳和局 3.65，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：列斯聯 近 5 場 WLWDW（3勝1和1負，10分）vs 愛華頓 DLLWL（1勝1和3負，4分）。\n強弱懸殊：列斯聯 近期贏波率達 60%，而 愛華頓 近 5 場輸足 3 場，主隊搶攻勢頭明顯。\n盤口備註：外圍暫僅回傳和局 3.55，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "60%",
         "drawPct": "22%",
@@ -1384,7 +1384,7 @@
         "notes": [
           "近況對比：列斯聯 近 5 場 WLWDW（3勝1和1負，10分）vs 愛華頓 DLLWL（1勝1和3負，4分）。",
           "強弱懸殊：列斯聯 近期贏波率達 60%，而 愛華頓 近 5 場輸足 3 場，主隊搶攻勢頭明顯。",
-          "盤口備註：外圍暫僅回傳和局 3.65，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 3.55，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "得分走勢：列斯聯 近 5 場取得 10 分（3勝1和1負），主場作戰有利先聲奪人。",
@@ -1486,22 +1486,20 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "巴薩和車路士受挫後，「下一個範戴克」蓬勃發展",
-      "summary": "澤維爾·姆布揚巴 (Xavier Mbuyamba) 在克服了巴塞隆拿和車路士的逆境後，正在 LASK 重建自己的職業生涯。",
+      "title": "每日比賽：英超聯賽亮點",
+      "summary": "All the goals from the final round of Premier League fixtures in 2026.",
       "highlights": [
-        "姆布揚巴經歷了傷病和降級，並被診斷出患有心律不整（心跳不規則），這導致他缺席了幾個​​月。",
-        "在他回歸後不久，俱樂部就降級到乙級。",
-        "他於一月份加盟這支奧地利俱樂部，贏得了聯賽和杯賽的雙冠王，並幫助球隊進入了歐冠附加賽。在那裡，他們在兩回合比賽中以 5-4 的比分擊敗了一些路迪。",
-        "澤維爾·姆布揚巴聽到歐冠賽歌時情緒激動。",
-        "這位 24 歲的球員正在實現他和三個兄弟所珍惜的夢想，但他通往歐洲足球頂峰的旅程充滿了挑戰。"
+        "頭條重點：每日比賽：英超聯賽亮點",
+        "摘要解讀：All the goals from the final round of Premier League fixtures in 2026.",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
       ],
       "sources": [
         {
           "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c5m2l0xj87yno?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/iplayer/episode/m0035zxm?at_medium=RSS&at_campaign=rss"
         }
       ],
-      "verifyQuery": "The 'next Van Dijk' thriving after Barca and Chelsea setbacks"
+      "verifyQuery": "Match of the Day: Premier League highlights"
     },
     {
       "id": "rss_2",
@@ -1511,22 +1509,21 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "桑托斯門將和小兒子在快艇事故中喪生",
-      "summary": "桑托斯隊門將第歐根尼·維尼修斯·達席爾瓦和他 11 個月大的兒子是在裡約熱內盧以東的一場快艇事故中喪生的四人之一。",
+      "title": "曼聯擊敗新特蘭取得背靠背勝利",
+      "summary": "馬庫斯·拉什福德打入曼聯本賽季最快進球，幫助波切蒂諾的球隊在老特拉福德以2-0擊敗新特蘭隊，並自五月以來首次取得背靠背勝利。",
       "highlights": [
-        "桑托斯隊門將第歐根尼·維尼修斯·達席爾瓦和他 11 個月大的兒子是在裡約熱內盧以東的一場快艇事故中喪生的四人之一。",
-        "該市消防部門接到了有關週二在沿海城鎮布基亞斯發生兩艘快艇事故的電話。",
-        "巴西當局證實，三人在事故中死亡，包括第歐根尼的母親、他的兒子和孩子的保姆。",
-        "桑托斯在一份聲明中表示：「桑托斯足球俱樂部懷著無比悲痛的心情宣佈門將第歐根尼·維尼修斯、他 11 個月大的兒子米格爾·維尼修斯、他的母親維爾瑪·瑪麗亞·席爾瓦和孩子的保姆亞·雷吉娜·努涅斯去世。」",
-        "「在這無比悲傷的時刻，桑托斯足球俱樂部宣布正式哀悼三天，並向他們的家人、朋友和隊友表示聲援，祝福每個人都有力量面對這些無法挽回的損失。"
+        "馬庫斯·拉什福德打入曼聯本賽季最快進球，幫助波切蒂諾的球隊在老特拉福德以2-0擊敗新特蘭隊，並自五月以來首次取得背靠背勝利。",
+        "比賽報告：英超 - 曼聯 2-0 新特蘭",
+        "出現錯誤",
+        "僅適用於英國用戶。"
       ],
       "sources": [
         {
           "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/sport/football/videos/crkgv00eq2z2o?at_medium=RSS&at_campaign=rss"
         }
       ],
-      "verifyQuery": "Santos goalkeeper and baby son die in speedboat accident"
+      "verifyQuery": "Back-to-back wins for Man Utd as they beat Sunderland"
     },
     {
       "id": "rss_3",
@@ -1536,46 +1533,45 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "五星列斯聯大勝赫爾城晉級四強",
-      "summary": "列斯聯聯客場5-0大勝，終結赫爾城本季聯賽主場不敗紀錄，躋身英超前四名。",
+      "title": "阿森納反擊富鹹後擴大領先優勢",
+      "summary": "阿森納在克雷文小屋主場2-1擊敗富鹹，領先積分榜6分，富鹹遭遇四連敗。",
       "highlights": [
-        "列斯聯聯客場5-0大勝，終結赫爾城本季聯賽主場不敗紀錄，躋身英超前四名。",
-        "比賽報告：英超 - 赫爾城 0-5 列斯聯聯",
+        "阿森納在克雷文小屋主場2-1擊敗富鹹，領先積分榜6分，富鹹遭遇四連敗。",
+        "賽事報導：英超聯賽 - 富鹹 1-2 阿森納",
         "出現錯誤",
         "僅適用於英國用戶。"
       ],
       "sources": [
         {
           "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/sport/football/videos/c5gm3eeepypro?at_medium=RSS&at_campaign=rss"
         }
       ],
-      "verifyQuery": "Five-star Leeds thrash Hull to move into top four"
+      "verifyQuery": "Arsenal extend lead at the top after fighting back to beat Fulham"
     },
     {
       "id": "rss_4",
-      "cat": "傷停速報",
-      "impact": "高影響",
-      "impactClass": "tag-tomato",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "一名南非少年如何最終與 1966 年英格蘭冠軍隊一起踢球",
-      "summary": "1966 年世界盃冠軍英格蘭隊的幾位球員在 20 世紀 70 年代客串南非，激勵了少年科林·吉 (Colin Gie)。",
+      "title": "諾定鹹森林反擊紐卡素逼平",
+      "summary": "諾定鹹森林在聖詹姆斯公園球場以 2-0 落後的情況下與紐卡素聯隊進行了一場四球驚心動魄的比賽。",
       "highlights": [
-        "他們還在 20 世紀 70 年代在南非踢過俱樂部足球，還有一長串家喻戶曉的名字，包括金球獎得主凱文·基岡和喬治·貝斯特。",
-        "這相當於今天接近 1,400 英鎊，而現任英格蘭隊的許多人預計到 2026 年每周至少能賺到 10 萬英鎊。",
-        "「你必須記住，當時的匯率是 2:1，而今天是 22:1，」Gie 說。",
-        "從隊長博比·摩爾到進球英雄傑夫·赫斯特和門將戈登·班克斯，60 年前贏得英格蘭唯一一座國際足聯世界杯冠軍的球星是許多人夢想與之並肩的球員。",
-        "但舉起雷米特獎盃並不是他們唯一的共同點。"
+        "諾定鹹森林在聖詹姆斯公園球場以 2-0 落後的情況下與紐卡素聯隊進行了一場四球驚心動魄的比賽。",
+        "比賽報告：英超 - 紐卡素 2-2 諾定鹹森林",
+        "出現錯誤",
+        "僅適用於英國用戶。"
       ],
       "sources": [
         {
           "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/articles/crz66p11d6j8o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/sport/football/videos/cqdj1770xlyeo?at_medium=RSS&at_campaign=rss"
         }
       ],
-      "verifyQuery": "How a South African teenager ended up playing with England's 1966 winners"
+      "verifyQuery": "Nottingham Forest fight back to snatch draw against Newcastle"
     },
     {
       "id": "rss_5",
@@ -1585,22 +1581,21 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "曼聯將與拜仁爭奪馬塔諾維奇——週四的八卦",
-      "summary": "曼聯將與拜仁慕尼黑爭奪前鋒伊戈爾·馬塔諾維奇，諾定鹹森林正在與邊後衛馬克西·阿勞霍進行談判，多蒙特則準備從利物浦租借來簽下傑里米·弗林蓬。",
+      "title": "羅傑斯得分驚人，車路士加劇了葉士域治的困境",
+      "summary": "摩根羅傑斯 (Morgan Rogers) 憑藉一記精彩的弧線進球，幫助車路士在波特曼路以 4-0 擊敗葉士域治，讓主隊在英超聯賽中墊底。",
       "highlights": [
-        "曼聯將與拜仁慕尼黑爭奪前鋒伊戈爾·馬塔諾維奇，諾定咸森林正在與邊後衛馬克西·阿勞霍進行談判，多蒙特則準備從利物浦租借來簽下傑里米·弗林蓬…",
-        "曼聯正準備與拜仁慕尼黑爭奪弗萊堡的23歲克羅埃西亞前鋒伊戈爾·馬塔諾維奇。 （團隊談話，外部）",
-        "諾定鹹森林正在洽談以 4000 萬英鎊的價格從里斯本競技隊簽下 26 歲的烏拉圭邊後衛馬克西·阿勞霍。 （電報 - 需訂閱），外部",
-        "多蒙特正在考慮一月份租借利物浦隊的荷蘭右後衛傑里米·弗林蓬（Jeremie Frimpong），26歲。 （圖片報 - 德語，需要訂閱，外部）",
-        "如果皮耶羅·奧西利奧被任命為國際米蘭俱樂部聯合體育總監，熱刺可能會加盟國際米蘭29歲的法國前鋒馬庫斯·圖拉姆。 （郵件 - 需要訂閱），外部"
+        "摩根羅傑斯 (Morgan Rogers) 憑藉一記精彩的弧線進球，幫助車路士在波特曼路以 4-0 擊敗葉士域治，讓主隊在英超聯賽中墊底。",
+        "比賽報告：英超 - 葉士域治鎮 0-4 車路士",
+        "出現錯誤",
+        "僅適用於英國用戶。"
       ],
       "sources": [
         {
           "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cv2dd4dz25ypo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/sport/football/videos/cm0rkxx0l85no?at_medium=RSS&at_campaign=rss"
         }
       ],
-      "verifyQuery": "Man Utd to battle Bayern for Matanovic - Thursday's gossip"
+      "verifyQuery": "Rogers scores stunner as Chelsea add to Ipswich's woes"
     }
   ]
 }
