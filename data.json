@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 17:54 HKT",
+  "updatedAt": "2026-12-30 18:33 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -12,7 +12,7 @@
       "homeEn": "Brisbane Roar FC",
       "awayEn": "Perth Glory FC",
       "kickoff": "12-30 16:40",
-      "countdown": "直播中 49'",
+      "countdown": "直播中 88'",
       "timestamp": 1798620000,
       "oddsDrop": false,
       "aiPick": false,
@@ -23,14 +23,14 @@
         "D",
         "W"
       ],
-      "consensus": "滾球進行中：現時 布里斯班獅吼足球俱樂部 1-2 珀斯光榮足球俱樂部，留意臨場控球與射門",
+      "consensus": "滾球進行中：現時 布里斯班獅吼足球俱樂部 1-3 珀斯光榮足球俱樂部，留意臨場控球與射門",
       "injuryShort": "近況對比：布里斯班獅吼足球俱樂部 近 5 場 LWWDW（3勝1和1負，10分）vs 珀斯光榮足球俱樂部 LLLDW（1勝1和3負，4分）。",
       "injuryFull": "近況對比：布里斯班獅吼足球俱樂部 近 5 場 LWWDW（3勝1和1負，10分）vs 珀斯光榮足球俱樂部 LLLDW（1勝1和3負，4分）。\n強弱懸殊：布里斯班獅吼足球俱樂部 近期贏波率達 60%，而 珀斯光榮足球俱樂部 近 5 場輸足 3 場，主隊搶攻勢頭明顯。\n盤口備註：外圍暫僅回傳和局 3.5，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "60%",
         "drawPct": "22%",
         "awayPct": "18%",
-        "advice": "滾球進行中：現時 布里斯班獅吼足球俱樂部 1-2 珀斯光榮足球俱樂部，留意臨場控球與射門",
+        "advice": "滾球進行中：現時 布里斯班獅吼足球俱樂部 1-3 珀斯光榮足球俱樂部，留意臨場控球與射門",
         "attH": "82",
         "attA": "47",
         "defH": "68",
@@ -665,7 +665,7 @@
       ],
       "consensus": "AI 睇好 格拉斯哥流浪 主勝（或讓球主勝）",
       "injuryShort": "近況對比：格拉斯哥流浪 近 5 場 DWWWW（4勝1和0負，13分）vs 鄧迪 DLLWL（1勝1和3負，4分）。",
-      "injuryFull": "近況對比：格拉斯哥流浪 近 5 場 DWWWW（4勝1和0負，13分）vs 鄧迪 DLLWL（1勝1和3負，4分）。\n強弱懸殊：格拉斯哥流浪 近期贏波率達 80%，而 鄧迪 近 5 場輸足 3 場，主隊搶攻勢頭明顯。\n盤口備註：外圍暫僅回傳和局 10.0，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：格拉斯哥流浪 近 5 場 DWWWW（4勝1和0負，13分）vs 鄧迪 DLLWL（1勝1和3負，4分）。\n強弱懸殊：格拉斯哥流浪 近期贏波率達 80%，而 鄧迪 近 5 場輸足 3 場，主隊搶攻勢頭明顯。\n盤口備註：外圍暫僅回傳和局 10.5，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "68%",
         "drawPct": "22%",
@@ -680,7 +680,7 @@
         "notes": [
           "近況對比：格拉斯哥流浪 近 5 場 DWWWW（4勝1和0負，13分）vs 鄧迪 DLLWL（1勝1和3負，4分）。",
           "強弱懸殊：格拉斯哥流浪 近期贏波率達 80%，而 鄧迪 近 5 場輸足 3 場，主隊搶攻勢頭明顯。",
-          "盤口備註：外圍暫僅回傳和局 10.0，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 10.5，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "得分走勢：格拉斯哥流浪 近 5 場取得 13 分（4勝1和0負），主場作戰有利先聲奪人。",
@@ -1224,7 +1224,7 @@
       "leagueEn": "A-LEAGUE",
       "code": "ESPN-401892109",
       "home": "奧克蘭足球俱樂部",
-      "away": "阿德萊德聯隊",
+      "away": "阿德萊德聯足球俱樂部",
       "homeEn": "Auckland FC",
       "awayEn": "Adelaide United FC",
       "kickoff": "01-01 12:00",
@@ -1240,8 +1240,8 @@
         "D"
       ],
       "consensus": "奧克蘭足球俱樂部 主場略佔上風，建議留意半場走勢與入球大細",
-      "injuryShort": "近況對比：奧克蘭足球俱樂部 近 5 場 LWLWD（2勝1和2負，7分）vs 阿德萊德聯隊 WDLLL（1勝1和3負，4分）。",
-      "injuryFull": "近況對比：奧克蘭足球俱樂部 近 5 場 LWLWD（2勝1和2負，7分）vs 阿德萊德聯隊 WDLLL（1勝1和3負，4分）。\n勢均力敵：雙方近 5 場得分差距僅 3 分，預計中場爭奪激烈，勝負或在一球之間。\n盤口備註：外圍暫僅回傳和局 3.85，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryShort": "近況對比：奧克蘭足球俱樂部 近 5 場 LWLWD（2勝1和2負，7分）vs 阿德萊德聯足球俱樂部 WDLLL（1勝1和3負，4分）。",
+      "injuryFull": "近況對比：奧克蘭足球俱樂部 近 5 場 LWLWD（2勝1和2負，7分）vs 阿德萊德聯足球俱樂部 WDLLL（1勝1和3負，4分）。\n勢均力敵：雙方近 5 場得分差距僅 3 分，預計中場爭奪激烈，勝負或在一球之間。\n盤口備註：外圍暫僅回傳和局 3.85，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "51%",
         "drawPct": "26%",
@@ -1254,19 +1254,19 @@
         "formH": "LWD",
         "formA": "LLL",
         "notes": [
-          "近況對比：奧克蘭足球俱樂部 近 5 場 LWLWD（2勝1和2負，7分）vs 阿德萊德聯隊 WDLLL（1勝1和3負，4分）。",
+          "近況對比：奧克蘭足球俱樂部 近 5 場 LWLWD（2勝1和2負，7分）vs 阿德萊德聯足球俱樂部 WDLLL（1勝1和3負，4分）。",
           "勢均力敵：雙方近 5 場得分差距僅 3 分，預計中場爭奪激烈，勝負或在一球之間。",
           "盤口備註：外圍暫僅回傳和局 3.85，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "得分走勢：奧克蘭足球俱樂部 近 5 場取得 7 分（2勝1和2負），主場作戰有利先聲奪人。",
-          "進攻效率：模型評估 奧克蘭足球俱樂部 進攻值為 71，比 阿德萊德聯隊（50）高出 21 點，創造機會能力較強。",
-          "防守表現：奧克蘭足球俱樂部 防守評分 63，對比 阿德萊德聯隊 的 56，防線相對完整，失球風險較低。",
-          "對手弱點：阿德萊德聯隊 近 5 場錄得 3 場敗仗，作客防守專注力或受考驗。",
+          "進攻效率：模型評估 奧克蘭足球俱樂部 進攻值為 71，比 阿德萊德聯足球俱樂部（50）高出 21 點，創造機會能力較強。",
+          "防守表現：奧克蘭足球俱樂部 防守評分 63，對比 阿德萊德聯足球俱樂部 的 56，防線相對完整，失球風險較低。",
+          "對手弱點：阿德萊德聯足球俱樂部 近 5 場錄得 3 場敗仗，作客防守專注力或受考驗。",
           "數據傾向：綜合模型勝率為主 51% / 和 26% / 客 23%，奧克蘭足球俱樂部 佔有明顯數據優勢。"
         ],
         "cons": [
-          "客隊近況：阿德萊德聯隊 近 5 場 WDLLL（4 分），雖然狀態一般，但穩守反擊仍可能偷襲得手。",
+          "客隊近況：阿德萊德聯足球俱樂部 近 5 場 WDLLL（4 分），雖然狀態一般，但穩守反擊仍可能偷襲得手。",
           "自身隱憂：奧克蘭足球俱樂部 近 5 場輸足 2 場，後防線穩定性令人擔心。",
           "和局風險：模型估算和局機會達 26%，偏高，需提防兩隊互交白卷或小比分打和。",
           "賽程與體能：澳職 密戰連場，下半場後段雙方體能下滑，容易因失誤失球。",
@@ -1291,61 +1291,69 @@
       "home": "布里斯班獅吼足球俱樂部",
       "away": "珀斯光榮足球俱樂部",
       "homeScore": 1,
-      "awayScore": 2,
-      "minute": "49'",
+      "awayScore": 3,
+      "minute": "88'",
       "isReal": true,
       "isFinished": false,
       "ballX": 36,
       "ballY": 50,
       "side": "away",
       "phase": "attack",
-      "actionText": "[45'] 下半場比賽開始，布里斯本獅吼 1 場、柏斯光榮 2 場。",
+      "actionText": "[80'] 布里斯班獅吼換人。馬克斯‧考特 (Max Court) 取代泰瑞斯‧弗朗索瓦 (Tyrese Francois)。",
       "stats": {
-        "possH": 52,
-        "shotsH": 8,
-        "shotsA": 10,
-        "onTargetH": 2,
-        "onTargetA": 5,
-        "dangerH": 8,
-        "dangerA": 10,
-        "cornersH": 5,
+        "possH": 57,
+        "shotsH": 16,
+        "shotsA": 13,
+        "onTargetH": 5,
+        "onTargetA": 7,
+        "dangerH": 16,
+        "dangerA": 13,
+        "cornersH": 6,
         "cornersA": 0
       },
       "events": [
         {
-          "min": "45'",
-          "tag": "戰況",
-          "tagClass": "tag-green",
-          "text": "下半場比賽開始，布里斯本獅吼 1 場、柏斯光榮 2 場。",
+          "min": "80'",
+          "tag": "換人",
+          "tagClass": "tag-steel",
+          "text": "布里斯班獅吼換人。馬克斯‧考特 (Max Court) 取代泰瑞斯‧弗朗索瓦 (Tyrese Francois)。",
           "side": "away",
-          "evType": "info"
+          "evType": "subst"
         },
         {
-          "min": "45'+7'",
-          "tag": "戰況",
-          "tagClass": "tag-green",
-          "text": "上半場結束，布里斯班獅吼1-2珀斯光榮。",
+          "min": "80'",
+          "tag": "換人",
+          "tagClass": "tag-steel",
+          "text": "布里斯班獅吼換人。迪米特里·瓦尔卡尼斯替换米洛拉德·斯塔吉奇。",
           "side": "away",
-          "evType": "info"
+          "evType": "subst"
         },
         {
-          "min": "45'",
-          "tag": "入球",
-          "tagClass": "tag-cobalt",
-          "text": "目標！珀斯光榮球員威廉·弗雷尼開出自由球，左腳射門，球從左上角飛進球門，球進了！布里斯班獅吼 1-2 珀斯光榮。",
-          "side": "away",
-          "evType": "goal"
-        },
-        {
-          "min": "38'",
+          "min": "79'",
           "tag": "黃牌",
           "tagClass": "tag-yellow",
-          "text": "珀斯光榮球員喬瓦尼·德·阿布魯因嚴重犯規被出示黃牌。",
+          "text": "布里斯班獅吼球員薩比特·恩戈爾因嚴重犯規而被出示黃牌。",
           "side": "away",
           "evType": "card"
         },
         {
-          "min": "28'",
+          "min": "76'",
+          "tag": "黃牌",
+          "tagClass": "tag-yellow",
+          "text": "布里斯班獅吼球員諾阿·邁耶羅尼因嚴重犯規而被出示黃牌。",
+          "side": "away",
+          "evType": "card"
+        },
+        {
+          "min": "74'",
+          "tag": "換人",
+          "tagClass": "tag-steel",
+          "text": "珀斯光榮換人。馬修·艾利斯接替喬瓦尼·德·阿布魯。",
+          "side": "away",
+          "evType": "subst"
+        },
+        {
+          "min": "73'",
           "tag": "戰況",
           "tagClass": "tag-green",
           "text": "延遲結束。他們準備繼續。",
@@ -1353,28 +1361,20 @@
           "evType": "info"
         },
         {
-          "min": "26'",
+          "min": "71'",
           "tag": "戰況",
           "tagClass": "tag-green",
-          "text": "Cher Deng（珀斯光榮隊）因受傷而導致比賽延遲。",
+          "text": "比賽因飲料休息而延遲。",
           "side": "away",
           "evType": "info"
         },
         {
-          "min": "26'",
-          "tag": "戰況",
-          "tagClass": "tag-green",
-          "text": "喬爾金（布里斯班獅吼隊）因受傷而導致比賽延遲。",
+          "min": "68'",
+          "tag": "換人",
+          "tagClass": "tag-steel",
+          "text": "珀斯光榮換人。汤姆·劳伦斯 (Tom Lawrence) 接替彼得·雅各布斯 (Pieter Jacobsz)。",
           "side": "away",
-          "evType": "info"
-        },
-        {
-          "min": "22'",
-          "tag": "入球",
-          "tagClass": "tag-cobalt",
-          "text": "目標！布里斯班獅吼球員喬爾金大禁區中央頭球攻門，球從右下角飛進球門，球進了球。 布里斯本獅吼 1-1 柏斯光榮。南泰熙開出角球後傳中助攻。",
-          "side": "away",
-          "evType": "goal"
+          "evType": "subst"
         }
       ]
     }
@@ -1388,8 +1388,58 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
+      "title": "莫耶斯警告球迷：“小心你的願望”",
+      "summary": "愛華頓主教練大衛·莫耶斯在球迷對俱樂部最近糟糕的表現表示失望後警告他們“小心你的願望”。",
+      "highlights": [
+        "週六，當希爾迪金森體育場0-2輸給新特蘭隊的比賽終場哨聲響起時，球場內有成千上萬的空位，而堅守到比賽結束的球迷則發出一片噓聲。",
+        "2025年1月，他第二次回歸愛華頓執教，當時俱樂部僅比降級區高出一分。他們最終領先倒數三名 23 分。",
+        "莫耶斯離開兩年後，韋斯鹹降級至英冠。",
+        "圖說，大衛莫耶斯賽後國際米蘭觀賽 - 愛華頓 0-0 曼城",
+        "他們目前排名第13位，領先降級區6分。"
+      ],
+      "sources": [
+        {
+          "name": "BBC SPORT 英文原文 ↗",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cx2441d42r52o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "verifyQuery": "'Be careful what you wish for' - Moyes warns fans"
+    },
+    {
+      "id": "rss_2",
+      "cat": "傷停速報",
+      "impact": "高影響",
+      "impactClass": "tag-tomato",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "BBC SPORT · REAL RSS",
+      "title": "桑托斯的第歐根尼在致命的船隻事故中失踪",
+      "summary": "桑托斯隊門將迪奧奇尼斯·維尼修斯·達席爾瓦在裡約熱內盧東部發生划船事故後失踪，事故造成三人死亡。",
+      "highlights": [
+        "The city's fire department responded to a call about an incident involving two speedboats on Tuesday in the coastal town of Buzios.",
+        "Police later confirmed three people had died in the accident, with Diogenes unaccounted for.",
+        "According to reports in Brazil, those killed were Diogenes' mother, his 11-month-old son and the child's nanny.",
+        "Search teams on land, at sea and in the air are continuing their efforts to locate Diogenes, while police are investigating the circumstances surrounding the accident.",
+        "\"Santos [football club] is closely monitoring the situation involving a boating accident in Buzios, Rio de Janeiro, and the disappearance of goalkeeper Diogenes Vinicius,\" the club said in a statement."
+      ],
+      "sources": [
+        {
+          "name": "BBC SPORT 英文原文 ↗",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "verifyQuery": "Santos' Diogenes missing after fatal boat accident"
+    },
+    {
+      "id": "rss_3",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "BBC SPORT · REAL RSS",
       "title": "魯利為多納魯馬的召喚辯護，但曼城未能向阿森納施加壓力",
-      "summary": "傑羅尼莫·魯利（Geronimo Rulli）證明了曼城主教練恩佐·馬雷斯卡（Enzo Maresca）在周二與愛華頓互交白卷的比賽中保持不失球而放棄一號門將吉安路易吉·多納魯馬（Gianluigi Donnarumma）的決定是正確的。",
+      "summary": "傑羅尼莫·魯利（Geronimo Rulli）證明了曼城主教練恩佐·馬雷斯卡（Enzo Maresca）在周二與愛華頓互交白卷的比賽中保持不失球而放棄頭號球星吉安路易吉·多納魯馬（Gianluigi Donnarumma）的決定是正確的。",
       "highlights": [
         "然而，無牙客隊在默西塞德郡丟掉兩分，錯失了在英超冠軍爭奪戰中向冠軍阿森納施壓的機會。",
         "三天前，曼城被頑強的愛華頓隊擊敗，他們在主場0-2輸給新特蘭隊，比賽結束時希爾迪金森體育場出現大量空位。",
@@ -1406,7 +1456,7 @@
       "verifyQuery": "Rulli justifies Donnarumma call but Man City fail to put pressure on Arsenal"
     },
     {
-      "id": "rss_2",
+      "id": "rss_4",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -1414,13 +1464,13 @@
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
       "title": "擊敗赫爾城進入前四名後，列斯聯球迷夢想歐洲",
-      "summary": "列斯聯聯在英超聯賽中排名第四，這是自2002年以來他們在賽季現階段的最佳排名。",
+      "summary": "列斯聯在英超聯賽中排名第四，這是自2002年以來他們在本賽季現階段的最佳排名。",
       "highlights": [
         "週二，列斯聯以 5-0 擊敗約克郡死敵赫爾城，超越利物浦，在賽季接近一半的情況下躋身前四名。",
         "不過，雖然球迷們的得意忘形是可以原諒的，但他們的主教練仍在談論避免降級。",
-        "圖說，丹尼爾法克賽後觀看國際米蘭 - 赫爾城 0-5 列斯聯聯",
+        "圖說，丹尼爾法克賽後觀看 國際米蘭 - 赫爾城 0-5 列斯聯聯",
         "圖片標題，亮點：斯塔赫梅開二度，列斯聯五球擊敗赫爾城",
-        "當週二晚上對陣赫爾城的比賽中進球時，列斯聯球迷中傳來了現在熟悉的口號。它敦促球迷為丹尼爾·法克拿出護照。"
+        "當週二晚上對陣赫爾城的比賽進球時，列斯聯球迷中傳來了現在熟悉的口號。它敦促球迷為丹尼爾·法克拿出護照。"
       ],
       "sources": [
         {
@@ -1431,56 +1481,6 @@
       "verifyQuery": "Leeds fans dreaming of Europe after hammering Hull to reach top four"
     },
     {
-      "id": "rss_3",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "BBC SPORT · REAL RSS",
-      "title": "熱刺正在崛起，但德澤比必須修復明顯的前鋒缺陷",
-      "summary": "首席足球作家菲爾·麥克納爾蒂表示，熱刺在羅伯托·德澤爾比的帶領下取得的明顯進步可能會陷入停滯，除非他們在一月份簽下一名有能力的前鋒。",
-      "highlights": [
-        "圖說，亮點：馬穆什進球，但主場熱刺戰平白禮頓",
-        "熱刺在義大利人的帶領下正朝著正確的方向前進，目前主場七場不敗，這是他們七年來的最佳戰績，而即使是最近輸給利物浦也可能是一個更好的結果。",
-        "因此，樂觀的理由顯然是存在的，但德澤爾比帶領熱刺復興的斷層線是顯而易見的，在問題解決之前，前進的步伐將仍然緩慢，甚至面臨風險。",
-        "一旦轉會窗口打開，熱刺必須找到德澤爾比作為可靠的射手，以在夏季投資 3 億英鎊的基礎上再接再厲。這是顯而易見的。",
-        "18場英超聯賽打進19球的平庸戰績充分證明了德澤爾比最大的問題。"
-      ],
-      "sources": [
-        {
-          "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "verifyQuery": "Spurs on the up but De Zerbi must fix obvious striker flaw"
-    },
-    {
-      "id": "rss_4",
-      "cat": "傷停速報",
-      "impact": "高影響",
-      "impactClass": "tag-tomato",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "BBC SPORT · REAL RSS",
-      "title": "桑托斯的第歐根尼在致命的船隻事故中失踪",
-      "summary": "桑托斯隊門將迪奧奇尼斯·維尼修斯·達席爾瓦在裡約熱內盧以東的一次划船事故中失踪，事故造成三人死亡。",
-      "highlights": [
-        "該市消防部門接到了有關週二在沿海城鎮布基亞斯發生兩艘快艇事故的電話。",
-        "警方後來證實，三人在事故中死亡，第歐根尼下落不明。",
-        "根據巴西報道，罹難者包括第歐根尼的母親、他11個月大的兒子以及孩子的保母。",
-        "陸地、海上和空中的搜索小組正在繼續努力尋找第歐根尼，而警方正在調查事故的相關情況。",
-        "俱樂部在一份聲明中表示：“桑托斯足球俱樂部正在密切關注裡約熱內盧布齊奧斯的划船事故以及門將迪奧奇尼斯·維尼修斯失踪的情況。”"
-      ],
-      "sources": [
-        {
-          "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "verifyQuery": "Santos' Diogenes missing after fatal boat accident"
-    },
-    {
       "id": "rss_5",
       "cat": "盤口風聲",
       "impact": "參考",
@@ -1488,22 +1488,21 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "莫耶斯警告球迷：“小心你的願望”",
-      "summary": "愛華頓主帥大衛·莫耶斯在球迷對俱樂部最近糟糕的表現表示失望後警告他們“小心你的願望”。",
+      "title": "五星列斯聯大勝赫爾城晉級四強",
+      "summary": "列斯聯聯客場5-0大勝，終結赫爾城本季聯賽主場不敗紀錄，躋身英超前四名。",
       "highlights": [
-        "週六，當希爾迪金森體育場0-2輸給新特蘭隊的終場哨聲響起時，球場內有成千上萬的空位，而一直堅持到比賽結束的球迷卻發出一片噓聲。",
-        "2025年1月，他第二次回歸愛華頓執教，當時俱樂部僅比降級區高出一分。他們最終領先倒數三名 23 分。",
-        "莫耶斯離開兩年後，韋斯鹹降級至英冠。",
-        "圖說，大衛莫耶斯賽後國際米蘭觀賽 - 愛華頓 0-0 曼城",
-        "他們目前排名第13位，領先降級區6分。"
+        "列斯聯聯客場5-0大勝，終結赫爾城本季聯賽主場不敗紀錄，躋身英超前四名。",
+        "比賽報告：英超 - 赫爾城 0-5 列斯聯聯",
+        "出現錯誤",
+        "僅適用於英國用戶。"
       ],
       "sources": [
         {
           "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cx2441d42r52o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo?at_medium=RSS&at_campaign=rss"
         }
       ],
-      "verifyQuery": "'Be careful what you wish for' - Moyes warns fans"
+      "verifyQuery": "Five-star Leeds thrash Hull to move into top four"
     }
   ]
 }
