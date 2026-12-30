@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 03:39 HKT",
+  "updatedAt": "2026-12-31 04:23 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -1486,6 +1486,31 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
+      "title": "領先維爾貝克和埃斯特瓦奧——車路士少年埃森瓦塔是誰？",
+      "summary": "若昂·佩德羅（Joao Pedro）的身體狀況僅夠在對葉士域治的替補席上出場，那麼18歲的車路士老闆哈比·阿隆索（Xabi Alonso）轉向了誰呢？ Chizaram Ezenwata？",
+      "highlights": [
+        "若昂·佩德羅在周日車路士3-1戰勝考文垂的比賽中傷愈復出，上演帽子戲法，但在第66分鐘因膝傷被替換下場。",
+        "由於若昂·佩德羅（Joao Pedro）的身體狀況只能在對陣葉士域治的比賽中擔任替補，車路士主帥哈比·阿隆索（Xabi Alonso）轉向年輕的新星奇扎拉姆·埃森瓦塔（Chizaram Ezenwata）來領導他的進攻。",
+        "這位18歲的球員在波特曼路首次代表藍軍成年隊亮相，但阿隆索決定信任的年輕前鋒是誰？",
+        "原本預計丹尼·維爾貝克或埃斯特瓦奧可能會代替巴西人首發，而巴西人是車路士本賽季的最佳射手，但阿隆索選擇了埃森瓦塔，讓球迷感到驚訝。",
+        "當被問及維爾貝克或埃斯特沃是否受傷時，車路士老闆回答說：“不，這些是我們必須做出的決定。我們即將進入一個緊張的時期。”"
+      ],
+      "sources": [
+        {
+          "name": "BBC SPORT 英文原文 ↗",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm755dweyy73o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "verifyQuery": "Picked ahead of Welbeck and Estevao - who is Chelsea teenager Ezenwata?"
+    },
+    {
+      "id": "rss_2",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "BBC SPORT · REAL RSS",
       "title": "布里斯托爾城任命牛津大學的拉姆齊為主教練",
       "summary": "布里斯托城任命牛津聯隊主帥亞倫·拉姆齊為新任主教練。",
       "highlights": [
@@ -1504,7 +1529,7 @@
       "verifyQuery": "Bristol City appoint Oxford's Ramsey as head coach"
     },
     {
-      "id": "rss_2",
+      "id": "rss_3",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -1529,7 +1554,7 @@
       "verifyQuery": "The 'next Van Dijk' thriving after Barca and Chelsea setbacks"
     },
     {
-      "id": "rss_3",
+      "id": "rss_4",
       "cat": "傷停速報",
       "impact": "高影響",
       "impactClass": "tag-tomato",
@@ -1554,7 +1579,7 @@
       "verifyQuery": "How a South African teenager ended up playing with England's 1966 winners"
     },
     {
-      "id": "rss_4",
+      "id": "rss_5",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -1579,29 +1604,119 @@
       "verifyQuery": "Santos goalkeeper and baby son die in speedboat accident"
     },
     {
-      "id": "rss_5",
+      "id": "rss_6",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "英超即時更新：曼聯東道主新特蘭、阿森納造訪富鹹",
+      "summary": "2026年英超聯賽最後一天，曼聯主場迎戰新特蘭，阿森納造訪富鹹，利物浦客場挑戰阿士東維拉。",
+      "highlights": [
+        "頭條重點：英超即時更新：曼聯東道主新特蘭、阿森納造訪富鹹",
+        "摘要解讀：2026年英超聯賽最後一天，曼聯主場迎戰新特蘭，阿森納造訪富鹹，利物浦客場挑戰阿士東維拉。",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50902353/premier-league-live-updates-manchester-united-arsenal"
+        }
+      ],
+      "verifyQuery": "Premier League live updates: Man United host Sunderland, Arsenal visit Fulham"
+    },
+    {
+      "id": "rss_7",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "多納魯馬替補登場，替補魯利在曼城戰平愛華頓的比賽中大放異彩",
+      "summary": "曼城主帥恩佐·馬雷斯卡表示，傑羅尼莫·魯利在周二與愛華頓的平局中代替吉安路易吉·多納魯馬給人留下了深刻的印象，這讓他陷入了選擇困境。",
+      "highlights": [
+        "頭條重點：多納魯馬替補登場，替補魯利在曼城戰平愛華頓的比賽中大放異彩",
+        "摘要解讀：曼城主帥恩佐·馬雷斯卡表示，傑羅尼莫·魯利在周二與愛華頓的平局中代替吉安路易吉·多納魯馬給人留下了深刻的印象，這讓他陷入了選擇困境。",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50911824/gianluigi-donnarumma-dropped-man-city-everton"
+        }
+      ],
+      "verifyQuery": "Donnarumma benched, replacement Rulli shines in Man City draw at Everton"
+    },
+    {
+      "id": "rss_8",
       "cat": "傷停速報",
       "impact": "高影響",
       "impactClass": "tag-tomato",
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "BBC SPORT · REAL RSS",
-      "title": "弗里德曼在英超聯賽回歸期間離職",
-      "summary": "道吉·弗里德曼 (Dougie Freedman) 離開了沙烏地阿拉伯球隊迪里耶 (Diriyah)，有報導稱他將重返英超。",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "桑托斯門將第歐根尼斯在划船事故中喪生，造成另外 3 人死亡",
+      "summary": "消防和救援部門已經找到了桑托斯門將第歐根尼的屍體，他在周二的一次划船事故中失踪，他的母親和年幼的兒子也喪生。",
       "highlights": [
-        "道吉·弗里德曼 (Dougie Freedman) 離開了沙烏地阿拉伯球隊迪里耶 (Diriyah) 的職務，有報導稱他將重返英超。",
-        "這位52歲的球員本月早些時候與諾定鹹森林就成為俱樂部新的體育總監進行了會談，並與曼聯的足球工作總監聯繫在一起。",
-        "弗里德曼於 2017 年至 2025 年期間擔任水晶宮體育總監，週三透過聯盟經理協會發表聲明，確認退出德拉耶。",
-        "「我在王國的經歷無論是在職業上還是個人方面都非常有益，」他說。",
-        "「我遇到了一些很棒的人，並被決心推動沙烏地阿拉伯足球前進的年輕一代的雄心、活力和熱情所鼓舞。"
+        "頭條重點：桑托斯門將第歐根尼斯在划船事故中喪生，造成另外 3 人死亡",
+        "摘要解讀：消防和救援部門已經找到了桑托斯門將第歐根尼的屍體，他在周二的一次划船事故中失踪，他的母親和年幼的兒子也喪生。",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
       ],
       "sources": [
         {
-          "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cr1eenwx0y47o?at_medium=RSS&at_campaign=rss"
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50919389/santos-diogenes-dies-boating-accident-killed-3-others"
         }
       ],
-      "verifyQuery": "Freedman leaves role amid Premier League return links"
+      "verifyQuery": "Santos GK Diógenes dies after boating accident that killed 3 others"
+    },
+    {
+      "id": "rss_9",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "曼聯足球目標總監因職務問題退出沙烏地阿拉伯俱樂部",
+      "summary": "與接任曼聯空缺的足球總監一職有關的道吉·弗里德曼(Dougie Freedman)已辭去沙烏地阿拉伯一傢俱樂部的職務。",
+      "highlights": [
+        "頭條重點：曼聯足球目標總監因職務問題退出沙烏地阿拉伯俱樂部",
+        "摘要解讀：與接任曼聯空缺的足球總監一職有關的道吉·弗里德曼(Dougie Freedman)已辭去沙烏地阿拉伯一傢俱樂部的職務。",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50919207/dougie-freedman-saudi-arabia-manchester-united-director-football"
+        }
+      ],
+      "verifyQuery": "Man United director of football target exits Saudi club amid links to role"
+    },
+    {
+      "id": "rss_10",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "國際米蘭 邁阿密從亞特蘭大聯隊簽下阿根廷後衛埃利亞斯·貝茲",
+      "summary": "國際米蘭 邁阿密隊從亞特蘭大聯隊簽下了阿根廷後衛埃利亞斯·貝茲，合約期至 2028 年美國職業足球大聯盟 (MLS) 賽季結束。",
+      "highlights": [
+        "頭條重點：國際米蘭 邁阿密從亞特蘭大聯隊簽下阿根廷後衛埃利亞斯·貝茲",
+        "摘要解讀：國際米蘭 邁阿密隊從亞特蘭大聯隊簽下了阿根廷後衛埃利亞斯·貝茲，合約期至 2028 年美國職業足球大聯盟 (MLS) 賽季結束。",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50921208/inter-miami-signs-argentine-elias-baez-atlanta-united"
+        }
+      ],
+      "verifyQuery": "Inter Miami signs Argentine defender Elías Baez from Atlanta United"
     }
   ]
 }
