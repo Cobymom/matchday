@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 19:22 HKT",
+  "updatedAt": "2026-12-30 20:00 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -729,7 +729,7 @@
       ],
       "consensus": "阿士東維拉 主場略佔上風，建議留意半場走勢與入球大細",
       "injuryShort": "近況對比：阿士東維拉 近 5 場 WWWDD（3勝2和0負，11分）vs 利物浦 DWWDL（2勝2和1負，8分）。",
-      "injuryFull": "近況對比：阿士東維拉 近 5 場 WWWDD（3勝2和0負，11分）vs 利物浦 DWWDL（2勝2和1負，8分）。\n和味極濃：兩隊近 5 場夾埋打出 4 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 3.9，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：阿士東維拉 近 5 場 WWWDD（3勝2和0負，11分）vs 利物浦 DWWDL（2勝2和1負，8分）。\n和味極濃：兩隊近 5 場夾埋打出 4 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 3.85，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "51%",
         "drawPct": "26%",
@@ -744,7 +744,7 @@
         "notes": [
           "近況對比：阿士東維拉 近 5 場 WWWDD（3勝2和0負，11分）vs 利物浦 DWWDL（2勝2和1負，8分）。",
           "和味極濃：兩隊近 5 場夾埋打出 4 場和局，踢法偏保守，入球數可能偏低。",
-          "盤口備註：外圍暫僅回傳和局 3.9，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 3.85，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "得分走勢：阿士東維拉 近 5 場取得 11 分（3勝2和0負），主場作戰有利先聲奪人。",
@@ -1433,6 +1433,31 @@
     },
     {
       "id": "rss_3",
+      "cat": "傷停速報",
+      "impact": "高影響",
+      "impactClass": "tag-tomato",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "BBC SPORT · REAL RSS",
+      "title": "一名南非少年如何最終與 1966 年英格蘭冠軍隊一起踢球",
+      "summary": "1966 年世界盃冠軍英格蘭隊的幾位球員在 20 世紀 70 年代客串南非，激勵了少年科林·吉 (Colin Gie)。",
+      "highlights": [
+        "他們還在 20 世紀 70 年代在南非踢過俱樂部足球，還有一長串家喻戶曉的名字，包括金球獎得主凱文·基岡和喬治·貝斯特。",
+        "這相當於今天接近 1,400 英鎊，而現任英格蘭隊的許多人預計到 2026 年每周至少能賺到 10 萬英鎊。",
+        "「你必須記住，當時的匯率是 2:1，而今天是 22:1，」Gie 說。",
+        "從隊長博比·摩爾到進球英雄傑夫·赫斯特和門將戈登·班克斯，60 年前贏得英格蘭唯一一座國際足聯世界杯冠軍的球星是許多人夢想與之並肩的球員。",
+        "但舉起雷米特獎盃並不是他們唯一的共同點。"
+      ],
+      "sources": [
+        {
+          "name": "BBC SPORT 英文原文 ↗",
+          "url": "https://www.bbc.co.uk/sport/football/articles/crz66p11d6j8o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "verifyQuery": "How a South African teenager ended up playing with England's 1966 winners"
+    },
+    {
+      "id": "rss_4",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -1457,7 +1482,7 @@
       "verifyQuery": "Rulli justifies Donnarumma call but Man City fail to put pressure on Arsenal"
     },
     {
-      "id": "rss_4",
+      "id": "rss_5",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -1480,30 +1505,6 @@
         }
       ],
       "verifyQuery": "Leeds fans dreaming of Europe after hammering Hull to reach top four"
-    },
-    {
-      "id": "rss_5",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "BBC SPORT · REAL RSS",
-      "title": "五星列斯聯大勝赫爾城晉級四強",
-      "summary": "列斯聯聯客場5-0大勝，終結赫爾城本季聯賽主場不敗紀錄，躋身英超前四名。",
-      "highlights": [
-        "列斯聯聯客場5-0大勝，終結赫爾城本季聯賽主場不敗紀錄，躋身英超前四名。",
-        "比賽報告：英超 - 赫爾城 0-5 列斯聯聯",
-        "出現錯誤",
-        "僅適用於英國用戶。"
-      ],
-      "sources": [
-        {
-          "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "verifyQuery": "Five-star Leeds thrash Hull to move into top four"
     }
   ]
 }
