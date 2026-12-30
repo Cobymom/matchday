@@ -1,71 +1,7 @@
 {
-  "updatedAt": "2026-12-30 18:33 HKT",
+  "updatedAt": "2026-12-30 19:22 HKT",
   "liveIsReal": true,
   "matches": [
-    {
-      "id": "espn_401892111",
-      "league": "澳職",
-      "leagueEn": "A-LEAGUE",
-      "code": "ESPN-401892111",
-      "home": "布里斯班獅吼足球俱樂部",
-      "away": "珀斯光榮足球俱樂部",
-      "homeEn": "Brisbane Roar FC",
-      "awayEn": "Perth Glory FC",
-      "kickoff": "12-30 16:40",
-      "countdown": "直播中 88'",
-      "timestamp": 1798620000,
-      "oddsDrop": false,
-      "aiPick": false,
-      "formHome": [
-        "L",
-        "W",
-        "W",
-        "D",
-        "W"
-      ],
-      "consensus": "滾球進行中：現時 布里斯班獅吼足球俱樂部 1-3 珀斯光榮足球俱樂部，留意臨場控球與射門",
-      "injuryShort": "近況對比：布里斯班獅吼足球俱樂部 近 5 場 LWWDW（3勝1和1負，10分）vs 珀斯光榮足球俱樂部 LLLDW（1勝1和3負，4分）。",
-      "injuryFull": "近況對比：布里斯班獅吼足球俱樂部 近 5 場 LWWDW（3勝1和1負，10分）vs 珀斯光榮足球俱樂部 LLLDW（1勝1和3負，4分）。\n強弱懸殊：布里斯班獅吼足球俱樂部 近期贏波率達 60%，而 珀斯光榮足球俱樂部 近 5 場輸足 3 場，主隊搶攻勢頭明顯。\n盤口備註：外圍暫僅回傳和局 3.5，主客勝未齊，落注前請先看馬會官方賠率。",
-      "predDetail": {
-        "homePct": "60%",
-        "drawPct": "22%",
-        "awayPct": "18%",
-        "advice": "滾球進行中：現時 布里斯班獅吼足球俱樂部 1-3 珀斯光榮足球俱樂部，留意臨場控球與射門",
-        "attH": "82",
-        "attA": "47",
-        "defH": "68",
-        "defA": "56",
-        "formH": "WDW",
-        "formA": "LDW",
-        "notes": [
-          "近況對比：布里斯班獅吼足球俱樂部 近 5 場 LWWDW（3勝1和1負，10分）vs 珀斯光榮足球俱樂部 LLLDW（1勝1和3負，4分）。",
-          "強弱懸殊：布里斯班獅吼足球俱樂部 近期贏波率達 60%，而 珀斯光榮足球俱樂部 近 5 場輸足 3 場，主隊搶攻勢頭明顯。",
-          "盤口備註：外圍暫僅回傳和局 3.5，主客勝未齊，落注前請先看馬會官方賠率。"
-        ],
-        "pros": [
-          "得分走勢：布里斯班獅吼足球俱樂部 近 5 場取得 10 分（3勝1和1負），主場作戰有利先聲奪人。",
-          "進攻效率：模型評估 布里斯班獅吼足球俱樂部 進攻值為 82，比 珀斯光榮足球俱樂部（47）高出 35 點，創造機會能力較強。",
-          "防守表現：布里斯班獅吼足球俱樂部 防守評分 68，對比 珀斯光榮足球俱樂部 的 56，防線相對完整，失球風險較低。",
-          "對手弱點：珀斯光榮足球俱樂部 近 5 場錄得 3 場敗仗，作客防守專注力或受考驗。",
-          "數據傾向：綜合模型勝率為主 60% / 和 22% / 客 18%，布里斯班獅吼足球俱樂部 佔有明顯數據優勢。"
-        ],
-        "cons": [
-          "客隊近況：珀斯光榮足球俱樂部 近 5 場 LLLDW（4 分），雖然狀態一般，但穩守反擊仍可能偷襲得手。",
-          "破密集難度：布里斯班獅吼足球俱樂部 面對 澳職 同級對手，若早段未能入球易陷入苦戰。",
-          "和局風險：模型估算和局機會達 22%，一旦比賽拉鋸，補時階段仍有失分可能。",
-          "賽程與體能：澳職 密戰連場，下半場後段雙方體能下滑，容易因失誤失球。",
-          "資訊限制：目前未有齊全主客和賠率，實際市場資金流向有待馬會官方核對。"
-        ]
-      },
-      "markets": {
-        "had": [],
-        "hdc": [],
-        "hilo": [],
-        "corners": [],
-        "fha": [],
-        "crs": []
-      }
-    },
     {
       "id": "espn_401878730",
       "league": "英超",
@@ -345,7 +281,7 @@
       ],
       "consensus": "紐卡素 主場略佔上風，建議留意半場走勢與入球大細",
       "injuryShort": "近況對比：紐卡素 近 5 場 LWWLW（3勝0和2負，9分）vs 諾定咸森林 LWDDD（1勝3和1負，6分）。",
-      "injuryFull": "近況對比：紐卡素 近 5 場 LWWLW（3勝0和2負，9分）vs 諾定咸森林 LWDDD（1勝3和1負，6分）。\n勢均力敵：雙方近 5 場得分差距僅 3 分，預計中場爭奪激烈，勝負或在一球之間。\n盤口備註：外圍暫僅回傳和局 3.5，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：紐卡素 近 5 場 LWWLW（3勝0和2負，9分）vs 諾定咸森林 LWDDD（1勝3和1負，6分）。\n勢均力敵：雙方近 5 場得分差距僅 3 分，預計中場爭奪激烈，勝負或在一球之間。\n盤口備註：外圍暫僅回傳和局 3.55，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "51%",
         "drawPct": "26%",
@@ -360,7 +296,7 @@
         "notes": [
           "近況對比：紐卡素 近 5 場 LWWLW（3勝0和2負，9分）vs 諾定咸森林 LWDDD（1勝3和1負，6分）。",
           "勢均力敵：雙方近 5 場得分差距僅 3 分，預計中場爭奪激烈，勝負或在一球之間。",
-          "盤口備註：外圍暫僅回傳和局 3.5，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 3.55，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "得分走勢：紐卡素 近 5 場取得 9 分（3勝0和2負），主場作戰有利先聲奪人。",
@@ -537,7 +473,7 @@
       ],
       "consensus": "AI 睇好 聖米倫 客隊不敗／搶分",
       "injuryShort": "近況對比：希伯尼安 近 5 場 LDLLW（1勝1和3負，4分）vs 聖米倫 DDWLW（2勝2和1負，8分）。",
-      "injuryFull": "近況對比：希伯尼安 近 5 場 LDLLW（1勝1和3負，4分）vs 聖米倫 DDWLW（2勝2和1負，8分）。\n狀態走勢：聖米倫 近期搶分效率更高，作客有力與 希伯尼安 週旋甚至偷雞。\n盤口備註：外圍暫僅回傳和局 3.9，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：希伯尼安 近 5 場 LDLLW（1勝1和3負，4分）vs 聖米倫 DDWLW（2勝2和1負，8分）。\n狀態走勢：聖米倫 近期搶分效率更高，作客有力與 希伯尼安 週旋甚至偷雞。\n盤口備註：外圍暫僅回傳和局 3.95，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "30%",
         "drawPct": "22%",
@@ -552,7 +488,7 @@
         "notes": [
           "近況對比：希伯尼安 近 5 場 LDLLW（1勝1和3負，4分）vs 聖米倫 DDWLW（2勝2和1負，8分）。",
           "狀態走勢：聖米倫 近期搶分效率更高，作客有力與 希伯尼安 週旋甚至偷雞。",
-          "盤口備註：外圍暫僅回傳和局 3.9，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 3.95，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "主場加成：雖然 希伯尼安 近 5 場僅得 4 分，但主場球迷氣氛有助穩住早段節奏。",
@@ -665,7 +601,7 @@
       ],
       "consensus": "AI 睇好 格拉斯哥流浪 主勝（或讓球主勝）",
       "injuryShort": "近況對比：格拉斯哥流浪 近 5 場 DWWWW（4勝1和0負，13分）vs 鄧迪 DLLWL（1勝1和3負，4分）。",
-      "injuryFull": "近況對比：格拉斯哥流浪 近 5 場 DWWWW（4勝1和0負，13分）vs 鄧迪 DLLWL（1勝1和3負，4分）。\n強弱懸殊：格拉斯哥流浪 近期贏波率達 80%，而 鄧迪 近 5 場輸足 3 場，主隊搶攻勢頭明顯。\n盤口備註：外圍暫僅回傳和局 10.5，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：格拉斯哥流浪 近 5 場 DWWWW（4勝1和0負，13分）vs 鄧迪 DLLWL（1勝1和3負，4分）。\n強弱懸殊：格拉斯哥流浪 近期贏波率達 80%，而 鄧迪 近 5 場輸足 3 場，主隊搶攻勢頭明顯。\n盤口備註：外圍暫僅回傳和局 10.0，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "68%",
         "drawPct": "22%",
@@ -680,7 +616,7 @@
         "notes": [
           "近況對比：格拉斯哥流浪 近 5 場 DWWWW（4勝1和0負，13分）vs 鄧迪 DLLWL（1勝1和3負，4分）。",
           "強弱懸殊：格拉斯哥流浪 近期贏波率達 80%，而 鄧迪 近 5 場輸足 3 場，主隊搶攻勢頭明顯。",
-          "盤口備註：外圍暫僅回傳和局 10.5，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 10.0，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "得分走勢：格拉斯哥流浪 近 5 場取得 13 分（4勝1和0負），主場作戰有利先聲奪人。",
@@ -1281,9 +1217,82 @@
         "fha": [],
         "crs": []
       }
+    },
+    {
+      "id": "espn_401892111",
+      "league": "澳職",
+      "leagueEn": "A-LEAGUE",
+      "code": "ESPN-401892111",
+      "home": "布里斯班獅吼足球俱樂部",
+      "away": "珀斯光榮足球俱樂部",
+      "homeEn": "Brisbane Roar FC",
+      "awayEn": "Perth Glory FC",
+      "kickoff": "12-30 16:40",
+      "countdown": "已完場",
+      "timestamp": 1798620000,
+      "oddsDrop": false,
+      "aiPick": false,
+      "formHome": [
+        "L",
+        "L",
+        "W",
+        "W",
+        "D"
+      ],
+      "consensus": "完場賽果：布里斯班獅吼足球俱樂部 1-3 珀斯光榮足球俱樂部",
+      "injuryShort": "近況對比：布里斯班獅吼足球俱樂部 近 5 場 LLWWD（2勝1和2負，7分）vs 珀斯光榮足球俱樂部 WLLLD（1勝1和3負，4分）。",
+      "injuryFull": "近況對比：布里斯班獅吼足球俱樂部 近 5 場 LLWWD（2勝1和2負，7分）vs 珀斯光榮足球俱樂部 WLLLD（1勝1和3負，4分）。\n勢均力敵：雙方近 5 場得分差距僅 3 分，預計中場爭奪激烈，勝負或在一球之間。\n陣容提示：澳職 臨場變數較大，建議開波前 1 小時確認兩隊正選名單。",
+      "predDetail": {
+        "homePct": "51%",
+        "drawPct": "26%",
+        "awayPct": "23%",
+        "advice": "完場賽果：布里斯班獅吼足球俱樂部 1-3 珀斯光榮足球俱樂部",
+        "attH": "71",
+        "attA": "50",
+        "defH": "63",
+        "defA": "56",
+        "formH": "WWD",
+        "formA": "LLD",
+        "notes": [
+          "近況對比：布里斯班獅吼足球俱樂部 近 5 場 LLWWD（2勝1和2負，7分）vs 珀斯光榮足球俱樂部 WLLLD（1勝1和3負，4分）。",
+          "勢均力敵：雙方近 5 場得分差距僅 3 分，預計中場爭奪激烈，勝負或在一球之間。",
+          "陣容提示：澳職 臨場變數較大，建議開波前 1 小時確認兩隊正選名單。"
+        ],
+        "pros": [
+          "得分走勢：布里斯班獅吼足球俱樂部 近 5 場取得 7 分（2勝1和2負），主場作戰有利先聲奪人。",
+          "進攻效率：模型評估 布里斯班獅吼足球俱樂部 進攻值為 71，比 珀斯光榮足球俱樂部（50）高出 21 點，創造機會能力較強。",
+          "防守表現：布里斯班獅吼足球俱樂部 防守評分 63，對比 珀斯光榮足球俱樂部 的 56，防線相對完整，失球風險較低。",
+          "對手弱點：珀斯光榮足球俱樂部 近 5 場錄得 3 場敗仗，作客防守專注力或受考驗。",
+          "數據傾向：綜合模型勝率為主 51% / 和 26% / 客 23%，布里斯班獅吼足球俱樂部 佔有明顯數據優勢。"
+        ],
+        "cons": [
+          "客隊近況：珀斯光榮足球俱樂部 近 5 場 WLLLD（4 分），雖然狀態一般，但穩守反擊仍可能偷襲得手。",
+          "自身隱憂：布里斯班獅吼足球俱樂部 近 5 場輸足 2 場，後防線穩定性令人擔心。",
+          "和局風險：模型估算和局機會達 26%，偏高，需提防兩隊互交白卷或小比分打和。",
+          "賽程與體能：澳職 密戰連場，下半場後段雙方體能下滑，容易因失誤失球。",
+          "資訊限制：目前未有齊全主客和賠率，實際市場資金流向有待馬會官方核對。"
+        ]
+      },
+      "markets": {
+        "had": [],
+        "hdc": [],
+        "hilo": [],
+        "corners": [],
+        "fha": [],
+        "crs": []
+      }
     }
   ],
-  "ftResults": {},
+  "ftResults": {
+    "espn_401892111": {
+      "finished": true,
+      "homeScore": 1,
+      "awayScore": 3,
+      "htHome": 0,
+      "htAway": 0,
+      "corners": 0
+    }
+  },
   "liveMatches": [
     {
       "id": "espn_live_401892111",
@@ -1292,26 +1301,58 @@
       "away": "珀斯光榮足球俱樂部",
       "homeScore": 1,
       "awayScore": 3,
-      "minute": "88'",
+      "minute": 90,
       "isReal": true,
-      "isFinished": false,
+      "isFinished": true,
       "ballX": 36,
       "ballY": 50,
       "side": "away",
       "phase": "attack",
-      "actionText": "[80'] 布里斯班獅吼換人。馬克斯‧考特 (Max Court) 取代泰瑞斯‧弗朗索瓦 (Tyrese Francois)。",
+      "actionText": "[90'] 珀斯光榮換人。安德里亞諾·萊比布 (Andriano Lebib) 取代受傷的查貝爾·沙蒙 (Charbel Shamoon)。",
       "stats": {
         "possH": 57,
-        "shotsH": 16,
-        "shotsA": 13,
+        "shotsH": 18,
+        "shotsA": 14,
         "onTargetH": 5,
         "onTargetA": 7,
-        "dangerH": 16,
-        "dangerA": 13,
+        "dangerH": 18,
+        "dangerA": 14,
         "cornersH": 6,
         "cornersA": 0
       },
       "events": [
+        {
+          "min": "90'",
+          "tag": "換人",
+          "tagClass": "tag-steel",
+          "text": "珀斯光榮換人。安德里亞諾·萊比布 (Andriano Lebib) 取代受傷的查貝爾·沙蒙 (Charbel Shamoon)。",
+          "side": "away",
+          "evType": "subst"
+        },
+        {
+          "min": "90'",
+          "tag": "戰況",
+          "tagClass": "tag-green",
+          "text": "延遲結束。他們準備繼續。",
+          "side": "away",
+          "evType": "info"
+        },
+        {
+          "min": "89'",
+          "tag": "戰況",
+          "tagClass": "tag-green",
+          "text": "查貝爾·沙蒙（珀斯光榮隊）因受傷而導致比賽延遲。",
+          "side": "away",
+          "evType": "info"
+        },
+        {
+          "min": "89'",
+          "tag": "黃牌",
+          "tagClass": "tag-yellow",
+          "text": "布里斯班獅吼球員麥克斯·考特因嚴重犯規而被出示黃牌。",
+          "side": "away",
+          "evType": "card"
+        },
         {
           "min": "80'",
           "tag": "換人",
@@ -1324,7 +1365,7 @@
           "min": "80'",
           "tag": "換人",
           "tagClass": "tag-steel",
-          "text": "布里斯班獅吼換人。迪米特里·瓦尔卡尼斯替换米洛拉德·斯塔吉奇。",
+          "text": "布里斯班獅吼換人。迪米特里·瓦爾卡尼斯替換米洛拉德·斯塔吉奇。",
           "side": "away",
           "evType": "subst"
         },
@@ -1335,46 +1376,6 @@
           "text": "布里斯班獅吼球員薩比特·恩戈爾因嚴重犯規而被出示黃牌。",
           "side": "away",
           "evType": "card"
-        },
-        {
-          "min": "76'",
-          "tag": "黃牌",
-          "tagClass": "tag-yellow",
-          "text": "布里斯班獅吼球員諾阿·邁耶羅尼因嚴重犯規而被出示黃牌。",
-          "side": "away",
-          "evType": "card"
-        },
-        {
-          "min": "74'",
-          "tag": "換人",
-          "tagClass": "tag-steel",
-          "text": "珀斯光榮換人。馬修·艾利斯接替喬瓦尼·德·阿布魯。",
-          "side": "away",
-          "evType": "subst"
-        },
-        {
-          "min": "73'",
-          "tag": "戰況",
-          "tagClass": "tag-green",
-          "text": "延遲結束。他們準備繼續。",
-          "side": "away",
-          "evType": "info"
-        },
-        {
-          "min": "71'",
-          "tag": "戰況",
-          "tagClass": "tag-green",
-          "text": "比賽因飲料休息而延遲。",
-          "side": "away",
-          "evType": "info"
-        },
-        {
-          "min": "68'",
-          "tag": "換人",
-          "tagClass": "tag-steel",
-          "text": "珀斯光榮換人。汤姆·劳伦斯 (Tom Lawrence) 接替彼得·雅各布斯 (Pieter Jacobsz)。",
-          "side": "away",
-          "evType": "subst"
         }
       ]
     }
@@ -1416,11 +1417,11 @@
       "title": "桑托斯的第歐根尼在致命的船隻事故中失踪",
       "summary": "桑托斯隊門將迪奧奇尼斯·維尼修斯·達席爾瓦在裡約熱內盧東部發生划船事故後失踪，事故造成三人死亡。",
       "highlights": [
-        "The city's fire department responded to a call about an incident involving two speedboats on Tuesday in the coastal town of Buzios.",
-        "Police later confirmed three people had died in the accident, with Diogenes unaccounted for.",
-        "According to reports in Brazil, those killed were Diogenes' mother, his 11-month-old son and the child's nanny.",
-        "Search teams on land, at sea and in the air are continuing their efforts to locate Diogenes, while police are investigating the circumstances surrounding the accident.",
-        "\"Santos [football club] is closely monitoring the situation involving a boating accident in Buzios, Rio de Janeiro, and the disappearance of goalkeeper Diogenes Vinicius,\" the club said in a statement."
+        "該市消防部門接到了有關週二在沿海城鎮布基亞斯發生兩艘快艇事故的電話。",
+        "警方後來證實，三人在事故中死亡，第歐根尼下落不明。",
+        "根據巴西報道，罹難者包括第歐根尼的母親、他11個月大的兒子以及孩子的保母。",
+        "陸地、海上和空中的搜索小組正在繼續努力尋找第歐根尼，而警方正在調查事故的相關情況。",
+        "俱樂部在一份聲明中表示：“桑托斯足球俱樂部正在密切關注裡約熱內盧布齊奧斯的划船事故以及門將迪奧奇尼斯·維尼修斯失踪的情況。”"
       ],
       "sources": [
         {
