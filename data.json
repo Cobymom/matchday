@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 05:05 HKT",
+  "updatedAt": "2026-12-31 05:46 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -840,7 +840,7 @@
       "leagueEn": "CHAMPIONSHIP",
       "code": "ESPN-401879659",
       "home": "諾維奇城",
-      "away": "林肯城",
+      "away": "Lincoln City",
       "homeEn": "Norwich City",
       "awayEn": "Lincoln City",
       "kickoff": "01-01 23:00",
@@ -856,8 +856,8 @@
         "D"
       ],
       "consensus": "諾維奇城 主場略佔上風，建議留意半場走勢與入球大細",
-      "injuryShort": "近況對比：諾維奇城 近 5 場 DDWDD（1勝4和0負，7分）vs 林肯城 LDDDW（1勝3和1負，6分）。",
-      "injuryFull": "近況對比：諾維奇城 近 5 場 DDWDD（1勝4和0負，7分）vs 林肯城 LDDDW（1勝3和1負，6分）。\n和味極濃：兩隊近 5 場夾埋打出 7 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 4.2，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryShort": "近況對比：諾維奇城 近 5 場 DDWDD（1勝4和0負，7分）vs Lincoln City LDDDW（1勝3和1負，6分）。",
+      "injuryFull": "近況對比：諾維奇城 近 5 場 DDWDD（1勝4和0負，7分）vs Lincoln City LDDDW（1勝3和1負，6分）。\n和味極濃：兩隊近 5 場夾埋打出 7 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 4.2，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "45%",
         "drawPct": "26%",
@@ -870,19 +870,19 @@
         "formH": "WDD",
         "formA": "DDW",
         "notes": [
-          "近況對比：諾維奇城 近 5 場 DDWDD（1勝4和0負，7分）vs 林肯城 LDDDW（1勝3和1負，6分）。",
+          "近況對比：諾維奇城 近 5 場 DDWDD（1勝4和0負，7分）vs Lincoln City LDDDW（1勝3和1負，6分）。",
           "和味極濃：兩隊近 5 場夾埋打出 7 場和局，踢法偏保守，入球數可能偏低。",
           "盤口備註：外圍暫僅回傳和局 4.2，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "得分走勢：諾維奇城 近 5 場取得 7 分（1勝4和0負），主場作戰有利先聲奪人。",
-          "進攻效率：模型評估 諾維奇城 進攻值為 68，比 林肯城（57）高出 11 點，創造機會能力較強。",
-          "防守表現：諾維奇城 防守評分 67，對比 林肯城 的 62，防線相對完整，失球風險較低。",
-          "戰意因素：林肯城 近期只輸 1 場，諾維奇城 今仗必須搶攻先可以撕開缺口。",
+          "進攻效率：模型評估 諾維奇城 進攻值為 68，比 Lincoln City（57）高出 11 點，創造機會能力較強。",
+          "防守表現：諾維奇城 防守評分 67，對比 Lincoln City 的 62，防線相對完整，失球風險較低。",
+          "戰意因素：Lincoln City 近期只輸 1 場，諾維奇城 今仗必須搶攻先可以撕開缺口。",
           "數據傾向：綜合模型勝率為主 45% / 和 26% / 客 29%，諾維奇城 佔有明顯數據優勢。"
         ],
         "cons": [
-          "客隊近況：林肯城 近 5 場 LDDDW（6 分），具備一定反擊威脅。",
+          "客隊近況：Lincoln City 近 5 場 LDDDW（6 分），具備一定反擊威脅。",
           "破密集難度：諾維奇城 面對 英冠 同級對手，若早段未能入球易陷入苦戰。",
           "和局風險：模型估算和局機會達 26%，偏高，需提防兩隊互交白卷或小比分打和。",
           "賽程與體能：英冠 密戰連場，下半場後段雙方體能下滑，容易因失誤失球。",
@@ -1486,61 +1486,11 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "領先維爾貝克和埃斯特瓦奧——車路士少年埃森瓦塔是誰？",
-      "summary": "若昂·佩德羅（Joao Pedro）的身體狀況僅夠在對葉士域治的替補席上出場，那麼18歲的車路士老闆哈比·阿隆索（Xabi Alonso）轉向了誰呢？ Chizaram Ezenwata？",
-      "highlights": [
-        "若昂·佩德羅在周日車路士3-1戰勝考文垂的比賽中傷愈復出，上演帽子戲法，但在第66分鐘因膝傷被替換下場。",
-        "由於若昂·佩德羅（Joao Pedro）的身體狀況只能在對陣葉士域治的比賽中擔任替補，車路士主帥哈比·阿隆索（Xabi Alonso）轉向年輕的新星奇扎拉姆·埃森瓦塔（Chizaram Ezenwata）來領導他的進攻。",
-        "這位18歲的球員在波特曼路首次代表藍軍成年隊亮相，但阿隆索決定信任的年輕前鋒是誰？",
-        "原本預計丹尼·維爾貝克或埃斯特瓦奧可能會代替巴西人首發，而巴西人是車路士本賽季的最佳射手，但阿隆索選擇了埃森瓦塔，讓球迷感到驚訝。",
-        "當被問及維爾貝克或埃斯特沃是否受傷時，車路士老闆回答說：“不，這些是我們必須做出的決定。我們即將進入一個緊張的時期。”"
-      ],
-      "sources": [
-        {
-          "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cm755dweyy73o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "verifyQuery": "Picked ahead of Welbeck and Estevao - who is Chelsea teenager Ezenwata?"
-    },
-    {
-      "id": "rss_2",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "BBC SPORT · REAL RSS",
-      "title": "布里斯托爾城任命牛津大學的拉姆齊為主教練",
-      "summary": "布里斯托城任命牛津聯隊主帥亞倫·拉姆齊為新任主教練。",
-      "highlights": [
-        "他們上一次主場勝利是在9月18日，當時他們1-0擊敗了沃特福德，輸給波特隊意味著他們在阿什頓門的過去八場比賽中輸掉了七場。",
-        "布里斯托城任命牛津聯隊主帥亞倫·拉姆齊為新任主教練。",
-        "這位前威爾斯和阿森納中場球員在牛津隊執教21場聯賽後加盟羅賓斯，曼聯在甲級聯賽中排名第三。",
-        "拉姆齊在節禮日透露，在布里斯托爾城就他的潛在任命進行接觸後，他將與牛津大學的高層進行交談。",
-        "隨後，曼城獲準與他正式交談，並於週三完成交易。"
-      ],
-      "sources": [
-        {
-          "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmx203le9gzqo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "verifyQuery": "Bristol City appoint Oxford's Ramsey as head coach"
-    },
-    {
-      "id": "rss_3",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "BBC SPORT · REAL RSS",
-      "title": "巴薩和車路士受挫後，「下一個範戴克」蓬勃發展",
+      "title": "巴薩和車路士受挫後，「下一個範迪克」蓬勃發展",
       "summary": "澤維爾·姆布揚巴 (Xavier Mbuyamba) 在克服了巴塞隆拿和車路士的逆境後，正在 LASK 重建自己的職業生涯。",
       "highlights": [
         "姆布揚巴經歷了傷病和降級，並被診斷出患有心律不整（心跳不規則），這導致他缺席了幾個​​月。",
-        "在他回歸後不久，俱樂部就降級到乙級。",
+        "在他回歸後不久，俱樂部就降級到乙級聯賽。",
         "他於一月份加盟這支奧地利俱樂部，贏得了聯賽和杯賽的雙冠王，並幫助球隊進入了歐冠附加賽。在那裡，他們在兩回合比賽中以 5-4 的比分擊敗了一些路迪。",
         "澤維爾·姆布揚巴聽到歐冠賽歌時情緒激動。",
         "這位 24 歲的球員正在實現他和三個兄弟所珍惜的夢想，但他通往歐洲足球頂峰的旅程充滿了挑戰。"
@@ -1554,7 +1504,7 @@
       "verifyQuery": "The 'next Van Dijk' thriving after Barca and Chelsea setbacks"
     },
     {
-      "id": "rss_4",
+      "id": "rss_2",
       "cat": "傷停速報",
       "impact": "高影響",
       "impactClass": "tag-tomato",
@@ -1579,7 +1529,7 @@
       "verifyQuery": "How a South African teenager ended up playing with England's 1966 winners"
     },
     {
-      "id": "rss_5",
+      "id": "rss_3",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -1602,6 +1552,55 @@
         }
       ],
       "verifyQuery": "Santos goalkeeper and baby son die in speedboat accident"
+    },
+    {
+      "id": "rss_4",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "BBC SPORT · REAL RSS",
+      "title": "五星列斯聯大勝赫爾城晉級四強",
+      "summary": "列斯聯聯客場5-0大勝，終結赫爾城本季聯賽主場不敗紀錄，躋身英超前四名。",
+      "highlights": [
+        "列斯聯聯客場5-0大勝，終結赫爾城本季聯賽主場不敗紀錄，躋身英超前四名。",
+        "比賽報告：英超 - 赫爾城 0-5 列斯聯聯",
+        "出現錯誤",
+        "僅適用於英國用戶。"
+      ],
+      "sources": [
+        {
+          "name": "BBC SPORT 英文原文 ↗",
+          "url": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "verifyQuery": "Five-star Leeds thrash Hull to move into top four"
+    },
+    {
+      "id": "rss_5",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "BBC SPORT · REAL RSS",
+      "title": "麥凱在招聘重組中離開希布斯",
+      "summary": "馬爾基·麥凱辭去希伯尼安體育總監一職，主席伊恩·戈登表示俱樂部「有責任解決」球迷的不滿情緒。",
+      "highlights": [
+        "馬爾基·麥凱已辭去希伯尼安體育總監一職，主席伊恩·戈登表示俱樂部「有責任解決」球迷的不滿情緒。",
+        "由於希布斯俱樂部在蘇格蘭英超聯賽中苦苦掙扎，麥凱受到了希布斯球迷越來越多的批評。",
+        "他的離開促使俱樂部的足球運營結構進行了重組。前希布斯隊和蘇格蘭隊門將大衛·馬歇爾從技術表現經理的職位晉升為技術總監，而一線隊主教練馬林克·里迪克也將在招募方面發揮「關鍵作用」。",
+        "荷蘭人加入了俱樂部招募主管馬歇爾的行列，並在新成立的技術招募小組中擔任數據分析和情報方面的新高級領導職務。",
+        "前沃特福德和羅斯郡主教練麥凱於 2024 年夏天加盟希布斯，並帶領蘇格蘭英超聯賽獲得第三名和第五名。"
+      ],
+      "sources": [
+        {
+          "name": "BBC SPORT 英文原文 ↗",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cq5yyr1vek47o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "verifyQuery": "Mackay leaves Hibs amid recruitment restructure"
     }
   ]
 }
