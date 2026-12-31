@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 15:23 HKT",
+  "updatedAt": "2026-12-31 16:25 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -12,7 +12,7 @@
       "homeEn": "Central Coast Mariners FC",
       "awayEn": "Melbourne City FC",
       "kickoff": "12-31 16:00",
-      "countdown": "未開波",
+      "countdown": "直播中 24'",
       "timestamp": 1798704000,
       "oddsDrop": false,
       "aiPick": false,
@@ -23,14 +23,14 @@
         "L",
         "D"
       ],
-      "consensus": "AI 睇好 墨爾本城 客隊不敗／搶分",
+      "consensus": "滾球進行中：現時 中央海岸水手隊 0-1 墨爾本城，留意臨場控球與射門",
       "injuryShort": "近況對比：中央海岸水手隊 近 5 場 LWLLD（1勝1和3負，4分）vs 墨爾本城 WDWLW（3勝1和1負，10分）。",
-      "injuryFull": "近況對比：中央海岸水手隊 近 5 場 LWLLD（1勝1和3負，4分）vs 墨爾本城 WDWLW（3勝1和1負，10分）。\n反客為主：墨爾本城 近 5 場豪取 3 勝，反觀 中央海岸水手隊 主場防線不穩（輸 3 場），需防冷門。\n盤口備註：外圍暫僅回傳和局 4.0，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：中央海岸水手隊 近 5 場 LWLLD（1勝1和3負，4分）vs 墨爾本城 WDWLW（3勝1和1負，10分）。\n反客為主：墨爾本城 近 5 場豪取 3 勝，反觀 中央海岸水手隊 主場防線不穩（輸 3 場），需防冷門。\n盤口備註：外圍暫僅回傳和局 3.85，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "24%",
         "drawPct": "22%",
         "awayPct": "54%",
-        "advice": "AI 睇好 墨爾本城 客隊不敗／搶分",
+        "advice": "滾球進行中：現時 中央海岸水手隊 0-1 墨爾本城，留意臨場控球與射門",
         "attH": "52",
         "attA": "77",
         "defH": "58",
@@ -40,7 +40,7 @@
         "notes": [
           "近況對比：中央海岸水手隊 近 5 場 LWLLD（1勝1和3負，4分）vs 墨爾本城 WDWLW（3勝1和1負，10分）。",
           "反客為主：墨爾本城 近 5 場豪取 3 勝，反觀 中央海岸水手隊 主場防線不穩（輸 3 場），需防冷門。",
-          "盤口備註：外圍暫僅回傳和局 4.0，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 3.85，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "主場加成：雖然 中央海岸水手隊 近 5 場僅得 4 分，但主場球迷氣氛有助穩住早段節奏。",
@@ -1476,7 +1476,101 @@
     }
   ],
   "ftResults": {},
-  "liveMatches": [],
+  "liveMatches": [
+    {
+      "id": "espn_live_401892110",
+      "league": "澳職",
+      "home": "中央海岸水手隊",
+      "away": "墨爾本城",
+      "homeScore": 0,
+      "awayScore": 1,
+      "minute": "24'",
+      "isReal": true,
+      "isFinished": false,
+      "ballX": 12,
+      "ballY": 50,
+      "side": "away",
+      "phase": "goal",
+      "actionText": "[14'] 目標！ Central Coast Mariners 0, 墨尔本城 1. Julio Cascante (墨尔本城) 从六码禁区右侧头球攻门中线。阿齊茲·貝希奇在角球後傳中助攻。",
+      "stats": {
+        "possH": 50,
+        "shotsH": 1,
+        "shotsA": 4,
+        "onTargetH": 0,
+        "onTargetA": 2,
+        "dangerH": 1,
+        "dangerA": 4,
+        "cornersH": 0,
+        "cornersA": 4
+      },
+      "events": [
+        {
+          "min": "14'",
+          "tag": "入球",
+          "tagClass": "tag-cobalt",
+          "text": "目標！ Central Coast Mariners 0, 墨尔本城 1. Julio Cascante (墨尔本城) 从六码禁区右侧头球攻门中线。阿齊茲·貝希奇在角球後傳中助攻。",
+          "side": "away",
+          "evType": "goal"
+        },
+        {
+          "min": "11'",
+          "tag": "換人",
+          "tagClass": "tag-steel",
+          "text": "墨爾本城換人。亞歷山德羅·洛帕內替換受傷的埃米利亞諾·馬孔德斯。",
+          "side": "away",
+          "evType": "subst"
+        },
+        {
+          "min": "11'",
+          "tag": "戰況",
+          "tagClass": "tag-green",
+          "text": "延遲結束。他們準備繼續。",
+          "side": "away",
+          "evType": "info"
+        },
+        {
+          "min": "9'",
+          "tag": "戰況",
+          "tagClass": "tag-green",
+          "text": "埃米利亞諾·馬孔德斯（墨爾本城）受傷，比賽延遲。",
+          "side": "away",
+          "evType": "info"
+        },
+        {
+          "min": "8'",
+          "tag": "黃牌",
+          "tagClass": "tag-yellow",
+          "text": "Harrison Delbridge (Melbourne City) is shown the yellow card.",
+          "side": "away",
+          "evType": "card"
+        },
+        {
+          "min": "8'",
+          "tag": "黃牌",
+          "tagClass": "tag-yellow",
+          "text": "中央海岸水手隊奧利佛·拉瓦萊吃到一張黃牌。",
+          "side": "home",
+          "evType": "card"
+        },
+        {
+          "min": "8'",
+          "tag": "戰況",
+          "tagClass": "tag-green",
+          "text": "延遲結束。他們準備繼續。",
+          "side": "away",
+          "evType": "info"
+        },
+        {
+          "min": "8'",
+          "tag": "戰況",
+          "tagClass": "tag-green",
+          "text": "Delay in match (Melbourne City).",
+          "side": "away",
+          "evType": "info"
+        }
+      ]
+    }
+  ],
   "news": [
     {
       "id": "rss_1",
@@ -1486,21 +1580,22 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "利物浦五球反擊擊敗10人維拉",
-      "summary": "上半場蒂龍·明斯被罰下場後，利物浦在0-2落後的情況下以5-2擊敗阿士東維拉。",
+      "title": "滑動門時刻 - 那麼真正的利物浦現在會站起來嗎？",
+      "summary": "蒂龍·明斯的紅牌幫助利物浦以 5-2 的比分逆轉擊敗阿士東維拉，但人們仍然對他們持續存在的缺陷感到擔憂。",
       "highlights": [
-        "利物浦在0-2落後的情況下奮起反擊，在維拉公園球場以5-2擊敗阿士東維拉，安多尼·伊勞拉的球隊利用蒂龍·明斯在半場結束前被維拉罰下的機會，取得了一場勝利，使他們重返英超前四。",
-        "比賽報導：英超 - 阿士東維拉 2-5 利物浦",
-        "出現錯誤",
-        "僅適用於英國用戶。"
+        "伊勞拉可能還沒有完全說服安菲爾德的一些支持者，但他的球隊排名第四，並為自己提供了一個完美的平台，不僅可以鞏固前四名的位置，而且有可能縮小與領頭羊阿森納的差距，為冠軍爭奪增添一抹色彩。",
+        "然後，2016 年 1 月，他們以 5-4 驚心動魄地戰勝諾維奇，尤爾根·克洛普最終輝煌統治初期的瘋狂慶祝活動中，他的眼鏡被打破。",
+        "當你尋找0-2落後的具體逆轉時，你必須追溯到更遠的地方——那是2008年10月，3-2擊敗曼城。",
+        "在各隊起伏不定的一個賽季中，利物浦取得了令人矚目的成績，例如4-0擊敗曼聯，但也有一些令人震驚的成績，例如0-3輸給車路士。",
+        "圖說明，安多尼·伊勞拉賽後國際米蘭觀景 - 阿士東維拉 2-5 利物浦"
       ],
       "sources": [
         {
           "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cxlyldde3g24o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo?at_medium=RSS&at_campaign=rss"
         }
       ],
-      "verifyQuery": "Liverpool score five as they fight back to beat 10-man Villa"
+      "verifyQuery": "A sliding doors moment - so will the real Liverpool now stand up?"
     },
     {
       "id": "rss_2",
@@ -1510,21 +1605,22 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "曼聯擊敗新特蘭取得連勝",
-      "summary": "馬庫斯·拉什福德打入曼聯本賽季最快進球，幫助波切蒂諾的球隊在老特拉福德以2-0擊敗新特蘭隊，並自五月以來首次取得背靠背勝利。",
+      "title": "為什麼曼聯一月份的議程取決於拉什福德的未來",
+      "summary": "馬庫斯·拉什福德最近的表現改變了他周圍的情緒——他是否留在曼聯將決定他們一月份的策略。",
       "highlights": [
-        "馬庫斯·拉什福德打入曼聯本賽季最快進球，幫助波切蒂諾的球隊在老特拉福德以2-0擊敗新特蘭隊，並自五月以來首次取得背靠背勝利。",
-        "比賽報告：英超 - 曼聯 2-0 新特蘭",
-        "出現錯誤",
-        "僅適用於英國用戶。"
+        "阿馬德·迪亞洛在對陣老東家的比賽下半場替補上場，這意味著自 12 月 2 日在紐卡素以 2-1 輸給紐卡素的比賽中首發以來，這位科特迪瓦邊鋒已經在六場比賽中出場兩次。",
+        "圖片標題，亮點：拉什福德再次進球，曼聯擊敗新特蘭",
+        "毛里西奧·波切蒂諾的球隊在那段時間打進的七個進球中，拉什福德參與了其中的五個進球。",
+        "在周五轉會窗口打開之前，這一統計數據可能會引起人們對這位 29 歲球員的關注。",
+        "拉什福德的未來將影響曼聯整個轉會窗口的動態。如果他留下來，曼聯可能會覺得他們可以將主要注意力集中在加強球隊的其他方面——尤其是中後衛。"
       ],
       "sources": [
         {
           "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/videos/crkgv00eq2z2o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo?at_medium=RSS&at_campaign=rss"
         }
       ],
-      "verifyQuery": "Man Utd beat Sunderland to earn consecutive wins"
+      "verifyQuery": "Why Man Utd's January agenda hangs on Rashford's future"
     },
     {
       "id": "rss_3",
@@ -1534,21 +1630,22 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "阿森納反擊富鹹後擴大領先優勢",
-      "summary": "阿森納在克雷文小屋主場2-1擊敗富鹹，領先積分榜6分，富鹹遭遇四連敗。",
+      "title": "墨西哥、馬德里和麥克爾斯菲爾德 - BBC 體育頻道 2026 年足球亮點",
+      "summary": "2026 年對於足球來說是多麼美好的一年。我們向 BBC 專家詢問了過去 12 個月的亮點。",
       "highlights": [
-        "阿森納在克雷文小屋主場2-1擊敗富鹹，領先積分榜6分，富鹹遭遇四連敗。",
-        "賽事報導：英超聯賽 - 富鹹 1-2 阿森納",
-        "出現錯誤",
-        "僅適用於英國用戶。"
+        "在美國、加拿大和墨西哥舉行的歷時最盛大的世界盃賽上進行了五週後，西班牙隊憑藉費蘭·托雷斯在決賽中對陣阿根廷隊的加時賽制胜球贏得了獎杯。",
+        "一些路迪在蘇格蘭獲得了聯賽和杯賽的雙冠王，並在最後一天擊敗了獲得第二名的哈茲隊，格拉斯哥流浪隊本月早些時候贏得了蘇格蘭聯賽杯。",
+        "前英格蘭門將喬·哈特：“這是金球獎得主哈里·凱恩，但他的國際米蘭觀看技巧，而不是足球技巧。在阿茲台克大勝之後（當時凱恩失聲），他與凱利·薩默斯一起觀看國際米蘭的畫面就在那裡。重要的時刻，精彩的比賽。我在索爾福德踢了比賽，但感覺並踢到了每一個球。”",
+        "圖標題，專家們選出了他們最喜歡的 2026 年足球時刻",
+        "2026 年對於足球來說是多麼美好的一年。"
       ],
       "sources": [
         {
           "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/videos/c5gm3eeepypro?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/sport/football/articles/ckreejrzrrnzo?at_medium=RSS&at_campaign=rss"
         }
       ],
-      "verifyQuery": "Arsenal extend lead at the top after fighting back to beat Fulham"
+      "verifyQuery": "Mexico, Madrid and Macclesfield - BBC Sport's 2026 football highlights"
     },
     {
       "id": "rss_4",
@@ -1558,45 +1655,162 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "諾定鹹森林反擊紐卡素逼平",
-      "summary": "諾定鹹森林在聖詹姆斯公園球場以 2-0 落後的情況下與紐卡素聯隊進行了一場四球驚心動魄的比賽。",
+      "title": "轉會傳奇和神奇孩子——2027 年值得關注的年輕球員",
+      "summary": "從神童到轉會傳奇，BBC 體育頻道盤點了 2027 年值得關注的年輕球員。",
       "highlights": [
-        "諾定鹹森林在聖詹姆斯公園球場以 2-0 落後的情況下與紐卡素聯隊進行了一場四球驚心動魄的比賽。",
-        "比賽報告：英超 - 紐卡素 2-2 諾定鹹森林",
-        "出現錯誤",
-        "僅適用於英國用戶。"
+        "在那裡，他入選了德甲205-26賽季最佳陣容，並在28場頂級聯賽中打進6球，成為聯賽中進球最多的後衛。",
+        "從前曼聯青訓球星 J·J·加布里埃爾 (JJ Gabriel) 預計轉會皇家馬德里，到卡萬·沙利文 (Cavan Sullivan) 四年來轉會曼城，一些足球界最令人興奮的年輕天才正在英超聯賽中嶄露頭角。",
+        "年齡：16 俱樂部：自由球員 國籍：英格蘭 位置：前鋒",
+        "JJ 加布里埃爾的故事幾個月來一直成為頭條新聞。",
+        "這位 16 歲的球員在 10 歲時加入了曼聯青訓營，他有望成為曼聯青訓學院的下一個大人物，他在曼聯的季前賽巡迴賽中對陣馬德里體育會"
       ],
       "sources": [
         {
           "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cqdj1770xlyeo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm2l5d5kkywxo?at_medium=RSS&at_campaign=rss"
         }
       ],
-      "verifyQuery": "Nottingham Forest fight back to snatch draw against Newcastle"
+      "verifyQuery": "Transfer sagas and wonder kids - young players to watch in 2027"
     },
     {
       "id": "rss_5",
+      "cat": "傷停速報",
+      "impact": "高影響",
+      "impactClass": "tag-tomato",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "BBC SPORT · REAL RSS",
+      "title": "「他是我喜歡的球員」——阿爾特塔排除了劉易斯-斯凱利的轉會",
+      "summary": "米克爾·阿爾特塔表示，將邁爾斯·劉易斯·斯凱利排除在阿森納比賽陣容之外是“極其痛苦的”，但他仍然是一名他“喜愛”的球員。",
+      "highlights": [
+        "劉易斯-斯凱利在12月13日阿森納戰勝般尼茅夫的英超聯賽補時階段替補出場，但在對陣曼聯、水晶宮或週三2-1戰勝富鹹的比賽中沒有出場。",
+        "但他重新回到了阿爾特塔的計劃中，並在11月的歐洲國家聯賽中代表托馬斯·圖切爾的三獅軍團以3-2擊敗西班牙。",
+        "阿爾特塔表示，劉易斯-斯凱利在上週日1-1戰平水晶宮的比賽中缺席是一個“技術決定”，他已經向球員明確表示他必須做什麼才能回到首發陣容。",
+        "比賽中，球迷們高呼劉易斯-斯凱利的名字，槍手隊戰勝了面臨降級威脅的富鹹，以六分的優勢領先積分榜榜首。",
+        "這位20歲的英格蘭國際米蘭國腳自本月早些時候球隊在歐冠聯賽中輸給皇家馬德里的比賽中場休息時被換下後，只踢了1分鐘。"
+      ],
+      "sources": [
+        {
+          "name": "BBC SPORT 英文原文 ↗",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cx4gg2mj93lvo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "verifyQuery": "'He's a player I love' - Arteta rules out Lewis-Skelly move"
+    },
+    {
+      "id": "rss_6",
+      "cat": "傷停速報",
+      "impact": "高影響",
+      "impactClass": "tag-tomato",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "經過令人沮喪的一年，曼聯終於在 2027 年充滿希望",
+      "summary": "曼聯的 2026 年充滿了坎坷，但他們在英超聯賽中的連續第二場勝利表明，前進道路上的坎坷可能會變得平坦。",
+      "highlights": [
+        "頭條重點：經過令人沮喪的一年，曼聯終於在 2027 年充滿希望",
+        "摘要解讀：曼聯的 2026 年充滿了坎坷，但他們在英超聯賽中的連續第二場勝利表明，前進道路上的坎坷可能會變得平坦。",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50922822/manchester-united-hope-sunderland-premier-league"
+        }
+      ],
+      "verifyQuery": "After a frustrating year, Man United finally have reason for hope in 2027"
+    },
+    {
+      "id": "rss_7",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "BBC SPORT · REAL RSS",
-      "title": "羅傑斯得分驚人，車路士加劇了葉士域治的困境",
-      "summary": "摩根羅傑斯 (Morgan Rogers) 憑藉一記精彩的弧線進球，幫助車路士在波特曼路以 4-0 擊敗葉士域治，讓主隊在英超聯賽中墊底。",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "波切蒂諾：儘管降級擔憂有所緩解，曼聯仍需要引援",
+      "summary": "毛里西奧·波切蒂諾表示，儘管曼聯以背靠背的勝利結束了這一年，但在一月份的轉會窗口中仍然需要引援。",
       "highlights": [
-        "摩根羅傑斯 (Morgan Rogers) 憑藉一記精彩的弧線進球，幫助車路士在波特曼路以 4-0 擊敗葉士域治，讓主隊在英超聯賽中墊底。",
-        "比賽報告：英超 - 葉士域治鎮 0-4 車路士",
-        "出現錯誤",
-        "僅適用於英國用戶。"
+        "頭條重點：波切蒂諾：儘管降級擔憂有所緩解，曼聯仍需要引援",
+        "摘要解讀：毛里西奧·波切蒂諾表示，儘管曼聯以背靠背的勝利結束了這一年，但在一月份的轉會窗口中仍然需要引援。",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
       ],
       "sources": [
         {
-          "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cm0rkxx0l85no?at_medium=RSS&at_campaign=rss"
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50923864/man-united-mauricio-pochettino-transfers-sunderland"
         }
       ],
-      "verifyQuery": "Rogers scores stunner as Chelsea add to Ipswich's woes"
+      "verifyQuery": "Pochettino: Man United still need signings despite easing relegation fears"
+    },
+    {
+      "id": "rss_8",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "基耶薩為利物浦歷史性5球逆轉維拉提供“能量”",
+      "summary": "主教練安多尼·伊勞拉對前鋒費德里科·基耶薩的進球表示讚賞，他的進球幫助利物浦隊在阿士東維拉隊0-2落後的情況下以5-2獲勝。",
+      "highlights": [
+        "頭條重點：基耶薩為利物浦歷史性5球逆轉維拉提供“能量”",
+        "摘要解讀：主教練安多尼·伊勞拉對前鋒費德里科·基耶薩的進球表示讚賞，他的進球幫助利物浦隊在阿士東維拉隊0-2落後的情況下以5-2獲勝。",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50924166/liverpool-aston-villa-federico-chiesa-andoni-iraola"
+        }
+      ],
+      "verifyQuery": "Chiesa supplies 'energy' for Liverpool's historic 5-goal comeback win at Villa"
+    },
+    {
+      "id": "rss_9",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "阿森納擴大領先優勢，Raya精彩傳球幫助富鹹獲勝",
+      "summary": "週三晚上，阿森納在克雷文小屋以2-1擊敗富鹹，將英超榜首的領先優勢擴大到6分。",
+      "highlights": [
+        "頭條重點：阿森納擴大領先優勢，Raya精彩傳球幫助富鹹獲勝",
+        "摘要解讀：週三晚上，阿森納在克雷文小屋以2-1擊敗富鹹，將英超榜首的領先優勢擴大到6分。",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50922932/arsenal-fulham-david-raya-premier-league"
+        }
+      ],
+      "verifyQuery": "Arsenal extend lead, Raya's brilliant throw helps to beat Fulham"
+    },
+    {
+      "id": "rss_10",
+      "cat": "傷停速報",
+      "impact": "高影響",
+      "impactClass": "tag-tomato",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "桑托斯門將第歐根尼斯在划船事故中喪生，造成另外 3 人死亡",
+      "summary": "消防和救援部門已經找到了桑托斯門將第歐根尼的屍體，他在周二的一次划船事故中失踪，他的母親和年幼的兒子也喪生。",
+      "highlights": [
+        "頭條重點：桑托斯門將第歐根尼斯在划船事故中喪生，造成另外 3 人死亡",
+        "摘要解讀：消防和救援部門已經找到了桑托斯門將第歐根尼的屍體，他在周二的一次划船事故中失踪，他的母親和年幼的兒子也喪生。",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50919389/santos-diogenes-dies-boating-accident-killed-3-others"
+        }
+      ],
+      "verifyQuery": "Santos GK Diógenes dies after boating accident that killed 3 others"
     }
   ]
 }
