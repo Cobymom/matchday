@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 07:57 HKT",
+  "updatedAt": "2026-12-31 08:31 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -217,7 +217,7 @@
       ],
       "consensus": "AI 睇好 阿爾塔文 客隊不敗／搶分",
       "injuryShort": "近況對比：阿爾伊蒂哈德 近 5 場 DWDLD（1勝3和1負，6分）vs 阿爾塔文 WDWWL（3勝1和1負，10分）。",
-      "injuryFull": "近況對比：阿爾伊蒂哈德 近 5 場 DWDLD（1勝3和1負，6分）vs 阿爾塔文 WDWWL（3勝1和1負，10分）。\n和味極濃：兩隊近 5 場夾埋打出 4 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 4.5，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：阿爾伊蒂哈德 近 5 場 DWDLD（1勝3和1負，6分）vs 阿爾塔文 WDWWL（3勝1和1負，10分）。\n和味極濃：兩隊近 5 場夾埋打出 4 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 4.6，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "30%",
         "drawPct": "22%",
@@ -232,7 +232,7 @@
         "notes": [
           "近況對比：阿爾伊蒂哈德 近 5 場 DWDLD（1勝3和1負，6分）vs 阿爾塔文 WDWWL（3勝1和1負，10分）。",
           "和味極濃：兩隊近 5 場夾埋打出 4 場和局，踢法偏保守，入球數可能偏低。",
-          "盤口備註：外圍暫僅回傳和局 4.5，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 4.6，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "主場加成：雖然 阿爾伊蒂哈德 近 5 場僅得 6 分，但主場球迷氣氛有助穩住早段節奏。",
@@ -1486,29 +1486,6 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "每日比賽：英超聯賽亮點",
-      "summary": "2026 年英超聯賽最後一輪的所有進球。",
-      "highlights": [
-        "頭條重點：每日比賽：英超聯賽亮點",
-        "摘要解讀：2026 年英超聯賽最後一輪的所有進球。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/iplayer/episode/m0035zxm?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "verifyQuery": "Match of the Day: Premier League highlights"
-    },
-    {
-      "id": "rss_2",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "BBC SPORT · REAL RSS",
       "title": "利物浦五球反擊擊敗10人維拉",
       "summary": "利物浦在0-2落後的情況下奮起反擊，在維拉公園球場以5-2擊敗阿士東維拉，安多尼·伊勞拉的球隊利用蒂龍·明斯在半場結束前被維拉罰下的機會，取得了一場勝利，使他們重返英超前四。",
       "highlights": [
@@ -1526,7 +1503,7 @@
       "verifyQuery": "Liverpool score five as they fight back to beat 10-man Villa"
     },
     {
-      "id": "rss_3",
+      "id": "rss_2",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -1550,7 +1527,7 @@
       "verifyQuery": "Man Utd beat Sunderland to earn consecutive wins"
     },
     {
-      "id": "rss_4",
+      "id": "rss_3",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -1574,7 +1551,7 @@
       "verifyQuery": "Arsenal extend lead at the top after fighting back to beat Fulham"
     },
     {
-      "id": "rss_5",
+      "id": "rss_4",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -1596,6 +1573,30 @@
         }
       ],
       "verifyQuery": "Nottingham Forest fight back to snatch draw against Newcastle"
+    },
+    {
+      "id": "rss_5",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "BBC SPORT · REAL RSS",
+      "title": "羅傑斯得分驚人，車路士加劇了葉士域治的困境",
+      "summary": "摩根羅傑斯 (Morgan Rogers) 憑藉一記精彩的弧線進球，幫助車路士在波特曼路以 4-0 擊敗葉士域治，讓主隊在英超聯賽中墊底。",
+      "highlights": [
+        "摩根羅傑斯 (Morgan Rogers) 憑藉一記精彩的弧線進球，幫助車路士在波特曼路以 4-0 擊敗葉士域治，讓主隊在英超聯賽中墊底。",
+        "比賽報告：英超 - 葉士域治鎮 0-4 車路士",
+        "出現錯誤",
+        "僅適用於英國用戶。"
+      ],
+      "sources": [
+        {
+          "name": "BBC SPORT 英文原文 ↗",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cm0rkxx0l85no?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "verifyQuery": "Rogers scores stunner as Chelsea add to Ipswich's woes"
     }
   ]
 }
