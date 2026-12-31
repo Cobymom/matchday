@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 00:13 HKT",
+  "updatedAt": "2027-01-01 00:55 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -921,7 +921,7 @@
       ],
       "consensus": "阿爾納斯爾 主場略佔上風，建議留意半場走勢與入球大細",
       "injuryShort": "近況對比：阿爾納斯爾 近 5 場 LWWWW（4勝0和1負，12分）vs 阿爾希拉爾 WWDWW（4勝1和0負，13分）。",
-      "injuryFull": "近況對比：阿爾納斯爾 近 5 場 LWWWW（4勝0和1負，12分）vs 阿爾希拉爾 WWDWW（4勝1和0負，13分）。\n勢均力敵：雙方近 5 場得分差距僅 1 分，預計中場爭奪激烈，勝負或在一球之間。\n盤口備註：外圍暫僅回傳和局 3.8，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：阿爾納斯爾 近 5 場 LWWWW（4勝0和1負，12分）vs 阿爾希拉爾 WWDWW（4勝1和0負，13分）。\n勢均力敵：雙方近 5 場得分差距僅 1 分，預計中場爭奪激烈，勝負或在一球之間。\n盤口備註：外圍暫僅回傳和局 3.85，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "39%",
         "drawPct": "26%",
@@ -936,7 +936,7 @@
         "notes": [
           "近況對比：阿爾納斯爾 近 5 場 LWWWW（4勝0和1負，12分）vs 阿爾希拉爾 WWDWW（4勝1和0負，13分）。",
           "勢均力敵：雙方近 5 場得分差距僅 1 分，預計中場爭奪激烈，勝負或在一球之間。",
-          "盤口備註：外圍暫僅回傳和局 3.8，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 3.85，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "主場加成：雖然 阿爾納斯爾 近 5 場僅得 12 分，但主場球迷氣氛有助穩住早段節奏。",
@@ -2254,13 +2254,38 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
+      "title": "皇家馬德里同意與加布里埃爾簽訂為期三年的合約",
+      "summary": "Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.",
+      "highlights": [
+        "到了 2025 年 4 月，他早期的承諾引起了極大關注，在 18 歲以下青年隊 13-1 戰勝列斯聯的比賽中，他在最後時刻替補上場，梅開二度。",
+        "當 2025-26 賽季英超 U-18 賽季開始時，加布里埃爾年僅 14 歲，但他最終成為聯盟年度最佳球員。在整個賽季的大部分時間裡，他似乎注定會成為最佳射手。",
+        "這位16歲的球員從未參加過成年隊比賽，他於9月份離開了曼聯，與家人搬到西班牙後，他一直在西班牙獨自訓練。",
+        "儘管曼聯將他的註冊保留到本賽季結束，但這並沒有阻止他加入歐盟的另一傢俱樂部，因為他現在透過具有塞浦路斯血統的母親獲得了歐盟護照。",
+        "然而，兩傢俱樂部一直在談判達成友好和解協議，加布里埃爾可以立即自由加盟皇馬。"
+      ],
+      "sources": [
+        {
+          "name": "BBC SPORT 英文原文 ↗",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "verifyQuery": "Real Madrid agree to sign Gabriel on three-year deal"
+    },
+    {
+      "id": "rss_2",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "BBC SPORT · REAL RSS",
       "title": "法爾克簽署新的列斯聯合同至2029年",
       "summary": "列斯聯隊主教練丹尼爾·法爾克與俱樂部簽署了一份新合同，將他的任期延長至2029年。",
       "highlights": [
         "該俱樂部在英超聯賽中排名第五，落後第四名的利物浦三分，並在周二以 5-0 擊敗約克郡對手赫爾城。",
         "上賽季，法爾克帶領列斯聯在2024-25賽季升級後獲得英超第14名，並進入足總盃半決賽。",
         "列斯聯隊主教練丹尼爾·法爾克與俱樂部簽署了一份新合同，將他的任期延長至2029年。",
-        "法爾克目前合約已進入最後一年，但在賽季開局令人印象深刻後，列斯聯為這位 50 歲的德國人提供了一份新合約。",
+        "法爾克目前的合約已進入最後一年，但在賽季開局令人印象深刻後，列斯聯為這位 50 歲的德國人提供了一份新合約。",
         "「我很高興，非常高興，也非常感激我能夠為列斯聯這樣一家大而出色的俱樂部提供幫助和工作，」他說。"
       ],
       "sources": [
@@ -2272,7 +2297,7 @@
       "verifyQuery": "Farke signs new Leeds deal until 2029"
     },
     {
-      "id": "rss_2",
+      "id": "rss_3",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -2284,7 +2309,7 @@
       "highlights": [
         "波切蒂諾執教的前八場比賽只贏了一場，聖誕節期間曼聯主場連續2-0擊敗諾定咸森林和新特蘭。",
         "圖片標題，亮點：拉什福德再次進球，幫助曼聯擊敗新特蘭",
-        "週三擊敗新特蘭隊，意味著曼聯本賽季首次取得連勝，也是兩年多來首次在主場連續不丟一球。",
+        "週三擊敗新特蘭意味著曼聯本賽季首次取得連勝，也是兩年多來首次在主場連續不丟一球。",
         "從強調控制控球的邁克爾·卡里克到波切蒂諾的前腳壓迫，風格上的變化是顯著的，儘管不像魯本·阿莫林在他的任期內試圖引入的那樣明顯。",
         "Mainoo 表示，從 12 月 13 日輸給水晶宮到面對森林隊，這兩個周中的空白至關重要。"
       ],
@@ -2297,7 +2322,7 @@
       "verifyQuery": "Man Utd have clicked under Pochettino - Mainoo"
     },
     {
-      "id": "rss_3",
+      "id": "rss_4",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -2322,7 +2347,7 @@
       "verifyQuery": "Arsenal's Dowman signs first professional contract"
     },
     {
-      "id": "rss_4",
+      "id": "rss_5",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -2345,31 +2370,6 @@
         }
       ],
       "verifyQuery": "Transfer sagas and wonder kids - young players to watch in 2027"
-    },
-    {
-      "id": "rss_5",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "BBC SPORT · REAL RSS",
-      "title": "薩頓對創作歌手兼馬刺球迷尼帕的預測",
-      "summary": "BBC 體育足球專家 Chris Sutton 與歌手兼作曲家兼熱刺球迷尼帕 (Nippa) 以及 BBC 讀者和 AI 進行了較量，提出了他對周中英超聯賽比賽的預測。",
-      "highlights": [
-        "薩頓說：“熱刺在所有比賽中擊敗佩普的曼城十次，比任何其他球隊都多。”",
-        "你同意他們的預測嗎？您可以在下面選擇您自己的。",
-        "AI 預測是使用 Microsoft Copilot Chat 產生的 - 我們只是要求該工具「預測本週的英超聯賽比分」。",
-        "BBC 不對外部網站的內容負責。 Instagram 發布英超聯賽預測 1 月 1 日星期五結束 我們從這次測驗中收集哪些資訊？埃蘭路，格林威治標準時間 20:00",
-        "但當晚列斯聯以5-0大勝赫爾城，他們在埃蘭路的狀態非常出色，與阿森納一起成為頂級聯賽中唯一一支主場不敗的球隊。"
-      ],
-      "sources": [
-        {
-          "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "verifyQuery": "Sutton's predictions v singer-songwriter & Spurs fan Nippa"
     }
   ]
 }
