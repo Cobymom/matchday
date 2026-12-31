@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 20:58 HKT",
+  "updatedAt": "2026-12-31 21:50 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -12,7 +12,7 @@
       "homeEn": "Al Ettifaq",
       "awayEn": "Al Fayha",
       "kickoff": "12-31 21:10",
-      "countdown": "未開波",
+      "countdown": "直播中 40'",
       "timestamp": 1798722600,
       "oddsDrop": false,
       "aiPick": false,
@@ -23,14 +23,14 @@
         "L",
         "D"
       ],
-      "consensus": "阿爾·埃蒂法克 主場略佔上風，建議留意半場走勢與入球大細",
+      "consensus": "滾球進行中：現時 阿爾·埃蒂法克 1-0 阿爾費哈，留意臨場控球與射門",
       "injuryShort": "近況對比：阿爾·埃蒂法克 近 5 場 LWLLD（1勝1和3負，4分）vs 阿爾費哈 LDWLW（2勝1和2負，7分）。",
-      "injuryFull": "近況對比：阿爾·埃蒂法克 近 5 場 LWLLD（1勝1和3負，4分）vs 阿爾費哈 LDWLW（2勝1和2負，7分）。\n勢均力敵：雙方近 5 場得分差距僅 3 分，預計中場爭奪激烈，勝負或在一球之間。\n盤口備註：外圍暫僅回傳和局 3.9，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：阿爾·埃蒂法克 近 5 場 LWLLD（1勝1和3負，4分）vs 阿爾費哈 LDWLW（2勝1和2負，7分）。\n勢均力敵：雙方近 5 場得分差距僅 3 分，預計中場爭奪激烈，勝負或在一球之間。\n盤口備註：外圍暫僅回傳和局 3.95，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "33%",
         "drawPct": "26%",
         "awayPct": "41%",
-        "advice": "阿爾·埃蒂法克 主場略佔上風，建議留意半場走勢與入球大細",
+        "advice": "滾球進行中：現時 阿爾·埃蒂法克 1-0 阿爾費哈，留意臨場控球與射門",
         "attH": "56",
         "attA": "65",
         "defH": "58",
@@ -40,7 +40,7 @@
         "notes": [
           "近況對比：阿爾·埃蒂法克 近 5 場 LWLLD（1勝1和3負，4分）vs 阿爾費哈 LDWLW（2勝1和2負，7分）。",
           "勢均力敵：雙方近 5 場得分差距僅 3 分，預計中場爭奪激烈，勝負或在一球之間。",
-          "盤口備註：外圍暫僅回傳和局 3.9，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 3.95，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "主場加成：雖然 阿爾·埃蒂法克 近 5 場僅得 4 分，但主場球迷氣氛有助穩住早段節奏。",
@@ -665,7 +665,7 @@
       ],
       "consensus": "AI 睇好 德比郡 主勝（或讓球主勝）",
       "injuryShort": "近況對比：德比郡 近 5 場 DDDWW（2勝3和0負，9分）vs 布萊克本流浪者隊 DLLLD（0勝2和3負，2分）。",
-      "injuryFull": "近況對比：德比郡 近 5 場 DDDWW（2勝3和0負，9分）vs 布萊克本流浪者隊 DLLLD（0勝2和3負，2分）。\n和味極濃：兩隊近 5 場夾埋打出 5 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 3.6，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：德比郡 近 5 場 DDDWW（2勝3和0負，9分）vs 布萊克本流浪者隊 DLLLD（0勝2和3負，2分）。\n和味極濃：兩隊近 5 場夾埋打出 5 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 3.5，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "63%",
         "drawPct": "22%",
@@ -680,7 +680,7 @@
         "notes": [
           "近況對比：德比郡 近 5 場 DDDWW（2勝3和0負，9分）vs 布萊克本流浪者隊 DLLLD（0勝2和3負，2分）。",
           "和味極濃：兩隊近 5 場夾埋打出 5 場和局，踢法偏保守，入球數可能偏低。",
-          "盤口備註：外圍暫僅回傳和局 3.6，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 3.5，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "得分走勢：德比郡 近 5 場取得 9 分（2勝3和0負），主場作戰有利先聲奪人。",
@@ -1487,6 +1487,43 @@
   },
   "liveMatches": [
     {
+      "id": "espn_live_401900844",
+      "league": "沙職",
+      "home": "阿爾·埃蒂法克",
+      "away": "阿爾費哈",
+      "homeScore": 1,
+      "awayScore": 0,
+      "minute": "40'",
+      "isReal": true,
+      "isFinished": false,
+      "ballX": 88,
+      "ballY": 50,
+      "side": "home",
+      "phase": "goal",
+      "actionText": "[3'] 喬丹·拉爾森 (阿爾·埃蒂法克) 第 3 分鐘進球",
+      "stats": {
+        "possH": 55,
+        "shotsH": 6,
+        "shotsA": 7,
+        "onTargetH": 3,
+        "onTargetA": 1,
+        "dangerH": 6,
+        "dangerA": 7,
+        "cornersH": 2,
+        "cornersA": 3
+      },
+      "events": [
+        {
+          "min": "3'",
+          "tag": "入球",
+          "tagClass": "tag-cobalt",
+          "text": "喬丹·拉爾森 (阿爾·埃蒂法克) 第 3 分鐘進球",
+          "side": "home",
+          "evType": "goal"
+        }
+      ]
+    },
+    {
       "id": "espn_live_401892110",
       "league": "澳職",
       "home": "中央海岸水手隊",
@@ -1623,7 +1660,7 @@
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
       "title": "阿森納成員Dowman簽下第一份職業合約",
-      "summary": "馬克斯·道曼 (Max Dowman) 與阿森納簽訂了他的第一份職業合同，合約有效期至 2029 年。",
+      "summary": "Max Dowman signs his first professional contract at Arsenal with the deal running until 2029.",
       "highlights": [
         "這位中場球員已經對阿森納產生了影響。他是英超史上最年輕的進球者，也是最年輕的聯賽冠軍球員，上季槍手奪冠時年僅16歲144天。",
         "道曼在槍手1-1戰平水晶宮的比賽中兩次險些進球，這位年輕球員取代諾尼·馬杜克在右翼首發。",
@@ -1673,7 +1710,7 @@
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
       "title": "「成敗」—冠軍轉會窗口預覽",
-      "summary": "BBC Sport correspondents covering all 24 clubs in the Championships discuss their hopes and fears leading into the January transfer window.",
+      "summary": "BBC 體育記者報導了參加錦標賽的所有 24 傢俱樂部，討論了他們在一月份轉會窗口之前的希望和擔憂。",
       "highlights": [
         "在英冠聯賽的大部分時間裡，晉級從未如此接近過，因為米德爾斯堡僅以 12 分的優勢領先分區榜首，而諾維奇則排名第八，佔據了最後的附加賽席位。",
         "過去 10 年裡只有一次（2020-21 賽季）差距如此之小，更不用說對於希望在 5 月第一個週末之後繼續比賽的球隊來說，第八名現在已經是一個相關的最終位置。",
@@ -1713,121 +1750,6 @@
         }
       ],
       "verifyQuery": "Mexico, Madrid and Macclesfield - BBC Sport's 2026 football highlights"
-    },
-    {
-      "id": "rss_6",
-      "cat": "傷停速報",
-      "impact": "高影響",
-      "impactClass": "tag-tomato",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "經過令人沮喪的一年，曼聯終於在 2027 年充滿希望",
-      "summary": "曼聯的 2026 年充滿了坎坷，但他們在英超聯賽中的連續第二場勝利表明，前進道路上的坎坷可能會變得平坦。",
-      "highlights": [
-        "頭條重點：經過令人沮喪的一年，曼聯終於在 2027 年充滿希望",
-        "摘要解讀：曼聯的 2026 年充滿了坎坷，但他們在英超聯賽中的連續第二場勝利表明，前進道路上的坎坷可能會變得平坦。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50922822/manchester-united-hope-sunderland-premier-league"
-        }
-      ],
-      "verifyQuery": "After a frustrating year, Man United finally have reason for hope in 2027"
-    },
-    {
-      "id": "rss_7",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "曼聯今年一月必須回答的關鍵轉會問題",
-      "summary": "科比·邁努要去嗎？簽下羅伯特·萊萬多夫斯基？降級風險依然存在，曼聯需要什麼？",
-      "highlights": [
-        "頭條重點：曼聯今年一月必須回答的關鍵轉會問題",
-        "摘要解讀：科比·邁努要去嗎？簽下羅伯特·萊萬多夫斯基？降級風險依然存在，曼聯需要什麼？",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50911361/manchester-united-january-transfers-signings-exits"
-        }
-      ],
-      "verifyQuery": "Key transfer questions Man United must answer this January"
-    },
-    {
-      "id": "rss_8",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "波切蒂諾：儘管降級擔憂有所緩解，曼聯仍需要引援",
-      "summary": "毛里西奧·波切蒂諾表示，儘管曼聯以背靠背的勝利結束了這一年，但在一月份的轉會窗口中仍然需要引援。",
-      "highlights": [
-        "頭條重點：波切蒂諾：儘管降級擔憂有所緩解，曼聯仍需要引援",
-        "摘要解讀：毛里西奧·波切蒂諾表示，儘管曼聯以背靠背的勝利結束了這一年，但在一月份的轉會窗口中仍然需要引援。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50923864/man-united-mauricio-pochettino-transfers-sunderland"
-        }
-      ],
-      "verifyQuery": "Pochettino: Man United still need signings despite easing relegation fears"
-    },
-    {
-      "id": "rss_9",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "小組規則：曼聯在阿森納「誇張摔倒」後被錯誤判罰",
-      "summary": "英超關鍵比賽事件（KMI）小組一致裁定，曼聯在輸給阿森納的比賽中不應該被判罰點球。",
-      "highlights": [
-        "頭條重點：小組規則：曼聯在阿森納「誇張摔倒」後被錯誤判罰",
-        "摘要解讀：英超關鍵比賽事件（KMI）小組一致裁定，曼聯在輸給阿森納的比賽中不應該被判罰點球。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50928275/man-united-harry-maguire-arsenal-penalty"
-        }
-      ],
-      "verifyQuery": "United wrongly given penalty at Arsenal after 'exaggerated fall,' panel rules"
-    },
-    {
-      "id": "rss_10",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "阿森納 Wonderkid Dowman 慶祝 17 歲生日，推出首筆職業合約",
-      "summary": "俱樂部證實，馬克斯道曼週四慶祝了自己的 17 歲生日，並與阿森納簽署了第一份職業合約。",
-      "highlights": [
-        "頭條重點：阿森納 Wonderkid Dowman 慶祝 17 歲生日，推出首筆職業合約",
-        "摘要解讀：俱樂部證實，馬克斯道曼週四慶祝了自己的 17 歲生日，並與阿森納簽署了第一份職業合約。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50928361/arsenal-max-dowman-contract"
-        }
-      ],
-      "verifyQuery": "Arsenal wonderkid Dowman celebrates 17th birthday with first pro deal"
     }
   ]
 }
