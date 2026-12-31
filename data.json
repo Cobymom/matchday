@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 16:25 HKT",
+  "updatedAt": "2026-12-31 17:11 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -12,7 +12,7 @@
       "homeEn": "Central Coast Mariners FC",
       "awayEn": "Melbourne City FC",
       "kickoff": "12-31 16:00",
-      "countdown": "直播中 24'",
+      "countdown": "直播中 53'",
       "timestamp": 1798704000,
       "oddsDrop": false,
       "aiPick": false,
@@ -23,14 +23,14 @@
         "L",
         "D"
       ],
-      "consensus": "滾球進行中：現時 中央海岸水手隊 0-1 墨爾本城，留意臨場控球與射門",
+      "consensus": "滾球進行中：現時 中央海岸水手隊 0-2 墨爾本城，留意臨場控球與射門",
       "injuryShort": "近況對比：中央海岸水手隊 近 5 場 LWLLD（1勝1和3負，4分）vs 墨爾本城 WDWLW（3勝1和1負，10分）。",
       "injuryFull": "近況對比：中央海岸水手隊 近 5 場 LWLLD（1勝1和3負，4分）vs 墨爾本城 WDWLW（3勝1和1負，10分）。\n反客為主：墨爾本城 近 5 場豪取 3 勝，反觀 中央海岸水手隊 主場防線不穩（輸 3 場），需防冷門。\n盤口備註：外圍暫僅回傳和局 3.85，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "24%",
         "drawPct": "22%",
         "awayPct": "54%",
-        "advice": "滾球進行中：現時 中央海岸水手隊 0-1 墨爾本城，留意臨場控球與射門",
+        "advice": "滾球進行中：現時 中央海岸水手隊 0-2 墨爾本城，留意臨場控球與射門",
         "attH": "52",
         "attA": "77",
         "defH": "58",
@@ -217,7 +217,7 @@
       ],
       "consensus": "AI 睇好 阿爾塔文 客隊不敗／搶分",
       "injuryShort": "近況對比：阿爾伊蒂哈德 近 5 場 DWDLD（1勝3和1負，6分）vs 阿爾塔文 WDWWL（3勝1和1負，10分）。",
-      "injuryFull": "近況對比：阿爾伊蒂哈德 近 5 場 DWDLD（1勝3和1負，6分）vs 阿爾塔文 WDWWL（3勝1和1負，10分）。\n和味極濃：兩隊近 5 場夾埋打出 4 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 4.5，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：阿爾伊蒂哈德 近 5 場 DWDLD（1勝3和1負，6分）vs 阿爾塔文 WDWWL（3勝1和1負，10分）。\n和味極濃：兩隊近 5 場夾埋打出 4 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 4.6，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "30%",
         "drawPct": "22%",
@@ -232,7 +232,7 @@
         "notes": [
           "近況對比：阿爾伊蒂哈德 近 5 場 DWDLD（1勝3和1負，6分）vs 阿爾塔文 WDWWL（3勝1和1負，10分）。",
           "和味極濃：兩隊近 5 場夾埋打出 4 場和局，踢法偏保守，入球數可能偏低。",
-          "盤口備註：外圍暫僅回傳和局 4.5，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 4.6，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "主場加成：雖然 阿爾伊蒂哈德 近 5 場僅得 6 分，但主場球迷氣氛有助穩住早段節奏。",
@@ -1483,32 +1483,56 @@
       "home": "中央海岸水手隊",
       "away": "墨爾本城",
       "homeScore": 0,
-      "awayScore": 1,
-      "minute": "24'",
+      "awayScore": 2,
+      "minute": "53'",
       "isReal": true,
       "isFinished": false,
-      "ballX": 12,
+      "ballX": 64,
       "ballY": 50,
-      "side": "away",
-      "phase": "goal",
-      "actionText": "[14'] 目標！ Central Coast Mariners 0, 墨尔本城 1. Julio Cascante (墨尔本城) 从六码禁区右侧头球攻门中线。阿齊茲·貝希奇在角球後傳中助攻。",
+      "side": "home",
+      "phase": "attack",
+      "actionText": "[45'] 中央海岸水手隊換人。亞歷山大·博爾頓取代阿里·奧格拉。",
       "stats": {
-        "possH": 50,
-        "shotsH": 1,
-        "shotsA": 4,
-        "onTargetH": 0,
-        "onTargetA": 2,
-        "dangerH": 1,
-        "dangerA": 4,
-        "cornersH": 0,
-        "cornersA": 4
+        "possH": 55,
+        "shotsH": 6,
+        "shotsA": 13,
+        "onTargetH": 3,
+        "onTargetA": 4,
+        "dangerH": 6,
+        "dangerA": 13,
+        "cornersH": 1,
+        "cornersA": 6
       },
       "events": [
+        {
+          "min": "45'",
+          "tag": "換人",
+          "tagClass": "tag-steel",
+          "text": "中央海岸水手隊換人。亞歷山大·博爾頓取代阿里·奧格拉。",
+          "side": "home",
+          "evType": "subst"
+        },
+        {
+          "min": "45'",
+          "tag": "換人",
+          "tagClass": "tag-steel",
+          "text": "中央海岸水手隊換人。奧利佛·奧卡羅爾取代阿瑟·德利馬。",
+          "side": "home",
+          "evType": "subst"
+        },
+        {
+          "min": "41'",
+          "tag": "入球",
+          "tagClass": "tag-cobalt",
+          "text": "目標！ Central Coast Mariners 0, 墨爾本城 2. 墨爾本城球員拉赫馬尼 (Kavian Rahmani) 從近距離左腳射門，球從右下角飛入球門。",
+          "side": "away",
+          "evType": "goal"
+        },
         {
           "min": "14'",
           "tag": "入球",
           "tagClass": "tag-cobalt",
-          "text": "目標！ Central Coast Mariners 0, 墨尔本城 1. Julio Cascante (墨尔本城) 从六码禁区右侧头球攻门中线。阿齊茲·貝希奇在角球後傳中助攻。",
+          "text": "目標！ Central Coast Mariners 0, 墨爾本城 1. Julio Cascante (墨爾本城) 從六碼禁區右側頭球攻門中線。阿齊茲·貝希奇在角球後傳中助攻。",
           "side": "away",
           "evType": "goal"
         },
@@ -1540,33 +1564,9 @@
           "min": "8'",
           "tag": "黃牌",
           "tagClass": "tag-yellow",
-          "text": "Harrison Delbridge (Melbourne City) is shown the yellow card.",
+          "text": "墨爾本城球員哈里森德爾布里奇吃到一張黃牌。",
           "side": "away",
           "evType": "card"
-        },
-        {
-          "min": "8'",
-          "tag": "黃牌",
-          "tagClass": "tag-yellow",
-          "text": "中央海岸水手隊奧利佛·拉瓦萊吃到一張黃牌。",
-          "side": "home",
-          "evType": "card"
-        },
-        {
-          "min": "8'",
-          "tag": "戰況",
-          "tagClass": "tag-green",
-          "text": "延遲結束。他們準備繼續。",
-          "side": "away",
-          "evType": "info"
-        },
-        {
-          "min": "8'",
-          "tag": "戰況",
-          "tagClass": "tag-green",
-          "text": "Delay in match (Melbourne City).",
-          "side": "away",
-          "evType": "info"
         }
       ]
     }
@@ -1585,9 +1585,9 @@
       "highlights": [
         "伊勞拉可能還沒有完全說服安菲爾德的一些支持者，但他的球隊排名第四，並為自己提供了一個完美的平台，不僅可以鞏固前四名的位置，而且有可能縮小與領頭羊阿森納的差距，為冠軍爭奪增添一抹色彩。",
         "然後，2016 年 1 月，他們以 5-4 驚心動魄地戰勝諾維奇，尤爾根·克洛普最終輝煌統治初期的瘋狂慶祝活動中，他的眼鏡被打破。",
-        "當你尋找0-2落後的具體逆轉時，你必須追溯到更遠的地方——那是2008年10月，3-2擊敗曼城。",
+        "当你寻找0-2落后的具体逆转时，你必须追溯到更远的地方——那是2008年10月，3-2战胜曼城。",
         "在各隊起伏不定的一個賽季中，利物浦取得了令人矚目的成績，例如4-0擊敗曼聯，但也有一些令人震驚的成績，例如0-3輸給車路士。",
-        "圖說明，安多尼·伊勞拉賽後國際米蘭觀景 - 阿士東維拉 2-5 利物浦"
+        "图说明，安多尼·伊劳拉赛后国际米兰观景 - 阿士东维拉 2-5 利物浦"
       ],
       "sources": [
         {
@@ -1696,121 +1696,6 @@
         }
       ],
       "verifyQuery": "'He's a player I love' - Arteta rules out Lewis-Skelly move"
-    },
-    {
-      "id": "rss_6",
-      "cat": "傷停速報",
-      "impact": "高影響",
-      "impactClass": "tag-tomato",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "經過令人沮喪的一年，曼聯終於在 2027 年充滿希望",
-      "summary": "曼聯的 2026 年充滿了坎坷，但他們在英超聯賽中的連續第二場勝利表明，前進道路上的坎坷可能會變得平坦。",
-      "highlights": [
-        "頭條重點：經過令人沮喪的一年，曼聯終於在 2027 年充滿希望",
-        "摘要解讀：曼聯的 2026 年充滿了坎坷，但他們在英超聯賽中的連續第二場勝利表明，前進道路上的坎坷可能會變得平坦。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50922822/manchester-united-hope-sunderland-premier-league"
-        }
-      ],
-      "verifyQuery": "After a frustrating year, Man United finally have reason for hope in 2027"
-    },
-    {
-      "id": "rss_7",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "波切蒂諾：儘管降級擔憂有所緩解，曼聯仍需要引援",
-      "summary": "毛里西奧·波切蒂諾表示，儘管曼聯以背靠背的勝利結束了這一年，但在一月份的轉會窗口中仍然需要引援。",
-      "highlights": [
-        "頭條重點：波切蒂諾：儘管降級擔憂有所緩解，曼聯仍需要引援",
-        "摘要解讀：毛里西奧·波切蒂諾表示，儘管曼聯以背靠背的勝利結束了這一年，但在一月份的轉會窗口中仍然需要引援。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50923864/man-united-mauricio-pochettino-transfers-sunderland"
-        }
-      ],
-      "verifyQuery": "Pochettino: Man United still need signings despite easing relegation fears"
-    },
-    {
-      "id": "rss_8",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "基耶薩為利物浦歷史性5球逆轉維拉提供“能量”",
-      "summary": "主教練安多尼·伊勞拉對前鋒費德里科·基耶薩的進球表示讚賞，他的進球幫助利物浦隊在阿士東維拉隊0-2落後的情況下以5-2獲勝。",
-      "highlights": [
-        "頭條重點：基耶薩為利物浦歷史性5球逆轉維拉提供“能量”",
-        "摘要解讀：主教練安多尼·伊勞拉對前鋒費德里科·基耶薩的進球表示讚賞，他的進球幫助利物浦隊在阿士東維拉隊0-2落後的情況下以5-2獲勝。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50924166/liverpool-aston-villa-federico-chiesa-andoni-iraola"
-        }
-      ],
-      "verifyQuery": "Chiesa supplies 'energy' for Liverpool's historic 5-goal comeback win at Villa"
-    },
-    {
-      "id": "rss_9",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "阿森納擴大領先優勢，Raya精彩傳球幫助富鹹獲勝",
-      "summary": "週三晚上，阿森納在克雷文小屋以2-1擊敗富鹹，將英超榜首的領先優勢擴大到6分。",
-      "highlights": [
-        "頭條重點：阿森納擴大領先優勢，Raya精彩傳球幫助富鹹獲勝",
-        "摘要解讀：週三晚上，阿森納在克雷文小屋以2-1擊敗富鹹，將英超榜首的領先優勢擴大到6分。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50922932/arsenal-fulham-david-raya-premier-league"
-        }
-      ],
-      "verifyQuery": "Arsenal extend lead, Raya's brilliant throw helps to beat Fulham"
-    },
-    {
-      "id": "rss_10",
-      "cat": "傷停速報",
-      "impact": "高影響",
-      "impactClass": "tag-tomato",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "桑托斯門將第歐根尼斯在划船事故中喪生，造成另外 3 人死亡",
-      "summary": "消防和救援部門已經找到了桑托斯門將第歐根尼的屍體，他在周二的一次划船事故中失踪，他的母親和年幼的兒子也喪生。",
-      "highlights": [
-        "頭條重點：桑托斯門將第歐根尼斯在划船事故中喪生，造成另外 3 人死亡",
-        "摘要解讀：消防和救援部門已經找到了桑托斯門將第歐根尼的屍體，他在周二的一次划船事故中失踪，他的母親和年幼的兒子也喪生。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50919389/santos-diogenes-dies-boating-accident-killed-3-others"
-        }
-      ],
-      "verifyQuery": "Santos GK Diógenes dies after boating accident that killed 3 others"
     }
   ]
 }
