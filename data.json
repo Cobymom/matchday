@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 19:25 HKT",
+  "updatedAt": "2026-12-31 20:01 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -1496,11 +1496,11 @@
       "minute": 90,
       "isReal": true,
       "isFinished": true,
-      "ballX": 88,
+      "ballX": 12,
       "ballY": 50,
-      "side": "home",
+      "side": "away",
       "phase": "goal",
-      "actionText": "[84'] 目標！中央海岸水手隊 2, 墨爾本城 5. 中央海岸水手隊球員普雷斯利·奧爾蒂斯 (Presley Ortiz) 近距離右腳射門,球門中線。",
+      "actionText": "[84'] 目標！中央海岸水手队 2, 墨尔本城 5. 中央海岸水手队球员普雷斯利·奥尔蒂斯 (Presley Ortiz) 近距离右脚射门,球门中线。",
       "stats": {
         "possH": 50,
         "shotsH": 12,
@@ -1517,8 +1517,8 @@
           "min": "84'",
           "tag": "入球",
           "tagClass": "tag-cobalt",
-          "text": "目標！中央海岸水手隊 2, 墨爾本城 5. 中央海岸水手隊球員普雷斯利·奧爾蒂斯 (Presley Ortiz) 近距離右腳射門,球門中線。",
-          "side": "home",
+          "text": "目標！中央海岸水手队 2, 墨尔本城 5. 中央海岸水手队球员普雷斯利·奥尔蒂斯 (Presley Ortiz) 近距离右脚射门,球门中线。",
+          "side": "away",
           "evType": "goal"
         },
         {
@@ -1557,8 +1557,8 @@
           "min": "81'",
           "tag": "戰況",
           "tagClass": "tag-green",
-          "text": "迪塞爾·赫林頓（中央海岸水手隊）因受傷而導致比賽延遲。",
-          "side": "home",
+          "text": "Delay in match because of an injury Diesel Herrington (Central Coast Mariners).",
+          "side": "away",
           "evType": "info"
         },
         {
@@ -1581,7 +1581,7 @@
           "min": "72'",
           "tag": "入球",
           "tagClass": "tag-cobalt",
-          "text": "目標！中央海岸水手 1, 墨爾本城 4. 墨爾本城球員馬克斯·卡普托 (Max Caputo) 從近距離右腳射門，球從左下角飛入球門。定位球後由阿維爾·馬比爾 (Awer Mabil) 助攻。",
+          "text": "目標！ Central Coast Mariners 1, 墨爾本城 4. Max Caputo (墨爾本城) right footed shot from very close range to the bottom left corner. Assisted by Awer Mabil following a set piece situation.",
           "side": "away",
           "evType": "goal"
         }
@@ -1701,9 +1701,9 @@
       "summary": "英超聯賽關鍵比賽事件小組規定，曼聯在12月2日以3-2輸給阿森納的比賽中不應該被判罰點球。",
       "highlights": [
         "不過，儘管KMI小組一致認為吉列的判罰不正確，但它以4:1的投票結果認為，該事件並未達到國際米蘭視頻助理裁判（VAR）的門檻。",
-        "馬奎爾在周三主場2-0戰勝新特蘭的比賽中以類似的方式贏得了點球，當時他聲稱自己被雷尼爾多拉倒了。",
+        "马奎尔在周三主场2-0战胜新特兰的比赛中以类似的方式赢得了点球，当时他声称自己被雷尼尔多拉倒了。",
         "KMI小組也裁定，12月21日阿士東維拉2-0擊敗車路士時向阿士東維拉球員若奧·戈麥斯發出的第二張黃牌應該通過VAR推翻。",
-        "KMI小組以5:0的投票結果認為布魯克斯不應該出示第二張黃牌，並以3:2的結果認為裁判應該被送到場邊監視器。",
+        "KMI小组以5:0的投票结果认为布鲁克斯不应该出示第二张黄牌，并以3:2的结果认为裁判应该被送到场边监视器。",
         "這是戈麥斯本賽季吃到的第二張紅牌，第一次是在 8 月 23 日國際米蘭 0-4 輸給白禮頓的比賽中，透過 VAR 判罰的紅牌。"
       ],
       "sources": [
