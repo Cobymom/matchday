@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 12:51 HKT",
+  "updatedAt": "2027-01-01 13:44 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -345,7 +345,7 @@
       ],
       "consensus": "AI 睇好 韋斯咸 客隊不敗／搶分",
       "injuryShort": "近況對比：布里斯托市 近 5 場 DDLLL（0勝2和3負，2分）vs 韋斯咸 WDWWL（3勝1和1負，10分）。",
-      "injuryFull": "近況對比：布里斯托市 近 5 場 DDLLL（0勝2和3負，2分）vs 韋斯咸 WDWWL（3勝1和1負，10分）。\n反客為主：韋斯咸 近 5 場豪取 3 勝，反觀 布里斯托市 主場防線不穩（輸 3 場），需防冷門。\n盤口備註：外圍暫僅回傳和局 4.1，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：布里斯托市 近 5 場 DDLLL（0勝2和3負，2分）vs 韋斯咸 WDWWL（3勝1和1負，10分）。\n反客為主：韋斯咸 近 5 場豪取 3 勝，反觀 布里斯托市 主場防線不穩（輸 3 場），需防冷門。\n盤口備註：外圍暫僅回傳和局 4.0，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "20%",
         "drawPct": "22%",
@@ -360,7 +360,7 @@
         "notes": [
           "近況對比：布里斯托市 近 5 場 DDLLL（0勝2和3負，2分）vs 韋斯咸 WDWWL（3勝1和1負，10分）。",
           "反客為主：韋斯咸 近 5 場豪取 3 勝，反觀 布里斯托市 主場防線不穩（輸 3 場），需防冷門。",
-          "盤口備註：外圍暫僅回傳和局 4.1，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 4.0，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "主場加成：雖然 布里斯托市 近 5 場僅得 2 分，但主場球迷氣氛有助穩住早段節奏。",
@@ -2370,121 +2370,6 @@
         }
       ],
       "verifyQuery": "Arsenal's Dowman signs first professional contract"
-    },
-    {
-      "id": "rss_6",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "USMNT 2026年回顧：主場世界杯，波切蒂諾離開，新浪潮到來",
-      "summary": "本土世界盃、教練更迭以及新一代天才的到來：美國國家隊在 2026 年有很多值得回顧的事情。",
-      "highlights": [
-        "頭條重點：USMNT 2026年回顧：主場世界杯，波切蒂諾離開，新浪潮到來",
-        "摘要解讀：本土世界盃、教練更迭以及新一代天才的到來：美國國家隊在 2026 年有很多值得回顧的事情。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50910380/usmnt-2026-home-world-cup-mauricio-pochettino"
-        }
-      ],
-      "verifyQuery": "USMNT's 2026 in review: A World Cup at home, Pochettino departs, new wave arrives"
-    },
-    {
-      "id": "rss_7",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "皇家馬德里和曼聯就 JJ 加布里埃爾達成協議",
-      "summary": "皇家馬德里和曼聯已就 JJ 加布里埃爾達成協議，兩傢俱樂部均已證實。",
-      "highlights": [
-        "頭條重點：皇家馬德里和曼聯就 JJ 加布里埃爾達成協議",
-        "摘要解讀：皇家馬德里和曼聯已就 JJ 加布里埃爾達成協議，兩傢俱樂部均已證實。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50929590/jj-gabriel-deal-man-united-real-madrid"
-        }
-      ],
-      "verifyQuery": "Real Madrid and Man United agree deal for JJ Gabriel"
-    },
-    {
-      "id": "rss_8",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "哈蘭德：我給了貝克漢姆一件曼城球衣，“他不太高興”",
-      "summary": "埃爾林·哈蘭德透露，他會見了大衛·貝克漢姆，並向他贈送了一件曼城球衣，但這並沒有受到這位曼聯傳奇人物的歡迎。",
-      "highlights": [
-        "頭條重點：哈蘭德：我給了貝克漢姆一件曼城球衣，“他不太高興”",
-        "摘要解讀：埃爾林·哈蘭德透露，他會見了大衛·貝克漢姆，並向他贈送了一件曼城球衣，但這並沒有受到這位曼聯傳奇人物的歡迎。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50929948/erling-haaland-david-beckham-man-city"
-        }
-      ],
-      "verifyQuery": "Haaland: I gave Beckham a Man City shirt, 'he wasn't too happy'"
-    },
-    {
-      "id": "rss_9",
-      "cat": "傷停速報",
-      "impact": "高影響",
-      "impactClass": "tag-tomato",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "馬德里稱恩德里克在訓練中腳部骨折後準備接受手術",
-      "summary": "皇家馬德里的巴西前鋒恩德里克左腳骨折，是在周三的訓練中受傷的，需要接受手術。",
-      "highlights": [
-        "頭條重點：馬德里稱恩德里克在訓練中腳部骨折後準備接受手術",
-        "摘要解讀：皇家馬德里的巴西前鋒恩德里克左腳骨折，是在周三的訓練中受傷的，需要接受手術。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50930698/endrick-surgery-broken-foot-real-madrid"
-        }
-      ],
-      "verifyQuery": "Madrid say Endrick set for surgery after breaking foot in training"
-    },
-    {
-      "id": "rss_10",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "波切蒂諾：儘管降級擔憂有所緩解，曼聯仍需要引援",
-      "summary": "毛里西奧·波切蒂諾表示，儘管曼聯以背靠背的勝利結束了這一年，但在一月份的轉會窗口中仍然需要引援。",
-      "highlights": [
-        "頭條重點：波切蒂諾：儘管降級擔憂有所緩解，曼聯仍需要引援",
-        "摘要解讀：毛里西奧·波切蒂諾表示，儘管曼聯以背靠背的勝利結束了這一年，但在一月份的轉會窗口中仍然需要引援。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50923864/man-united-mauricio-pochettino-transfers-sunderland"
-        }
-      ],
-      "verifyQuery": "Pochettino: Man United still need signings despite easing relegation fears"
     }
   ]
 }
