@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02 01:55 HKT",
+  "updatedAt": "2027-01-02 02:23 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -1561,7 +1561,7 @@
       ],
       "consensus": "AI 睇好 巴塞隆拿 客隊不敗／搶分",
       "injuryShort": "近況對比：西班牙人 近 5 場 DDDDW（1勝4和0負，7分）vs 巴塞隆拿 WWWWW（5勝0和0負，15分）。",
-      "injuryFull": "近況對比：西班牙人 近 5 場 DDDDW（1勝4和0負，7分）vs 巴塞隆拿 WWWWW（5勝0和0負，15分）。\n和味極濃：兩隊近 5 場夾埋打出 4 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 8.0，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：西班牙人 近 5 場 DDDDW（1勝4和0負，7分）vs 巴塞隆拿 WWWWW（5勝0和0負，15分）。\n和味極濃：兩隊近 5 場夾埋打出 4 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 8.5，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "20%",
         "drawPct": "22%",
@@ -1576,7 +1576,7 @@
         "notes": [
           "近況對比：西班牙人 近 5 場 DDDDW（1勝4和0負，7分）vs 巴塞隆拿 WWWWW（5勝0和0負，15分）。",
           "和味極濃：兩隊近 5 場夾埋打出 4 場和局，踢法偏保守，入球數可能偏低。",
-          "盤口備註：外圍暫僅回傳和局 8.0，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 8.5，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "主場加成：雖然 西班牙人 近 5 場僅得 7 分，但主場球迷氣氛有助穩住早段節奏。",
@@ -1736,7 +1736,7 @@
       "leagueEn": "LIGUE 1",
       "code": "ESPN-401876361",
       "home": "土魯斯",
-      "away": "昂熱",
+      "away": "Angers",
       "homeEn": "Toulouse",
       "awayEn": "Angers",
       "kickoff": "01-03 04:00",
@@ -1752,8 +1752,8 @@
         "D"
       ],
       "consensus": "土魯斯 主場略佔上風，建議留意半場走勢與入球大細",
-      "injuryShort": "近況對比：土魯斯 近 5 場 LDLWD（1勝2和2負，5分）vs 昂熱 LWLLL（1勝0和4負，3分）。",
-      "injuryFull": "近況對比：土魯斯 近 5 場 LDLWD（1勝2和2負，5分）vs 昂熱 LWLLL（1勝0和4負，3分）。\n勢均力敵：雙方近 5 場得分差距僅 2 分，預計中場爭奪激烈，勝負或在一球之間。\n盤口備註：外圍暫僅回傳和局 4.6，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryShort": "近況對比：土魯斯 近 5 場 LDLWD（1勝2和2負，5分）vs Angers LWLLL（1勝0和4負，3分）。",
+      "injuryFull": "近況對比：土魯斯 近 5 場 LDLWD（1勝2和2負，5分）vs Angers LWLLL（1勝0和4負，3分）。\n勢均力敵：雙方近 5 場得分差距僅 2 分，預計中場爭奪激烈，勝負或在一球之間。\n盤口備註：外圍暫僅回傳和局 4.6，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "48%",
         "drawPct": "26%",
@@ -1766,19 +1766,19 @@
         "formH": "LWD",
         "formA": "LLL",
         "notes": [
-          "近況對比：土魯斯 近 5 場 LDLWD（1勝2和2負，5分）vs 昂熱 LWLLL（1勝0和4負，3分）。",
+          "近況對比：土魯斯 近 5 場 LDLWD（1勝2和2負，5分）vs Angers LWLLL（1勝0和4負，3分）。",
           "勢均力敵：雙方近 5 場得分差距僅 2 分，預計中場爭奪激烈，勝負或在一球之間。",
           "盤口備註：外圍暫僅回傳和局 4.6，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "得分走勢：土魯斯 近 5 場取得 5 分（1勝2和2負），主場作戰有利先聲奪人。",
-          "進攻效率：模型評估 土魯斯 進攻值為 66，比 昂熱（49）高出 17 點，創造機會能力較強。",
-          "防守表現：土魯斯 防守評分 61，對比 昂熱 的 53，防線相對完整，失球風險較低。",
-          "對手弱點：昂熱 近 5 場錄得 4 場敗仗，作客防守專注力或受考驗。",
+          "進攻效率：模型評估 土魯斯 進攻值為 66，比 Angers（49）高出 17 點，創造機會能力較強。",
+          "防守表現：土魯斯 防守評分 61，對比 Angers 的 53，防線相對完整，失球風險較低。",
+          "對手弱點：Angers 近 5 場錄得 4 場敗仗，作客防守專注力或受考驗。",
           "數據傾向：綜合模型勝率為主 48% / 和 26% / 客 26%，土魯斯 佔有明顯數據優勢。"
         ],
         "cons": [
-          "客隊近況：昂熱 近 5 場 LWLLL（3 分），雖然狀態一般，但穩守反擊仍可能偷襲得手。",
+          "客隊近況：Angers 近 5 場 LWLLL（3 分），雖然狀態一般，但穩守反擊仍可能偷襲得手。",
           "自身隱憂：土魯斯 近 5 場輸足 2 場，後防線穩定性令人擔心。",
           "和局風險：模型估算和局機會達 26%，偏高，需提防兩隊互交白卷或小比分打和。",
           "賽程與體能：法甲 密戰連場，下半場後段雙方體能下滑，容易因失誤失球。",
@@ -2311,7 +2311,7 @@
         "這七支球隊中的四支將於本週末相遇——馬瑟韋爾對陣聖約翰斯通、聖米倫對陣阿伯丁——這些比賽的結果，以及福爾柯克對陣希伯尼安和哈茨對陣基爾馬諾克，再加上鄧迪德比，能夠完全重塑分區的下半區並改變俱樂部的敘事……至少直到下一輪比賽。",
         "曼聯能否實現德比復仇？距離鄧迪能夠連續擊敗曼聯已經過去了 22 年多，但這是周六（格林威治標準時間 12:30）所面臨的榮譽之一。",
         "圖片標題，回放：鄧迪 2-2 鄧迪聯",
-        "2027 年的賽程表從兩場德比開始——一場在鄧迪，一場在格拉斯哥。"
+        "2027 年賽程表以兩場德比開始——一場在鄧迪，一場在格拉斯哥。"
       ],
       "sources": [
         {
@@ -2370,121 +2370,6 @@
         }
       ],
       "verifyQuery": "The surprise contenders in Europe's top leagues"
-    },
-    {
-      "id": "rss_6",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "英超六巨頭的轉會需求，依緊急程度排名",
-      "summary": "一些六大最富有的英超俱樂部在一月份的轉會需要比其他俱樂部更多。我們對最需要採取行動的人進行排名。",
-      "highlights": [
-        "頭條重點：英超六巨頭的轉會需求，依緊急程度排名",
-        "摘要解讀：一些六大最富有的英超俱樂部在一月份的轉會需要比其他俱樂部更多。我們對最需要採取行動的人進行排名。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50925180/january-transfer-window-arsenal-liverpool-chelsea-man-united-city"
-        }
-      ],
-      "verifyQuery": "Transfer needs for the Premier League's Big Six, ranked by urgency"
-    },
-    {
-      "id": "rss_7",
-      "cat": "傷停速報",
-      "impact": "高影響",
-      "impactClass": "tag-tomato",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "路易斯-斯凱利的案例說明了阿爾特塔對阿森納年輕球員的信任",
-      "summary": "米克爾·阿爾特塔（Mikel Arteta）僅將英超首秀交給了五名21歲或以下的球員。",
-      "highlights": [
-        "頭條重點：路易斯-斯凱利的案例說明了阿爾特塔對阿森納年輕球員的信任",
-        "摘要解讀：米克爾·阿爾特塔（Mikel Arteta）僅將英超首秀交給了五名21歲或以下的球員。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50809611/arsenal-mikel-arteta-myles-lewis-skelly"
-        }
-      ],
-      "verifyQuery": "What Lewis-Skelly's case says about Arteta's trust in Arsenal's young players"
-    },
-    {
-      "id": "rss_8",
-      "cat": "傷停速報",
-      "impact": "高影響",
-      "impactClass": "tag-tomato",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "日落隊前鋒塞爾斯在訓練中頭部受傷去世，年僅24歲",
-      "summary": "Mamelodi Sundowns 週五宣布，巴西前鋒阿瑟·塞爾斯 (Arthur Sales) 在訓練中因碰撞頭部受傷 13 天后去世，年僅 24 歲。",
-      "highlights": [
-        "頭條重點：日落隊前鋒塞爾斯在訓練中頭部受傷去世，年僅24歲",
-        "摘要解讀：Mamelodi Sundowns 週五宣布，巴西前鋒阿瑟·塞爾斯 (Arthur Sales) 在訓練中因碰撞頭部受傷 13 天后去世，年僅 24 歲。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50938459/mamelodi-sundowns-arthur-sales"
-        }
-      ],
-      "verifyQuery": "Sundowns striker Sales dies aged 24 after head injury in training"
-    },
-    {
-      "id": "rss_9",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "波切蒂諾：曼聯必須接受俱樂部前球星的批評",
-      "summary": "毛里西奧·波切蒂諾表示，曼聯必須接受俱樂部前球星的批評。",
-      "highlights": [
-        "頭條重點：波切蒂諾：曼聯必須接受俱樂部前球星的批評",
-        "摘要解讀：毛里西奧·波切蒂諾表示，曼聯必須接受俱樂部前球星的批評。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50937693/manchester-united-criticism-club-ex-stars-pochettino"
-        }
-      ],
-      "verifyQuery": "Pochettino: Man United must accept criticism from club's former stars"
-    },
-    {
-      "id": "rss_10",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "ESPN SOCCER · REAL RSS",
-      "title": "皇家馬德里和曼聯就 JJ 加布里埃爾達成協議",
-      "summary": "皇家馬德里和曼聯已就 JJ 加布里埃爾達成協議，兩傢俱樂部均已證實。",
-      "highlights": [
-        "頭條重點：皇家馬德里和曼聯就 JJ 加布里埃爾達成協議",
-        "摘要解讀：皇家馬德里和曼聯已就 JJ 加布里埃爾達成協議，兩傢俱樂部均已證實。",
-        "建議：留意開波前 1 小時官方正選與傷停公佈。"
-      ],
-      "sources": [
-        {
-          "name": "ESPN SOCCER 英文原文 ↗",
-          "url": "https://www.espn.com/soccer/story/_/id/50929590/jj-gabriel-deal-man-united-real-madrid"
-        }
-      ],
-      "verifyQuery": "Real Madrid and Man United agree deal for JJ Gabriel"
     }
   ]
 }
