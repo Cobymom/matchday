@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 20:31 HKT",
+  "updatedAt": "2027-01-01 21:39 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -12,7 +12,7 @@
       "homeEn": "Millwall",
       "awayEn": "Wolverhampton Wanderers",
       "kickoff": "01-01 20:30",
-      "countdown": "直播中 1'",
+      "countdown": "直播中 51'",
       "timestamp": 1798806600,
       "oddsDrop": false,
       "aiPick": false,
@@ -23,14 +23,14 @@
         "D",
         "D"
       ],
-      "consensus": "滾球進行中：現時 米爾沃爾 0-0 狼隊，留意臨場控球與射門",
+      "consensus": "滾球進行中：現時 米爾沃爾 2-0 狼隊，留意臨場控球與射門",
       "injuryShort": "近況對比：米爾沃爾 近 5 場 WWDDD（2勝3和0負，9分）vs 狼隊 DDLDW（1勝3和1負，6分）。",
       "injuryFull": "近況對比：米爾沃爾 近 5 場 WWDDD（2勝3和0負，9分）vs 狼隊 DDLDW（1勝3和1負，6分）。\n和味極濃：兩隊近 5 場夾埋打出 6 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 3.4，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "51%",
         "drawPct": "26%",
         "awayPct": "23%",
-        "advice": "滾球進行中：現時 米爾沃爾 0-0 狼隊，留意臨場控球與射門",
+        "advice": "滾球進行中：現時 米爾沃爾 2-0 狼隊，留意臨場控球與射門",
         "attH": "75",
         "attA": "54",
         "defH": "69",
@@ -76,7 +76,7 @@
       "homeEn": "Abha",
       "awayEn": "Al Fateh",
       "kickoff": "01-01 20:50",
-      "countdown": "未開波",
+      "countdown": "直播中 45'+2'",
       "timestamp": 1798807800,
       "oddsDrop": false,
       "aiPick": false,
@@ -87,14 +87,14 @@
         "L",
         "L"
       ],
-      "consensus": "艾卜哈 主場略佔上風，建議留意半場走勢與入球大細",
+      "consensus": "滾球進行中：現時 艾卜哈 2-0 阿爾法塔赫，留意臨場控球與射門",
       "injuryShort": "近況對比：艾卜哈 近 5 場 LDDLL（0勝2和3負，2分）vs 阿爾法塔赫 LLLWL（1勝0和4負，3分）。",
-      "injuryFull": "近況對比：艾卜哈 近 5 場 LDDLL（0勝2和3負，2分）vs 阿爾法塔赫 LLLWL（1勝0和4負，3分）。\n低迷對決：兩隊近 5 場合計輸咗 7 場，狀態均欠佳，留意哪隊能率先打破悶局。\n盤口備註：外圍暫僅回傳和局 3.6，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：艾卜哈 近 5 場 LDDLL（0勝2和3負，2分）vs 阿爾法塔赫 LLLWL（1勝0和4負，3分）。\n低迷對決：兩隊近 5 場合計輸咗 7 場，狀態均欠佳，留意哪隊能率先打破悶局。\n盤口備註：外圍暫僅回傳和局 3.7，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "39%",
         "drawPct": "26%",
         "awayPct": "35%",
-        "advice": "艾卜哈 主場略佔上風，建議留意半場走勢與入球大細",
+        "advice": "滾球進行中：現時 艾卜哈 2-0 阿爾法塔赫，留意臨場控球與射門",
         "attH": "55",
         "attA": "54",
         "defH": "56",
@@ -104,7 +104,7 @@
         "notes": [
           "近況對比：艾卜哈 近 5 場 LDDLL（0勝2和3負，2分）vs 阿爾法塔赫 LLLWL（1勝0和4負，3分）。",
           "低迷對決：兩隊近 5 場合計輸咗 7 場，狀態均欠佳，留意哪隊能率先打破悶局。",
-          "盤口備註：外圍暫僅回傳和局 3.6，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 3.7，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "主場加成：雖然 艾卜哈 近 5 場僅得 2 分，但主場球迷氣氛有助穩住早段節奏。",
@@ -153,7 +153,7 @@
       ],
       "consensus": "AI 睇好 阿爾阿赫利 客隊不敗／搶分",
       "injuryShort": "近況對比：尼奧姆 SC 近 5 場 LDLLW（1勝1和3負，4分）vs 阿爾阿赫利 WDWWW（4勝1和0負，13分）。",
-      "injuryFull": "近況對比：尼奧姆 SC 近 5 場 LDLLW（1勝1和3負，4分）vs 阿爾阿赫利 WDWWW（4勝1和0負，13分）。\n反客為主：阿爾阿赫利 近 5 場豪取 4 勝，反觀 尼奧姆 SC 主場防線不穩（輸 3 場），需防冷門。\n盤口備註：外圍暫僅回傳和局 3.6，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：尼奧姆 SC 近 5 場 LDLLW（1勝1和3負，4分）vs 阿爾阿赫利 WDWWW（4勝1和0負，13分）。\n反客為主：阿爾阿赫利 近 5 場豪取 4 勝，反觀 尼奧姆 SC 主場防線不穩（輸 3 場），需防冷門。\n盤口備註：外圍暫僅回傳和局 3.9，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "20%",
         "drawPct": "22%",
@@ -168,7 +168,7 @@
         "notes": [
           "近況對比：尼奧姆 SC 近 5 場 LDLLW（1勝1和3負，4分）vs 阿爾阿赫利 WDWWW（4勝1和0負，13分）。",
           "反客為主：阿爾阿赫利 近 5 場豪取 4 勝，反觀 尼奧姆 SC 主場防線不穩（輸 3 場），需防冷門。",
-          "盤口備註：外圍暫僅回傳和局 3.6，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 3.9，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "主場加成：雖然 尼奧姆 SC 近 5 場僅得 4 分，但主場球迷氣氛有助穩住早段節奏。",
@@ -217,7 +217,7 @@
       ],
       "consensus": "伯明罕市 主場略佔上風，建議留意半場走勢與入球大細",
       "injuryShort": "近況對比：伯明罕市 近 5 場 LWLWD（2勝1和2負，7分）vs 朴茨茅斯 LDLLW（1勝1和3負，4分）。",
-      "injuryFull": "近況對比：伯明罕市 近 5 場 LWLWD（2勝1和2負，7分）vs 朴茨茅斯 LDLLW（1勝1和3負，4分）。\n勢均力敵：雙方近 5 場得分差距僅 3 分，預計中場爭奪激烈，勝負或在一球之間。\n盤口備註：外圍暫僅回傳和局 3.8，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：伯明罕市 近 5 場 LWLWD（2勝1和2負，7分）vs 朴茨茅斯 LDLLW（1勝1和3負，4分）。\n勢均力敵：雙方近 5 場得分差距僅 3 分，預計中場爭奪激烈，勝負或在一球之間。\n盤口備註：外圍暫僅回傳和局 3.85，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "51%",
         "drawPct": "26%",
@@ -232,7 +232,7 @@
         "notes": [
           "近況對比：伯明罕市 近 5 場 LWLWD（2勝1和2負，7分）vs 朴茨茅斯 LDLLW（1勝1和3負，4分）。",
           "勢均力敵：雙方近 5 場得分差距僅 3 分，預計中場爭奪激烈，勝負或在一球之間。",
-          "盤口備註：外圍暫僅回傳和局 3.8，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 3.85，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "得分走勢：伯明罕市 近 5 場取得 7 分（2勝1和2負），主場作戰有利先聲奪人。",
@@ -729,7 +729,7 @@
       ],
       "consensus": "西布羅姆維奇 主場略佔上風，建議留意半場走勢與入球大細",
       "injuryShort": "近況對比：西布羅姆維奇 近 5 場 LDWLD（1勝2和2負，5分）vs 斯托克城 DLDWL（1勝2和2負，5分）。",
-      "injuryFull": "近況對比：西布羅姆維奇 近 5 場 LDWLD（1勝2和2負，5分）vs 斯托克城 DLDWL（1勝2和2負，5分）。\n和味極濃：兩隊近 5 場夾埋打出 4 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 3.35，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：西布羅姆維奇 近 5 場 LDWLD（1勝2和2負，5分）vs 斯托克城 DLDWL（1勝2和2負，5分）。\n和味極濃：兩隊近 5 場夾埋打出 4 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 3.25，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "42%",
         "drawPct": "26%",
@@ -744,7 +744,7 @@
         "notes": [
           "近況對比：西布羅姆維奇 近 5 場 LDWLD（1勝2和2負，5分）vs 斯托克城 DLDWL（1勝2和2負，5分）。",
           "和味極濃：兩隊近 5 場夾埋打出 4 場和局，踢法偏保守，入球數可能偏低。",
-          "盤口備註：外圍暫僅回傳和局 3.35，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 3.25，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "得分走勢：西布羅姆維奇 近 5 場取得 5 分（1勝2和2負），主場作戰有利先聲奪人。",
@@ -1433,7 +1433,7 @@
       ],
       "consensus": "阿爾費薩利 主場略佔上風，建議留意半場走勢與入球大細",
       "injuryShort": "近況對比：阿爾費薩利 近 5 場 LWLDL（1勝1和3負，4分）vs 利雅得 LLDLL（0勝1和4負，1分）。",
-      "injuryFull": "近況對比：阿爾費薩利 近 5 場 LWLDL（1勝1和3負，4分）vs 利雅得 LLDLL（0勝1和4負，1分）。\n低迷對決：兩隊近 5 場合計輸咗 7 場，狀態均欠佳，留意哪隊能率先打破悶局。\n盤口備註：外圍暫僅回傳和局 3.6，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：阿爾費薩利 近 5 場 LWLDL（1勝1和3負，4分）vs 利雅得 LLDLL（0勝1和4負，1分）。\n低迷對決：兩隊近 5 場合計輸咗 7 場，狀態均欠佳，留意哪隊能率先打破悶局。\n盤口備註：外圍暫僅回傳和局 3.65，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "51%",
         "drawPct": "26%",
@@ -1448,7 +1448,7 @@
         "notes": [
           "近況對比：阿爾費薩利 近 5 場 LWLDL（1勝1和3負，4分）vs 利雅得 LLDLL（0勝1和4負，1分）。",
           "低迷對決：兩隊近 5 場合計輸咗 7 場，狀態均欠佳，留意哪隊能率先打破悶局。",
-          "盤口備註：外圍暫僅回傳和局 3.6，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 3.65，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "得分走勢：阿爾費薩利 近 5 場取得 4 分（1勝1和3負），主場作戰有利先聲奪人。",
@@ -2250,30 +2250,86 @@
       "league": "英冠",
       "home": "米爾沃爾",
       "away": "狼隊",
-      "homeScore": 0,
+      "homeScore": 2,
       "awayScore": 0,
-      "minute": "1'",
+      "minute": "51'",
       "isReal": true,
       "isFinished": false,
-      "ballX": 36,
+      "ballX": 64,
       "ballY": 50,
-      "side": "away",
+      "side": "home",
       "phase": "attack",
-      "actionText": "[1'] 上半場開始。",
+      "actionText": "[45'] 下半場開始，米爾沃爾 2 比狼隊 0。",
       "stats": {
-        "possH": 50,
-        "shotsH": 0,
-        "shotsA": 0,
-        "onTargetH": 0,
-        "onTargetA": 0,
-        "dangerH": 0,
-        "dangerA": 0,
+        "possH": 36,
+        "shotsH": 5,
+        "shotsA": 7,
+        "onTargetH": 2,
+        "onTargetA": 1,
+        "dangerH": 5,
+        "dangerA": 7,
         "cornersH": 0,
-        "cornersA": 0
+        "cornersA": 5
       },
       "events": [
         {
-          "min": "1'",
+          "min": "45'",
+          "tag": "戰況",
+          "tagClass": "tag-green",
+          "text": "下半場開始，米爾沃爾 2 比狼隊 0。",
+          "side": "home",
+          "evType": "info"
+        },
+        {
+          "min": "45'",
+          "tag": "換人",
+          "tagClass": "tag-steel",
+          "text": "狼隊換人。托蒂·戈麥斯換下耶森·莫斯克拉。",
+          "side": "away",
+          "evType": "subst"
+        },
+        {
+          "min": "40'",
+          "tag": "黃牌",
+          "tagClass": "tag-yellow",
+          "text": "米爾沃爾球員埃爾坎·巴戈特因嚴重犯規而被出示黃牌。",
+          "side": "home",
+          "evType": "card"
+        },
+        {
+          "min": "32'",
+          "tag": "黃牌",
+          "tagClass": "tag-yellow",
+          "text": "米爾沃爾球員傑克庫柏吃到一張黃牌。",
+          "side": "home",
+          "evType": "card"
+        },
+        {
+          "min": "23'",
+          "tag": "入球",
+          "tagClass": "tag-cobalt",
+          "text": "目標！米爾沃爾球員馬蒂斯瑟維斯左腳射門，球從左下角飛進球門，球進了，米爾沃爾 2-0 狼隊。",
+          "side": "home",
+          "evType": "goal"
+        },
+        {
+          "min": "18'",
+          "tag": "黃牌",
+          "tagClass": "tag-yellow",
+          "text": "米爾沃爾球員林登·戴克斯因嚴重犯規而被出示黃牌。",
+          "side": "home",
+          "evType": "card"
+        },
+        {
+          "min": "15'",
+          "tag": "入球",
+          "tagClass": "tag-cobalt",
+          "text": "目標！米爾沃爾球員馬蒂斯·瑟維斯大禁區外左腳射門，球從左下角飛進球門，球進了，球進了，球進了，球進了球，球進了球，球進了球，球進了球門，球進了球，球進了球門，球進了球門，球進了球門，球進了球門，球進了球門，球進了球門，球進了！林登戴克斯 (Lyndon Dykes) 快攻後頭球傳球助攻。",
+          "side": "home",
+          "evType": "goal"
+        },
+        {
+          "min": "51'",
           "tag": "戰況",
           "tagClass": "tag-green",
           "text": "上半場開始。",
@@ -2281,11 +2337,89 @@
           "evType": "info"
         }
       ]
+    },
+    {
+      "id": "espn_live_401900845",
+      "league": "沙職",
+      "home": "艾卜哈",
+      "away": "阿爾法塔赫",
+      "homeScore": 2,
+      "awayScore": 0,
+      "minute": "45'+2'",
+      "isReal": true,
+      "isFinished": false,
+      "ballX": 38,
+      "ballY": 64,
+      "side": "away",
+      "phase": "danger",
+      "actionText": "[23'] 阿里·阿拉米·阿里 (法塔赫) 第23分鐘黃牌",
+      "stats": {
+        "possH": 49,
+        "shotsH": 6,
+        "shotsA": 3,
+        "onTargetH": 3,
+        "onTargetA": 2,
+        "dangerH": 6,
+        "dangerA": 3,
+        "cornersH": 0,
+        "cornersA": 3
+      },
+      "events": [
+        {
+          "min": "23'",
+          "tag": "黃牌",
+          "tagClass": "tag-yellow",
+          "text": "阿里·阿拉米·阿里 (法塔赫) 第23分鐘黃牌",
+          "side": "away",
+          "evType": "card"
+        },
+        {
+          "min": "12'",
+          "tag": "入球",
+          "tagClass": "tag-cobalt",
+          "text": "米奇·巴舒亞伊 (艾卜哈) 點球 - 第 12 分鐘得分",
+          "side": "home",
+          "evType": "goal"
+        },
+        {
+          "min": "5'",
+          "tag": "入球",
+          "tagClass": "tag-cobalt",
+          "text": "米奇·巴舒亞伊 (艾卜哈) 第 5 分鐘進球",
+          "side": "home",
+          "evType": "goal"
+        }
+      ]
     }
   ],
   "news": [
     {
       "id": "rss_1",
+      "cat": "傷停速報",
+      "impact": "高影響",
+      "impactClass": "tag-tomato",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "BBC SPORT · REAL RSS",
+      "title": "我們在莫耶斯聊天中討論了以下傳奇人物 - 馬雷斯卡",
+      "summary": "曼城主教練恩佐·馬雷斯卡表示，他與愛華頓隊主帥大衛·莫耶斯談論了接替俱樂部傳奇人物所面臨的挑戰，並承認比前任瓜迪奧拉「很難做得更好」。",
+      "highlights": [
+        "自從弗格森最後一個賽季以來，曼聯一直未能贏得英超冠軍，並在聖誕節那天墊底。",
+        "溫格此前執掌槍手22年，法國人收穫了17座獎杯，但上賽季在米克爾·阿爾特塔的帶領下才贏得了自2003-04賽季以來的首個聯賽冠軍。",
+        "馬雷斯卡透露，在周二與默西塞德郡互交白卷後，他已與愛華頓隊的隊友大衛·莫耶斯討論了接替俱樂部傳奇人物的挑戰。",
+        "莫耶斯於 2013 年接替弗格森爵士執掌老特拉福德球場，此前他的蘇格蘭同胞在 26 年內令人難以置信地奪得了 38 座獎杯，但上任僅 10 個月就被解僱。",
+        "在馬雷斯卡的帶領下，曼城在英超聯賽中排名第二，落後領頭羊阿森納六分。他們正在爭奪歐冠聯賽階段的前八名，這樣就可以避免附加賽，並且已經進入了第二階段。"
+      ],
+      "sources": [
+        {
+          "name": "BBC SPORT 英文原文 ↗",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "verifyQuery": "We discussed following legends - Maresca on Moyes chat"
+    },
+    {
+      "id": "rss_2",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -2310,7 +2444,7 @@
       "verifyQuery": "The surprise contenders in Europe's top leagues"
     },
     {
-      "id": "rss_2",
+      "id": "rss_3",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -2335,7 +2469,7 @@
       "verifyQuery": "The men's footballers who could be on the move in January"
     },
     {
-      "id": "rss_3",
+      "id": "rss_4",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -2360,31 +2494,6 @@
       "verifyQuery": "Sutton's predictions v singer-songwriter & Spurs fan Nippa"
     },
     {
-      "id": "rss_4",
-      "cat": "傷停速報",
-      "impact": "高影響",
-      "impactClass": "tag-tomato",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "BBC SPORT · REAL RSS",
-      "title": "愛華頓將與西班牙人前鋒費爾南德斯展開談判",
-      "summary": "西班牙人隊已允許愛華頓與前鋒羅伯托·費爾南德斯討論一月份的轉會事宜。",
-      "highlights": [
-        "西班牙人隊已經允許愛華頓與西班牙前鋒羅伯托·費爾南德斯討論一月份的轉會事宜。",
-        "憑藉2900萬英鎊的解約金條款，這位24歲的球員成為了包括曼聯和熱刺在內的多傢俱樂部的目標。",
-        "儘管尚未提交正式報價，但愛華頓已承諾觸發該條款。",
-        "然而，這一承諾意味著西班牙人隊將允許英超球隊與費爾南德斯展開談判，費爾南德斯在十月份贏得了他兩次代表西班牙國家隊比賽中的第一次。",
-        "任何轉會都不太可能在本週末完成，尤其是在愛華頓於 1 月 1 日造訪列斯聯參加 2027 年首場英超比賽之前。"
-      ],
-      "sources": [
-        {
-          "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "verifyQuery": "Everton to open talks with Espanyol striker Fernandez"
-    },
-    {
       "id": "rss_5",
       "cat": "盤口風聲",
       "impact": "參考",
@@ -2392,22 +2501,22 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "皇家馬德里同意簽下 16 歲的加布里埃爾，合約為期三年",
-      "summary": "皇家馬德里同意與曼聯備受好評的前鋒 JJ 加布里埃爾簽訂為期三年的合約。",
+      "title": "查爾頓簽下前白禮頓邊鋒馬奇",
+      "summary": "Charlton Athletic sign former Brighton winger Solly March on a short-term deal.",
       "highlights": [
-        "到了 2025 年 4 月，他早期的承諾引起了極大關注，在 18 歲以下青年隊 13-1 戰勝列斯聯的比賽中，他在最後時刻替補上場，梅開二度。",
-        "當 2025-26 賽季英超 U-18 賽季開始時，加布里埃爾年僅 14 歲，但他最終成為聯盟年度最佳球員。在整個賽季的大部分時間裡，他似乎注定會成為最佳射手。",
-        "從來沒有解釋過為什麼加布里埃爾被排除在曼聯歐冠A隊名單之外。如果他能入選，他就能在 9 月 10 日對陣沙巴 FK 的比賽中首次亮相，這場比賽卡里克的球隊在 72 分鐘內全部 5 名替補上場的情況下以 4-0 獲勝。",
-        "JJ加布里埃爾表示，在皇家馬德里同意與曼聯簽下這位備受好評的前鋒簽訂為期三年的合約後，他「實現了一個夢想」。",
-        "這位16歲的球員從未參加過成年隊的正式比賽，他於9月份離開了曼聯，在退休後一直在西班牙獨自訓練。"
+        "英冠球隊查爾頓競技隊以短期合約簽下了前白禮頓邊鋒索利·馬奇。",
+        "從2013年到上季末離開，馬奇為海鷗隊出賽300次，其中在英超聯賽中出賽194次。",
+        "「成敗」—冠軍轉會窗口預覽",
+        "瓊斯告訴查爾頓的網站：「我們希望他能早些出場，但他受了輕傷，這導致了他的首發時間推遲。」 , 外部",
+        "「我們希望他為球隊增添真正的實力。他擁有出色的血統——我在白禮頓與他共事，事實證明他是一名頂級球員。"
       ],
       "sources": [
         {
           "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/sport/football/articles/cxp88d34lpgqo?at_medium=RSS&at_campaign=rss"
         }
       ],
-      "verifyQuery": "Real Madrid agree to sign Gabriel, 16, on three-year deal"
+      "verifyQuery": "Charlton sign former Brighton winger March"
     }
   ]
 }
