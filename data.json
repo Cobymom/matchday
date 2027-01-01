@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02 01:21 HKT",
+  "updatedAt": "2027-01-02 01:55 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -1113,7 +1113,7 @@
       ],
       "consensus": "AI 睇好 華倫西亞 客隊不敗／搶分",
       "injuryShort": "近況對比：萊萬特 近 5 場 DDLLL（0勝2和3負，2分）vs 華倫西亞 DWDWW（3勝2和0負，11分）。",
-      "injuryFull": "近況對比：萊萬特 近 5 場 DDLLL（0勝2和3負，2分）vs 華倫西亞 DWDWW（3勝2和0負，11分）。\n反客為主：華倫西亞 近 5 場豪取 3 勝，反觀 萊萬特 主場防線不穩（輸 3 場），需防冷門。\n盤口備註：外圍暫僅回傳和局 3.3，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：萊萬特 近 5 場 DDLLL（0勝2和3負，2分）vs 華倫西亞 DWDWW（3勝2和0負，11分）。\n反客為主：華倫西亞 近 5 場豪取 3 勝，反觀 萊萬特 主場防線不穩（輸 3 場），需防冷門。\n盤口備註：外圍暫僅回傳和局 3.25，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "20%",
         "drawPct": "22%",
@@ -1128,7 +1128,7 @@
         "notes": [
           "近況對比：萊萬特 近 5 場 DDLLL（0勝2和3負，2分）vs 華倫西亞 DWDWW（3勝2和0負，11分）。",
           "反客為主：華倫西亞 近 5 場豪取 3 勝，反觀 萊萬特 主場防線不穩（輸 3 場），需防冷門。",
-          "盤口備註：外圍暫僅回傳和局 3.3，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 3.25，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "主場加成：雖然 萊萬特 近 5 場僅得 2 分，但主場球迷氣氛有助穩住早段節奏。",
@@ -2273,6 +2273,31 @@
     },
     {
       "id": "rss_2",
+      "cat": "傷停速報",
+      "impact": "高影響",
+      "impactClass": "tag-tomato",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "BBC SPORT · REAL RSS",
+      "title": "24歲巴西前鋒塞爾斯在訓練中頭部受傷不治身亡",
+      "summary": "巴西前鋒阿瑟·塞爾斯在上個月的一次訓練中頭部嚴重受傷後去世，享年 24 歲。",
+      "highlights": [
+        "塞爾斯最後一次代表日落隊出賽是在上個月卡達舉行的國際米蘭洲際盃決賽中，日落隊以2-0輸給巴黎聖日耳曼隊，也就是事件發生的三天前。",
+        "巴西前鋒阿瑟·塞爾斯在上個月的一次訓練中頭部嚴重受傷後去世，享年 24 歲。",
+        "南非英超球隊馬梅洛迪日落隊週五通過一份聲明宣布了塞爾斯的去世，並表示俱樂部對球員的去世「深感悲痛」。",
+        "12 月 19 日，Sundowns 隊在開普敦為對陣斯泰倫博斯的聯賽做準備時，Sales 捲入了一場碰撞事故。",
+        "他立即被送往該市的一家醫院，在那裡接受了兩次手術，並仍在重症監護室接受治療。"
+      ],
+      "sources": [
+        {
+          "name": "BBC SPORT 英文原文 ↗",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "verifyQuery": "Brazilian striker Sales, 24, dies after suffering head injury in training"
+    },
+    {
+      "id": "rss_3",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -2282,8 +2307,8 @@
       "title": "著眼前六同時面臨降級──英超悖論",
       "summary": "新的一年，新的希望和夢想，但蘇格蘭英超同樣令人愉快地混亂。",
       "highlights": [
-        "可以预见的是，尽管埃布罗克斯球场的事件将会掩盖其他地方发生的事情，但这并不是说其他​​五场比赛中没有足够的阴谋。",
-        "这七支球队中的四支将于本周末相遇——马瑟韦尔对阵圣约翰斯通、圣米伦对阵阿伯丁——这些比赛的结果，以及福尔柯克对阵希伯尼安和哈茨对阵基尔马诺克，再加上邓迪德比，能够完全重塑分区的下半区并改变俱乐部的叙事……至少直到下一轮比赛。",
+        "可以預見的是，儘管埃布羅克斯球場的事件將會掩蓋其他地方發生的事情，但這並不是說其他五場比賽中沒有足夠的陰謀。",
+        "這七支球隊中的四支將於本週末相遇——馬瑟韋爾對陣聖約翰斯通、聖米倫對陣阿伯丁——這些比賽的結果，以及福爾柯克對陣希伯尼安和哈茨對陣基爾馬諾克，再加上鄧迪德比，能夠完全重塑分區的下半區並改變俱樂部的敘事……至少直到下一輪比賽。",
         "曼聯能否實現德比復仇？距離鄧迪能夠連續擊敗曼聯已經過去了 22 年多，但這是周六（格林威治標準時間 12:30）所面臨的榮譽之一。",
         "圖片標題，回放：鄧迪 2-2 鄧迪聯",
         "2027 年的賽程表從兩場德比開始——一場在鄧迪，一場在格拉斯哥。"
@@ -2297,7 +2322,7 @@
       "verifyQuery": "Eyeing top six & facing relegation at same time - the Premiership paradox"
     },
     {
-      "id": "rss_3",
+      "id": "rss_4",
       "cat": "傷停速報",
       "impact": "高影響",
       "impactClass": "tag-tomato",
@@ -2322,7 +2347,7 @@
       "verifyQuery": "We discussed following legends - Maresca on Moyes chat"
     },
     {
-      "id": "rss_4",
+      "id": "rss_5",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -2347,29 +2372,119 @@
       "verifyQuery": "The surprise contenders in Europe's top leagues"
     },
     {
-      "id": "rss_5",
+      "id": "rss_6",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "BBC SPORT · REAL RSS",
-      "title": "可能在一月份轉會的男子足球運動員",
-      "summary": "BBC體育頻道關注了一些可能在國際米蘭轉會窗口轉會的男明星球員。",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "英超六巨頭的轉會需求，依緊急程度排名",
+      "summary": "一些六大最富有的英超俱樂部在一月份的轉會需要比其他俱樂部更多。我們對最需要採取行動的人進行排名。",
       "highlights": [
-        "英超俱樂部必須在 2 月 1 日星期一 23:00 GMT 之前完成交易。",
-        "轉會窗口已經打開，一如既往，有許多球員出於各種原因尋求轉會。",
-        "上個賽季，英格蘭頂級俱樂部在國際米蘭的支出超過3.97億英鎊，與2025年1月的3.7億英鎊支出相似。",
-        "可能拯救俱樂部賽季的潛在前鋒簽約",
-        "首先，我們將從那些想要再次參加常規足球比賽而需要轉會的球員開始。"
+        "頭條重點：英超六巨頭的轉會需求，依緊急程度排名",
+        "摘要解讀：一些六大最富有的英超俱樂部在一月份的轉會需要比其他俱樂部更多。我們對最需要採取行動的人進行排名。",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
       ],
       "sources": [
         {
-          "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss"
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50925180/january-transfer-window-arsenal-liverpool-chelsea-man-united-city"
         }
       ],
-      "verifyQuery": "The men's footballers who could be on the move in January"
+      "verifyQuery": "Transfer needs for the Premier League's Big Six, ranked by urgency"
+    },
+    {
+      "id": "rss_7",
+      "cat": "傷停速報",
+      "impact": "高影響",
+      "impactClass": "tag-tomato",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "路易斯-斯凱利的案例說明了阿爾特塔對阿森納年輕球員的信任",
+      "summary": "米克爾·阿爾特塔（Mikel Arteta）僅將英超首秀交給了五名21歲或以下的球員。",
+      "highlights": [
+        "頭條重點：路易斯-斯凱利的案例說明了阿爾特塔對阿森納年輕球員的信任",
+        "摘要解讀：米克爾·阿爾特塔（Mikel Arteta）僅將英超首秀交給了五名21歲或以下的球員。",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50809611/arsenal-mikel-arteta-myles-lewis-skelly"
+        }
+      ],
+      "verifyQuery": "What Lewis-Skelly's case says about Arteta's trust in Arsenal's young players"
+    },
+    {
+      "id": "rss_8",
+      "cat": "傷停速報",
+      "impact": "高影響",
+      "impactClass": "tag-tomato",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "日落隊前鋒塞爾斯在訓練中頭部受傷去世，年僅24歲",
+      "summary": "Mamelodi Sundowns 週五宣布，巴西前鋒阿瑟·塞爾斯 (Arthur Sales) 在訓練中因碰撞頭部受傷 13 天后去世，年僅 24 歲。",
+      "highlights": [
+        "頭條重點：日落隊前鋒塞爾斯在訓練中頭部受傷去世，年僅24歲",
+        "摘要解讀：Mamelodi Sundowns 週五宣布，巴西前鋒阿瑟·塞爾斯 (Arthur Sales) 在訓練中因碰撞頭部受傷 13 天后去世，年僅 24 歲。",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50938459/mamelodi-sundowns-arthur-sales"
+        }
+      ],
+      "verifyQuery": "Sundowns striker Sales dies aged 24 after head injury in training"
+    },
+    {
+      "id": "rss_9",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "波切蒂諾：曼聯必須接受俱樂部前球星的批評",
+      "summary": "毛里西奧·波切蒂諾表示，曼聯必須接受俱樂部前球星的批評。",
+      "highlights": [
+        "頭條重點：波切蒂諾：曼聯必須接受俱樂部前球星的批評",
+        "摘要解讀：毛里西奧·波切蒂諾表示，曼聯必須接受俱樂部前球星的批評。",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50937693/manchester-united-criticism-club-ex-stars-pochettino"
+        }
+      ],
+      "verifyQuery": "Pochettino: Man United must accept criticism from club's former stars"
+    },
+    {
+      "id": "rss_10",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "皇家馬德里和曼聯就 JJ 加布里埃爾達成協議",
+      "summary": "皇家馬德里和曼聯已就 JJ 加布里埃爾達成協議，兩傢俱樂部均已證實。",
+      "highlights": [
+        "頭條重點：皇家馬德里和曼聯就 JJ 加布里埃爾達成協議",
+        "摘要解讀：皇家馬德里和曼聯已就 JJ 加布里埃爾達成協議，兩傢俱樂部均已證實。",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50929590/jj-gabriel-deal-man-united-real-madrid"
+        }
+      ],
+      "verifyQuery": "Real Madrid and Man United agree deal for JJ Gabriel"
     }
   ]
 }
