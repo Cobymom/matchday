@@ -1,71 +1,7 @@
 {
-  "updatedAt": "2027-01-01 22:29 HKT",
+  "updatedAt": "2027-01-01 23:15 HKT",
   "liveIsReal": true,
   "matches": [
-    {
-      "id": "espn_401900845",
-      "league": "沙職",
-      "leagueEn": "SAUDI PRO",
-      "code": "ESPN-401900845",
-      "home": "艾卜哈",
-      "away": "阿爾法塔赫",
-      "homeEn": "Abha",
-      "awayEn": "Al Fateh",
-      "kickoff": "01-01 20:50",
-      "countdown": "直播中 80'",
-      "timestamp": 1798807800,
-      "oddsDrop": false,
-      "aiPick": false,
-      "formHome": [
-        "L",
-        "D",
-        "D",
-        "L",
-        "L"
-      ],
-      "consensus": "滾球進行中：現時 艾卜哈 2-0 阿爾法塔赫，留意臨場控球與射門",
-      "injuryShort": "近況對比：艾卜哈 近 5 場 LDDLL（0勝2和3負，2分）vs 阿爾法塔赫 LLLWL（1勝0和4負，3分）。",
-      "injuryFull": "近況對比：艾卜哈 近 5 場 LDDLL（0勝2和3負，2分）vs 阿爾法塔赫 LLLWL（1勝0和4負，3分）。\n低迷對決：兩隊近 5 場合計輸咗 7 場，狀態均欠佳，留意哪隊能率先打破悶局。\n盤口備註：外圍暫僅回傳和局 3.7，主客勝未齊，落注前請先看馬會官方賠率。",
-      "predDetail": {
-        "homePct": "39%",
-        "drawPct": "26%",
-        "awayPct": "35%",
-        "advice": "滾球進行中：現時 艾卜哈 2-0 阿爾法塔赫，留意臨場控球與射門",
-        "attH": "55",
-        "attA": "54",
-        "defH": "56",
-        "defA": "53",
-        "formH": "DLL",
-        "formA": "LWL",
-        "notes": [
-          "近況對比：艾卜哈 近 5 場 LDDLL（0勝2和3負，2分）vs 阿爾法塔赫 LLLWL（1勝0和4負，3分）。",
-          "低迷對決：兩隊近 5 場合計輸咗 7 場，狀態均欠佳，留意哪隊能率先打破悶局。",
-          "盤口備註：外圍暫僅回傳和局 3.7，主客勝未齊，落注前請先看馬會官方賠率。"
-        ],
-        "pros": [
-          "主場加成：雖然 艾卜哈 近 5 場僅得 2 分，但主場球迷氣氛有助穩住早段節奏。",
-          "進攻效率：模型評估 艾卜哈 進攻值為 55，比 阿爾法塔赫（54）高出 1 點，創造機會能力較強。",
-          "防守表現：艾卜哈 防守評分 56，對比 阿爾法塔赫 的 53，防線相對完整，失球風險較低。",
-          "對手弱點：阿爾法塔赫 近 5 場錄得 4 場敗仗，作客防守專注力或受考驗。",
-          "數據傾向：綜合模型勝率為主 39% / 和 26% / 客 35%，艾卜哈 具備搶分條件。"
-        ],
-        "cons": [
-          "客隊近況：阿爾法塔赫 近 5 場 LLLWL（3 分），雖然狀態一般，但穩守反擊仍可能偷襲得手。",
-          "自身隱憂：艾卜哈 近 5 場輸足 3 場，後防線穩定性令人擔心。",
-          "和局風險：模型估算和局機會達 26%，偏高，需提防兩隊互交白卷或小比分打和。",
-          "賽程與體能：沙職 密戰連場，下半場後段雙方體能下滑，容易因失誤失球。",
-          "資訊限制：目前未有齊全主客和賠率，實際市場資金流向有待馬會官方核對。"
-        ]
-      },
-      "markets": {
-        "had": [],
-        "hdc": [],
-        "hilo": [],
-        "corners": [],
-        "fha": [],
-        "crs": []
-      }
-    },
     {
       "id": "espn_401900838",
       "league": "沙職",
@@ -76,7 +12,7 @@
       "homeEn": "Neom SC",
       "awayEn": "Al Ahli",
       "kickoff": "01-01 22:00",
-      "countdown": "直播中 28'",
+      "countdown": "直播中 57'",
       "timestamp": 1798812000,
       "oddsDrop": false,
       "aiPick": false,
@@ -87,14 +23,14 @@
         "L",
         "W"
       ],
-      "consensus": "滾球進行中：現時 尼奧姆 SC 0-1 阿爾阿赫利，留意臨場控球與射門",
+      "consensus": "滾球進行中：現時 尼奧姆 SC 1-2 阿爾阿赫利，留意臨場控球與射門",
       "injuryShort": "近況對比：尼奧姆 SC 近 5 場 LDLLW（1勝1和3負，4分）vs 阿爾阿赫利 WDWWW（4勝1和0負，13分）。",
       "injuryFull": "近況對比：尼奧姆 SC 近 5 場 LDLLW（1勝1和3負，4分）vs 阿爾阿赫利 WDWWW（4勝1和0負，13分）。\n反客為主：阿爾阿赫利 近 5 場豪取 4 勝，反觀 尼奧姆 SC 主場防線不穩（輸 3 場），需防冷門。\n盤口備註：外圍暫僅回傳和局 3.9，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "20%",
         "drawPct": "22%",
         "awayPct": "58%",
-        "advice": "滾球進行中：現時 尼奧姆 SC 0-1 阿爾阿赫利，留意臨場控球與射門",
+        "advice": "滾球進行中：現時 尼奧姆 SC 1-2 阿爾阿赫利，留意臨場控球與射門",
         "attH": "50",
         "attA": "85",
         "defH": "58",
@@ -140,7 +76,7 @@
       "homeEn": "Birmingham City",
       "awayEn": "Portsmouth",
       "kickoff": "01-01 23:00",
-      "countdown": "未開波",
+      "countdown": "直播中 14'",
       "timestamp": 1798815600,
       "oddsDrop": false,
       "aiPick": false,
@@ -151,14 +87,14 @@
         "W",
         "D"
       ],
-      "consensus": "伯明罕市 主場略佔上風，建議留意半場走勢與入球大細",
+      "consensus": "滾球進行中：現時 伯明罕市 0-0 朴茨茅斯，留意臨場控球與射門",
       "injuryShort": "近況對比：伯明罕市 近 5 場 LWLWD（2勝1和2負，7分）vs 朴茨茅斯 LDLLW（1勝1和3負，4分）。",
       "injuryFull": "近況對比：伯明罕市 近 5 場 LWLWD（2勝1和2負，7分）vs 朴茨茅斯 LDLLW（1勝1和3負，4分）。\n勢均力敵：雙方近 5 場得分差距僅 3 分，預計中場爭奪激烈，勝負或在一球之間。\n盤口備註：外圍暫僅回傳和局 4.1，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "51%",
         "drawPct": "26%",
         "awayPct": "23%",
-        "advice": "伯明罕市 主場略佔上風，建議留意半場走勢與入球大細",
+        "advice": "滾球進行中：現時 伯明罕市 0-0 朴茨茅斯，留意臨場控球與射門",
         "attH": "71",
         "attA": "50",
         "defH": "63",
@@ -204,7 +140,7 @@
       "homeEn": "Bristol City",
       "awayEn": "West Ham United",
       "kickoff": "01-01 23:00",
-      "countdown": "未開波",
+      "countdown": "直播中 15'",
       "timestamp": 1798815600,
       "oddsDrop": false,
       "aiPick": false,
@@ -215,14 +151,14 @@
         "L",
         "L"
       ],
-      "consensus": "AI 睇好 韋斯咸 客隊不敗／搶分",
+      "consensus": "滾球進行中：現時 布里斯托市 0-1 韋斯咸，留意臨場控球與射門",
       "injuryShort": "近況對比：布里斯托市 近 5 場 DDLLL（0勝2和3負，2分）vs 韋斯咸 WDWWL（3勝1和1負，10分）。",
-      "injuryFull": "近況對比：布里斯托市 近 5 場 DDLLL（0勝2和3負，2分）vs 韋斯咸 WDWWL（3勝1和1負，10分）。\n反客為主：韋斯咸 近 5 場豪取 3 勝，反觀 布里斯托市 主場防線不穩（輸 3 場），需防冷門。\n盤口備註：外圍暫僅回傳和局 4.1，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：布里斯托市 近 5 場 DDLLL（0勝2和3負，2分）vs 韋斯咸 WDWWL（3勝1和1負，10分）。\n反客為主：韋斯咸 近 5 場豪取 3 勝，反觀 布里斯托市 主場防線不穩（輸 3 場），需防冷門。\n盤口備註：外圍暫僅回傳和局 4.2，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "20%",
         "drawPct": "22%",
         "awayPct": "58%",
-        "advice": "AI 睇好 韋斯咸 客隊不敗／搶分",
+        "advice": "滾球進行中：現時 布里斯托市 0-1 韋斯咸，留意臨場控球與射門",
         "attH": "46",
         "attA": "79",
         "defH": "56",
@@ -232,7 +168,7 @@
         "notes": [
           "近況對比：布里斯托市 近 5 場 DDLLL（0勝2和3負，2分）vs 韋斯咸 WDWWL（3勝1和1負，10分）。",
           "反客為主：韋斯咸 近 5 場豪取 3 勝，反觀 布里斯托市 主場防線不穩（輸 3 場），需防冷門。",
-          "盤口備註：外圍暫僅回傳和局 4.1，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 4.2，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "主場加成：雖然 布里斯托市 近 5 場僅得 2 分，但主場球迷氣氛有助穩住早段節奏。",
@@ -268,7 +204,7 @@
       "homeEn": "Derby County",
       "awayEn": "Blackburn Rovers",
       "kickoff": "01-01 23:00",
-      "countdown": "未開波",
+      "countdown": "直播中 14'",
       "timestamp": 1798815600,
       "oddsDrop": false,
       "aiPick": false,
@@ -279,14 +215,14 @@
         "W",
         "W"
       ],
-      "consensus": "AI 睇好 德比郡 主勝（或讓球主勝）",
+      "consensus": "滾球進行中：現時 德比郡 0-0 布萊克本流浪者隊，留意臨場控球與射門",
       "injuryShort": "近況對比：德比郡 近 5 場 DDDWW（2勝3和0負，9分）vs 布萊克本流浪者隊 DLLLD（0勝2和3負，2分）。",
       "injuryFull": "近況對比：德比郡 近 5 場 DDDWW（2勝3和0負，9分）vs 布萊克本流浪者隊 DLLLD（0勝2和3負，2分）。\n和味極濃：兩隊近 5 場夾埋打出 5 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 3.35，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "63%",
         "drawPct": "22%",
         "awayPct": "15%",
-        "advice": "AI 睇好 德比郡 主勝（或讓球主勝）",
+        "advice": "滾球進行中：現時 德比郡 0-0 布萊克本流浪者隊，留意臨場控球與射門",
         "attH": "81",
         "attA": "42",
         "defH": "69",
@@ -332,7 +268,7 @@
       "homeEn": "Middlesbrough",
       "awayEn": "Preston North End",
       "kickoff": "01-01 23:00",
-      "countdown": "未開波",
+      "countdown": "直播中 14'",
       "timestamp": 1798815600,
       "oddsDrop": false,
       "aiPick": false,
@@ -343,14 +279,14 @@
         "W",
         "W"
       ],
-      "consensus": "AI 睇好 米德爾斯堡 主勝（或讓球主勝）",
+      "consensus": "滾球進行中：現時 米德爾斯堡 0-0 普雷斯頓北端，留意臨場控球與射門",
       "injuryShort": "近況對比：米德爾斯堡 近 5 場 DLWWW（3勝1和1負，10分）vs 普雷斯頓北端 WDDLL（1勝2和2負，5分）。",
       "injuryFull": "近況對比：米德爾斯堡 近 5 場 DLWWW（3勝1和1負，10分）vs 普雷斯頓北端 WDDLL（1勝2和2負，5分）。\n強弱懸殊：米德爾斯堡 近期贏波率達 60%，而 普雷斯頓北端 近 5 場輸足 2 場，主隊搶攻勢頭明顯。\n盤口備註：外圍暫僅回傳和局 5.5，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "57%",
         "drawPct": "22%",
         "awayPct": "21%",
-        "advice": "AI 睇好 米德爾斯堡 主勝（或讓球主勝）",
+        "advice": "滾球進行中：現時 米德爾斯堡 0-0 普雷斯頓北端，留意臨場控球與射門",
         "attH": "80",
         "attA": "51",
         "defH": "68",
@@ -396,7 +332,7 @@
       "homeEn": "Norwich City",
       "awayEn": "Lincoln City",
       "kickoff": "01-01 23:00",
-      "countdown": "未開波",
+      "countdown": "直播中 13'",
       "timestamp": 1798815600,
       "oddsDrop": false,
       "aiPick": false,
@@ -407,14 +343,14 @@
         "D",
         "D"
       ],
-      "consensus": "諾維奇城 主場略佔上風，建議留意半場走勢與入球大細",
+      "consensus": "滾球進行中：現時 諾維奇城 0-0 林肯城，留意臨場控球與射門",
       "injuryShort": "近況對比：諾維奇城 近 5 場 DDWDD（1勝4和0負，7分）vs 林肯城 LDDDW（1勝3和1負，6分）。",
-      "injuryFull": "近況對比：諾維奇城 近 5 場 DDWDD（1勝4和0負，7分）vs 林肯城 LDDDW（1勝3和1負，6分）。\n和味極濃：兩隊近 5 場夾埋打出 7 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 4.1，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：諾維奇城 近 5 場 DDWDD（1勝4和0負，7分）vs 林肯城 LDDDW（1勝3和1負，6分）。\n和味極濃：兩隊近 5 場夾埋打出 7 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 4.2，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "45%",
         "drawPct": "26%",
         "awayPct": "29%",
-        "advice": "諾維奇城 主場略佔上風，建議留意半場走勢與入球大細",
+        "advice": "滾球進行中：現時 諾維奇城 0-0 林肯城，留意臨場控球與射門",
         "attH": "68",
         "attA": "57",
         "defH": "67",
@@ -424,7 +360,7 @@
         "notes": [
           "近況對比：諾維奇城 近 5 場 DDWDD（1勝4和0負，7分）vs 林肯城 LDDDW（1勝3和1負，6分）。",
           "和味極濃：兩隊近 5 場夾埋打出 7 場和局，踢法偏保守，入球數可能偏低。",
-          "盤口備註：外圍暫僅回傳和局 4.1，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 4.2，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "得分走勢：諾維奇城 近 5 場取得 7 分（1勝4和0負），主場作戰有利先聲奪人。",
@@ -460,7 +396,7 @@
       "homeEn": "Southampton",
       "awayEn": "Cardiff City",
       "kickoff": "01-01 23:00",
-      "countdown": "未開波",
+      "countdown": "直播中 15'",
       "timestamp": 1798815600,
       "oddsDrop": false,
       "aiPick": false,
@@ -471,14 +407,14 @@
         "L",
         "D"
       ],
-      "consensus": "AI 睇好 卡迪夫城 客隊不敗／搶分",
+      "consensus": "滾球進行中：現時 修咸頓 0-0 卡迪夫城，留意臨場控球與射門",
       "injuryShort": "近況對比：修咸頓 近 5 場 LLWLD（1勝1和3負，4分）vs 卡迪夫城 WLWWD（3勝1和1負，10分）。",
       "injuryFull": "近況對比：修咸頓 近 5 場 LLWLD（1勝1和3負，4分）vs 卡迪夫城 WLWWD（3勝1和1負，10分）。\n反客為主：卡迪夫城 近 5 場豪取 3 勝，反觀 修咸頓 主場防線不穩（輸 3 場），需防冷門。\n盤口備註：外圍暫僅回傳和局 4.3，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "24%",
         "drawPct": "22%",
         "awayPct": "54%",
-        "advice": "AI 睇好 卡迪夫城 客隊不敗／搶分",
+        "advice": "滾球進行中：現時 修咸頓 0-0 卡迪夫城，留意臨場控球與射門",
         "attH": "52",
         "attA": "77",
         "defH": "58",
@@ -524,7 +460,7 @@
       "homeEn": "Swansea City",
       "awayEn": "Charlton Athletic",
       "kickoff": "01-01 23:00",
-      "countdown": "未開波",
+      "countdown": "直播中 13'",
       "timestamp": 1798815600,
       "oddsDrop": false,
       "aiPick": false,
@@ -535,14 +471,14 @@
         "D",
         "L"
       ],
-      "consensus": "斯旺西市 主場略佔上風，建議留意半場走勢與入球大細",
+      "consensus": "滾球進行中：現時 斯旺西市 1-0 查爾頓競技，留意臨場控球與射門",
       "injuryShort": "近況對比：斯旺西市 近 5 場 DDDDL（0勝4和1負，4分）vs 查爾頓競技 LWDDL（1勝2和2負，5分）。",
       "injuryFull": "近況對比：斯旺西市 近 5 場 DDDDL（0勝4和1負，4分）vs 查爾頓競技 LWDDL（1勝2和2負，5分）。\n和味極濃：兩隊近 5 場夾埋打出 6 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 4.0，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "39%",
         "drawPct": "26%",
         "awayPct": "35%",
-        "advice": "斯旺西市 主場略佔上風，建議留意半場走勢與入球大細",
+        "advice": "滾球進行中：現時 斯旺西市 1-0 查爾頓競技，留意臨場控球與射門",
         "attH": "59",
         "attA": "58",
         "defH": "62",
@@ -588,7 +524,7 @@
       "homeEn": "Watford",
       "awayEn": "Queens Park Rangers",
       "kickoff": "01-01 23:00",
-      "countdown": "未開波",
+      "countdown": "直播中 15'",
       "timestamp": 1798815600,
       "oddsDrop": false,
       "aiPick": false,
@@ -599,14 +535,14 @@
         "L",
         "D"
       ],
-      "consensus": "沃特福德 主場略佔上風，建議留意半場走勢與入球大細",
+      "consensus": "滾球進行中：現時 沃特福德 0-1 格拉斯哥流浪，留意臨場控球與射門",
       "injuryShort": "近況對比：沃特福德 近 5 場 DDWLD（1勝3和1負，6分）vs 格拉斯哥流浪 DDLWL（1勝2和2負，5分）。",
-      "injuryFull": "近況對比：沃特福德 近 5 場 DDWLD（1勝3和1負，6分）vs 格拉斯哥流浪 DDLWL（1勝2和2負，5分）。\n和味極濃：兩隊近 5 場夾埋打出 5 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 3.55，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：沃特福德 近 5 場 DDWLD（1勝3和1負，6分）vs 格拉斯哥流浪 DDLWL（1勝2和2負，5分）。\n和味極濃：兩隊近 5 場夾埋打出 5 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 3.6，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "45%",
         "drawPct": "26%",
         "awayPct": "29%",
-        "advice": "沃特福德 主場略佔上風，建議留意半場走勢與入球大細",
+        "advice": "滾球進行中：現時 沃特福德 0-1 格拉斯哥流浪，留意臨場控球與射門",
         "attH": "66",
         "attA": "55",
         "defH": "64",
@@ -616,7 +552,7 @@
         "notes": [
           "近況對比：沃特福德 近 5 場 DDWLD（1勝3和1負，6分）vs 格拉斯哥流浪 DDLWL（1勝2和2負，5分）。",
           "和味極濃：兩隊近 5 場夾埋打出 5 場和局，踢法偏保守，入球數可能偏低。",
-          "盤口備註：外圍暫僅回傳和局 3.55，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 3.6，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "得分走勢：沃特福德 近 5 場取得 6 分（1勝3和1負），主場作戰有利先聲奪人。",
@@ -652,7 +588,7 @@
       "homeEn": "West Bromwich Albion",
       "awayEn": "Stoke City",
       "kickoff": "01-01 23:00",
-      "countdown": "未開波",
+      "countdown": "直播中 15'",
       "timestamp": 1798815600,
       "oddsDrop": false,
       "aiPick": false,
@@ -663,14 +599,14 @@
         "L",
         "D"
       ],
-      "consensus": "西布羅姆維奇 主場略佔上風，建議留意半場走勢與入球大細",
+      "consensus": "滾球進行中：現時 西布羅姆維奇 0-0 斯托克城，留意臨場控球與射門",
       "injuryShort": "近況對比：西布羅姆維奇 近 5 場 LDWLD（1勝2和2負，5分）vs 斯托克城 DLDWL（1勝2和2負，5分）。",
-      "injuryFull": "近況對比：西布羅姆維奇 近 5 場 LDWLD（1勝2和2負，5分）vs 斯托克城 DLDWL（1勝2和2負，5分）。\n和味極濃：兩隊近 5 場夾埋打出 4 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 3.35，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：西布羅姆維奇 近 5 場 LDWLD（1勝2和2負，5分）vs 斯托克城 DLDWL（1勝2和2負，5分）。\n和味極濃：兩隊近 5 場夾埋打出 4 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 3.3，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "42%",
         "drawPct": "26%",
         "awayPct": "32%",
-        "advice": "西布羅姆維奇 主場略佔上風，建議留意半場走勢與入球大細",
+        "advice": "滾球進行中：現時 西布羅姆維奇 0-0 斯托克城，留意臨場控球與射門",
         "attH": "63",
         "attA": "56",
         "defH": "61",
@@ -680,7 +616,7 @@
         "notes": [
           "近況對比：西布羅姆維奇 近 5 場 LDWLD（1勝2和2負，5分）vs 斯托克城 DLDWL（1勝2和2負，5分）。",
           "和味極濃：兩隊近 5 場夾埋打出 4 場和局，踢法偏保守，入球數可能偏低。",
-          "盤口備註：外圍暫僅回傳和局 3.35，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 3.3，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "得分走勢：西布羅姆維奇 近 5 場取得 5 分（1勝2和2負），主場作戰有利先聲奪人。",
@@ -716,7 +652,7 @@
       "homeEn": "Wrexham",
       "awayEn": "Bolton Wanderers",
       "kickoff": "01-01 23:00",
-      "countdown": "未開波",
+      "countdown": "直播中 15'",
       "timestamp": 1798815600,
       "oddsDrop": false,
       "aiPick": false,
@@ -727,14 +663,14 @@
         "L",
         "W"
       ],
-      "consensus": "雷克瑟姆 主場略佔上風，建議留意半場走勢與入球大細",
+      "consensus": "滾球進行中：現時 雷克瑟姆 0-0 博爾頓流浪者隊，留意臨場控球與射門",
       "injuryShort": "近況對比：雷克瑟姆 近 5 場 DWWLW（3勝1和1負，10分）vs 博爾頓流浪者隊 DWLWW（3勝1和1負，10分）。",
-      "injuryFull": "近況對比：雷克瑟姆 近 5 場 DWWLW（3勝1和1負，10分）vs 博爾頓流浪者隊 DWLWW（3勝1和1負，10分）。\n勢均力敵：雙方近 5 場得分差距僅 0 分，預計中場爭奪激烈，勝負或在一球之間。\n盤口備註：外圍暫僅回傳和局 3.3，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：雷克瑟姆 近 5 場 DWWLW（3勝1和1負，10分）vs 博爾頓流浪者隊 DWLWW（3勝1和1負，10分）。\n勢均力敵：雙方近 5 場得分差距僅 0 分，預計中場爭奪激烈，勝負或在一球之間。\n盤口備註：外圍暫僅回傳和局 3.35，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "42%",
         "drawPct": "26%",
         "awayPct": "32%",
-        "advice": "雷克瑟姆 主場略佔上風，建議留意半場走勢與入球大細",
+        "advice": "滾球進行中：現時 雷克瑟姆 0-0 博爾頓流浪者隊，留意臨場控球與射門",
         "attH": "73",
         "attA": "66",
         "defH": "68",
@@ -744,7 +680,7 @@
         "notes": [
           "近況對比：雷克瑟姆 近 5 場 DWWLW（3勝1和1負，10分）vs 博爾頓流浪者隊 DWLWW（3勝1和1負，10分）。",
           "勢均力敵：雙方近 5 場得分差距僅 0 分，預計中場爭奪激烈，勝負或在一球之間。",
-          "盤口備註：外圍暫僅回傳和局 3.3，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 3.35，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "得分走勢：雷克瑟姆 近 5 場取得 10 分（3勝1和1負），主場作戰有利先聲奪人。",
@@ -793,7 +729,7 @@
       ],
       "consensus": "阿爾納斯爾 主場略佔上風，建議留意半場走勢與入球大細",
       "injuryShort": "近況對比：阿爾納斯爾 近 5 場 LWWWW（4勝0和1負，12分）vs 阿爾希拉爾 WWDWW（4勝1和0負，13分）。",
-      "injuryFull": "近況對比：阿爾納斯爾 近 5 場 LWWWW（4勝0和1負，12分）vs 阿爾希拉爾 WWDWW（4勝1和0負，13分）。\n勢均力敵：雙方近 5 場得分差距僅 1 分，預計中場爭奪激烈，勝負或在一球之間。\n盤口備註：外圍暫僅回傳和局 4.0，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：阿爾納斯爾 近 5 場 LWWWW（4勝0和1負，12分）vs 阿爾希拉爾 WWDWW（4勝1和0負，13分）。\n勢均力敵：雙方近 5 場得分差距僅 1 分，預計中場爭奪激烈，勝負或在一球之間。\n盤口備註：外圍暫僅回傳和局 4.1，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "39%",
         "drawPct": "26%",
@@ -808,7 +744,7 @@
         "notes": [
           "近況對比：阿爾納斯爾 近 5 場 LWWWW（4勝0和1負，12分）vs 阿爾希拉爾 WWDWW（4勝1和0負，13分）。",
           "勢均力敵：雙方近 5 場得分差距僅 1 分，預計中場爭奪激烈，勝負或在一球之間。",
-          "盤口備註：外圍暫僅回傳和局 4.0，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 4.1，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "主場加成：雖然 阿爾納斯爾 近 5 場僅得 12 分，但主場球迷氣氛有助穩住早段節奏。",
@@ -1561,7 +1497,7 @@
       ],
       "consensus": "AI 睇好 青年黨 客隊不敗／搶分",
       "injuryShort": "近況對比：阿爾迪里亞 近 5 場 WDLDL（1勝2和2負，5分）vs 青年黨 DWLWW（3勝1和1負，10分）。",
-      "injuryFull": "近況對比：阿爾迪里亞 近 5 場 WDLDL（1勝2和2負，5分）vs 青年黨 DWLWW（3勝1和1負，10分）。\n反客為主：青年黨 近 5 場豪取 3 勝，反觀 阿爾迪里亞 主場防線不穩（輸 2 場），需防冷門。\n盤口備註：外圍暫僅回傳和局 3.75，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：阿爾迪里亞 近 5 場 WDLDL（1勝2和2負，5分）vs 青年黨 DWLWW（3勝1和1負，10分）。\n反客為主：青年黨 近 5 場豪取 3 勝，反觀 阿爾迪里亞 主場防線不穩（輸 2 場），需防冷門。\n盤口備註：外圍暫僅回傳和局 3.85，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "27%",
         "drawPct": "22%",
@@ -1576,7 +1512,7 @@
         "notes": [
           "近況對比：阿爾迪里亞 近 5 場 WDLDL（1勝2和2負，5分）vs 青年黨 DWLWW（3勝1和1負，10分）。",
           "反客為主：青年黨 近 5 場豪取 3 勝，反觀 阿爾迪里亞 主場防線不穩（輸 2 場），需防冷門。",
-          "盤口備註：外圍暫僅回傳和局 3.75，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 3.85，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "主場加成：雖然 阿爾迪里亞 近 5 場僅得 5 分，但主場球迷氣氛有助穩住早段節奏。",
@@ -1945,7 +1881,7 @@
       ],
       "consensus": "福爾柯克 主場略佔上風，建議留意半場走勢與入球大細",
       "injuryShort": "近況對比：福爾柯克 近 5 場 DLDDL（0勝3和2負，3分）vs 希伯尼安 WLDLL（1勝1和3負，4分）。",
-      "injuryFull": "近況對比：福爾柯克 近 5 場 DLDDL（0勝3和2負，3分）vs 希伯尼安 WLDLL（1勝1和3負，4分）。\n和味極濃：兩隊近 5 場夾埋打出 4 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 3.45，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：福爾柯克 近 5 場 DLDDL（0勝3和2負，3分）vs 希伯尼安 WLDLL（1勝1和3負，4分）。\n和味極濃：兩隊近 5 場夾埋打出 4 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 3.5，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "39%",
         "drawPct": "26%",
@@ -1960,7 +1896,7 @@
         "notes": [
           "近況對比：福爾柯克 近 5 場 DLDDL（0勝3和2負，3分）vs 希伯尼安 WLDLL（1勝1和3負，4分）。",
           "和味極濃：兩隊近 5 場夾埋打出 4 場和局，踢法偏保守，入球數可能偏低。",
-          "盤口備註：外圍暫僅回傳和局 3.45，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 3.5，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "主場加成：雖然 福爾柯克 近 5 場僅得 3 分，但主場球迷氣氛有助穩住早段節奏。",
@@ -2009,7 +1945,7 @@
       ],
       "consensus": "中洛錫安之心 主場略佔上風，建議留意半場走勢與入球大細",
       "injuryShort": "近況對比：中洛錫安之心 近 5 場 DWLWW（3勝1和1負，10分）vs 基爾馬諾克 DLLWW（2勝1和2負，7分）。",
-      "injuryFull": "近況對比：中洛錫安之心 近 5 場 DWLWW（3勝1和1負，10分）vs 基爾馬諾克 DLLWW（2勝1和2負，7分）。\n強弱懸殊：中洛錫安之心 近期贏波率達 60%，而 基爾馬諾克 近 5 場輸足 2 場，主隊搶攻勢頭明顯。\n盤口備註：外圍暫僅回傳和局 5.5，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：中洛錫安之心 近 5 場 DWLWW（3勝1和1負，10分）vs 基爾馬諾克 DLLWW（2勝1和2負，7分）。\n強弱懸殊：中洛錫安之心 近期贏波率達 60%，而 基爾馬諾克 近 5 場輸足 2 場，主隊搶攻勢頭明顯。\n盤口備註：外圍暫僅回傳和局 5.75，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "51%",
         "drawPct": "26%",
@@ -2024,7 +1960,7 @@
         "notes": [
           "近況對比：中洛錫安之心 近 5 場 DWLWW（3勝1和1負，10分）vs 基爾馬諾克 DLLWW（2勝1和2負，7分）。",
           "強弱懸殊：中洛錫安之心 近期贏波率達 60%，而 基爾馬諾克 近 5 場輸足 2 場，主隊搶攻勢頭明顯。",
-          "盤口備註：外圍暫僅回傳和局 5.5，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 5.75，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "得分走勢：中洛錫安之心 近 5 場取得 10 分（3勝1和1負），主場作戰有利先聲奪人。",
@@ -2073,7 +2009,7 @@
       ],
       "consensus": "馬瑟韋爾 主場略佔上風，建議留意半場走勢與入球大細",
       "injuryShort": "近況對比：馬瑟韋爾 近 5 場 DDWLL（1勝2和2負，5分）vs 聖約翰斯通 DLDLL（0勝2和3負，2分）。",
-      "injuryFull": "近況對比：馬瑟韋爾 近 5 場 DDWLL（1勝2和2負，5分）vs 聖約翰斯通 DLDLL（0勝2和3負，2分）。\n和味極濃：兩隊近 5 場夾埋打出 4 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 3.55，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：馬瑟韋爾 近 5 場 DDWLL（1勝2和2負，5分）vs 聖約翰斯通 DLDLL（0勝2和3負，2分）。\n和味極濃：兩隊近 5 場夾埋打出 4 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 3.6，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "51%",
         "drawPct": "26%",
@@ -2088,7 +2024,7 @@
         "notes": [
           "近況對比：馬瑟韋爾 近 5 場 DDWLL（1勝2和2負，5分）vs 聖約翰斯通 DLDLL（0勝2和3負，2分）。",
           "和味極濃：兩隊近 5 場夾埋打出 4 場和局，踢法偏保守，入球數可能偏低。",
-          "盤口備註：外圍暫僅回傳和局 3.55，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 3.6，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "得分走勢：馬瑟韋爾 近 5 場取得 5 分（1勝2和2負），主場作戰有利先聲奪人。",
@@ -2241,162 +2177,125 @@
         "fha": [],
         "crs": []
       }
+    },
+    {
+      "id": "espn_401900839",
+      "league": "沙職",
+      "leagueEn": "SAUDI PRO",
+      "code": "ESPN-401900839",
+      "home": "卡德西亞",
+      "away": "阿爾卡里吉",
+      "homeEn": "Al Qadsiah",
+      "awayEn": "Al Khaleej",
+      "kickoff": "01-03 00:30",
+      "countdown": "未開波",
+      "timestamp": 1798907400,
+      "oddsDrop": false,
+      "aiPick": false,
+      "formHome": [
+        "W",
+        "W",
+        "W",
+        "L",
+        "W"
+      ],
+      "consensus": "AI 睇好 卡德西亞 主勝（或讓球主勝）",
+      "injuryShort": "近況對比：卡德西亞 近 5 場 WWWLW（4勝0和1負，12分）vs 阿爾卡里吉 LLDLW（1勝1和3負，4分）。",
+      "injuryFull": "近況對比：卡德西亞 近 5 場 WWWLW（4勝0和1負，12分）vs 阿爾卡里吉 LLDLW（1勝1和3負，4分）。\n強弱懸殊：卡德西亞 近期贏波率達 80%，而 阿爾卡里吉 近 5 場輸足 3 場，主隊搶攻勢頭明顯。\n盤口備註：外圍暫僅回傳和局 6.0，主客勝未齊，落注前請先看馬會官方賠率。",
+      "predDetail": {
+        "homePct": "66%",
+        "drawPct": "22%",
+        "awayPct": "12%",
+        "advice": "AI 睇好 卡德西亞 主勝（或讓球主勝）",
+        "attH": "88",
+        "attA": "44",
+        "defH": "70",
+        "defA": "56",
+        "formH": "WLW",
+        "formA": "DLW",
+        "notes": [
+          "近況對比：卡德西亞 近 5 場 WWWLW（4勝0和1負，12分）vs 阿爾卡里吉 LLDLW（1勝1和3負，4分）。",
+          "強弱懸殊：卡德西亞 近期贏波率達 80%，而 阿爾卡里吉 近 5 場輸足 3 場，主隊搶攻勢頭明顯。",
+          "盤口備註：外圍暫僅回傳和局 6.0，主客勝未齊，落注前請先看馬會官方賠率。"
+        ],
+        "pros": [
+          "得分走勢：卡德西亞 近 5 場取得 12 分（4勝0和1負），主場作戰有利先聲奪人。",
+          "進攻效率：模型評估 卡德西亞 進攻值為 88，比 阿爾卡里吉（44）高出 44 點，創造機會能力較強。",
+          "防守表現：卡德西亞 防守評分 70，對比 阿爾卡里吉 的 56，防線相對完整，失球風險較低。",
+          "對手弱點：阿爾卡里吉 近 5 場錄得 3 場敗仗，作客防守專注力或受考驗。",
+          "數據傾向：綜合模型勝率為主 66% / 和 22% / 客 12%，卡德西亞 佔有明顯數據優勢。"
+        ],
+        "cons": [
+          "客隊近況：阿爾卡里吉 近 5 場 LLDLW（4 分），雖然狀態一般，但穩守反擊仍可能偷襲得手。",
+          "破密集難度：卡德西亞 面對 沙職 同級對手，若早段未能入球易陷入苦戰。",
+          "和局風險：模型估算和局機會達 22%，一旦比賽拉鋸，補時階段仍有失分可能。",
+          "賽程與體能：沙職 密戰連場，下半場後段雙方體能下滑，容易因失誤失球。",
+          "資訊限制：目前未有齊全主客和賠率，實際市場資金流向有待馬會官方核對。"
+        ]
+      },
+      "markets": {
+        "had": [],
+        "hdc": [],
+        "hilo": [],
+        "corners": [],
+        "fha": [],
+        "crs": []
+      }
     }
   ],
   "ftResults": {},
   "liveMatches": [
     {
-      "id": "espn_live_401900845",
-      "league": "沙職",
-      "home": "艾卜哈",
-      "away": "阿爾法塔赫",
-      "homeScore": 2,
-      "awayScore": 0,
-      "minute": "80'",
-      "isReal": true,
-      "isFinished": false,
-      "ballX": 64,
-      "ballY": 50,
-      "side": "home",
-      "phase": "attack",
-      "actionText": "[77'] 卡米爾·布梅梅德 (艾卜哈) 第 77' 換人",
-      "stats": {
-        "possH": 47,
-        "shotsH": 8,
-        "shotsA": 8,
-        "onTargetH": 4,
-        "onTargetA": 3,
-        "dangerH": 8,
-        "dangerA": 8,
-        "cornersH": 0,
-        "cornersA": 7
-      },
-      "events": [
-        {
-          "min": "77'",
-          "tag": "換人",
-          "tagClass": "tag-steel",
-          "text": "卡米爾·布梅梅德 (艾卜哈) 第 77' 換人",
-          "side": "home",
-          "evType": "subst"
-        },
-        {
-          "min": "76'",
-          "tag": "換人",
-          "tagClass": "tag-steel",
-          "text": "阿卜杜勒拉赫曼海巴里 (阿爾法塔赫) 第 76' 換人",
-          "side": "away",
-          "evType": "subst"
-        },
-        {
-          "min": "76'",
-          "tag": "黃牌",
-          "tagClass": "tag-yellow",
-          "text": "阿卜杜·迪亞洛 (阿卜哈) 第 76' 黃牌",
-          "side": "away",
-          "evType": "card"
-        },
-        {
-          "min": "72'",
-          "tag": "黃牌",
-          "tagClass": "tag-yellow",
-          "text": "米哈伊·利克桑德魯 (阿爾法塔) 第 72' 時黃牌",
-          "side": "away",
-          "evType": "card"
-        },
-        {
-          "min": "70'",
-          "tag": "換人",
-          "tagClass": "tag-steel",
-          "text": "Faisal Al Sibyani (Abha) Substitution at 70'",
-          "side": "away",
-          "evType": "subst"
-        },
-        {
-          "min": "69'",
-          "tag": "換人",
-          "tagClass": "tag-steel",
-          "text": "薩阿德舒拉法 (阿爾法塔赫) 第 69' 換人",
-          "side": "away",
-          "evType": "subst"
-        },
-        {
-          "min": "45'",
-          "tag": "換人",
-          "tagClass": "tag-steel",
-          "text": "阿卜杜勒阿齊茲法瓦茲 (阿爾法塔赫) 第 45' 換人",
-          "side": "away",
-          "evType": "subst"
-        },
-        {
-          "min": "45'",
-          "tag": "換人",
-          "tagClass": "tag-steel",
-          "text": "阿卜杜拉·阿爾·海巴里 (阿爾法塔赫) 第 45' 換人",
-          "side": "away",
-          "evType": "subst"
-        },
-        {
-          "min": "45'",
-          "tag": "換人",
-          "tagClass": "tag-steel",
-          "text": "45' 阿里·阿爾·馬蘇德 (阿爾法塔赫) 換人",
-          "side": "away",
-          "evType": "subst"
-        },
-        {
-          "min": "23'",
-          "tag": "黃牌",
-          "tagClass": "tag-yellow",
-          "text": "阿里·阿拉米·阿里 (法塔赫) 第23分鐘黃牌",
-          "side": "away",
-          "evType": "card"
-        },
-        {
-          "min": "12'",
-          "tag": "入球",
-          "tagClass": "tag-cobalt",
-          "text": "米奇·巴舒亞伊 (艾卜哈) 點球 - 第 12 分鐘得分",
-          "side": "home",
-          "evType": "goal"
-        },
-        {
-          "min": "5'",
-          "tag": "入球",
-          "tagClass": "tag-cobalt",
-          "text": "米奇·巴舒亞伊 (艾卜哈) 第 5 分鐘進球",
-          "side": "home",
-          "evType": "goal"
-        }
-      ]
-    },
-    {
       "id": "espn_live_401900838",
       "league": "沙職",
       "home": "尼奧姆 SC",
       "away": "阿爾阿赫利",
-      "homeScore": 0,
-      "awayScore": 1,
-      "minute": "28'",
+      "homeScore": 1,
+      "awayScore": 2,
+      "minute": "57'",
       "isReal": true,
       "isFinished": false,
-      "ballX": 38,
-      "ballY": 64,
+      "ballX": 36,
+      "ballY": 50,
       "side": "away",
-      "phase": "danger",
-      "actionText": "[25'] 瑪朗薩爾 (Neom SC) 第25分鐘黃牌",
+      "phase": "attack",
+      "actionText": "[56'] 扎卡里亞·阿爾·霍薩維 (阿赫利) 第 56' 換人",
       "stats": {
-        "possH": 53,
-        "shotsH": 3,
-        "shotsA": 3,
-        "onTargetH": 1,
-        "onTargetA": 3,
-        "dangerH": 3,
-        "dangerA": 3,
-        "cornersH": 2,
+        "possH": 57,
+        "shotsH": 6,
+        "shotsA": 8,
+        "onTargetH": 2,
+        "onTargetA": 4,
+        "dangerH": 6,
+        "dangerA": 8,
+        "cornersH": 3,
         "cornersA": 0
       },
       "events": [
+        {
+          "min": "56'",
+          "tag": "換人",
+          "tagClass": "tag-steel",
+          "text": "扎卡里亞·阿爾·霍薩維 (阿赫利) 第 56' 換人",
+          "side": "away",
+          "evType": "subst"
+        },
+        {
+          "min": "49'",
+          "tag": "入球",
+          "tagClass": "tag-cobalt",
+          "text": "加萊諾 (阿爾阿赫利) 第 49' 進球",
+          "side": "away",
+          "evType": "goal"
+        },
+        {
+          "min": "45'+1'",
+          "tag": "入球",
+          "tagClass": "tag-cobalt",
+          "text": "Abubacarr Kinteh (阿爾阿赫利) 第 45'+1' 時烏龍球",
+          "side": "away",
+          "evType": "goal"
+        },
         {
           "min": "25'",
           "tag": "黃牌",
@@ -2417,9 +2316,405 @@
           "min": "7'",
           "tag": "黃牌",
           "tagClass": "tag-yellow",
-          "text": "Abdulmalik Al Oyayari (Neom SC) 7' 黃牌",
+          "text": "阿卜杜勒馬利克·阿爾·奧亞裡 (Neom SC) 7' 黃牌",
           "side": "away",
           "evType": "card"
+        }
+      ]
+    },
+    {
+      "id": "espn_live_401879665",
+      "league": "英冠",
+      "home": "伯明罕市",
+      "away": "朴茨茅斯",
+      "homeScore": 0,
+      "awayScore": 0,
+      "minute": "14'",
+      "isReal": true,
+      "isFinished": false,
+      "ballX": 50,
+      "ballY": 50,
+      "side": "home",
+      "phase": "attack",
+      "actionText": "真實直播進行中 (14')",
+      "stats": {
+        "possH": 57,
+        "shotsH": 4,
+        "shotsA": 1,
+        "onTargetH": 0,
+        "onTargetA": 0,
+        "dangerH": 4,
+        "dangerA": 1,
+        "cornersH": 2,
+        "cornersA": 0
+      },
+      "events": [
+        {
+          "min": "14'",
+          "tag": "直播",
+          "tagClass": "tag-green",
+          "text": "目前真實比數：伯明罕市 0 - 0 朴茨茅斯"
+        }
+      ]
+    },
+    {
+      "id": "espn_live_401879664",
+      "league": "英冠",
+      "home": "布里斯托市",
+      "away": "韋斯咸",
+      "homeScore": 0,
+      "awayScore": 1,
+      "minute": "15'",
+      "isReal": true,
+      "isFinished": false,
+      "ballX": 38,
+      "ballY": 64,
+      "side": "away",
+      "phase": "danger",
+      "actionText": "[5'] 艾里達斯·戈蘭貝克斯（韋斯咸聯隊）因嚴重犯規而被出示黃牌。",
+      "stats": {
+        "possH": 44,
+        "shotsH": 1,
+        "shotsA": 1,
+        "onTargetH": 1,
+        "onTargetA": 1,
+        "dangerH": 1,
+        "dangerA": 1,
+        "cornersH": 0,
+        "cornersA": 0
+      },
+      "events": [
+        {
+          "min": "5'",
+          "tag": "黃牌",
+          "tagClass": "tag-yellow",
+          "text": "艾里達斯·戈蘭貝克斯（韋斯咸聯隊）因嚴重犯規而被出示黃牌。",
+          "side": "away",
+          "evType": "card"
+        },
+        {
+          "min": "3'",
+          "tag": "入球",
+          "tagClass": "tag-cobalt",
+          "text": "目標！韋斯鹹聯隊球員瓦倫丁·卡斯特拉諾斯大禁區中央頭球攻門，球從左上角飛進球門，布里斯托爾城 0-1 韋斯鹹聯隊。阿恩·恩格斯助攻傳中。",
+          "side": "away",
+          "evType": "goal"
+        }
+      ]
+    },
+    {
+      "id": "espn_live_401879662",
+      "league": "英冠",
+      "home": "德比郡",
+      "away": "布萊克本流浪者隊",
+      "homeScore": 0,
+      "awayScore": 0,
+      "minute": "14'",
+      "isReal": true,
+      "isFinished": false,
+      "ballX": 62,
+      "ballY": 36,
+      "side": "home",
+      "phase": "danger",
+      "actionText": "[7'] 德比郡球員雅各布·維德爾·澤特斯特羅姆 (Jacob Widell Zetterström) 因嚴重犯規而被出示黃牌。",
+      "stats": {
+        "possH": 36,
+        "shotsH": 1,
+        "shotsA": 2,
+        "onTargetH": 0,
+        "onTargetA": 0,
+        "dangerH": 1,
+        "dangerA": 2,
+        "cornersH": 1,
+        "cornersA": 1
+      },
+      "events": [
+        {
+          "min": "7'",
+          "tag": "黃牌",
+          "tagClass": "tag-yellow",
+          "text": "德比郡球員雅各布·維德爾·澤特斯特羅姆 (Jacob Widell Zetterström) 因嚴重犯規而被出示黃牌。",
+          "side": "home",
+          "evType": "card"
+        },
+        {
+          "min": "14'",
+          "tag": "戰況",
+          "tagClass": "tag-green",
+          "text": "上半場開始。",
+          "side": "away",
+          "evType": "info"
+        }
+      ]
+    },
+    {
+      "id": "espn_live_401879661",
+      "league": "英冠",
+      "home": "米德爾斯堡",
+      "away": "普雷斯頓北端",
+      "homeScore": 0,
+      "awayScore": 0,
+      "minute": "14'",
+      "isReal": true,
+      "isFinished": false,
+      "ballX": 36,
+      "ballY": 50,
+      "side": "away",
+      "phase": "attack",
+      "actionText": "[14'] 上半場開始。",
+      "stats": {
+        "possH": 62,
+        "shotsH": 2,
+        "shotsA": 1,
+        "onTargetH": 0,
+        "onTargetA": 1,
+        "dangerH": 2,
+        "dangerA": 1,
+        "cornersH": 2,
+        "cornersA": 0
+      },
+      "events": [
+        {
+          "min": "14'",
+          "tag": "戰況",
+          "tagClass": "tag-green",
+          "text": "上半場開始。",
+          "side": "away",
+          "evType": "info"
+        }
+      ]
+    },
+    {
+      "id": "espn_live_401879659",
+      "league": "英冠",
+      "home": "諾維奇城",
+      "away": "林肯城",
+      "homeScore": 0,
+      "awayScore": 0,
+      "minute": "13'",
+      "isReal": true,
+      "isFinished": false,
+      "ballX": 50,
+      "ballY": 50,
+      "side": "home",
+      "phase": "attack",
+      "actionText": "真實直播進行中 (13')",
+      "stats": {
+        "possH": 79,
+        "shotsH": 1,
+        "shotsA": 1,
+        "onTargetH": 1,
+        "onTargetA": 0,
+        "dangerH": 1,
+        "dangerA": 1,
+        "cornersH": 1,
+        "cornersA": 0
+      },
+      "events": [
+        {
+          "min": "13'",
+          "tag": "直播",
+          "tagClass": "tag-green",
+          "text": "目前真實比數：諾維奇城 0 - 0 林肯城"
+        }
+      ]
+    },
+    {
+      "id": "espn_live_401879658",
+      "league": "英冠",
+      "home": "修咸頓",
+      "away": "卡迪夫城",
+      "homeScore": 0,
+      "awayScore": 0,
+      "minute": "15'",
+      "isReal": true,
+      "isFinished": false,
+      "ballX": 38,
+      "ballY": 64,
+      "side": "away",
+      "phase": "danger",
+      "actionText": "[6'] 卡迪夫城球員傑克·莫伊蘭因嚴重犯規而被出示黃牌。",
+      "stats": {
+        "possH": 48,
+        "shotsH": 3,
+        "shotsA": 0,
+        "onTargetH": 1,
+        "onTargetA": 0,
+        "dangerH": 3,
+        "dangerA": 0,
+        "cornersH": 2,
+        "cornersA": 1
+      },
+      "events": [
+        {
+          "min": "6'",
+          "tag": "黃牌",
+          "tagClass": "tag-yellow",
+          "text": "卡迪夫城球員傑克·莫伊蘭因嚴重犯規而被出示黃牌。",
+          "side": "away",
+          "evType": "card"
+        },
+        {
+          "min": "15'",
+          "tag": "戰況",
+          "tagClass": "tag-green",
+          "text": "上半場開始。",
+          "side": "away",
+          "evType": "info"
+        }
+      ]
+    },
+    {
+      "id": "espn_live_401879657",
+      "league": "英冠",
+      "home": "斯旺西市",
+      "away": "查爾頓競技",
+      "homeScore": 1,
+      "awayScore": 0,
+      "minute": "13'",
+      "isReal": true,
+      "isFinished": false,
+      "ballX": 12,
+      "ballY": 50,
+      "side": "away",
+      "phase": "goal",
+      "actionText": "[8'] 目標！斯旺西球員贊·維波特尼克近距離頭球攻門，球入球門右下角，斯旺西 1-0 查爾頓。约什·泰蒙在角球后传中助攻。",
+      "stats": {
+        "possH": 55,
+        "shotsH": 2,
+        "shotsA": 1,
+        "onTargetH": 2,
+        "onTargetA": 0,
+        "dangerH": 2,
+        "dangerA": 1,
+        "cornersH": 2,
+        "cornersA": 0
+      },
+      "events": [
+        {
+          "min": "8'",
+          "tag": "入球",
+          "tagClass": "tag-cobalt",
+          "text": "目標！斯旺西球員贊·維波特尼克近距離頭球攻門，球入球門右下角，斯旺西 1-0 查爾頓。约什·泰蒙在角球后传中助攻。",
+          "side": "away",
+          "evType": "goal"
+        },
+        {
+          "min": "13'",
+          "tag": "戰況",
+          "tagClass": "tag-green",
+          "text": "上半場開始。",
+          "side": "away",
+          "evType": "info"
+        }
+      ]
+    },
+    {
+      "id": "espn_live_401880562",
+      "league": "英冠",
+      "home": "沃特福德",
+      "away": "格拉斯哥流浪",
+      "homeScore": 0,
+      "awayScore": 1,
+      "minute": "15'",
+      "isReal": true,
+      "isFinished": false,
+      "ballX": 88,
+      "ballY": 50,
+      "side": "home",
+      "phase": "goal",
+      "actionText": "[3'] 目標！沃特福德 0, 格拉斯哥流浪女王公園 1. 伊利亞斯·椅子 (格拉斯哥流浪女王公園) 左腳近距離射門,球入球門左下角。",
+      "stats": {
+        "possH": 78,
+        "shotsH": 2,
+        "shotsA": 2,
+        "onTargetH": 0,
+        "onTargetA": 2,
+        "dangerH": 2,
+        "dangerA": 2,
+        "cornersH": 1,
+        "cornersA": 0
+      },
+      "events": [
+        {
+          "min": "3'",
+          "tag": "入球",
+          "tagClass": "tag-cobalt",
+          "text": "目標！沃特福德 0, 格拉斯哥流浪女王公園 1. 伊利亞斯·椅子 (格拉斯哥流浪女王公園) 左腳近距離射門,球入球門左下角。",
+          "side": "home",
+          "evType": "goal"
+        }
+      ]
+    },
+    {
+      "id": "espn_live_401880563",
+      "league": "英冠",
+      "home": "西布羅姆維奇",
+      "away": "斯托克城",
+      "homeScore": 0,
+      "awayScore": 0,
+      "minute": "15'",
+      "isReal": true,
+      "isFinished": false,
+      "ballX": 36,
+      "ballY": 50,
+      "side": "away",
+      "phase": "attack",
+      "actionText": "[15'] 上半場開始。",
+      "stats": {
+        "possH": 50,
+        "shotsH": 1,
+        "shotsA": 2,
+        "onTargetH": 1,
+        "onTargetA": 2,
+        "dangerH": 1,
+        "dangerA": 2,
+        "cornersH": 0,
+        "cornersA": 1
+      },
+      "events": [
+        {
+          "min": "15'",
+          "tag": "戰況",
+          "tagClass": "tag-green",
+          "text": "上半場開始。",
+          "side": "away",
+          "evType": "info"
+        }
+      ]
+    },
+    {
+      "id": "espn_live_401880564",
+      "league": "英冠",
+      "home": "雷克瑟姆",
+      "away": "博爾頓流浪者隊",
+      "homeScore": 0,
+      "awayScore": 0,
+      "minute": "15'",
+      "isReal": true,
+      "isFinished": false,
+      "ballX": 50,
+      "ballY": 50,
+      "side": "home",
+      "phase": "attack",
+      "actionText": "真實直播進行中 (15')",
+      "stats": {
+        "possH": 28,
+        "shotsH": 0,
+        "shotsA": 2,
+        "onTargetH": 0,
+        "onTargetA": 1,
+        "dangerH": 0,
+        "dangerA": 2,
+        "cornersH": 0,
+        "cornersA": 1
+      },
+      "events": [
+        {
+          "min": "15'",
+          "tag": "直播",
+          "tagClass": "tag-green",
+          "text": "目前真實比數：雷克瑟姆 0 - 0 博爾頓流浪者隊"
         }
       ]
     }
@@ -2539,7 +2834,7 @@
         "薩頓說：“熱刺在所有比賽中擊敗佩普的曼城十次，比任何其他球隊都多。”",
         "你同意他們的預測嗎？您可以在下面選擇您自己的。",
         "AI 預測是使用 Microsoft Copilot Chat 產生的 - 我們只是要求該工具「預測本週的英超聯賽比分」。",
-        "BBC 不對外部網站的內容負責。 Instagram 發布英超聯賽預測 1 月 1 日星期五結束 我們從本次測驗中收集哪些資訊？埃蘭路，格林威治標準時間 20:00",
+        "BBC 不對外部網站的內容負責。 Instagram 發布英超聯賽預測 1 月 1 日星期五結束 我們從這次測驗中收集哪些資訊？埃蘭路，格林威治標準時間 20:00",
         "但當晚列斯聯以5-0大勝赫爾城，他們在埃蘭路的狀態非常出色，與阿森納一起成為頂級聯賽中唯一一支主場不敗的球隊。"
       ],
       "sources": [
