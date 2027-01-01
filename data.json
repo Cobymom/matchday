@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02 03:15 HKT",
+  "updatedAt": "2027-01-02 03:52 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -665,7 +665,7 @@
       ],
       "consensus": "賓福特 主場略佔上風，建議留意半場走勢與入球大細",
       "injuryShort": "近況對比：賓福特 近 5 場 WDLWD（2勝2和1負，8分）vs 水晶宮 LDDWW（2勝2和1負，8分）。",
-      "injuryFull": "近況對比：賓福特 近 5 場 WDLWD（2勝2和1負，8分）vs 水晶宮 LDDWW（2勝2和1負，8分）。\n和味極濃：兩隊近 5 場夾埋打出 4 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 4.3，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：賓福特 近 5 場 WDLWD（2勝2和1負，8分）vs 水晶宮 LDDWW（2勝2和1負，8分）。\n和味極濃：兩隊近 5 場夾埋打出 4 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 4.4，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "42%",
         "drawPct": "26%",
@@ -680,7 +680,7 @@
         "notes": [
           "近況對比：賓福特 近 5 場 WDLWD（2勝2和1負，8分）vs 水晶宮 LDDWW（2勝2和1負，8分）。",
           "和味極濃：兩隊近 5 場夾埋打出 4 場和局，踢法偏保守，入球數可能偏低。",
-          "盤口備註：外圍暫僅回傳和局 4.3，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 4.4，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "得分走勢：賓福特 近 5 場取得 8 分（2勝2和1負），主場作戰有利先聲奪人。",
@@ -2248,6 +2248,31 @@
   "news": [
     {
       "id": "rss_1",
+      "cat": "傷停速報",
+      "impact": "高影響",
+      "impactClass": "tag-tomato",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "BBC SPORT · REAL RSS",
+      "title": "24歲巴西前鋒塞爾斯在訓練中頭部受傷不治身亡",
+      "summary": "巴西前鋒阿瑟·塞爾斯在上個月的一次訓練中頭部嚴重受傷後去世，享年 24 歲。",
+      "highlights": [
+        "塞爾斯最後一次代表日落隊出賽是在上個月卡達舉行的國際米蘭洲際盃決賽中，日落隊以2-0輸給巴黎聖日耳曼隊，也就是事件發生的三天前。",
+        "巴西前鋒阿瑟·塞爾斯在上個月的一次訓練中頭部嚴重受傷後去世，享年 24 歲。",
+        "南非英超球隊馬梅洛迪日落隊週五通過一份聲明宣布了塞爾斯的去世，並表示俱樂部對球員的去世「深感悲痛」。",
+        "12 月 19 日，Sundowns 隊在開普敦為對陣斯泰倫博斯的聯賽做準備時，Sales 捲入了一場碰撞事故。",
+        "他立即被送往該市的一家醫院，在那裡接受了兩次手術，並仍在重症監護室接受治療。"
+      ],
+      "sources": [
+        {
+          "name": "BBC SPORT 英文原文 ↗",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "verifyQuery": "Brazilian striker Sales, 24, dies after suffering head injury in training"
+    },
+    {
+      "id": "rss_2",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -2270,31 +2295,6 @@
         }
       ],
       "verifyQuery": "Now not the time for Shaw and Maguire contract talks - Pochettino"
-    },
-    {
-      "id": "rss_2",
-      "cat": "傷停速報",
-      "impact": "高影響",
-      "impactClass": "tag-tomato",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "BBC SPORT · REAL RSS",
-      "title": "24歲巴西前鋒塞爾斯在訓練中頭部受傷不治身亡",
-      "summary": "巴西前鋒阿瑟·塞爾斯在上個月的一次訓練中頭部嚴重受傷後去世，享年 24 歲。",
-      "highlights": [
-        "塞爾斯最後一次代表日落隊出賽是在上個月卡達舉行的國際米蘭洲際盃決賽中，日落隊以2-0輸給巴黎聖日耳曼隊，也就是事件發生的三天前。",
-        "巴西前鋒阿瑟·塞爾斯在上個月的一次訓練中頭部嚴重受傷後去世，享年 24 歲。",
-        "南非英超球隊馬梅洛迪日落隊週五通過一份聲明宣布了塞爾斯的去世，並表示俱樂部對球員的去世「深感悲痛」。",
-        "12 月 19 日，當 Sundowns 準備對陣斯泰倫博斯的聯賽時，Sales 在開普敦發生了一場碰撞事故。",
-        "他立即被送往該市的一家醫院，在那裡接受了兩次手術，並仍在重症監護室接受治療。"
-      ],
-      "sources": [
-        {
-          "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "verifyQuery": "Brazilian striker Sales, 24, dies after suffering head injury in training"
     },
     {
       "id": "rss_3",
