@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02 04:25 HKT",
+  "updatedAt": "2027-01-02 05:01 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -1881,7 +1881,7 @@
       ],
       "consensus": "士砵亭 主場略佔上風，建議留意半場走勢與入球大細",
       "injuryShort": "近況對比：士砵亭 近 5 場 LWWWD（3勝1和1負，10分）vs Santa Clara WDLDW（2勝2和1負，8分）。",
-      "injuryFull": "近況對比：士砵亭 近 5 場 LWWWD（3勝1和1負，10分）vs Santa Clara WDLDW（2勝2和1負，8分）。\n勢均力敵：雙方近 5 場得分差距僅 2 分，預計中場爭奪激烈，勝負或在一球之間。\n盤口備註：外圍暫僅回傳和局 5.0，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：士砵亭 近 5 場 LWWWD（3勝1和1負，10分）vs Santa Clara WDLDW（2勝2和1負，8分）。\n勢均力敵：雙方近 5 場得分差距僅 2 分，預計中場爭奪激烈，勝負或在一球之間。\n盤口備註：外圍暫僅回傳和局 5.25，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "48%",
         "drawPct": "26%",
@@ -1896,7 +1896,7 @@
         "notes": [
           "近況對比：士砵亭 近 5 場 LWWWD（3勝1和1負，10分）vs Santa Clara WDLDW（2勝2和1負，8分）。",
           "勢均力敵：雙方近 5 場得分差距僅 2 分，預計中場爭奪激烈，勝負或在一球之間。",
-          "盤口備註：外圍暫僅回傳和局 5.0，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 5.25，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "得分走勢：士砵亭 近 5 場取得 10 分（3勝1和1負），主場作戰有利先聲奪人。",
@@ -2370,6 +2370,121 @@
         }
       ],
       "verifyQuery": "Man Utd's Quansah interest dismissed - Saturday's gossip"
+    },
+    {
+      "id": "rss_6",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "Transfer needs for the Premier League's Big Six, ranked by urgency",
+      "summary": "Some of the Big Six richest Premier League clubs need to make a January transfer more than the others. We rank who needs a move the most.",
+      "highlights": [
+        "頭條重點：Transfer needs for the Premier League's Big Six, ranked by urgency",
+        "摘要解讀：Some of the Big Six richest Premier League clubs need to make a January transfer more than the others. We rank who needs a move the most.",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50925180/january-transfer-window-arsenal-liverpool-chelsea-man-united-city"
+        }
+      ],
+      "verifyQuery": "Transfer needs for the Premier League's Big Six, ranked by urgency"
+    },
+    {
+      "id": "rss_7",
+      "cat": "傷停速報",
+      "impact": "高影響",
+      "impactClass": "tag-tomato",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "What Lewis-Skelly's case says about Arteta's trust in Arsenal's young players",
+      "summary": "Mikel Arteta has handed Premier League debuts to just five players aged 21 or under.",
+      "highlights": [
+        "頭條重點：What Lewis-Skelly's case says about Arteta's trust in Arsenal's young players",
+        "摘要解讀：Mikel Arteta has handed Premier League debuts to just five players aged 21 or under.",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50809611/arsenal-mikel-arteta-myles-lewis-skelly"
+        }
+      ],
+      "verifyQuery": "What Lewis-Skelly's case says about Arteta's trust in Arsenal's young players"
+    },
+    {
+      "id": "rss_8",
+      "cat": "傷停速報",
+      "impact": "高影響",
+      "impactClass": "tag-tomato",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "Sundowns striker Sales dies aged 24 after head injury in training",
+      "summary": "Mamelodi Sundowns announced on Friday that Brazilian forward Arthur Sales has died aged 24, 13 days after sustaining a head injury in a collision during training.",
+      "highlights": [
+        "頭條重點：Sundowns striker Sales dies aged 24 after head injury in training",
+        "摘要解讀：Mamelodi Sundowns announced on Friday that Brazilian forward Arthur Sales has died aged 24, 13 days after sustaining a head injury in a collision during training.",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50938459/mamelodi-sundowns-arthur-sales"
+        }
+      ],
+      "verifyQuery": "Sundowns striker Sales dies aged 24 after head injury in training"
+    },
+    {
+      "id": "rss_9",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "Ronaldo, Al Nassr suffer title setback with Al Hilal loss; star subbed off",
+      "summary": "Cristiano Ronaldo endured a frustrating start to 2027 as he was substituted late on in Al Nassr's 1-0 defeat to Saudi Pro League title rivals Al Hilal on Friday.",
+      "highlights": [
+        "頭條重點：Ronaldo, Al Nassr suffer title setback with Al Hilal loss; star subbed off",
+        "摘要解讀：Cristiano Ronaldo endured a frustrating start to 2027 as he was substituted late on in Al Nassr's 1-0 defeat to Saudi Pro League title rivals Al Hilal on Friday.",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50939468/cristiano-ronaldo-al-nassr-al-hilal"
+        }
+      ],
+      "verifyQuery": "Ronaldo, Al Nassr suffer title setback with Al Hilal loss; star subbed off"
+    },
+    {
+      "id": "rss_10",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "Pochettino: Man United must accept criticism from club's former stars",
+      "summary": "Mauricio Pochettino has said the Manchester United squad must accept criticism from the club's former stars.",
+      "highlights": [
+        "頭條重點：Pochettino: Man United must accept criticism from club's former stars",
+        "摘要解讀：Mauricio Pochettino has said the Manchester United squad must accept criticism from the club's former stars.",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50937693/manchester-united-criticism-club-ex-stars-pochettino"
+        }
+      ],
+      "verifyQuery": "Pochettino: Man United must accept criticism from club's former stars"
     }
   ]
 }
