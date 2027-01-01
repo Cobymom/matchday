@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02 00:36 HKT",
+  "updatedAt": "2027-01-02 01:21 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -857,7 +857,7 @@
       ],
       "consensus": "新特蘭 主場略佔上風，建議留意半場走勢與入球大細",
       "injuryShort": "近況對比：新特蘭 近 5 場 LWDLD（1勝2和2負，5分）vs 赫爾城 LDLWW（2勝1和2負，7分）。",
-      "injuryFull": "近況對比：新特蘭 近 5 場 LWDLD（1勝2和2負，5分）vs 赫爾城 LDLWW（2勝1和2負，7分）。\n勢均力敵：雙方近 5 場得分差距僅 2 分，預計中場爭奪激烈，勝負或在一球之間。\n盤口備註：外圍暫僅回傳和局 3.3，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：新特蘭 近 5 場 LWDLD（1勝2和2負，5分）vs 赫爾城 LDLWW（2勝1和2負，7分）。\n勢均力敵：雙方近 5 場得分差距僅 2 分，預計中場爭奪激烈，勝負或在一球之間。\n盤口備註：外圍暫僅回傳和局 3.25，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "36%",
         "drawPct": "26%",
@@ -872,7 +872,7 @@
         "notes": [
           "近況對比：新特蘭 近 5 場 LWDLD（1勝2和2負，5分）vs 赫爾城 LDLWW（2勝1和2負，7分）。",
           "勢均力敵：雙方近 5 場得分差距僅 2 分，預計中場爭奪激烈，勝負或在一球之間。",
-          "盤口備註：外圍暫僅回傳和局 3.3，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 3.25，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "主場加成：雖然 新特蘭 近 5 場僅得 5 分，但主場球迷氣氛有助穩住早段節奏。",
@@ -1497,7 +1497,7 @@
       ],
       "consensus": "蒙札 主場略佔上風，建議留意半場走勢與入球大細",
       "injuryShort": "近況對比：蒙札 近 5 場 WWWLW（4勝0和1負，12分）vs AC米蘭 DDWWW（3勝2和0負，11分）。",
-      "injuryFull": "近況對比：蒙札 近 5 場 WWWLW（4勝0和1負，12分）vs AC米蘭 DDWWW（3勝2和0負，11分）。\n勢均力敵：雙方近 5 場得分差距僅 1 分，預計中場爭奪激烈，勝負或在一球之間。\n盤口備註：外圍暫僅回傳和局 3.7，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：蒙札 近 5 場 WWWLW（4勝0和1負，12分）vs AC米蘭 DDWWW（3勝2和0負，11分）。\n勢均力敵：雙方近 5 場得分差距僅 1 分，預計中場爭奪激烈，勝負或在一球之間。\n盤口備註：外圍暫僅回傳和局 3.65，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "45%",
         "drawPct": "26%",
@@ -1512,7 +1512,7 @@
         "notes": [
           "近況對比：蒙札 近 5 場 WWWLW（4勝0和1負，12分）vs AC米蘭 DDWWW（3勝2和0負，11分）。",
           "勢均力敵：雙方近 5 場得分差距僅 1 分，預計中場爭奪激烈，勝負或在一球之間。",
-          "盤口備註：外圍暫僅回傳和局 3.7，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 3.65，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "得分走勢：蒙札 近 5 場取得 12 分（4勝0和1負），主場作戰有利先聲奪人。",
@@ -2273,6 +2273,31 @@
     },
     {
       "id": "rss_2",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "BBC SPORT · REAL RSS",
+      "title": "著眼前六同時面臨降級──英超悖論",
+      "summary": "新的一年，新的希望和夢想，但蘇格蘭英超同樣令人愉快地混亂。",
+      "highlights": [
+        "可以预见的是，尽管埃布罗克斯球场的事件将会掩盖其他地方发生的事情，但这并不是说其他​​五场比赛中没有足够的阴谋。",
+        "这七支球队中的四支将于本周末相遇——马瑟韦尔对阵圣约翰斯通、圣米伦对阵阿伯丁——这些比赛的结果，以及福尔柯克对阵希伯尼安和哈茨对阵基尔马诺克，再加上邓迪德比，能够完全重塑分区的下半区并改变俱乐部的叙事……至少直到下一轮比赛。",
+        "曼聯能否實現德比復仇？距離鄧迪能夠連續擊敗曼聯已經過去了 22 年多，但這是周六（格林威治標準時間 12:30）所面臨的榮譽之一。",
+        "圖片標題，回放：鄧迪 2-2 鄧迪聯",
+        "2027 年的賽程表從兩場德比開始——一場在鄧迪，一場在格拉斯哥。"
+      ],
+      "sources": [
+        {
+          "name": "BBC SPORT 英文原文 ↗",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmwyy7wlzd25o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "verifyQuery": "Eyeing top six & facing relegation at same time - the Premiership paradox"
+    },
+    {
+      "id": "rss_3",
       "cat": "傷停速報",
       "impact": "高影響",
       "impactClass": "tag-tomato",
@@ -2297,7 +2322,7 @@
       "verifyQuery": "We discussed following legends - Maresca on Moyes chat"
     },
     {
-      "id": "rss_3",
+      "id": "rss_4",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -2322,7 +2347,7 @@
       "verifyQuery": "The surprise contenders in Europe's top leagues"
     },
     {
-      "id": "rss_4",
+      "id": "rss_5",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -2345,31 +2370,6 @@
         }
       ],
       "verifyQuery": "The men's footballers who could be on the move in January"
-    },
-    {
-      "id": "rss_5",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "BBC SPORT · REAL RSS",
-      "title": "薩頓對創作歌手兼馬刺球迷尼帕的預測",
-      "summary": "BBC 體育足球專家 Chris Sutton 與歌手兼作曲家兼熱刺球迷尼帕 (Nippa) 以及 BBC 讀者和 AI 進行了較量，提出了他對周中英超聯賽比賽的預測。",
-      "highlights": [
-        "薩頓說：“熱刺在所有比賽中擊敗佩普的曼城十次，比任何其他球隊都多。”",
-        "你同意他們的預測嗎？您可以在下面選擇您自己的。",
-        "AI 預測是使用 Microsoft Copilot Chat 產生的 - 我們只是要求該工具「預測本週的英超聯賽比分」。",
-        "BBC 不對外部網站的內容負責。 Instagram 發布英超聯賽預測 1 月 1 日星期五結束 我們從這次測驗中收集哪些資訊？埃蘭路，格林威治標準時間 20:00",
-        "但當晚列斯聯以5-0大勝赫爾城，他們在埃蘭路的狀態非常出色，與阿森納一起成為頂級聯賽中唯一一支主場不敗的球隊。"
-      ],
-      "sources": [
-        {
-          "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "verifyQuery": "Sutton's predictions v singer-songwriter & Spurs fan Nippa"
     }
   ]
 }
