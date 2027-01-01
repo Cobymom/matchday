@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 09:19 HKT",
+  "updatedAt": "2027-01-01 10:22 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -2304,7 +2304,7 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
-      "title": "皇家馬德里同意簽下 16 歲的加布里埃爾，為期三年",
+      "title": "皇家馬德里同意簽下 16 歲的加布里埃爾，合約為期三年",
       "summary": "皇家馬德里同意與曼聯備受好評的前鋒 JJ 加布里埃爾簽訂為期三年的合約。",
       "highlights": [
         "到了 2025 年 4 月，他早期的承諾引起了極大關注，在 18 歲以下青年隊 13-1 戰勝列斯聯的比賽中，他在最後時刻替補上場，梅開二度。",
@@ -2335,7 +2335,7 @@
         "該俱樂部在英超聯賽中排名第五，落後第四名的利物浦三分，並在周二以 5-0 擊敗約克郡對手赫爾城。",
         "上賽季，法爾克帶領列斯聯在2024-25賽季升級後獲得英超第14名，並進入足總盃半決賽。",
         "列斯聯隊主教練丹尼爾·法爾克與俱樂部簽署了一份新合同，將他的任期延長至2029年。",
-        "法爾克目前的合約已進入最後一年，但在賽季開局令人印象深刻後，列斯聯為這位 50 歲的德國人提供了一份新合約。",
+        "法爾克目前合約已進入最後一年，但在賽季開局令人印象深刻後，列斯聯為這位 50 歲的德國人提供了一份新合約。",
         "「我很高興，非常高興，也非常感激我能夠為列斯聯這樣一家大而出色的俱樂部提供幫助和工作，」他說。"
       ],
       "sources": [
@@ -2370,6 +2370,121 @@
         }
       ],
       "verifyQuery": "Arsenal's Dowman signs first professional contract"
+    },
+    {
+      "id": "rss_6",
+      "cat": "傷停速報",
+      "impact": "高影響",
+      "impactClass": "tag-tomato",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "ESPN's Premier League midseason awards: Best players, worst signings, more",
+      "summary": "隨著曼聯陷入保級困境，這確實是一個與眾不同的英超賽季。那麼誰在蓬勃發展，誰在失敗，誰在重寫期望？比爾康納利頒發 ESPN 季中獎。",
+      "highlights": [
+        "頭條重點：ESPN's Premier League midseason awards: Best players, worst signings, more",
+        "摘要解讀：隨著曼聯陷入保級困境，這確實是一個與眾不同的英超賽季。那麼誰在蓬勃發展，誰在失敗，誰在重寫期望？比爾康納利頒發 ESPN 季中獎。",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50926349/premier-league-midseason-awards-2026-27-best-team-players"
+        }
+      ],
+      "verifyQuery": "ESPN's Premier League midseason awards: Best players, worst signings, more"
+    },
+    {
+      "id": "rss_7",
+      "cat": "傷停速報",
+      "impact": "高影響",
+      "impactClass": "tag-tomato",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "VAR review: Why was Newcastle's Burn sent off with two balls on the pitch?",
+      "summary": "紐卡素隊的丹·伯恩（Dan Burn）因對諾定咸森林隊的瑞安·耶茨（Ryan Yates）嚴重犯規而被罰下場，但球已經出局了嗎？",
+      "highlights": [
+        "頭條重點：VAR review: Why was Newcastle's Burn sent off with two balls on the pitch?",
+        "摘要解讀：紐卡素隊的丹·伯恩（Dan Burn）因對諾定咸森林隊的瑞安·耶茨（Ryan Yates）嚴重犯規而被罰下場，但球已經出局了嗎？",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-red-penalty-handball-technology"
+        }
+      ],
+      "verifyQuery": "VAR review: Why was Newcastle's Burn sent off with two balls on the pitch?"
+    },
+    {
+      "id": "rss_8",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "皇家馬德里和曼聯就 JJ 加布里埃爾達成協議",
+      "summary": "皇家馬德里和曼聯已就 JJ 加布里埃爾達成協議，兩傢俱樂部均已證實。",
+      "highlights": [
+        "頭條重點：皇家馬德里和曼聯就 JJ 加布里埃爾達成協議",
+        "摘要解讀：皇家馬德里和曼聯已就 JJ 加布里埃爾達成協議，兩傢俱樂部均已證實。",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50929590/jj-gabriel-deal-man-united-real-madrid"
+        }
+      ],
+      "verifyQuery": "Real Madrid and Man United agree deal for JJ Gabriel"
+    },
+    {
+      "id": "rss_9",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "哈蘭德：我給了貝克漢姆一件曼城球衣，“他不太高興”",
+      "summary": "埃爾林·哈蘭德透露，他會見了大衛·貝克漢姆，並向他贈送了一件曼城球衣，但這並沒有受到這位曼聯傳奇人物的歡迎。",
+      "highlights": [
+        "頭條重點：哈蘭德：我給了貝克漢姆一件曼城球衣，“他不太高興”",
+        "摘要解讀：埃爾林·哈蘭德透露，他會見了大衛·貝克漢姆，並向他贈送了一件曼城球衣，但這並沒有受到這位曼聯傳奇人物的歡迎。",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50929948/erling-haaland-david-beckham-man-city"
+        }
+      ],
+      "verifyQuery": "Haaland: I gave Beckham a Man City shirt, 'he wasn't too happy'"
+    },
+    {
+      "id": "rss_10",
+      "cat": "傷停速報",
+      "impact": "高影響",
+      "impactClass": "tag-tomato",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "馬德里稱恩德里克在訓練中腳部骨折後準備接受手術",
+      "summary": "皇家馬德里的巴西前鋒恩德里克左腳骨折，是在周三的訓練中受傷的，需要接受手術。",
+      "highlights": [
+        "頭條重點：馬德里稱恩德里克在訓練中腳部骨折後準備接受手術",
+        "摘要解讀：皇家馬德里的巴西前鋒恩德里克左腳骨折，是在周三的訓練中受傷的，需要接受手術。",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50930698/endrick-surgery-broken-foot-real-madrid"
+        }
+      ],
+      "verifyQuery": "Madrid say Endrick set for surgery after breaking foot in training"
     }
   ]
 }
