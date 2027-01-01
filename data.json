@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 14:37 HKT",
+  "updatedAt": "2027-01-01 15:51 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -25,7 +25,7 @@
       ],
       "consensus": "悉尼FC 主場略佔上風，建議留意半場走勢與入球大細",
       "injuryShort": "近況對比：悉尼FC 近 5 場 WWLWW（4勝0和1負，12分）vs 麥克阿瑟足球俱樂部 DLWWW（3勝1和1負，10分）。",
-      "injuryFull": "近況對比：悉尼FC 近 5 場 WWLWW（4勝0和1負，12分）vs 麥克阿瑟足球俱樂部 DLWWW（3勝1和1負，10分）。\n勢均力敵：雙方近 5 場得分差距僅 2 分，預計中場爭奪激烈，勝負或在一球之間。\n盤口備註：外圍暫僅回傳和局 4.4，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：悉尼FC 近 5 場 WWLWW（4勝0和1負，12分）vs 麥克阿瑟足球俱樂部 DLWWW（3勝1和1負，10分）。\n勢均力敵：雙方近 5 場得分差距僅 2 分，預計中場爭奪激烈，勝負或在一球之間。\n盤口備註：外圍暫僅回傳和局 4.2，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "48%",
         "drawPct": "26%",
@@ -40,7 +40,7 @@
         "notes": [
           "近況對比：悉尼FC 近 5 場 WWLWW（4勝0和1負，12分）vs 麥克阿瑟足球俱樂部 DLWWW（3勝1和1負，10分）。",
           "勢均力敵：雙方近 5 場得分差距僅 2 分，預計中場爭奪激烈，勝負或在一球之間。",
-          "盤口備註：外圍暫僅回傳和局 4.4，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 4.2，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "得分走勢：悉尼FC 近 5 場取得 12 分（4勝0和1負），主場作戰有利先聲奪人。",
@@ -217,7 +217,7 @@
       ],
       "consensus": "AI 睇好 阿爾阿赫利 客隊不敗／搶分",
       "injuryShort": "近況對比：尼奧姆 SC 近 5 場 LDLLW（1勝1和3負，4分）vs 阿爾阿赫利 WDWWW（4勝1和0負，13分）。",
-      "injuryFull": "近況對比：尼奧姆 SC 近 5 場 LDLLW（1勝1和3負，4分）vs 阿爾阿赫利 WDWWW（4勝1和0負，13分）。\n反客為主：阿爾阿赫利 近 5 場豪取 4 勝，反觀 尼奧姆 SC 主場防線不穩（輸 3 場），需防冷門。\n盤口備註：外圍暫僅回傳和局 3.7，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：尼奧姆 SC 近 5 場 LDLLW（1勝1和3負，4分）vs 阿爾阿赫利 WDWWW（4勝1和0負，13分）。\n反客為主：阿爾阿赫利 近 5 場豪取 4 勝，反觀 尼奧姆 SC 主場防線不穩（輸 3 場），需防冷門。\n盤口備註：外圍暫僅回傳和局 3.65，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "20%",
         "drawPct": "22%",
@@ -232,7 +232,7 @@
         "notes": [
           "近況對比：尼奧姆 SC 近 5 場 LDLLW（1勝1和3負，4分）vs 阿爾阿赫利 WDWWW（4勝1和0負，13分）。",
           "反客為主：阿爾阿赫利 近 5 場豪取 4 勝，反觀 尼奧姆 SC 主場防線不穩（輸 3 場），需防冷門。",
-          "盤口備註：外圍暫僅回傳和局 3.7，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 3.65，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "主場加成：雖然 尼奧姆 SC 近 5 場僅得 4 分，但主場球迷氣氛有助穩住早段節奏。",
@@ -2273,6 +2273,31 @@
     },
     {
       "id": "rss_2",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "BBC SPORT · REAL RSS",
+      "title": "薩頓對創作歌手兼馬刺球迷尼帕的預測",
+      "summary": "BBC 體育足球專家 Chris Sutton 與歌手兼作曲家兼熱刺球迷尼帕 (Nippa) 以及 BBC 讀者和 AI 進行了較量，提出了他對周中英超聯賽比賽的預測。",
+      "highlights": [
+        "薩頓說：“熱刺在所有比賽中擊敗佩普的曼城十次，比任何其他球隊都多。”",
+        "你同意他們的預測嗎？您可以在下面選擇您自己的。",
+        "AI 預測是使用 Microsoft Copilot Chat 產生的 - 我們只是要求該工具「預測本週的英超聯賽比分」。",
+        "BBC 不對外部網站的內容負責。 Instagram 發布英超聯賽預測 1 月 1 日星期五結束 我們從本次測驗中收集哪些資訊？埃蘭路，格林威治標準時間 20:00",
+        "但當晚列斯聯以5-0大勝赫爾城，他們在埃蘭路的狀態非常出色，與阿森納一起成為頂級聯賽中唯一一支主場不敗的球隊。"
+      ],
+      "sources": [
+        {
+          "name": "BBC SPORT 英文原文 ↗",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "verifyQuery": "Sutton's predictions v singer-songwriter & Spurs fan Nippa"
+    },
+    {
+      "id": "rss_3",
       "cat": "傷停速報",
       "impact": "高影響",
       "impactClass": "tag-tomato",
@@ -2283,7 +2308,7 @@
       "summary": "西班牙人隊已允許愛華頓與前鋒羅伯托·費爾南德斯討論一月份的轉會事宜。",
       "highlights": [
         "西班牙人隊已經允許愛華頓與西班牙前鋒羅伯托·費爾南德斯討論一月份的轉會事宜。",
-        "憑藉2900萬英鎊的解約金條款，這位24歲的球員已經成為包括曼聯和熱刺在內的多傢俱樂部的目標。",
+        "憑藉2900萬英鎊的解約金條款，這位24歲的球員成為了包括曼聯和熱刺在內的多傢俱樂部的目標。",
         "儘管尚未提交正式報價，但愛華頓已承諾觸發該條款。",
         "然而，這一承諾意味著西班牙人隊將允許英超球隊與費爾南德斯展開談判，費爾南德斯在十月份贏得了他兩次代表西班牙國家隊比賽中的第一次。",
         "任何轉會都不太可能在本週末完成，尤其是在愛華頓於 1 月 1 日造訪列斯聯參加 2027 年首場英超比賽之前。"
@@ -2297,7 +2322,7 @@
       "verifyQuery": "Everton to open talks with Espanyol striker Fernandez"
     },
     {
-      "id": "rss_3",
+      "id": "rss_4",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -2322,7 +2347,7 @@
       "verifyQuery": "Real Madrid agree to sign Gabriel, 16, on three-year deal"
     },
     {
-      "id": "rss_4",
+      "id": "rss_5",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -2345,31 +2370,6 @@
         }
       ],
       "verifyQuery": "Farke signs new Leeds deal until 2029"
-    },
-    {
-      "id": "rss_5",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "BBC SPORT · REAL RSS",
-      "title": "阿森納成員Dowman簽下第一份職業合約",
-      "summary": "馬克斯·道曼 (Max Dowman) 與阿森納簽訂了他的第一份職業合同，合約有效期至 2029 年。",
-      "highlights": [
-        "這位中場球員已經對阿森納產生了影響。他是英超史上最年輕的進球者，也是最年輕的聯賽冠軍球員，上季槍手奪冠時年僅16歲144天。",
-        "道曼在槍手1-1戰平水晶宮的比賽中兩次險些進球，這位年輕球員取代諾尼·馬杜克在右翼首發。",
-        "道曼在 2026-27 賽季期間總共出場 12 次。",
-        "道曼在接受阿森納.com採訪時表示：“我非常興奮。首先，我非常感謝今年的經歷。現在這是一個瘋狂的賽季，所以我很感激能有這些機會，我迫不及待地想與俱樂部一起創造更多歷史。”",
-        "「我現在的目標是鞏固自己的位置，但最重要的是與球隊一起創造歷史。"
-      ],
-      "sources": [
-        {
-          "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "verifyQuery": "Arsenal's Dowman signs first professional contract"
     }
   ]
 }
