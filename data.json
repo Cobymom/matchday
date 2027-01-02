@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02 07:43 HKT",
+  "updatedAt": "2027-01-02 08:13 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -2254,6 +2254,31 @@
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
+      "title": "莫耶斯「了解愛華頓的DNA」——但他能阻止球隊的頹勢嗎？",
+      "summary": "週五輸給列斯聯隊讓愛華頓隊在九場比賽中未嚐一勝，球迷們發洩了憤怒——主教練大衛·莫耶斯能否扭轉局面？",
+      "highlights": [
+        "愛華頓在第 73 分鐘首次射門，愛華頓以 3-0 落後，甚至可能落後更多，列斯聯在下半場逐漸放鬆，而查理·阿爾卡拉斯最後時刻的進球則為這場失利增添了光彩。",
+        "圖說明，英超聯賽：列斯聯聯隊 3-1 愛華頓 - 大衛莫耶斯賽後 國際米蘭view",
+        "當莫耶斯告訴球迷「小心你的願望」時，他指的是韋斯鹹，他在 2024 年被淘汰——兩年後球隊降級。",
+        "大衛·莫耶斯本週早些時候警告愛華頓球迷“小心你的願望”，此前他們對俱樂部最近的糟糕表現表示失望——可以肯定的是，他們中沒有人希望看到週五在埃蘭路球場的表現。",
+        "這意味著太妃糖在過去的 9 場英超比賽中都未能獲勝——他們上一次較長的不勝紀錄是在三年前，即 2023 年 12 月期間的 13 場比賽中"
+      ],
+      "sources": [
+        {
+          "name": "BBC SPORT 英文原文 ↗",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "verifyQuery": "Moyes 'knows Everton DNA' - but can he stop their slump?"
+    },
+    {
+      "id": "rss_2",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "BBC SPORT · REAL RSS",
       "title": "我的家人收到死亡威脅 - 卡爾弗特-勒文",
       "summary": "列斯聯隊前鋒多米尼克·卡爾維特-勒溫表示，當他在 2025 年離開愛華頓時，他的家人收到了死亡威脅。",
       "highlights": [
@@ -2272,7 +2297,7 @@
       "verifyQuery": "My family received death threats - Calvert-Lewin"
     },
     {
-      "id": "rss_2",
+      "id": "rss_3",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -2296,7 +2321,7 @@
       "verifyQuery": "Leeds beat struggling Everton to jump into top four"
     },
     {
-      "id": "rss_3",
+      "id": "rss_4",
       "cat": "傷停速報",
       "impact": "高影響",
       "impactClass": "tag-tomato",
@@ -2321,7 +2346,7 @@
       "verifyQuery": "Brazilian striker Sales, 24, dies after suffering head injury in training"
     },
     {
-      "id": "rss_4",
+      "id": "rss_5",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -2344,31 +2369,6 @@
         }
       ],
       "verifyQuery": "Now not the time for Shaw and Maguire contract talks - Pochettino"
-    },
-    {
-      "id": "rss_5",
-      "cat": "盤口風聲",
-      "impact": "參考",
-      "impactClass": "tag-green",
-      "verifyStatus": "verified",
-      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "BBC SPORT · REAL RSS",
-      "title": "阿特塔表示關鍵人物賴斯是阿森納的“恆溫器”",
-      "summary": "阿森納主教練米克爾·阿爾特塔表示，中場球員德克蘭·賴斯是球隊的「恆溫器」。",
-      "highlights": [
-        "賴斯再次發揮關鍵作用，阿森納週三以2-1擊敗富鹹，領先英超榜首6分。",
-        "賴斯此前曾表示，他更喜歡每週打三場比賽來加快節奏，但在上賽季為槍手贏得冠軍並打入世界杯半決賽並與英格蘭隊一起參加了55場比賽後，比賽數量開始產生影響。",
-        "然而，這位英格蘭國際米蘭國腳看起來確實非常疲憊，在比賽後半段衝刺後，他鼓著腮幫子，時不時走過去喘口氣。",
-        "27歲的賴斯在第84分鐘被替換下場，由馬丁祖比門迪換下，阿爾特塔希望能贏得勝利。",
-        "這位重視可用性的槍手主帥表示，即使球員很累，他也會不斷提醒球員注意他的肢體語言。"
-      ],
-      "sources": [
-        {
-          "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "verifyQuery": "Key man Rice is Arsenal's 'thermostat', says Arteta"
     }
   ]
 }
