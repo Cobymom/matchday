@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02 19:14 HKT",
+  "updatedAt": "2027-01-02 19:41 HKT",
   "liveIsReal": true,
   "matches": [
     {
@@ -12,7 +12,7 @@
       "homeEn": "Cagliari",
       "awayEn": "Genoa",
       "kickoff": "01-02 19:30",
-      "countdown": "未開波",
+      "countdown": "直播中 10'",
       "timestamp": 1798889400,
       "oddsDrop": false,
       "aiPick": false,
@@ -23,14 +23,14 @@
         "L",
         "L"
       ],
-      "consensus": "卡利亞裡 主場略佔上風，建議留意半場走勢與入球大細",
+      "consensus": "滾球進行中：現時 卡利亞裡 0-0 熱那亞，留意臨場控球與射門",
       "injuryShort": "近況對比：卡利亞裡 近 5 場 LDLLL（0勝1和4負，1分）vs 熱那亞 LLDLL（0勝1和4負，1分）。",
       "injuryFull": "近況對比：卡利亞裡 近 5 場 LDLLL（0勝1和4負，1分）vs 熱那亞 LLDLL（0勝1和4負，1分）。\n低迷對決：兩隊近 5 場合計輸咗 8 場，狀態均欠佳，留意哪隊能率先打破悶局。\n盤口備註：外圍暫僅回傳和局 2.8，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "42%",
         "drawPct": "26%",
         "awayPct": "32%",
-        "advice": "卡利亞裡 主場略佔上風，建議留意半場走勢與入球大細",
+        "advice": "滾球進行中：現時 卡利亞裡 0-0 熱那亞，留意臨場控球與射門",
         "attH": "55",
         "attA": "48",
         "defH": "53",
@@ -1625,7 +1625,7 @@
       ],
       "consensus": "洛里昂 主場略佔上風，建議留意半場走勢與入球大細",
       "injuryShort": "近況對比：洛里昂 近 5 場 WWWLD（3勝1和1負，10分）vs AJ歐塞爾 WDDLD（1勝3和1負，6分）。",
-      "injuryFull": "近況對比：洛里昂 近 5 場 WWWLD（3勝1和1負，10分）vs AJ歐塞爾 WDDLD（1勝3和1負，6分）。\n和味極濃：兩隊近 5 場夾埋打出 4 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 3.75，主客勝未齊，落注前請先看馬會官方賠率。",
+      "injuryFull": "近況對比：洛里昂 近 5 場 WWWLD（3勝1和1負，10分）vs AJ歐塞爾 WDDLD（1勝3和1負，6分）。\n和味極濃：兩隊近 5 場夾埋打出 4 場和局，踢法偏保守，入球數可能偏低。\n盤口備註：外圍暫僅回傳和局 3.85，主客勝未齊，落注前請先看馬會官方賠率。",
       "predDetail": {
         "homePct": "54%",
         "drawPct": "22%",
@@ -1640,7 +1640,7 @@
         "notes": [
           "近況對比：洛里昂 近 5 場 WWWLD（3勝1和1負，10分）vs AJ歐塞爾 WDDLD（1勝3和1負，6分）。",
           "和味極濃：兩隊近 5 場夾埋打出 4 場和局，踢法偏保守，入球數可能偏低。",
-          "盤口備註：外圍暫僅回傳和局 3.75，主客勝未齊，落注前請先看馬會官方賠率。"
+          "盤口備註：外圍暫僅回傳和局 3.85，主客勝未齊，落注前請先看馬會官方賠率。"
         ],
         "pros": [
           "得分走勢：洛里昂 近 5 場取得 10 分（3勝1和1負），主場作戰有利先聲奪人。",
@@ -2244,10 +2244,73 @@
     }
   ],
   "ftResults": {},
-  "liveMatches": [],
+  "liveMatches": [
+    {
+      "id": "espn_live_401875057",
+      "league": "意甲",
+      "home": "卡利亞裡",
+      "away": "熱那亞",
+      "homeScore": 0,
+      "awayScore": 0,
+      "minute": "10'",
+      "isReal": true,
+      "isFinished": false,
+      "ballX": 36,
+      "ballY": 50,
+      "side": "away",
+      "phase": "attack",
+      "actionText": "[10'] 上半場開始。",
+      "stats": {
+        "possH": 65,
+        "shotsH": 0,
+        "shotsA": 0,
+        "onTargetH": 0,
+        "onTargetA": 0,
+        "dangerH": 0,
+        "dangerA": 0,
+        "cornersH": 0,
+        "cornersA": 0
+      },
+      "events": [
+        {
+          "min": "10'",
+          "tag": "戰況",
+          "tagClass": "tag-green",
+          "text": "上半場開始。",
+          "side": "away",
+          "evType": "info"
+        }
+      ]
+    }
+  ],
   "news": [
     {
       "id": "rss_1",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "BBC SPORT · REAL RSS",
+      "title": "貝尼特斯出任葉士域治主帥",
+      "summary": "拉斐爾·貝尼特斯 (Rafael Benitez) 被任命為葉士域治鎮的新任經理，合約期限至 2029 年夏季。",
+      "highlights": [
+        "叶士域治目前在英超垫底，将于格林尼治标准时间 15:00 在酋长球场迎战冠军阿仙奴。",
+        "拉斐尔·贝尼特斯 (Rafael Benitez) 被任命为叶士域治镇的新任经理，任期至 2029 年夏季。",
+        "这位66岁的球员曾效力过皇家马德里、纽卡素联队和国际米兰米兰等球队，但自从夏天被希腊球队帕纳辛奈科斯解雇后，他就一直失业。",
+        "贝尼特斯将在周三对阵考文垂城的比赛中首次执掌叶士域治。",
+        "西班牙人表示：「能夠被任命為一家擁有如此輝煌足球歷史的俱樂部的主教練，我感到很榮幸。"
+      ],
+      "sources": [
+        {
+          "name": "BBC SPORT 英文原文 ↗",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "verifyQuery": "Benitez appointed as Ipswich boss"
+    },
+    {
+      "id": "rss_2",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -2258,7 +2321,7 @@
       "summary": "週五輸給列斯聯隊讓愛華頓隊在九場比賽中未嚐一勝，球迷們發洩了憤怒——主教練大衛·莫耶斯能否扭轉局面？",
       "highlights": [
         "愛華頓在第 73 分鐘首次射門，愛華頓以 3-0 落後，甚至可能落後更多，列斯聯在下半場逐漸放鬆，而查理·阿爾卡拉斯最後時刻的進球則為這場失利增添了光彩。",
-        "圖說明，英超聯賽：列斯聯隊 3-1 愛華頓 - 大衛莫耶斯賽後 國際米蘭view",
+        "圖說明，英超聯賽：列斯聯聯隊 3-1 愛華頓 - 大衛莫耶斯賽後 國際米蘭view",
         "當莫耶斯告訴球迷「小心你的願望」時，他指的是韋斯鹹，他在 2024 年被淘汰——兩年後球隊降級。",
         "大衛·莫耶斯本週早些時候警告球迷“要小心你的願望”，此前他們對愛華頓隊糟糕的表現表示失望——可以肯定的是，他們中沒有人希望看到週五在埃蘭路球場的表現。",
         "這意味著太妃糖在過去的 9 場英超比賽中都未能獲勝——他們上一次較長的不勝紀錄是在三年前，即 2023 年 12 月至 2024 年 4 月期間的 13 場比賽，當時"
@@ -2272,7 +2335,7 @@
       "verifyQuery": "Moyes 'knows Everton DNA' - but can he stop their slump?"
     },
     {
-      "id": "rss_2",
+      "id": "rss_3",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -2285,7 +2348,7 @@
         "圖說明，英超聯賽集錦：列斯聯隊 3-1 愛華頓",
         "卡爾維特-勒文本賽季狀態出色，打進個人本季英超第12球，列斯聯3-1輕鬆擊敗愛華頓。",
         "卡爾弗特-勒溫在 2020-21 賽季的所有比賽中為愛華頓打進了 21 球，但在默西塞德郡的任期結束時，傷病限制了他的出場次數。",
-        "圖說明，英超聯賽：列斯聯隊 3-1 愛華頓 - 丹尼爾法克賽後 國際米蘭view",
+        "圖說明，英超聯賽：列斯聯聯隊 3-1 愛華頓 - 丹尼爾法爾克賽後 國際米蘭view",
         "列斯聯隊前鋒多米尼克·卡爾弗特-勒溫表示，在2025年離開太妃糖時，他的家人收到了死亡威脅，他表示對陣前東家愛華頓的進球「不僅僅是足球」。"
       ],
       "sources": [
@@ -2297,7 +2360,7 @@
       "verifyQuery": "My family received death threats - Calvert-Lewin"
     },
     {
-      "id": "rss_3",
+      "id": "rss_4",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -2322,7 +2385,7 @@
       "verifyQuery": "'I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach"
     },
     {
-      "id": "rss_4",
+      "id": "rss_5",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
@@ -2330,7 +2393,7 @@
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
       "source": "BBC SPORT · REAL RSS",
       "title": "「他被鼓勵要求離開」——俱樂部瞄準你的明星球員時的干擾",
-      "summary": "托尼·普利斯解釋了當其他球隊在一月份瞄準你的關鍵球員時，即使你不想出售，你的俱樂部裡的每個人都會感到不安。",
+      "summary": "托尼·普利斯（Tony Pulis）解釋了當其他球隊一月份瞄準你的關鍵球員時，即使你不想出售，你的俱樂部裡的每個人都會感到不安。",
       "highlights": [
         "但對於主教練來說，另一面是，如果你正在為保級而戰，而其他俱樂部（可能是更大的俱樂部）想要的正是你的關鍵球員，因為他們認為他將改變他們的命運。",
         "你可能認為答案是顯而易見的，因為許多俱樂部在此期間出售了關鍵球員，並且成績下降，最終以降級或差點失敗告終。",
@@ -2347,28 +2410,119 @@
       "verifyQuery": "'He is encouraged to ask to leave' - the disruption when clubs target your star player"
     },
     {
-      "id": "rss_5",
+      "id": "rss_6",
       "cat": "盤口風聲",
       "impact": "參考",
       "impactClass": "tag-green",
       "verifyStatus": "verified",
       "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
-      "source": "BBC SPORT · REAL RSS",
-      "title": "列斯聯擊敗苦苦掙扎的愛華頓躋身前四名",
-      "summary": "多米尼克·卡爾弗特-勒溫在對陣他的前東家的比賽中進球，列斯聯聯隊戰勝了苦苦掙扎的愛華頓隊，在英超聯賽中排名第四，給大衛·莫耶斯帶來了更大的壓力。",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "2027 年足球的 30 個願望：透明度、曼城正義、曼聯正常",
+      "summary": "為了慶祝新年，Gab Marcotti 分享了他對世界足球的 30 個願望，希望在 2027 年成為現實。",
       "highlights": [
-        "比賽報告：列斯聯 3-1 愛華頓",
-        "出現錯誤",
-        "多米尼克·卡爾弗特-勒溫在對陣他的前東家的比賽中進球，列斯聯聯隊戰勝了苦苦掙扎的愛華頓隊，在英超聯賽中排名第四，給大衛·莫耶斯帶來了更大的壓力。",
-        "僅適用於英國用戶。"
+        "頭條重點：2027 年足球的 30 個願望：透明度、曼城正義、曼聯正常",
+        "摘要解讀：為了慶祝新年，Gab Marcotti 分享了他對世界足球的 30 個願望，希望在 2027 年成為現實。",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
       ],
       "sources": [
         {
-          "name": "BBC SPORT 英文原文 ↗",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o?at_medium=RSS&at_campaign=rss"
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50938153/30-soccer-wishes-2027-new-year"
         }
       ],
-      "verifyQuery": "Leeds beat struggling Everton to jump into top four"
+      "verifyQuery": "30 wishes for soccer in 2027: Transparency, Man City justice, United normality"
+    },
+    {
+      "id": "rss_7",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "2027 年普斯卡什瑪塔獎的早期競爭者",
+      "summary": "我們仍在等待上賽季的國際足總年度最佳進球提名。因此，這裡有一些可能角逐 2027 年獎項的令人驚嘆的目標。",
+      "highlights": [
+        "頭條重點：2027 年普斯卡什瑪塔獎的早期競爭者",
+        "摘要解讀：我們仍在等待上賽季的國際足總年度最佳進球提名。因此，這裡有一些可能角逐 2027 年獎項的令人驚嘆的目標。",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50750936/fifa-puskas-marta-award-goal-season-contenders-2027"
+        }
+      ],
+      "verifyQuery": "Early contenders for 2027 Puskás, Marta awards"
+    },
+    {
+      "id": "rss_8",
+      "cat": "傷停速報",
+      "impact": "高影響",
+      "impactClass": "tag-tomato",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "日落隊前鋒塞爾斯在訓練中頭部受傷去世，年僅24歲",
+      "summary": "Mamelodi Sundowns 週五宣布，巴西前鋒阿瑟·塞爾斯 (Arthur Sales) 在訓練中因碰撞頭部受傷 13 天后去世，年僅 24 歲。",
+      "highlights": [
+        "頭條重點：日落隊前鋒塞爾斯在訓練中頭部受傷去世，年僅24歲",
+        "摘要解讀：Mamelodi Sundowns 週五宣布，巴西前鋒阿瑟·塞爾斯 (Arthur Sales) 在訓練中因碰撞頭部受傷 13 天后去世，年僅 24 歲。",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50938459/mamelodi-sundowns-arthur-sales"
+        }
+      ],
+      "verifyQuery": "Sundowns striker Sales dies aged 24 after head injury in training"
+    },
+    {
+      "id": "rss_9",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "羅納多、阿爾納斯爾因阿爾希拉爾失利而遭受冠軍挫折；明星被替換下場",
+      "summary": "克里斯蒂亞諾·羅納爾多 (Cristiano Ronaldo) 在 2027 年經歷了令人沮喪的開局，他在周五阿爾·納斯爾 (Al Nassr) 0-1 輸給沙特職業聯賽冠軍對手阿爾·希拉爾 (Al Hilal) 的比賽中被替換下場。",
+      "highlights": [
+        "頭條重點：羅納多、阿爾納斯爾因阿爾希拉爾失利而遭受冠軍挫折；明星被替換下場",
+        "摘要解讀：克里斯蒂亞諾·羅納爾多 (Cristiano Ronaldo) 在 2027 年經歷了令人沮喪的開局，他在周五阿爾·納斯爾 (Al Nassr) 0-1 輸給沙特職業聯賽冠軍對手阿爾·希拉爾 (Al Hilal) 的比賽中被替換下場。",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50939468/cristiano-ronaldo-al-nassr-al-hilal"
+        }
+      ],
+      "verifyQuery": "Ronaldo, Al Nassr suffer title setback with Al Hilal loss; star subbed off"
+    },
+    {
+      "id": "rss_10",
+      "cat": "盤口風聲",
+      "impact": "參考",
+      "impactClass": "tag-green",
+      "verifyStatus": "verified",
+      "verifyLabel": "✓ 官方媒體 · 已翻譯重點",
+      "source": "ESPN SOCCER · REAL RSS",
+      "title": "波切蒂諾：曼聯必須接受俱樂部前球星的批評",
+      "summary": "毛里西奧·波切蒂諾表示，曼聯必須接受俱樂部前球星的批評。",
+      "highlights": [
+        "頭條重點：波切蒂諾：曼聯必須接受俱樂部前球星的批評",
+        "摘要解讀：毛里西奧·波切蒂諾表示，曼聯必須接受俱樂部前球星的批評。",
+        "建議：留意開波前 1 小時官方正選與傷停公佈。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN SOCCER 英文原文 ↗",
+          "url": "https://www.espn.com/soccer/story/_/id/50937693/manchester-united-criticism-club-ex-stars-pochettino"
+        }
+      ],
+      "verifyQuery": "Pochettino: Man United must accept criticism from club's former stars"
     }
   ]
 }
